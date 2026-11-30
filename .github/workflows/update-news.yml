@@ -11,6 +11,11 @@ on:
   schedule:
     - cron: "17 * * * *"   # every hour (GitHub may start scheduled runs a few minutes late)
   workflow_dispatch:
+    inputs:
+      selftest:
+        description: "Self-test only: let Gemini write one sample story and request a Pages build (nothing is committed)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # commit data/live-news.js
@@ -63,7 +68,12 @@ jobs:
           key: pipeline-cache-${{ github.run_id }}
           restore-keys: pipeline-cache-
 
+      - name: Self-test (one sample story, nothing written)
+        if: inputs.selftest
+        run: python pipeline/auto_update.py --selftest
+
       - name: Update the stories
+        if: ${{ !inputs.selftest }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -72,9 +82,10 @@ jobs:
       - name: Rebuild GitHub Pages
         env:
           GH_TOKEN: ${{ github.token }}
+          SELFTEST: ${{ inputs.selftest }}
         run: |
-          pushed=$(python -c "import json; print(json.load(open('pipeline/logs/last-run.json')).get('push', ''))")
-          if [ "$pushed" = "pushed" ]; then
+          pushed=$(python -c "import json; print(json.load(open('pipeline/logs/last-run.json')).get('push', ''))" 2>/dev/null || true)
+          if [ "$pushed" = "pushed" ] || [ "$SELFTEST" = "true" ]; then
             gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent && echo "Pages build requested"
           else
             echo "No new data: nothing to rebuild"

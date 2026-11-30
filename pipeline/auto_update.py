@@ -584,6 +584,28 @@ def rss_to_server(feed, post, limit, cache):
 
 
 # --------------------------------------------------------------------------- main
+def selftest():
+    """One sample story through the configured model: checks the key, the model name and the answer format."""
+    print(f"model: {llm.BACKEND} / {llm.MODEL}", flush=True)
+    missing = llm.problem()
+    if missing:
+        print(f"not ready: {missing}")
+        return 2
+    sample = ("The International Criminal Court begins the trial of Rodrigo Duterte, who is facing three counts of "
+              "crimes against humanity in connection with his war on drugs. Duterte pleads not guilty to all charges.")
+    started = time.monotonic()
+    try:
+        ko = llm.write_korean(sample, "International Criminal Court investigation in the Philippines",
+                              [("NL", geo.ko_name("NL")), ("PH", geo.ko_name("PH"))],
+                              names=[("International Criminal Court", "국제형사재판소"), ("Rodrigo Duterte", "로드리고 두테르테")])
+    except llm.LLMError as exc:
+        print(f"FAILED: {exc}")
+        return 2
+    print(json.dumps(ko, ensure_ascii=False, indent=1))
+    print(f"OK in {time.monotonic() - started:.1f}s")
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Spinning News automatic news update (rules + a local model or an LLM API).")
     ap.add_argument("--source", choices=["wikipedia", "rss"], default="wikipedia")
@@ -599,8 +621,12 @@ def main(argv=None):
                     default=os.environ.get("SPINNING_NEWS_REVIEWED_ONLY", "").lower() in ("1", "true", "yes"),
                     help="Wikipedia: publish only stories with reviewed text in pipeline/editorial.json (no model "
                          "is called); env SPINNING_NEWS_REVIEWED_ONLY=1")
+    ap.add_argument("--selftest", action="store_true",
+                    help="ask the configured model to write one sample story and print it; nothing is written")
     args = ap.parse_args(argv)
     llm.configure(args.llm, args.model)
+    if args.selftest:
+        return selftest()
 
     started = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     status = {"source": args.source, "startedAt": started.isoformat(), "ok": False, "llm": llm.BACKEND, "model": llm.MODEL}
