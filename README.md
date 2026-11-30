@@ -223,7 +223,7 @@ Run it on a schedule, e.g. hourly with Windows Task Scheduler (`pythonw.exe pipe
 1. Create an API key at [Google AI Studio](https://aistudio.google.com/apikey).
 2. In the repository: **Settings → Secrets and variables → Actions → New repository secret**, name `GEMINI_API_KEY`.
 3. Optional: a repository variable `GEMINI_MODEL` to pin a model (default `gemini-flash-lite-latest`, the newest Flash-Lite, which has the most generous free limits).
-4. **Actions → Update news → Run workflow** to try it; after that it runs hourly by itself.
+4. **Actions → Update news → Run workflow** to try it; after that it runs hourly by itself. Tick **Self-test** to only let Gemini write one sample story (printed in the log) and request a Pages build, without committing anything.
 
 Model answers and Korean Wikipedia names are cached between runs (`actions/cache`), so only new stories (about 15–30 a day) are sent to the API. Requests are spaced 5 s apart, HTTP 429 answers are retried after the delay Gemini asks for, and when the daily quota is used up the run stops asking and the remaining stories wait for the next run. Commits pushed with `GITHUB_TOKEN` don't start a Pages build, so the workflow requests one after a push. Without the secret the workflow does nothing. On the free tier Google may use the requests to improve its products; only the public Wikipedia sentences are sent.
 
