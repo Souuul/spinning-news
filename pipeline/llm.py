@@ -27,25 +27,31 @@ ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
 ANTHROPIC_VERSION = "2023-06-01"
 
 HANGUL = re.compile(r"[가-힣]")
-# scripts a Korean answer should never contain (the model sometimes slips into Thai, Cyrillic, ...)
-FOREIGN = re.compile(r"[Ͱ-ϿЀ-ӿ֐-׿؀-ۿऀ-෿฀-๿぀-ヿ]")
-PROMPT_VERSION = "3"
+# scripts a Korean answer should never contain (the model sometimes slips into Thai, Cyrillic, Chinese, ...)
+FOREIGN = re.compile(r"[Ͱ-ϿЀ-ӿ֐-׿؀-ۿऀ-෿฀-๿぀-ヿ㐀-䶿一-鿿]")
+PROMPT_VERSION = "5"
 # a Korean word that runs straight into Latin letters ("에스투디아nte스") is a half-done transliteration
 MIXED = re.compile(r"[가-힣][A-Za-z]{2,}")
+# a lower-case English word ("surrender", "ferry") was left untranslated; names keep their capitals
+ENGLISH_WORD = re.compile(r"(?<![A-Za-zÀ-ɏ])[a-z]{4,}(?![A-Za-zÀ-ɏ])")
 
 SYSTEM = """You write Korean text for one news item on a 3D globe news map. Use only the facts in the given text; never add facts.
 Fields:
 - title: a Korean news headline, at most 40 characters.
 - brief: a very short Korean label for the map, at most 14 characters, a noun phrase without quotes (e.g. "후티, 제다 항구 타격").
 - summary: one or two Korean sentences, at most 90 characters in total.
+- detail: a faithful Korean translation of the whole text, keeping every fact (names, numbers, places, dates), at most 300 characters.
 - place: the most specific place in the text (city, region, sea) in Korean, or the country name in Korean.
-Names: use the Korean country names given in the input exactly. For people, parties, organisations and small
-places, use the usual Korean spelling only when you are sure of it; otherwise keep the original Latin spelling
-(e.g. "Awami League", "Zajira"). Write only Korean (Hangul), Latin letters, digits and punctuation.
-- relation: when two countries are involved, a 2-6 character Korean label for their relation (e.g. "군사 대치", "정상 방문", "병력 파견"); otherwise "".
+Names: use the Korean country names and the other Korean names given in the input exactly (they come from Korean
+Wikipedia). For other people, parties, organisations and small places, use the usual Korean spelling only when you
+are sure of it; otherwise keep the original Latin spelling
+(e.g. "Awami League", "Zajira"). Translate every other English word. Write only Korean (Hangul), Latin letters,
+digits and punctuation: no Chinese characters. Keep numbers, units and currencies as in the text, and never add
+causes, places or details that the text does not give.
+- relation: when two countries are involved, a 2-6 character Korean label for what links them in this event (e.g. "정상 방문", "병력 파견", "재판 개최", "무역 협상", "군사 대치"); otherwise "".
 - country: ISO 3166-1 alpha-2 code of the country where the event happens, or "" if no single country fits."""
 # APIs that may ignore the JSON schema get the shape spelled out as well (Ollama keeps the prompt it was tuned with)
-JSON_HINT = "\nAnswer with one JSON object and nothing else, with exactly these string keys: title, brief, summary, place, relation, country."
+JSON_HINT = "\nAnswer with one JSON object and nothing else, with exactly these string keys: title, brief, summary, detail, place, relation, country."
 
 SCHEMA = {
     "type": "object",
@@ -53,11 +59,12 @@ SCHEMA = {
         "title": {"type": "string"},
         "brief": {"type": "string"},
         "summary": {"type": "string"},
+        "detail": {"type": "string"},
         "place": {"type": "string"},
         "relation": {"type": "string"},
         "country": {"type": "string"},
     },
-    "required": ["title", "brief", "summary", "place", "relation", "country"],
+    "required": ["title", "brief", "summary", "detail", "place", "relation", "country"],
 }
 
 BACKEND = "ollama"
@@ -129,21 +136,36 @@ def _clip(text, limit):
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
-def write_korean(text, context="", countries=(), timeout=180):
-    """-> dict(title, brief, summary, place, relation, country). countries: [(code, korean_name)].
+def write_korean(text, context="", countries=(), timeout=180, names=()):
+    """-> dict(title, brief, summary, detail, place, relation, country). countries: [(code, korean_name)];
+    names: [(english, korean)] for people, places and organisations in the text (from Korean Wikipedia).
+    detail (the full Korean translation) is "" when the model's one was unusable; the rest must be usable.
     Asks once more (a little less deterministic) when the first answer is unusable; raises LLMError after that."""
     try:
-        return _ask(text, context, countries, 0.0, timeout)
+        return _ask(text, context, countries, names, 0.0, timeout, strict=True)
     except LLMError:
-        return _ask(text, context, countries, 0.4, timeout)
+        return _ask(text, context, countries, names, 0.4, timeout, strict=False)
 
 
-def _ask(text, context, countries, temperature, timeout):
+def _flaw(value):
+    """What is wrong with a Korean text field, or ''."""
+    if FOREIGN.search(value):
+        return "foreign script"
+    if MIXED.search(value):
+        return "half-transliterated word"
+    if ENGLISH_WORD.search(value):
+        return "untranslated English word"
+    return ""
+
+
+def _ask(text, context, countries, names, temperature, timeout, strict):
     prompt = f"Text: {text}\n"
     if context:
         prompt += f"Topic: {context}\n"
     if countries:
         prompt += "Countries (ISO code = Korean name): " + ", ".join(f"{c} = {n}" if n else c for c, n in countries) + "\n"
+    if names:
+        prompt += "Korean names (English = Korean): " + ", ".join(f"{e} = {k}" for e, k in names) + "\n"
     try:
         d = {"ollama": _ollama, "openai": _openai, "anthropic": _anthropic}[BACKEND](prompt, temperature, timeout)
     except LLMError:
@@ -156,6 +178,7 @@ def _ask(text, context, countries, temperature, timeout):
         "title": _clip(d.get("title"), 60),
         "brief": _clip(d.get("brief"), 18),
         "summary": _clip(d.get("summary"), 140),
+        "detail": _clip(d.get("detail"), 400),
         "place": _clip(d.get("place"), 30),
         "relation": _clip(d.get("relation"), 12),
         "country": str(d.get("country") or "").strip().upper()[:2],
@@ -164,11 +187,18 @@ def _ask(text, context, countries, temperature, timeout):
     for key in ("title", "brief", "summary"):
         if not out[key] or not HANGUL.search(out[key]):
             raise LLMError(f"unusable {key}: {out[key]!r}")
-    for key in ("title", "brief", "summary", "place", "relation"):
-        if FOREIGN.search(out[key]):
-            raise LLMError(f"foreign script in {key}: {out[key]!r}")
-        if MIXED.search(out[key]):
-            raise LLMError(f"half-transliterated word in {key}: {out[key]!r}")
+    for key in ("title", "brief", "summary"):
+        flaw = _flaw(out[key])
+        if flaw:
+            raise LLMError(f"{flaw} in {key}: {out[key]!r}")
+    # a bad full translation, place or relation is asked for once more; after that it does not cost the
+    # story: the panel then shows the summary only, the place falls back to the country, the arc has no label
+    for key in ("detail", "place", "relation"):
+        flaw = "not Korean" if key == "detail" and not HANGUL.search(out[key]) else _flaw(out[key])
+        if flaw:
+            if strict:
+                raise LLMError(f"{flaw} in {key}: {out[key][:80]!r}")
+            out[key] = ""
     if not re.fullmatch(r"[A-Z]{2}", out["country"]):
         out["country"] = ""
     return out

@@ -203,14 +203,14 @@ pipe_to_spinning_news(
 
 **How a story is made**
 1. **Where and what (rules)** — each item of Wikipedia's *Current events* page links to countries and places. Country links are mapped to ISO codes; linked places are looked up for coordinates and checked against the country map, so the story sits where it happened. The section heading gives the category (armed conflicts → 분쟁, disasters → 위기, politics and international relations → 외교, business → 경제, …).
-2. **Korean text (AI)** — the model (`qwen3:8b` on the live demo) writes the Korean headline, a short map label, a one-line summary and the relation between two countries, from the Wikipedia sentence only. Answers that are not clean Korean are retried once and otherwise dropped.
+2. **Korean text (AI)** — the model (`qwen3:8b` on the live demo) writes the Korean headline, a short map label, a one-line summary, a full Korean translation (the story panel's 상세 내용) and the relation between two countries, from the Wikipedia sentence only. Names of the linked people, places and organisations are given to it in their Korean Wikipedia spelling (from the articles' interlanguage links), so 로드리고 두테르테 is not guessed from "Rodrigo Duterte". Answers that are not clean Korean are retried once and otherwise dropped; the English original stays in the data file (`originalText`).
 3. **Safety net** — if a run reads no page, keeps fewer than 5 stories or drops more than half, nothing is published: the previous `data/live-news.js` stays. Every run writes `pipeline/logs/last-run.json` (and `auto_update.log`) for monitoring.
 
 ```bash
 # once: install Ollama, then
 ollama pull qwen3:8b
 
-python pipeline/auto_update.py           # writes data/live-news.js (last 3 days of events)
+python pipeline/auto_update.py           # writes data/live-news.js (last 7 days of events; --days 1-7)
 python pipeline/auto_update.py --push    # ... and commits + pushes it when it changed (GitHub Pages redeploys)
 ```
 

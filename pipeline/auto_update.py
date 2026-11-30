@@ -38,6 +38,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -53,14 +54,15 @@ CACHE_DIR = os.path.join(HERE, ".cache")
 LOG_DIR = os.path.join(HERE, "logs")
 STATUS_FILE = os.path.join(LOG_DIR, "last-run.json")
 
-UA = "SpinningNews/1.0 (news globe pipeline" + (f"; {os.environ['SPINNING_NEWS_CONTACT']}" if os.environ.get("SPINNING_NEWS_CONTACT") else "") + ")"
+# Wikimedia asks automated clients to say who they are: the project page, or your own contact (SPINNING_NEWS_CONTACT)
+UA = f"SpinningNews/1.0 ({os.environ.get('SPINNING_NEWS_CONTACT') or 'https://github.com/Souuul/spinning-news'}) python-urllib"
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKI_RAW = "https://en.wikipedia.org/w/index.php?title={}&action=raw"
 WIKI_PAGE = "https://en.wikipedia.org/wiki/{}"
 
 # story ids (one per line, "#" comments) that must not be published, e.g. ones a reviewer found wrong
 BLOCKLIST_FILE = os.path.join(HERE, "blocklist.txt")
-MAX_EVENTS = 80
+MAX_EVENTS = 250
 MIN_EVENTS = 5
 MAX_DROP_RATIO = 0.5
 
@@ -95,10 +97,18 @@ def log(msg):
         f.write(line + "\n")
 
 
-def fetch(url, timeout=30):
+def fetch(url, timeout=30, tries=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read(4_000_001)
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read(4_000_001)
+        except urllib.error.HTTPError as exc:
+            # Wikipedia answers 429 (or 503) when asked too fast: wait as told, then try again
+            if exc.code not in (429, 503) or attempt == tries - 1:
+                raise
+            wait = exc.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 60) if wait.isdigit() else 5 * (attempt + 1))
 
 
 def load_json(path, default):
@@ -232,6 +242,55 @@ def coordinates(titles):
     return out
 
 
+def korean_titles(titles):
+    """{English title: Korean Wikipedia title} from the articles' interlanguage links (50 titles per request).
+    Kept in .cache/langlinks.json, so an hourly run only asks about titles it has not seen."""
+    path = os.path.join(CACHE_DIR, "langlinks.json")
+    known = load_json(path, {})
+    todo = sorted({t for t in titles if t not in known})
+    for i in range(0, len(todo), 50):
+        chunk = todo[i:i + 50]
+        q = urllib.parse.urlencode({"action": "query", "prop": "langlinks", "lllang": "ko", "lllimit": "max",
+                                    "titles": "|".join(chunk), "redirects": 1, "format": "json", "formatversion": 2})
+        try:
+            d = json.loads(fetch(f"{WIKI_API}?{q}").decode("utf-8"))
+        except Exception as exc:
+            log(f"Korean title lookup failed: {exc}")
+            continue
+        alias = {}
+        for kind in ("normalized", "redirects"):
+            for r in d.get("query", {}).get(kind, []):
+                alias[r["to"]] = alias.get(r["from"], r["from"])
+        found = {}
+        for p in d.get("query", {}).get("pages", []):
+            ko = next((ll["title"] for ll in p.get("langlinks") or [] if ll.get("lang") == "ko"), "")
+            # "조지아 (국가)" -> "조지아": the brackets only tell Korean Wikipedia's articles apart
+            found[alias.get(p["title"], p["title"])] = re.sub(r"\s*\([^)]*\)$", "", ko).strip()
+        for t in chunk:
+            known[t] = found.get(t, "")
+        time.sleep(0.2)
+    if todo:
+        save_json(path, known)
+    return {t: known.get(t, "") for t in titles}
+
+
+def korean_names(item, ko_titles, limit=12):
+    """[(English name as written, Korean name)] for the linked articles of an item and its topic lines."""
+    out, seen = [], set()
+    for wiki in [item["wiki"]] + item["parents"][::-1]:
+        for m in LINK.finditer(wiki):
+            title = m.group(1).strip().replace("_", " ")
+            shown = (m.group(2) or title).strip()
+            ko = ko_titles.get(title, "")
+            if ko and shown not in seen and HANGUL_RE.search(ko):
+                seen.add(shown)
+                out.append((shown if shown == title else f"{shown} ({title})", ko))
+    return out[:limit]
+
+
+HANGUL_RE = re.compile(r"[가-힣]")
+
+
 def locate(item, coords):
     """Ordered countries of an item and the best point for it, from its links (then its parents').
     The first linked place with coordinates says where it happened: its country goes first."""
@@ -273,6 +332,7 @@ def wikipedia_events(days, cache):
         raise RuntimeError("no Wikipedia day page could be read")
     titles = [t for it in items for w in [it["wiki"]] + it["parents"] for t in links(w) if not geo.country_of_title(t)]
     coords = coordinates(titles)
+    ko_titles = korean_titles(titles)
     events, dropped = [], []
     for it in items:
         text = plain(it["wiki"])
@@ -280,11 +340,12 @@ def wikipedia_events(days, cache):
             continue
         context = " / ".join(plain(p) for p in it["parents"])[:200]
         countries, point = locate(it, coords)
-        k = cache.key("wiki", text, context, ",".join(countries[:3]))
+        names = korean_names(it, ko_titles)
+        k = cache.key("wiki", text, context, ",".join(countries[:3]), json.dumps(names, ensure_ascii=False))
         ko = cache.get(k)
         if ko is None:
             try:
-                ko = llm.write_korean(text, context, [(c, geo.ko_name(c)) for c in countries[:3]])
+                ko = llm.write_korean(text, context, [(c, geo.ko_name(c)) for c in countries[:3]], names=names)
             except llm.LLMError as exc:
                 dropped.append((text[:80], str(exc)))
                 continue
@@ -337,7 +398,9 @@ def build_event(it, text, ko, cat, countries, primary, lat, lng):
         "brief": ko["brief"],
         "place": ko["place"] or geo.ko_name(primary),
         "summary": ko["summary"],
-        "details": f"원문 (위키백과 영어판) — {text}",
+        # the full Korean translation (the panel's 상세 내용); the English original stays for checking
+        "details": ko.get("detail") or ko["summary"],
+        "originalText": text,
         "impactScore": impact(cat, text),
         "locationName": ko["place"] or geo.ko_name(primary),
         "lat": round(lat, 4),
@@ -480,7 +543,7 @@ def rss_to_server(feed, post, limit, cache):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Spinning News automatic news update (rules + a local model or an LLM API).")
     ap.add_argument("--source", choices=["wikipedia", "rss"], default="wikipedia")
-    ap.add_argument("--days", type=int, default=3, help="Wikipedia: how many recent days to include (default 3)")
+    ap.add_argument("--days", type=int, default=7, help="Wikipedia: how many recent days to include (default 7, at most 7)")
     ap.add_argument("--push", action="store_true", help="Wikipedia: commit and push data/live-news.js when it changed")
     ap.add_argument("--feed", help="RSS: the feed URL")
     ap.add_argument("--post", default=os.environ.get("SPINNING_NEWS_URL", "http://localhost:8080"), help="RSS: your server")
