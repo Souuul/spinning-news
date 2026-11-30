@@ -111,7 +111,17 @@ function countryName(code) {
     if (m) return m.name;
   }
   if (typeof COUNTRY_META !== "undefined" && COUNTRY_META[code]) return COUNTRY_META[code].name;
-  return code;
+  return koRegionName(code) || code;
+}
+
+// The browser's own Korean country names (Intl.DisplayNames), for codes outside the app's tables
+let koRegionNames;
+function koRegionName(code) {
+  if (koRegionNames === undefined) {
+    try { koRegionNames = new Intl.DisplayNames(["ko"], { type: "region" }); } catch (e) { koRegionNames = null; }
+  }
+  if (!koRegionNames || !/^[A-Z]{2}$/.test(code)) return "";
+  try { const n = koRegionNames.of(code); return n && n !== code ? n : ""; } catch (e) { return ""; }
 }
 
 // ---------------------------------------------------------------------------
@@ -205,6 +215,11 @@ function isLiveEvent(evt) {
 // Demo data: the bundled stories while NEWS_DATA_IS_DEMO is on, and live test events sent with demo: true
 function isDemoEvent(evt) {
   return !!(evt && evt.isDemo === true);
+}
+
+// Stories from data/live-news.js: Wikipedia "Current events", translated and summarised by a local AI
+function isWikiEvent(evt) {
+  return !!(evt && evt.isWiki === true);
 }
 
 // Impact is shown in brightness only, so it never fights the category colour.
@@ -634,11 +649,37 @@ function markBundledDemoEvents() {
   RAW_NEWS_EVENTS.forEach(evt => { if (evt && typeof evt === "object") evt.isDemo = true; });
 }
 
+// data/live-news.js (written by pipeline/auto_update.py) replaces the bundled demo stories.
+// Returns true when it did; ?data=demo in the address shows the demo stories instead.
+function applyLiveNewsFile() {
+  const live = window.LIVE_NEWS;
+  if (!live || !Array.isArray(live.events) || !live.events.length) return false;
+  if (/[?&]data=demo(&|$)/.test(location.search)) return false;
+  const ok = live.events.filter(e => e && typeof e === "object" && e.id && /^\d{4}-\d{2}-\d{2}$/.test(String(e.date)) &&
+    Number.isFinite(Number(e.lat)) && Number.isFinite(Number(e.lng)));
+  if (!ok.length) return false;
+  RAW_NEWS_EVENTS.splice(0, RAW_NEWS_EVENTS.length, ...ok.map(e => ({ ...e, isWiki: true })));
+  return true;
+}
+
 // The header "데모" badge is shown while at least one demo story is loaded
 function syncDemoBadge() {
   const badge = document.getElementById("demoBadge");
   if (!badge) return;
-  const show = RAW_NEWS_EVENTS.some(isDemoEvent);
+  const demo = RAW_NEWS_EVENTS.some(isDemoEvent);
+  const wiki = !demo && RAW_NEWS_EVENTS.some(isWikiEvent);
+  const show = demo || wiki;
+  const kind = demo ? "demo" : wiki ? "wiki" : "";
+  if (badge.getAttribute("data-kind") !== kind) {
+    badge.setAttribute("data-kind", kind);
+    badge.textContent = wiki ? "위키" : "데모";
+    badge.setAttribute("data-tip", wiki
+      ? "출처: 위키백과 '오늘의 사건' (CC BY-SA 4.0) · 로컬 AI가 번역·요약 · 매시간 자동 갱신"
+      : "기본 뉴스는 시연용 가상 시나리오입니다 · 실제 뉴스는 RSS·API로 연결하세요");
+    badge.setAttribute("aria-label", wiki
+      ? "위키백과 기반 뉴스: 위키백과 '오늘의 사건'을 로컬 AI가 번역·요약했습니다 (CC BY-SA 4.0)"
+      : "데모 데이터: 기본 뉴스는 시연용 가상 시나리오입니다");
+  }
   if (badge.classList.contains("is-hidden") !== show) return; // no change
   badge.classList.toggle("is-hidden", !show);
   // the header makes room for the badge only while it is shown (.has-demo rules in styles.css)
@@ -649,7 +690,7 @@ function syncDemoBadge() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  markBundledDemoEvents();
+  if (!applyLiveNewsFile()) markBundledDemoEvents();
   state.dates = buildDateRange();
   state.currentDateIndex = state.dates.length - 1;
   applyStoredPrefs();
@@ -3157,9 +3198,12 @@ function openEventDetail(evt, focusedArc = null, customView = null, opts = {}) {
   set("modalTitle", el => { el.textContent = evt.title; });
   set("modalDemoNote", el => {
     const demo = isDemoEvent(evt);
-    el.classList.toggle("is-hidden", !demo);
+    const wiki = !demo && isWikiEvent(evt);
+    el.classList.toggle("is-hidden", !demo && !wiki);
+    el.classList.toggle("is-wiki", wiki);
     const text = document.getElementById("modalDemoNoteText");
-    if (text) text.textContent = !demo ? "" : isLiveEvent(evt) ? "테스트 이벤트 · 시연용 데모 데이터입니다" : "가상 시나리오 · 시연용 데모 데이터입니다";
+    if (text) text.textContent = demo ? (isLiveEvent(evt) ? "테스트 이벤트 · 시연용 데모 데이터입니다" : "가상 시나리오 · 시연용 데모 데이터입니다")
+      : wiki ? "위키백과 '오늘의 사건'을 로컬 AI가 번역·요약했습니다 · CC BY-SA 4.0" : "";
   });
   set("modalLocation", el => { el.textContent = stripLatinParen(evt.locationName) || placeOf(evt); el.title = evt.locationName || ""; });
   set("modalWho", el => {

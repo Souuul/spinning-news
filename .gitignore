@@ -19,3 +19,8 @@ Thumbs.db
 .vscode/
 .idea/
 *.bak
+
+# Auto-update pipeline: model-answer cache and run logs stay on this computer
+pipeline/.cache/
+pipeline/logs/
+pipeline/blocklist.txt

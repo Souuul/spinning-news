@@ -95,6 +95,7 @@ STATIC_FILES = {
     "/audio.js": "audio.js",
     "/countries-data.js": "countries-data.js",
     "/countries.geojson": "countries.geojson",
+    "/data/live-news.js": "data/live-news.js",
 }
 STATIC_TYPES = {
     ".html": "text/html; charset=utf-8",

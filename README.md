@@ -14,7 +14,7 @@
   <i>Plug your custom newsfeeds, RSS, GDELT, or AI scrapers straight into a high-performance, real-time 3D Globe with razor-thin glowing filament arcs.</i>
 </p>
 
-[🌍 Live Demo](https://souuul.github.io/spinning-news/) • [🚀 Quick Start](#-quick-start-under-60-seconds) • [⚡ Ingestion Pipeline](#-pluggable-data-pipeline-architecture) • [📡 REST API](#-rest-api--webhook-reference) • [🤖 AI Extractor](#-ai-news-to-3d-pipeline) • [🔒 Security](#-security) • [💰 Monetization](#-commercial-monetization-roadmap)
+[🌍 Live Demo](https://souuul.github.io/spinning-news/) • [🚀 Quick Start](#-quick-start-under-60-seconds) • [⚡ Ingestion Pipeline](#-pluggable-data-pipeline-architecture) • [📡 REST API](#-rest-api--webhook-reference) • [🤖 AI Extractor](#-ai-news-to-3d-pipeline) • [🔄 Auto Update](#-automatic-updates-wikipedia--local-ai) • [🔒 Security](#-security) • [💰 Monetization](#-commercial-monetization-roadmap)
 
 </div>
 
@@ -44,7 +44,7 @@ Modern news aggregation is broken: flat lists of headlines, endless twitter doom
 **SPINNING NEWS** transforms global news wires into a live, cybernetic 3D situational awareness console. Whether you are tracking **military conflicts, bilateral treaties, macro economic shifts, or disaster zones**, Spinning News connects events across continents using delicate, luminous fiber-optic filament curves inspired by aerospace mission control rooms.
 
 > [!NOTE]
-> **Demo data** — the stories bundled in `news-data.js` are **fictional scenarios made for this demo, not real news**. The app marks them with a **데모** badge in the header and a note in the story panel. Connect real feeds through the [REST API](#-rest-api--webhook-reference) or the RSS poller, or replace the stories and set `NEWS_DATA_IS_DEMO = false` in `news-data.js`.
+> **Where the stories come from** — the live demo shows world events from Wikipedia's [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) portal, translated and summarised into Korean by a local AI model and refreshed hourly (see [Automatic Updates](#-automatic-updates-wikipedia--local-ai)). The app marks them with a **위키** badge and a source note (CC BY-SA 4.0). The stories bundled in `news-data.js` are **fictional scenarios made for the demo, not real news**: they appear with a **데모** badge when no generated file is present, or with `?data=demo` in the address.
 
 ---
 
@@ -197,6 +197,37 @@ pipe_to_spinning_news(
 
 ---
 
+## 🔄 Automatic Updates (Wikipedia + Local AI)
+
+`pipeline/auto_update.py` keeps the globe current without a paid API. It uses the Python standard library plus a local model served by [Ollama](https://ollama.com).
+
+**How a story is made**
+1. **Where and what (rules)** — each item of Wikipedia's *Current events* page links to countries and places. Country links are mapped to ISO codes; linked places are looked up for coordinates and checked against the country map, so the story sits where it happened. The section heading gives the category (armed conflicts → 분쟁, disasters → 위기, politics and international relations → 외교, business → 경제, …).
+2. **Korean text (local AI)** — `qwen3:8b` writes the Korean headline, a short map label, a one-line summary and the relation between two countries, from the Wikipedia sentence only. Answers that are not clean Korean are retried once and otherwise dropped.
+3. **Safety net** — if a run reads no page, keeps fewer than 5 stories or drops more than half, nothing is published: the previous `data/live-news.js` stays. Every run writes `pipeline/logs/last-run.json` (and `auto_update.log`) for monitoring.
+
+```bash
+# once: install Ollama, then
+ollama pull qwen3:8b
+
+python pipeline/auto_update.py           # writes data/live-news.js (last 3 days of events)
+python pipeline/auto_update.py --push    # ... and commits + pushes it when it changed (GitHub Pages redeploys)
+```
+
+Run it on a schedule, e.g. hourly with Windows Task Scheduler (`pythonw.exe pipeline\auto_update.py --push`) or cron. The local model only runs while that computer is on; in between, the site keeps the last published stories.
+
+**News feeds through your own server (the existing API)** — the same rules + AI conversion can feed a news RSS feed into your server's `POST /api/events`:
+
+```bash
+python pipeline/auto_update.py --source rss --feed "https://example.com/rss.xml" --post http://localhost:8080
+```
+
+Use this for your own, private server: news feeds belong to their publishers, and most of them (Google News included) allow personal use only and forbid republishing or AI processing. The public demo therefore uses Wikipedia.
+
+**Licences** — Wikipedia text is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `data/live-news.js` contains machine translations and summaries of it, so that file is CC BY-SA 4.0 too (attribution is in the file, the 위키 badge and every story panel). The rest of the code stays MIT.
+
+---
+
 ## 🔒 Security
 
 Spinning News is safe to run on your own computer out of the box; opening it to other devices is one deliberate step.
@@ -253,6 +284,7 @@ How to build a business or generate revenue around this repository:
 - [x] In-App Developer API & Webhook Testing Console
 - [x] RSS / Atom feed adapter (country guessed from title keywords)
 - [x] Secure-by-default server (local only, token when exposed, SSRF-safe RSS)
+- [x] Hourly auto-update from Wikipedia "Current events" with a local AI (rules + Qwen3 8B)
 - [ ] GDELT Project live conflict database connector
 - [ ] Twitter / X firehose keyword streaming agent
 - [ ] Docker & Docker-Compose 1-click image
@@ -269,9 +301,11 @@ PRs, feature requests, and suggestions are welcome! Please check out [CONTRIBUTI
 * [Pretendard](https://github.com/orioncactus/pretendard) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/) fonts (SIL Open Font License 1.1)
 * Flag images from [flagcdn.com](https://flagcdn.com)
 * Country borders from [Natural Earth](https://www.naturalearthdata.com) Admin-0 countries (public domain)
+* World events from [Wikipedia: Current events](https://en.wikipedia.org/wiki/Portal:Current_events) by Wikipedia contributors ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), machine-translated into Korean
+* Korean text written by [Qwen3](https://github.com/QwenLM/Qwen3) (Apache 2.0) running locally in [Ollama](https://ollama.com)
 
 ---
 
 ## 📄 License
 
-Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
+The code is distributed under the **MIT License**. See [LICENSE](LICENSE) for more information. The generated data file `data/live-news.js` is CC BY-SA 4.0 because it is derived from Wikipedia.

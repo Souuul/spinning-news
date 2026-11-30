@@ -1177,6 +1177,12 @@ body.detail-open .side-right { opacity: 0; pointer-events: none; visibility: hid
   word-break: keep-all;
 }
 .dd-demo-note svg { width: 14px; height: 14px; flex-shrink: 0; }
+/* Wikipedia-based stories (data/live-news.js): a source/licence note in a calm cyan instead of the demo amber */
+.dd-demo-note.is-wiki, .demo-badge[data-kind="wiki"] {
+  color: #a5f3fc;
+  background: rgba(34, 211, 238, 0.07);
+  border-color: rgba(34, 211, 238, 0.35);
+}
 .dd-facts {
   display: grid;
   grid-template-columns: 52px 1fr;
