@@ -662,6 +662,11 @@ function applyLiveNewsFile() {
   return true;
 }
 
+// Who wrote the Korean text of data/live-news.js: a model on the pipeline's computer or an LLM API
+function liveTranslatorName() {
+  return window.LIVE_NEWS && window.LIVE_NEWS.translator === "api" ? "AI" : "로컬 AI";
+}
+
 // The header "데모" badge is shown while at least one demo story is loaded
 function syncDemoBadge() {
   const badge = document.getElementById("demoBadge");
@@ -674,10 +679,10 @@ function syncDemoBadge() {
     badge.setAttribute("data-kind", kind);
     badge.textContent = wiki ? "위키" : "데모";
     badge.setAttribute("data-tip", wiki
-      ? "출처: 위키백과 '오늘의 사건' (CC BY-SA 4.0) · 로컬 AI가 번역·요약 · 매시간 자동 갱신"
+      ? `출처: 위키백과 '오늘의 사건' (CC BY-SA 4.0) · ${liveTranslatorName()}가 번역·요약 · 매시간 자동 갱신`
       : "기본 뉴스는 시연용 가상 시나리오입니다 · 실제 뉴스는 RSS·API로 연결하세요");
     badge.setAttribute("aria-label", wiki
-      ? "위키백과 기반 뉴스: 위키백과 '오늘의 사건'을 로컬 AI가 번역·요약했습니다 (CC BY-SA 4.0)"
+      ? `위키백과 기반 뉴스: 위키백과 '오늘의 사건'을 ${liveTranslatorName()}가 번역·요약했습니다 (CC BY-SA 4.0)`
       : "데모 데이터: 기본 뉴스는 시연용 가상 시나리오입니다");
   }
   if (badge.classList.contains("is-hidden") !== show) return; // no change
@@ -3203,7 +3208,7 @@ function openEventDetail(evt, focusedArc = null, customView = null, opts = {}) {
     el.classList.toggle("is-wiki", wiki);
     const text = document.getElementById("modalDemoNoteText");
     if (text) text.textContent = demo ? (isLiveEvent(evt) ? "테스트 이벤트 · 시연용 데모 데이터입니다" : "가상 시나리오 · 시연용 데모 데이터입니다")
-      : wiki ? "위키백과 '오늘의 사건'을 로컬 AI가 번역·요약했습니다 · CC BY-SA 4.0" : "";
+      : wiki ? `위키백과 '오늘의 사건'을 ${liveTranslatorName()}가 번역·요약했습니다 · CC BY-SA 4.0` : "";
   });
   set("modalLocation", el => { el.textContent = stripLatinParen(evt.locationName) || placeOf(evt); el.title = evt.locationName || ""; });
   set("modalWho", el => {
@@ -4243,9 +4248,11 @@ function normalizeIncomingEvent(evt, opts = {}) {
   return out;
 }
 
-// The live API needs server.py. Opened as a file or from a static host (the GitHub Pages demo)
-// there is none: the app then runs on the bundled stories without any API requests.
-const STATIC_DEMO_HOST = /\.github\.io$/i.test(location.hostname);
+// The live API needs server.py. Opened as a file or from a static host there is none: the app
+// then runs on the bundled stories without any API requests. Static hosts are GitHub Pages and
+// any copy whose index.html carries <meta name="spinning-news-static"> (tools/export_static.py).
+const STATIC_DEMO_HOST = /\.github\.io$/i.test(location.hostname)
+  || document.querySelector('meta[name="spinning-news-static"]') !== null;
 function hasLiveServer() {
   return location.protocol.startsWith("http") && !STATIC_DEMO_HOST;
 }

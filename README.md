@@ -14,7 +14,7 @@
   <i>Plug your custom newsfeeds, RSS, GDELT, or AI scrapers straight into a high-performance, real-time 3D Globe with razor-thin glowing filament arcs.</i>
 </p>
 
-[🌍 Live Demo](https://souuul.github.io/spinning-news/) • [🚀 Quick Start](#-quick-start-under-60-seconds) • [⚡ Ingestion Pipeline](#-pluggable-data-pipeline-architecture) • [📡 REST API](#-rest-api--webhook-reference) • [🤖 AI Extractor](#-ai-news-to-3d-pipeline) • [🔄 Auto Update](#-automatic-updates-wikipedia--local-ai) • [🔒 Security](#-security) • [💰 Monetization](#-commercial-monetization-roadmap)
+[🌍 Live Demo](https://souuul.github.io/spinning-news/) • [🚀 Quick Start](#-quick-start-under-60-seconds) • [⚡ Ingestion Pipeline](#-pluggable-data-pipeline-architecture) • [📡 REST API](#-rest-api--webhook-reference) • [🤖 AI Extractor](#-ai-news-to-3d-pipeline) • [🔄 Auto Update](#-automatic-updates-wikipedia--ai) • [🔒 Security](#-security) • [💰 Monetization](#-commercial-monetization-roadmap)
 
 </div>
 
@@ -44,7 +44,7 @@ Modern news aggregation is broken: flat lists of headlines, endless twitter doom
 **SPINNING NEWS** transforms global news wires into a live, cybernetic 3D situational awareness console. Whether you are tracking **military conflicts, bilateral treaties, macro economic shifts, or disaster zones**, Spinning News connects events across continents using delicate, luminous fiber-optic filament curves inspired by aerospace mission control rooms.
 
 > [!NOTE]
-> **Where the stories come from** — the live demo shows world events from Wikipedia's [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) portal, translated and summarised into Korean by a local AI model and refreshed hourly (see [Automatic Updates](#-automatic-updates-wikipedia--local-ai)). The app marks them with a **위키** badge and a source note (CC BY-SA 4.0). The stories bundled in `news-data.js` are **fictional scenarios made for the demo, not real news**: they appear with a **데모** badge when no generated file is present, or with `?data=demo` in the address.
+> **Where the stories come from** — the live demo shows world events from Wikipedia's [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) portal, translated and summarised into Korean by a local AI model and refreshed hourly (see [Automatic Updates](#-automatic-updates-wikipedia--ai)). The app marks them with a **위키** badge and a source note (CC BY-SA 4.0). The demo uses Wikipedia, not news articles, for copyright reasons; the code can still bring news articles into your own server (RSS feeds or `POST /api/events`), with a local model or an LLM API writing the Korean text. The stories bundled in `news-data.js` are **fictional scenarios made for the demo, not real news**: they appear with a **데모** badge when no generated file is present, or with `?data=demo` in the address.
 
 ---
 
@@ -197,13 +197,13 @@ pipe_to_spinning_news(
 
 ---
 
-## 🔄 Automatic Updates (Wikipedia + Local AI)
+## 🔄 Automatic Updates (Wikipedia + AI)
 
-`pipeline/auto_update.py` keeps the globe current without a paid API. It uses the Python standard library plus a local model served by [Ollama](https://ollama.com).
+`pipeline/auto_update.py` keeps the globe current. It uses the Python standard library only. The Korean text comes from a local model served by [Ollama](https://ollama.com) (the default, no paid API) or from an LLM API (see [Choosing the model](#choosing-the-model)).
 
 **How a story is made**
 1. **Where and what (rules)** — each item of Wikipedia's *Current events* page links to countries and places. Country links are mapped to ISO codes; linked places are looked up for coordinates and checked against the country map, so the story sits where it happened. The section heading gives the category (armed conflicts → 분쟁, disasters → 위기, politics and international relations → 외교, business → 경제, …).
-2. **Korean text (local AI)** — `qwen3:8b` writes the Korean headline, a short map label, a one-line summary and the relation between two countries, from the Wikipedia sentence only. Answers that are not clean Korean are retried once and otherwise dropped.
+2. **Korean text (AI)** — the model (`qwen3:8b` on the live demo) writes the Korean headline, a short map label, a one-line summary and the relation between two countries, from the Wikipedia sentence only. Answers that are not clean Korean are retried once and otherwise dropped.
 3. **Safety net** — if a run reads no page, keeps fewer than 5 stories or drops more than half, nothing is published: the previous `data/live-news.js` stays. Every run writes `pipeline/logs/last-run.json` (and `auto_update.log`) for monitoring.
 
 ```bash
@@ -214,15 +214,49 @@ python pipeline/auto_update.py           # writes data/live-news.js (last 3 days
 python pipeline/auto_update.py --push    # ... and commits + pushes it when it changed (GitHub Pages redeploys)
 ```
 
-Run it on a schedule, e.g. hourly with Windows Task Scheduler (`pythonw.exe pipeline\auto_update.py --push`) or cron. The local model only runs while that computer is on; in between, the site keeps the last published stories.
+Run it on a schedule, e.g. hourly with Windows Task Scheduler (`pythonw.exe pipeline\auto_update.py --push`) or cron. A local model only runs while that computer is on; in between, the site keeps the last published stories.
 
-**News feeds through your own server (the existing API)** — the same rules + AI conversion can feed a news RSS feed into your server's `POST /api/events`:
+#### Choosing the model
+
+`--llm` (or `SPINNING_NEWS_LLM`) picks who writes the Korean text, `--model` (or `SPINNING_NEWS_MODEL`) the model. The rules, checks and safety net are the same for every backend.
+
+| `--llm` | What it calls | Settings |
+|---|---|---|
+| `ollama` (default) | a local model in Ollama | `SPINNING_NEWS_OLLAMA` (default `http://127.0.0.1:11434`), model default `qwen3:8b` |
+| `openai` | any OpenAI-compatible Chat Completions API: OpenAI, Gemini, Groq, OpenRouter, Mistral, DeepSeek, or LM Studio / vLLM on your computer | `SPINNING_NEWS_API_BASE` (default `https://api.openai.com/v1`), key in `SPINNING_NEWS_API_KEY` or `OPENAI_API_KEY`, `--model` required |
+| `anthropic` | the Claude API | key in `SPINNING_NEWS_API_KEY` or `ANTHROPIC_API_KEY`, model default `claude-opus-5-5` |
+
+```bash
+# OpenAI
+export OPENAI_API_KEY=...
+python pipeline/auto_update.py --llm openai --model <model>
+
+# Gemini, through its OpenAI-compatible endpoint
+export SPINNING_NEWS_API_BASE=https://generativelanguage.googleapis.com/v1beta/openai
+export SPINNING_NEWS_API_KEY=...
+python pipeline/auto_update.py --llm openai --model <gemini model>
+
+# Claude (a smaller model such as claude-haiku-5-5 costs less and is enough for short translations)
+export ANTHROPIC_API_KEY=...
+python pipeline/auto_update.py --llm anthropic --model claude-haiku-5-5
+
+# LM Studio on this computer (no key needed)
+export SPINNING_NEWS_API_BASE=http://localhost:1234/v1
+python pipeline/auto_update.py --llm openai --model <loaded model>
+```
+
+With an API, each new story's Wikipedia sentence (or news headline, in RSS mode) is sent to that provider and billed by it. Answers are cached in `pipeline/.cache/`, so an hourly run only asks about new stories. The app's source note then says the text was written by "AI" instead of "로컬 AI".
+
+**Showing it on another site** — `python tools/export_static.py OUT_DIR` writes a static copy of the front end for any web host. The copy makes no `/api` calls and loads its stories from the GitHub Pages demo, so it follows the hourly updates without being redeployed (`--data-url` points it elsewhere).
+
+**News articles through your own server (the existing API)** — the same rules + AI conversion can feed a news RSS feed into your server's `POST /api/events`, with any of the backends above:
 
 ```bash
 python pipeline/auto_update.py --source rss --feed "https://example.com/rss.xml" --post http://localhost:8080
+python pipeline/auto_update.py --source rss --feed "https://example.com/rss.xml" --llm anthropic   # same, Claude writes the text
 ```
 
-Use this for your own, private server: news feeds belong to their publishers, and most of them (Google News included) allow personal use only and forbid republishing or AI processing. The public demo therefore uses Wikipedia.
+Use this for your own, private server: news articles belong to their publishers, and most feeds (Google News included) allow personal use only and forbid republishing or AI processing. For that reason the public demo and the live demo use Wikipedia only.
 
 **Licences** — Wikipedia text is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `data/live-news.js` contains machine translations and summaries of it, so that file is CC BY-SA 4.0 too (attribution is in the file, the 위키 badge and every story panel). The rest of the code stays MIT.
 
@@ -285,6 +319,7 @@ How to build a business or generate revenue around this repository:
 - [x] RSS / Atom feed adapter (country guessed from title keywords)
 - [x] Secure-by-default server (local only, token when exposed, SSRF-safe RSS)
 - [x] Hourly auto-update from Wikipedia "Current events" with a local AI (rules + Qwen3 8B)
+- [x] Korean text from a local model (Ollama) or an LLM API (OpenAI-compatible, Claude)
 - [ ] GDELT Project live conflict database connector
 - [ ] Twitter / X firehose keyword streaming agent
 - [ ] Docker & Docker-Compose 1-click image
