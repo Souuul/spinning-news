@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by a local AI model.
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-11-30T11:17:35+00:00",
+ "updatedAt": "2026-11-30T11:57:30+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "Korean titles, labels and summaries are machine translations by a local AI model.",
  "translator": "local",
  "events": [
+  {
+   "id": "wiki-20261130-5a248730",
+   "date": "2026-11-30",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 버스-쓰레기차 충돌 26명 사망",
+   "brief": "버스-쓰레기차 충돌",
+   "place": "마디아프라데시주",
+   "summary": "인도 마디아프라데시주에서 버스와 쓰레기차가 충돌해 26명이 숨지고 12명이 다쳤다.",
+   "details": "인도 마디아프라데시주에서 버스와 쓰레기차가 대향해 충돌해 26명이 숨지고 12명이 다쳤다.",
+   "originalText": "Twenty-six people are killed and 12 others are injured after a head-on collision between a bus and a dumpster truck in Madhya Pradesh, India.",
+   "impactScore": 68,
+   "locationName": "마디아프라데시주",
+   "lat": 21.7298,
+   "lng": 82.7896,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261130-93208080",
    "date": "2026-11-30",
@@ -26,11 +74,12 @@ window.LIVE_NEWS = {
     "PH"
    ],
    "primaryCountry": "NL",
-   "title": "필리핀 전 대통령 디트로의 ICC 재판 시작",
-   "brief": "디트로, ICC 재판 시작",
+   "title": "국제형사재판소, 두테르테 재판 시작",
+   "brief": "두테르테, 인도에 반한 죄",
    "place": "필리핀",
-   "summary": "ICC, 디트로 전 대통령 전직 대통령 재판 시작",
-   "details": "원문 (위키백과 영어판) — The International Criminal Court begins the trial of Rodrigo Duterte, the first former Asian leader to stand trial, who is facing three counts of crimes against humanity in connection with his war on drugs during his tenure as mayor of Davao City and later as president of the Philippines. Duterte pleads not guilty to all charges.",
+   "summary": "국제형사재판소가 아시아 최초 전직 지도자인 두테르테의 재판을 시작했습니다.",
+   "details": "국제형사재판소는 필리핀 전 대통령 로드리고 두테르테의 인도에 반한 죄에 대한 재판을 시작했습니다. 두테르테는 필리핀 마약 전쟁과 관련해 세 가지 혐의로 기소되었습니다.",
+   "originalText": "The International Criminal Court begins the trial of Rodrigo Duterte, the first former Asian leader to stand trial, who is facing three counts of crimes against humanity in connection with his war on drugs during his tenure as mayor of Davao City and later as president of the Philippines. Duterte pleads not guilty to all charges.",
    "impactScore": 45,
    "locationName": "필리핀",
    "lat": 52.1056,
@@ -94,11 +143,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 내전, 2명 사망",
-   "brief": "아와미 리그, 바네시티 파티 충돌",
+   "title": "아와미 연맹, 민족주의당 갈등 사망자 발생",
+   "brief": "아와미 연맹, 민족주의당 갈등",
    "place": "자지라 우파지라",
-   "summary": "아와미 리그와 바네시티 파티 간 충돌로 2명 사망, 다수 부상",
-   "details": "원문 (위키백과 영어판) — At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party, with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene, near the Padma Bridge in Zajira Upazila, during which hundreds of crude bombs are detonated and a restaurant and 12 to 25 motorcycles are set on fire, with police firing tear gas and stun grenades.",
+   "summary": "갈등 중 수십 명이 부상, 수십 대 모터사이클이 태워짐",
+   "details": "아와미 연맹과 방글라데시 민족주의당 갈등 중 최소 2명이 사망하고 수십 명이 부상당했다. 수백 개의 급조폭발물이 폭발했으며, 식당과 12~25대 모터사이클이 태워졌다. 경찰은 최루제와 섬광탄을 사용했다.",
+   "originalText": "At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party, with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene, near the Padma Bridge in Zajira Upazila, during which hundreds of crude bombs are detonated and a restaurant and 12 to 25 motorcycles are set on fire, with police firing tear gas and stun grenades.",
    "impactScore": 72,
    "locationName": "자지라 우파지라",
    "lat": 23.21,
@@ -151,13 +201,14 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시, 베라 경찰서 폭행",
-   "brief": "경찰서 폭행",
-   "place": "베라",
-   "summary": "경찰서에 돌과 폭탄으로 공격",
-   "details": "원문 (위키백과 영어판) — Awami League supporters attack a police station in Bera, Pabna District, Bangladesh, with spears and crude bombs and set a police motorcycle on fire, with police firing tear gas and rubber bullets to disperse them.",
+   "title": "방글라데시, 파브나구 경찰서 폭행 사태",
+   "brief": "아와미 연맹, 경찰서 공격",
+   "place": "파브나구",
+   "summary": "아와미 연맹 지지자들이 경찰서를 공격하며 경찰이 최루제와 고무탄을 사용해 진압 중",
+   "details": "아와미 연맹 지지자들이 방글라데시 파브나구 경찰서를 창과 급조폭발물로 공격하며 경찰차를 태워버렸고, 경찰은 최루제와 고무탄을 사용해 시위대를 진압 중이다.",
+   "originalText": "Awami League supporters attack a police station in Bera, Pabna District, Bangladesh, with spears and crude bombs and set a police motorcycle on fire, with police firing tear gas and rubber bullets to disperse them.",
    "impactScore": 72,
-   "locationName": "베라",
+   "locationName": "파브나구",
    "lat": 24.0667,
    "lng": 89.625,
    "parties": [
@@ -202,11 +253,12 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄, 사우디에 병력 파견",
-   "brief": "병력 파견",
+   "title": "파키스탄, 사우디에 육군 100명 파견",
+   "brief": "파키스탄군, 사우디 파견",
    "place": "사우디아라비아",
-   "summary": "파키스탄, 사우디에 100명 병력 파견",
-   "details": "원문 (위키백과 영어판) — Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country by the Houthis.",
+   "summary": "파키스탄이 사우디에 육군 100명 파견",
+   "details": "파키스탄은 후티의 공격에 대응해 메카 공동방위조약에 따라 사우디아라비아에 파키스탄 육군 100명을 파견한다고 발표했습니다.",
+   "originalText": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country by the Houthis.",
    "impactScore": 72,
    "locationName": "사우디아라비아",
    "lat": 30.4125,
@@ -265,6 +317,102 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261129-01cee761",
+   "date": "2026-11-29",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇲"
+   ],
+   "countryCodes": [
+    "MM"
+   ],
+   "primaryCountry": "MM",
+   "title": "만달레도 차량 추락 사고",
+   "brief": "차량 추락 사고",
+   "place": "만달레도",
+   "summary": "차량이 협곡에 추락해 22명 사망, 14명 부상",
+   "details": "차량이 협곡에 추락해 22명이 숨지고 14명이 부상했습니다.",
+   "originalText": "Twenty-two people are killed and 14 others are injured after a vehicle plunges into a ravine in Mandalay Region, Myanmar.",
+   "impactScore": 68,
+   "locationName": "만달레도",
+   "lat": 21,
+   "lng": 95.75,
+   "parties": [
+    {
+     "code": "MM",
+     "name": "미얀마",
+     "flag": "🇲🇲",
+     "lat": 21,
+     "lng": 95.75
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261130/9ff22c13bd1644c2bc0e49259a894f7c/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261129-cbc3d03f",
+   "date": "2026-11-29",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "자르칸드주 차량 사고로 13명 사망",
+   "brief": "자르칸드주 차량 사고",
+   "place": "자르칸드주",
+   "summary": "자르칸드주 차량 사고로 13명 사망, 1명 부상",
+   "details": "자르칸드주에서 차량 사고로 13명이 숨지고 1명이 부상했습니다.",
+   "originalText": "Thirteen people are killed and one other person is injured after a road accident in Jharkhand, India.",
+   "impactScore": 68,
+   "locationName": "자르칸드주",
+   "lat": 23.35,
+   "lng": 85.33,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.35,
+     "lng": 85.33
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261129/a3b12c3b98464219ad8c49a6529cb08c/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261129-3cc1a4d8",
    "date": "2026-11-29",
    "time": "",
@@ -277,11 +425,12 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 건설물 붕괴 사망자 16명",
-   "brief": "카라치 건설물 붕괴",
+   "title": "파키스탄, 건설 중 건물 붕괴로 16명 사망",
+   "brief": "카라치, 건설 중 건물 붕괴",
    "place": "카라치",
-   "summary": "카라치에서 6층 건설물 붕괴로 사망자 16명",
-   "details": "원문 (위키백과 영어판) — The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.",
+   "summary": "파키스탄 카라치에서 건설 중인 6층 건물 붕괴로 사망자 16명",
+   "details": "파키스탄 카라치의 발로치 커뮤니티에서 건설 중이던 6층 건물이 붕괴해 16명이 숨졌습니다.",
+   "originalText": "The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.",
    "impactScore": 68,
    "locationName": "카라치",
    "lat": 24.85,
@@ -325,10 +474,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "MD",
    "title": "가가우지아 지사장 선출",
-   "brief": "스토이노글로 당선",
+   "brief": "무소속, 가가우지아 지사장 선출",
    "place": "가가우지아",
-   "summary": "몰도바 가가우지아 지사장 선거에서 독자 후보 스토이노글로 당선",
-   "details": "원문 (위키백과 영어판) — In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz.",
+   "summary": "무소속 앨렉산드르 스토이노글로가 가가우지아 지사장 선출",
+   "details": "몰도바 공화국 사회주의당 후보 페도르 가가우즈를 누르고, 무소속 앨렉산드르 스토이노글로가 가가우지아 지사장 선출",
+   "originalText": "In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz.",
    "impactScore": 62,
    "locationName": "가가우지아",
    "lat": 46.9777,
@@ -376,11 +526,12 @@ window.LIVE_NEWS = {
     "ES"
    ],
    "primaryCountry": "ES",
-   "title": "스페인 대선, 보수당 선전",
-   "brief": "보수당, 총선 승리",
+   "title": "스페인 의회, 국민당 대승",
+   "brief": "국민당, 스페인 의회 승리",
    "place": "스페인",
-   "summary": "보수당이 대선에서 승리하며 사회주의 정부 타격",
-   "details": "원문 (위키백과 영어판) — Amid an historic turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales amid a major defeat of the ruling coalition by socialist Prime Minister Pedro Sánchez. Feijóo is expected to need the support of Santiago Abascal's populist right Vox in order to govern.",
+   "summary": "국민당, 스페인 의회에서 대승",
+   "details": "국민당 알베르토 누녜스 페이호가 스페인 의회에서 대승을 거두며, 페드로 산체스 총리의 좌파 연합 정부가 큰 패배를 당했다. 페이호는 산티아고 아바스칼의 우익 포퓰리즘 정당과 연대해 집권해야 한다.",
+   "originalText": "Amid an historic turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales amid a major defeat of the ruling coalition by socialist Prime Minister Pedro Sánchez. Feijóo is expected to need the support of Santiago Abascal's populist right Vox in order to govern.",
    "impactScore": 62,
    "locationName": "스페인",
    "lat": 39.8476,
@@ -433,11 +584,12 @@ window.LIVE_NEWS = {
     "CH"
    ],
    "primaryCountry": "CH",
-   "title": "스위스, 4개 국민투표 결과 발표",
-   "brief": "소비세 인상, 무기 수출 완화",
+   "title": "스위스, 국민투표로 4개 조항 결정",
+   "brief": "불꽃놀이, 무기 수출 완화 승인",
    "place": "스위스",
-   "summary": "무기 수출 완화와 화재금지 조치는 통과, 소비세 인상과 부부 공동세는 부결",
-   "details": "원문 (위키백과 영어판) — Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
+   "summary": "불꽃놀이 제한 및 무기 수출 완화는 승인, 부가가치세 증대 및 혼인세 개편은 부결",
+   "details": "스위스 국민은 연금을 위한 부가가치세 증대, 소음 공해를 줄이기 위한 불꽃놀이 제한, 혼인세 개편, 무기 수출 제한 완화 등 4개 조항에 대해 투표를 진행했다. 불꽃놀이 제한 및 무기 수출 제한 완화는 승인되었고, 부가가치세 증대 및 혼인세 개편은 부결되었다.",
+   "originalText": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
    "impactScore": 62,
    "locationName": "스위스",
    "lat": 46.8039,
@@ -485,11 +637,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시, 경비 강화",
-   "brief": "경비 강화",
+   "title": "방글라데시, 안전 강화 위해 소대 120개 배치",
+   "brief": "소대 120개 배치",
    "place": "다카",
-   "summary": "경비병 120개 대대 파견",
-   "details": "원문 (위키백과 영어판) — Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and surveillance at key installations and industrial zones.",
+   "summary": "방글라데시 정부, 주요 시설 및 산업 지역 보안 강화",
+   "details": "경계 보호대 방글라데시는 수도 다카와 여섯 개 지구, 포함 고팔간지구에 120개 소대를 배치해 주요 시설 및 산업 지역의 보안과 감시를 강화하고 있다.",
+   "originalText": "Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and surveillance at key installations and industrial zones.",
    "impactScore": 45,
    "locationName": "다카",
    "lat": 23.7644,
@@ -520,53 +673,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261129-e1050374",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇧🇷"
-   ],
-   "countryCodes": [
-    "BR"
-   ],
-   "primaryCountry": "BR",
-   "title": "세계육상 선수상 수상",
-   "brief": "브라질, 미국 선수 수상",
-   "place": "브라질",
-   "summary": "브라질 알리슨, 미국 마사이 세계 기록 달성",
-   "details": "원문 (위키백과 영어판) — In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their unbeaten seasons and world-record performances.",
-   "impactScore": 45,
-   "locationName": "브라질",
-   "lat": -14.2619,
-   "lng": -54.3586,
-   "parties": [
-    {
-     "code": "BR",
-     "name": "브라질",
-     "flag": "🇧🇷",
-     "lat": -14.2619,
-     "lng": -54.3586
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/dos-santos-and-russell-named-world-athletes-year"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261128-ef6d4d4b",
    "date": "2026-11-28",
    "time": "",
@@ -581,13 +687,14 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "PS",
-   "title": "이스라엘, 가자 시티 병원에서 보안 요원 살해",
-   "brief": "이스라엘, 가자 시티 병원 공격",
-   "place": "가자 시티",
-   "summary": "이스라엘 드론 공격으로 MSF 보안 요원 2명 사망",
-   "details": "원문 (위키백과 영어판) — Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as its employees.",
+   "title": "이스라엘 드론 공격, 가자 의료원 직원 2명 살해",
+   "brief": "이스라엘, 가자 의료원 직원 살해",
+   "place": "가자",
+   "summary": "이스라엘 드론 공격으로 가자 의료원 직원 2명 살해",
+   "details": "국경없는의사회는 가자 시의 병원에서 이스라엘 드론 공격으로 직원 2명이 죽었다고 보고했습니다. 이스라엘은 이들을 하마스 소속으로 규정했습니다.",
+   "originalText": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as its employees.",
    "impactScore": 72,
-   "locationName": "가자 시티",
+   "locationName": "가자",
    "lat": 31.5075,
    "lng": 34.4597,
    "parties": [
@@ -656,13 +763,14 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "PS",
-   "title": "이스라엘 집단, 팔레스타인 인도에 폭행",
-   "brief": "팔레스타인 인도 폭행",
-   "place": "알마가이리",
-   "summary": "이스라엘 집단, 팔레스타인 인도 폭행",
-   "details": "원문 (위키백과 영어판) — Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
+   "title": "이스라엘 정착촌, 팔레스타인인 폭행",
+   "brief": "라말라, 집 파손",
+   "place": "팔레스타인",
+   "summary": "이스라엘 정착촌이 팔레스타인인을 폭행해 다수 부상",
+   "details": "이스라엘 정착촌이 라말라 근처 알-무가이리와 데이르 자리르에서 팔레스타인인 6명을 다쳤고, 다른 사람들을 폭행하며 3채의 집을 압수하고 건물을 파괴했다. 알-말하와 헤브론 근처에서 팔레스타인인 5명이 폭행으로 병원에 입원했다.",
+   "originalText": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
    "impactScore": 72,
-   "locationName": "알마가이리",
+   "locationName": "팔레스타인",
    "lat": 32.0194,
    "lng": 35.3461,
    "parties": [
@@ -692,8 +800,8 @@ window.LIVE_NEWS = {
      "targetName": "팔레스타인",
      "sourceFlag": "🇮🇱",
      "targetFlag": "🇵🇸",
-     "label": "군사 대치",
-     "relationType": "군사 대치"
+     "label": "정착촌 폭력",
+     "relationType": "정착촌 폭력"
     }
    ],
    "sources": [
@@ -724,13 +832,14 @@ window.LIVE_NEWS = {
     "MM"
    ],
    "primaryCountry": "MM",
-   "title": "군사, 민간인 60명 살해",
-   "brief": "모비, 셰인 주 공격",
-   "place": "모비",
-   "summary": "군사, 3일간 4차 공격",
-   "details": "원문 (위키백과 영어판) — Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition National Unity Government.",
+   "title": "미얀마 군, 60명 살해 공습",
+   "brief": "군, 샨주 공습",
+   "place": "미얀마",
+   "summary": "군이 3일간 4차 공습으로 60명 이상 살해",
+   "details": "미얀마 군은 3일간 4차 공습을 실시해 샨주, 라카인주, 머궤도에서 60명 이상을 살해했다고 증인과 야당 미얀마 국민통합정부가 밝혔다.",
+   "originalText": "Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition National Unity Government.",
    "impactScore": 72,
-   "locationName": "모비",
+   "locationName": "미얀마",
    "lat": 19.7461,
    "lng": 97.09,
    "parties": [
@@ -771,13 +880,14 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시, 차우드라그램에서 충돌",
-   "brief": "아와미 리그, 경찰 충돌",
-   "place": "차우드라그램",
-   "summary": "차우드라그램에서 경찰과 충돌, 차량 파손",
-   "details": "원문 (위키백과 영어판) — The Awami League clashes with police, the Bangladesh Nationalist Party, and Bangladesh Jamaat-e-Islami along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh, during which several vehicles are vandalised and tires are set on fire, with police firing tear gas to disperse them.",
+   "title": "아와미 연맹, 차우드라그램에서 충돌",
+   "brief": "차우드라그램 충돌",
+   "place": "코밀라구",
+   "summary": "아와미 연맹, 경찰과 충돌 중",
+   "details": "아와미 연맹은 방글라데시 민족주의당과 방글라데시 자마트-이슬라미와 충돌 중이며, 차우드라그램 업아지라, 코밀라구에서 차량이 반달리즘 피해를 입고 타이어가 태워졌으며, 경찰은 최루제를 사용해 시위를 산산조각내고 있다.",
+   "originalText": "The Awami League clashes with police, the Bangladesh Nationalist Party, and Bangladesh Jamaat-e-Islami along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh, during which several vehicles are vandalised and tires are set on fire, with police firing tear gas to disperse them.",
    "impactScore": 72,
-   "locationName": "차우드라그램",
+   "locationName": "코밀라구",
    "lat": 23.2283,
    "lng": 91.3133,
    "parties": [
@@ -818,13 +928,14 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "아우미 리그, 바네이션 파티 갈등",
-   "brief": "모하라트, 경찰 소음 폭탄",
-   "place": "모하라트",
-   "summary": "모하라트에서 아우미 리그와 바네이션 파티 갈등 발생",
-   "details": "원문 (위키백과 영어판) — Several people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Mollahat Upazila, Bagerhat District, with police firing sound grenades to disperse them.",
+   "title": "아와미 연맹, 방글라데시 민족주의당 충돌",
+   "brief": "바게르하트구 충돌",
+   "place": "바게르하트구",
+   "summary": "아와미 연맹과 방글라데시 민족주의당 충돌로 수십 명 부상",
+   "details": "아와미 연맹과 방글라데시 민족주의당 충돌로 수십 명 부상",
+   "originalText": "Several people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Mollahat Upazila, Bagerhat District, with police firing sound grenades to disperse them.",
    "impactScore": 72,
-   "locationName": "모하라트",
+   "locationName": "바게르하트구",
    "lat": 22.9417,
    "lng": 89.7,
    "parties": [
@@ -865,13 +976,14 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시, Sylhet 지역 집단 폭행",
-   "brief": "BNP 의원 집단 폭행",
-   "place": "Sylhet",
-   "summary": "Sylhet 지역에서 BNP 의원 집안에 페트롤 폭탄 투척",
-   "details": "원문 (위키백과 영어판) — In Dakshin Surma, Sylhet District unidentified attackers hurl a petrol bomb onto the roof of BNP MP MA Malek's (Sylhet-3) residence.",
+   "title": "실렛구, 화염병 공격",
+   "brief": "BNP 의원 집에 화염병",
+   "place": "실렛구",
+   "summary": "BNP 의원 집에 화염병 공격",
+   "details": "실렛구 실렛-3 선거구 방글라데시 민족주의당 의원 마하 무함마드 알레크의 주택 지붕에 화염병이 던져졌다.",
+   "originalText": "In Dakshin Surma, Sylhet District unidentified attackers hurl a petrol bomb onto the roof of BNP MP MA Malek's (Sylhet-3) residence.",
    "impactScore": 72,
-   "locationName": "Sylhet",
+   "locationName": "실렛구",
    "lat": 24.8194,
    "lng": 91.8764,
    "parties": [
@@ -912,13 +1024,14 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시, 전직 의원 집 폭행",
-   "brief": "전직 의원 집 타격",
-   "place": "다크신 수르마",
-   "summary": "방글라데시에서 전직 의원 집이 파괴됨.",
-   "details": "원문 (위키백과 영어판) — Crowds vandalise and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District, Bangladesh.",
+   "title": "아와미 연맹 의원 집 폭파",
+   "brief": "실렛구, 방화 피해",
+   "place": "네트로코나구",
+   "summary": "방글라데시 실렛구와 네트로코나구에서 아와미 연맹 의원 집이 방화로 파괴됨.",
+   "details": "방글라데시 실렛구와 네트로코나구에서 아와미 연맹의 전 의원인 하비우르 라흐만 하비브와 아흐메드 호세인의 집이 반달리즘과 방화로 파괴됨.",
+   "originalText": "Crowds vandalise and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District, Bangladesh.",
    "impactScore": 72,
-   "locationName": "다크신 수르마",
+   "locationName": "네트로코나구",
    "lat": 24.8194,
    "lng": 91.8764,
    "parties": [
@@ -968,11 +1081,12 @@ window.LIVE_NEWS = {
     "PA"
    ],
    "primaryCountry": "YE",
-   "title": "소말리 테러범, 예멘 해적 활동",
-   "brief": "예멘 해적 활동",
+   "title": "소말리 해적, 예멘 해안 상선 납치",
+   "brief": "소말리 해적, 예멘 상선 납치",
    "place": "예멘",
-   "summary": "예멘 해안에서 해적 활동 발생",
-   "details": "원문 (위키백과 영어판) — Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama-flagged, United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf, Yemen.",
+   "summary": "예멘 해안에서 소말리 해적 6명이 상선 납치",
+   "details": "소말리 해적 6명이 예멘 해안 Balhaf에서 파나마 국기, 유에미트 운영 상선 마르사 비르고를 납치",
+   "originalText": "Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama-flagged, United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf, Yemen.",
    "impactScore": 72,
    "locationName": "예멘",
    "lat": 14.0056,
@@ -1011,8 +1125,8 @@ window.LIVE_NEWS = {
      "targetName": "예멘",
      "sourceFlag": "🇸🇴",
      "targetFlag": "🇾🇪",
-     "label": "",
-     "relationType": ""
+     "label": "해적 활동",
+     "relationType": "해적 활동"
     }
    ],
    "sources": [
@@ -1043,11 +1157,12 @@ window.LIVE_NEWS = {
     "AF"
    ],
    "primaryCountry": "AF",
-   "title": "아프가니스탄 학교 폭발",
-   "brief": "아프가니스탄 학교 폭발",
+   "title": "아프가니스탄 학교 폭발로 10명 사망",
+   "brief": "아사다바드, 쿠나르주 폭발",
    "place": "아프가니스탄",
-   "summary": "아프가니스탄 아스아바드에서 폭발 사고 발생",
-   "details": "원문 (위키백과 영어판) — Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
+   "summary": "아프가니스탄 아사다바드에서 폭발 사고 발생",
+   "details": "광산 회사 소유 폭발물이 아사다바드에서 폭발해 10명이 숨지고 110명이 다쳤다.",
+   "originalText": "Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
    "impactScore": 68,
    "locationName": "아프가니스탄",
    "lat": 34.8742,
@@ -1097,11 +1212,12 @@ window.LIVE_NEWS = {
    "primaryCountry": "HN",
    "title": "온두라스 버스 사고로 9명 사망",
    "brief": "버스 추락 사고",
-   "place": "시瓜테페케",
+   "place": "온두라스",
    "summary": "버스와 차량 충돌 후 함몰 사고 발생",
-   "details": "원문 (위키백과 영어판) — Nine people are killed and 28 more injured after a bus crashes with another vehicle and falls into an abyss near Siguatepeque, Comayagua Department, Honduras.",
+   "details": "버스와 차량 충돌 후 함몰 사고 발생",
+   "originalText": "Nine people are killed and 28 more injured after a bus crashes with another vehicle and falls into an abyss near Siguatepeque, Comayagua Department, Honduras.",
    "impactScore": 68,
-   "locationName": "시瓜테페케",
+   "locationName": "온두라스",
    "lat": 14.6,
    "lng": -87.8333,
    "parties": [
@@ -1146,13 +1262,14 @@ window.LIVE_NEWS = {
     "GB"
    ],
    "primaryCountry": "DE",
-   "title": "아르헨티나, 해양법원 요청 거절",
-   "brief": "해양법원, 소유권 문제",
-   "place": "파클랜드 섬",
-   "summary": "아르헨티나의 요청 거절, 주권 문제 제기",
-   "details": "원문 (위키백과 영어판) — The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional limits concerning sovereignty.",
+   "title": "국제해양법법원, 아르헨티나 요청 거부",
+   "brief": "아르헨티나, 포클랜드 제도 분쟁",
+   "place": "포클랜드 제도",
+   "summary": "국제해양법법원, 영국-이스라엘 석유 프로젝트 중단 거부",
+   "details": "국제해양법법원이 아르헨티나의 영국-이스라엘 석유 프로젝트 중단 요청을 거부하며 주권 관련 관할 제한을 이유로 밝혔다.",
+   "originalText": "The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional limits concerning sovereignty.",
    "impactScore": 62,
-   "locationName": "파클랜드 섬",
+   "locationName": "포클랜드 제도",
    "lat": 53.5511,
    "lng": 9.8508,
    "parties": [
@@ -1189,8 +1306,8 @@ window.LIVE_NEWS = {
      "targetName": "독일",
      "sourceFlag": "🇦🇷",
      "targetFlag": "🇩🇪",
-     "label": "군사 대치",
-     "relationType": "군사 대치"
+     "label": "분쟁 지역",
+     "relationType": "분쟁 지역"
     }
    ],
    "sources": [
@@ -1221,11 +1338,12 @@ window.LIVE_NEWS = {
     "TW"
    ],
    "primaryCountry": "TW",
-   "title": "대만, 2026년 지방선거 실시",
-   "brief": "지방선거, 1만 1천 명 선출",
+   "title": "대만, 2026년 지방 선거 실시",
+   "brief": "지방 선거, 1만 1천 명",
    "place": "대만",
-   "summary": "대만 전역 22개 시·군에서 1만 1천 명 지방직을 선출",
-   "details": "원문 (위키백과 영어판) — Taiwan holds local elections for city mayors, county magistrates, local councilors, township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough chiefs, filling approximately 11,000 positions across 22 cities and counties.",
+   "summary": "대만 전역 22개 도시 및 현에서 1만 1천 명의 지방직을 선출합니다.",
+   "details": "대만 전역 22개 도시 및 현에서 1만 1천 명의 지방직을 선출합니다.",
+   "originalText": "Taiwan holds local elections for city mayors, county magistrates, local councilors, township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough chiefs, filling approximately 11,000 positions across 22 cities and counties.",
    "impactScore": 62,
    "locationName": "대만",
    "lat": 23.633,
@@ -1273,13 +1391,14 @@ window.LIVE_NEWS = {
     "TW"
    ],
    "primaryCountry": "TW",
-   "title": "대만, 지방선거 결과 발표",
-   "brief": "민진당 10곳 확대",
-   "place": "대만",
-   "summary": "민진당, 10곳에서 승리. 국민당 12곳 확대.",
-   "details": "원문 (위키백과 영어판) — The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
+   "title": "2026년 중화민국 지방 선거 결과",
+   "brief": "민주진보당, 중국국민당 지자체…",
+   "place": "중화민국",
+   "summary": "민주진보당 10 지자체 확보, 중국국민당 12 지자체 확보",
+   "details": "민주진보당은 2026년 중화민국 지방 선거에서 10개 지자체를 확보하며, 이는 2022년 중화민국 지방 선거에서의 결과보다 증가했다. 중국국민당은 12개 지자체를 확보했으나, 이는 감소한 수치이다.",
+   "originalText": "The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
    "impactScore": 62,
-   "locationName": "대만",
+   "locationName": "중화민국",
    "lat": 23.633,
    "lng": 121.0287,
    "parties": [
@@ -1320,13 +1439,14 @@ window.LIVE_NEWS = {
     "AU"
    ],
    "primaryCountry": "AU",
-   "title": "호주 빅토리아 주 선거",
-   "brief": "빅토리아 주 선거",
-   "place": "호주",
-   "summary": "호주 빅토리아 주 주민들이 88석과 40석을 선출",
-   "details": "원문 (위키백과 영어판) — Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council. Incumbent premier Ben Carroll seeks to win a fourth consecutive Labor government over the Liberal–National Coalition, led by opposition leader Jess Wilson.",
+   "title": "빅토리아주, 주의회 선거 실시",
+   "brief": "주 의회 선거",
+   "place": "빅토리아주",
+   "summary": "빅토리아주 주민, 88석과 40석 선거 참가",
+   "details": "빅토리아주 주민들이 주의회 88석과 30석을 선거에서 결정한다. 현직 총리 벤 캐롤이 4번째 연속 노동당 정부를 지지한다.",
+   "originalText": "Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council. Incumbent premier Ben Carroll seeks to win a fourth consecutive Labor government over the Liberal–National Coalition, led by opposition leader Jess Wilson.",
    "impactScore": 62,
-   "locationName": "호주",
+   "locationName": "빅토리아주",
    "lat": -36.8542,
    "lng": 144.2811,
    "parties": [
@@ -1372,11 +1492,12 @@ window.LIVE_NEWS = {
     "AU"
    ],
    "primaryCountry": "AU",
-   "title": "벤 케럴, 빅토리아 총선에서 패배",
-   "brief": "빅토리아 총선 결과",
+   "title": "벤 케럴, 빅토리아 주총선에서 패배",
+   "brief": "빅토리아 주총선 결과",
    "place": "빅토리아",
-   "summary": "벤 케럴, 빅토리아 총선에서 패배",
-   "details": "원문 (위키백과 영어판) — Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
+   "summary": "벤 케럴, 빅토리아 주총선에서 패배",
+   "details": "총리 겸 노동당 대표 벤 케럴이 라이브러리 당 대표 제스 윌슨에게 패배했습니다. 윌슨은 첫 밀레니얼 빅토리아 주지가 되고, 일반 선거에서 승리한 첫 여성 주지가 됩니다.",
+   "originalText": "Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
    "impactScore": 62,
    "locationName": "빅토리아",
    "lat": -24.852,
@@ -1419,13 +1540,14 @@ window.LIVE_NEWS = {
     "GE"
    ],
    "primaryCountry": "GE",
-   "title": "지오르지아, 유럽 가입 중단 2주년 집회",
-   "brief": "유럽 가입 중단 2주년",
-   "place": "티블리",
-   "summary": "지오르지아 수도 티블리에서 수만 명이 유럽 가입 중단 2주년을 기념하는 집회를 열었다.",
-   "details": "원문 (위키백과 영어판) — Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.",
+   "title": "조지아, 유럽 연합 가입 중단 2주년 시위",
+   "brief": "유럽 연합 가입 중단 2주년 시위",
+   "place": "트빌리시",
+   "summary": "조지아 수도 트빌리시에서 수만 명 시위. 정부의 유럽 연합 가입 중단으로 인한 반정부 시위 확산",
+   "details": "조지아 수도 트빌리시에서 수만 명 시위. 정부의 유럽 연합 가입 중단으로 인한 반정부 시위 확산",
+   "originalText": "Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.",
    "impactScore": 62,
-   "locationName": "티블리",
+   "locationName": "트빌리시",
    "lat": 41.7225,
    "lng": 44.7925,
    "parties": [
@@ -1466,11 +1588,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미국 은행 파산",
-   "brief": "미국 은행 파산",
+   "title": "인디애나주 은행, 디폴트로 폐쇄",
+   "brief": "미국 달러 자산 59억 달러",
    "place": "미국",
-   "summary": "미국 최대 은행 파산 발생",
-   "details": "원문 (위키백과 영어판) — United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank's in 2023.",
+   "summary": "미국 인디애나주 은행 폐쇄, 59억 달러 자산",
+   "details": "미국 인디애나주에 소재한 유니티드 퍼실리티 은행이 디폴트 우려로 폐쇄됨. 자산 규모는 약 59억 달러로, 2023년 퍼스트 리퍼블릭 은행 이후 최대 규모",
+   "originalText": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank's in 2023.",
    "impactScore": 58,
    "locationName": "미국",
    "lat": 40,
@@ -1506,58 +1629,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261128-228ecbed",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇱"
-   ],
-   "countryCodes": [
-    "AL"
-   ],
-   "primaryCountry": "AL",
-   "title": "알바니아, 시위대와 경찰 충돌",
-   "brief": "시위대, 경찰 충돌",
-   "place": "티라나",
-   "summary": "경찰, 가스와 물총 사용",
-   "details": "원문 (위키백과 영어판) — Thousands of protesters demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons. At least 30 people are injured, and three protesters are arrested.",
-   "impactScore": 45,
-   "locationName": "티라나",
-   "lat": 41.3283,
-   "lng": 19.8181,
-   "parties": [
-    {
-     "code": "AL",
-     "name": "알바니아",
-     "flag": "🇦🇱",
-     "lat": 41.3283,
-     "lng": 19.8181
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261128-077f9dc6",
    "date": "2026-11-28",
    "time": "",
@@ -1570,11 +1641,12 @@ window.LIVE_NEWS = {
     "BR"
    ],
    "primaryCountry": "BR",
-   "title": "브라질, 코파 리베라도르스 4회 우승",
-   "brief": "SE 파메이라스, 코파 리베라도…",
+   "title": "브라질, 코파 리베르타도레스 4회 우승",
+   "brief": "SE 파우메이라스, 에스투디안테…",
    "place": "브라질",
-   "summary": "브라질 SE 파메이라스가 아르헨티나 에스투디아나스 데 라 플라타를 1-0으로 꺾고 4회 우승을 차지",
-   "details": "원문 (위키백과 영어판) — In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo, the most successful Brazilian clubs in the continental competition.",
+   "summary": "브라질 SE 파우메이라스가 2026년 코파 리베르타도레스 우승",
+   "details": "브라질의 SE 파우메이라스가 2026년 코파 리베르타도레스 결승전에서 아르헨티나 에스투디안테스 데 라플라타를 1-0로 꺾고 4회 우승을 차지했다. 이로써 브라질의 CR 플라멩구와 함께 대륙 최다 우승 클럽이 되었다.",
+   "originalText": "In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo, the most successful Brazilian clubs in the continental competition.",
    "impactScore": 45,
    "locationName": "브라질",
    "lat": -22.9122,
@@ -1599,6 +1671,3489 @@ window.LIVE_NEWS = {
      "name": "FIFA",
      "type": "Press",
      "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-d9695c23",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "수단군, 청나일주 지역 탈환",
+   "brief": "수단군, 청나일주 지역 탈환",
+   "place": "청나일주",
+   "summary": "수단군이 청나일주 지역을 2일 만에 되찾음",
+   "details": "수단군은 신속지원군과 수단 인민해방운동-북부가 2일 전에 점령한 청나일주 지역을 되찾았다고 발표함",
+   "originalText": "Sudan's military announces that they have recaptured the Khor Maganza area in Ad-Damazin, Blue Nile, two days after Rapid Support Forces and Sudan People's Liberation Movement–North claimed control of the area.",
+   "impactScore": 72,
+   "locationName": "청나일주",
+   "lat": 11.7667,
+   "lng": 34.35,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 11.7667,
+     "lng": 34.35
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "Sudan Tribune",
+     "type": "Press",
+     "url": "https://sudantribune.com/article/321717"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-a1a066ad",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 민족주의당-아와미 연맹, 창 부상",
+   "brief": "방글라데시 민족주의당-아와미 연…",
+   "place": "나라양간지구",
+   "summary": "방글라데시 민족주의당과 아와미 연맹 간 충돌로 20명 이상 부상",
+   "details": "방글라데시 민족주의당과 아와미 연맹 간 무기 충돌로 최소 20명이 부상, 일부는 창에 맞아 상처를 입었으며, 경찰은 고무탄과 최루제를 사용해 충돌을 진정시켰다.",
+   "originalText": "At least 20 people are injured, several with spear wounds, in an armed clash between the Bangladesh Nationalist Party and the Awami League over local dominance and control of brick kilns in Fatullah, Narayanganj District, Bangladesh, with police firing rubber bullets and tear gas to disperse them.",
+   "impactScore": 72,
+   "locationName": "나라양간지구",
+   "lat": 23.6461,
+   "lng": 90.4856,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.6461,
+     "lng": 90.4856
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/20-injured-fresh-clash-over-local-dominance-brick-kiln-business-narayanganj-4334601"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-65d5b662",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "아와미 연맹, 방글라데시 민족주의당 충돌",
+   "brief": "마다리푸르구 폭발 사고",
+   "place": "마다리푸르구",
+   "summary": "충돌 중 50개 이상 급조폭발물 폭발",
+   "details": "아와미 연맹과 방글라데시 민족주의당이 마다리푸르구에서 충돌하며 5명 이상 부상, 50개 이상 급조폭발물이 폭발했다.",
+   "originalText": "At least five people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Kalkini Upazila, Madaripur District, Bangladesh, during which more than 50 crude bombs are detonated.",
+   "impactScore": 72,
+   "locationName": "마다리푸르구",
+   "lat": 23.0667,
+   "lng": 90.2417,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.0667,
+     "lng": 90.2417
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/least-5-injured-clashes-between-banned-al-bnp-activists-kalkini-over-50-crude-bombs"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-d4b69a08",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇩",
+    "🇺🇬"
+   ],
+   "countryCodes": [
+    "CD",
+    "UG"
+   ],
+   "primaryCountry": "CD",
+   "title": "우간다, 북키부주 부대 철수 발표",
+   "brief": "군대 철수, 콩고민주공화국",
+   "place": "북키부주",
+   "summary": "우간다 군대, 콩고민주공화국 북키부주에서 철수 계획 발표",
+   "details": "우간다 인민방위군은 콩고민주공화국 북키부주 루베로에서 부대를 철수할 계획이라고 발표했다. 이는 군대 지휘관 무후지 카이네루가바가 월리칼레를 압류할 위협을 한 것에 대한 외교적 분쟁 때문으로 보인다.",
+   "originalText": "Uganda's military announces plans to withdraw troops from Lubero, North Kivu, Democratic Republic of the Congo, following a diplomatic dispute over army chief Muhoozi Kainerugaba's threat to seize Walikale.",
+   "impactScore": 72,
+   "locationName": "북키부주",
+   "lat": -0.155,
+   "lng": 29.24,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -0.155,
+     "lng": 29.24
+    },
+    {
+     "code": "UG",
+     "name": "우간다",
+     "flag": "🇺🇬",
+     "lat": 1.4033,
+     "lng": 32.3077
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261127-d4b69a08",
+     "startLat": 1.4033,
+     "startLng": 32.3077,
+     "endLat": -0.155,
+     "endLng": 29.24,
+     "sourceName": "우간다",
+     "targetName": "콩고민주공화국",
+     "sourceFlag": "🇺🇬",
+     "targetFlag": "🇨🇩",
+     "label": "군사 대치",
+     "relationType": "군사 대치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-eca13b7d",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇲🇽"
+   ],
+   "countryCodes": [
+    "MX"
+   ],
+   "primaryCountry": "MX",
+   "title": "마사틀란, 경찰과 총격전 끝에 4인 살해",
+   "brief": "경찰과 총격전",
+   "place": "시날로아주",
+   "summary": "마사틀란에서 경찰과 총격전 끝에 4명 살해",
+   "details": "마사틀란에서 경찰과의 총격전 끝에 4명이 살해되었다. 사건은 시날로아주에 위치한 마사틀란에서 발생했다.",
+   "originalText": "Four gunmen are killed after a gunfight against authorities in Mazatlán, Sinaloa, Mexico.",
+   "impactScore": 72,
+   "locationName": "시날로아주",
+   "lat": 23.2167,
+   "lng": -106.4167,
+   "parties": [
+    {
+     "code": "MX",
+     "name": "멕시코",
+     "flag": "🇲🇽",
+     "lat": 23.2167,
+     "lng": -106.4167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "La Jornada {{small|in Spanish}}",
+     "type": "Press",
+     "url": "https://www.jornada.com.mx/noticia/2026/11/27/estados/enfrentamiento-en-mazatlan-sinaloa-dejo-a-cuatro-presuntos-sicarios-muertos"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-656da0ee",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇩"
+   ],
+   "countryCodes": [
+    "ID"
+   ],
+   "primaryCountry": "ID",
+   "title": "인도네시아, 14명 실종 광부 수색 중단",
+   "brief": "보고르, 광부 사망",
+   "place": "서자와주",
+   "summary": "인도네시아, 14명 실종 광부 수색 중단",
+   "details": "인도네시아 국가 구조 및 구조 대응청은 비공식 금광에서 발생한 홍수로 13명이 숨진 후 14명 실종 광부 수색을 중단했다. 지진과 광산 구멍 붕괴 위험을 이유로 했다.",
+   "originalText": "Indonesia's National Search and Rescue Agency terminates the search for 14 missing miners after flooding at an unauthorized gold mine in Bogor Regency, West Java, killed 13 people, citing risks of landslides and mine shaft collapses.",
+   "impactScore": 68,
+   "locationName": "서자와주",
+   "lat": -6.4803,
+   "lng": 106.8247,
+   "parties": [
+    {
+     "code": "ID",
+     "name": "인도네시아",
+     "flag": "🇮🇩",
+     "lat": -6.4803,
+     "lng": 106.8247
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/indonesia-calls-search-missing-miners"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-923b98e3",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "카라치 건물 붕괴 사망자 8명으로 늘어",
+   "brief": "카라치 건물 붕괴",
+   "place": "신드주",
+   "summary": "카라치 신드주에서 건물 붕괴로 8명 사망, 10명 실종",
+   "details": "파키스탄 카라치 신드주에서 건설 중이던 건물이 붕괴해 8명이 숨지고 10명이 실종된 것으로 확인됐다.",
+   "originalText": "The death toll from the collapse of an under-construction building in Karachi, Sindh, Pakistan, increases to eight, with at least ten others still missing.",
+   "impactScore": 68,
+   "locationName": "신드주",
+   "lat": 24.86,
+   "lng": 67.01,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 24.86,
+     "lng": 67.01
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-26045b32",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇪"
+   ],
+   "countryCodes": [
+    "PE"
+   ],
+   "primaryCountry": "PE",
+   "title": "페루, 군용 헬리콥터 추락 사고",
+   "brief": "아야쿠초주, 군인 9명 사망",
+   "place": "아야쿠초주",
+   "summary": "페루 군용 헬리콥터 추락 사고로 8명 사망, 1명 부상",
+   "details": "페루 아야쿠초주 농촌 지역에서 군용 헬리콥터 추락 사고로 8명이 숨지고 1명이 부상했다.",
+   "originalText": "Eight Peruvian soldiers die and one is injured after the crash of a military helicopter in a rural area of Ayacucho Department, Peru.",
+   "impactScore": 68,
+   "locationName": "아야쿠초주",
+   "lat": -13.1631,
+   "lng": -74.2244,
+   "parties": [
+    {
+     "code": "PE",
+     "name": "페루",
+     "flag": "🇵🇪",
+     "lat": -13.1631,
+     "lng": -74.2244
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "Deutsche Welle {{small|in Spanish}}",
+     "type": "Press",
+     "url": "https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-94f2c1e9",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "멕시코, 미국 마약단속국 익명 팁라인 문제 제기",
+   "brief": "멕시코 마약 전쟁",
+   "place": "미국",
+   "summary": "멕시코 정부가 미국 마약단속국의 익명 팁라인을 문제 삼아 공식적으로 불만을 제기했습니다.",
+   "details": "멕시코 정부는 미국 마약단속국이 조직적 범죄 및 관련 고위 관계자에 대한 정보를 받기 위해 설치한 익명 팁라인에 대해 공식적으로 불만을 제기했습니다.",
+   "originalText": "The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration to receive information about members of organized crime and officials allegedly linked to them.",
+   "impactScore": 62,
+   "locationName": "미국",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/americas/mexico-files-complaint-with-us-over-dea-tip-line-alleged-drug-traffickers-2026-11-27/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-b9be3e68",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇳🇿"
+   ],
+   "countryCodes": [
+    "NZ"
+   ],
+   "primaryCountry": "NZ",
+   "title": "국민당, 초과의석 포함 2석 상실",
+   "brief": "국민당, 의석 수 감소",
+   "place": "뉴질랜드",
+   "summary": "국민당, 초과의석 포함 2석 상실",
+   "details": "특별 투표 결과 국민당이 초과의석 포함해 2석을 잃고, 뉴질랜드 국민당-뉴질랜드 행동당-뉴질랜드 퍼스트 연합 정부가 65석으로 다수 의석을 넘지 못해 킹메이커 지위를 얻는다.",
+   "originalText": "The counting of special votes results in the National Party losing two electorate seats, including one overhang seat. The National–ACT–NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
+   "impactScore": 62,
+   "locationName": "뉴질랜드",
+   "lat": -38.0695,
+   "lng": 175.5765,
+   "parties": [
+    {
+     "code": "NZ",
+     "name": "뉴질랜드",
+     "flag": "🇳🇿",
+     "lat": -38.0695,
+     "lng": 175.5765
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/c670278qk879o"
+    },
+    {
+     "name": "RNZ",
+     "type": "Press",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2820329/election-2026-final-results-coalition-loses-majority-another-election-possible"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-1aafa618",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇳🇴"
+   ],
+   "countryCodes": [
+    "NO"
+   ],
+   "primaryCountry": "NO",
+   "title": "노르웨이 항공사 파산",
+   "brief": "노르웨이 항공사 파산",
+   "place": "노르웨이",
+   "summary": "노르웨이 항공사 파산, 연료 비용 상승으로 인해 항공기 운항 중단",
+   "details": "노르웨이 저비용 항공사 노르세 애틀랜틱 에어웨이즈는 노르웨이 운영 자회사가 단기 자금 확보 실패로 파산을 신청했다고 발표했다. 연료 비용 상승으로 인해 모든 항공기 운항을 중단하고 티켓 판매를 중단했다.",
+   "originalText": "Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding amid rising fuel costs, cancelling all flights and suspending ticket sales.",
+   "impactScore": 58,
+   "locationName": "노르웨이",
+   "lat": 64.6322,
+   "lng": 18.1427,
+   "parties": [
+    {
+     "code": "NO",
+     "name": "노르웨이",
+     "flag": "🇳🇴",
+     "lat": 64.6322,
+     "lng": 18.1427
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "CNBC",
+     "type": "Press",
+     "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-10cd7951",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇫🇷"
+   ],
+   "countryCodes": [
+    "FR"
+   ],
+   "primaryCountry": "FR",
+   "title": "프랑스 경제, 2분기 연속 수축",
+   "brief": "경제성장, 경기후퇴",
+   "place": "프랑스",
+   "summary": "프랑스 경제, 2분기 연속 수축하며 경기후퇴 진입",
+   "details": "프랑스 경제가 2분기 연속 수축하며 경기후퇴에 진입했습니다.",
+   "originalText": "The French economy contracts for two consecutive quarters and enters into a recession.",
+   "impactScore": 58,
+   "locationName": "프랑스",
+   "lat": 46.7459,
+   "lng": 1.7535,
+   "parties": [
+    {
+     "code": "FR",
+     "name": "프랑스",
+     "flag": "🇫🇷",
+     "lat": 46.7459,
+     "lng": 1.7535
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "AOL",
+     "type": "Press",
+     "url": "https://www.aol.com/articles/france-falls-recession-143511000.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-eee30459",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇫🇷"
+   ],
+   "countryCodes": [
+    "FR"
+   ],
+   "primaryCountry": "FR",
+   "title": "마르세유, 불가리아인 부상",
+   "brief": "유로파리그, 팬 충돌",
+   "place": "마르세유",
+   "summary": "유로파리그 경기 전후 마르세유에서 불가리아인 11명 부상",
+   "details": "올랭피크 드 마르세유와 PFC 레프스키 소피아 팬들 간 충돌로 불가리아인 11명이 부상했다.",
+   "originalText": "Eleven Bulgarians are injured when violent clashes break out between fans of Olympique de Marseille and PFC Levski Sofia before and during their UEFA Europa League match in Marseille, France.",
+   "impactScore": 45,
+   "locationName": "마르세유",
+   "lat": 43.2964,
+   "lng": 5.37,
+   "parties": [
+    {
+     "code": "FR",
+     "name": "프랑스",
+     "flag": "🇫🇷",
+     "lat": 43.2964,
+     "lng": 5.37
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "AP via ESPN",
+     "type": "Press",
+     "url": "https://www.espn.com/soccer/story/_/id/50610452/marseille-levski-sofia-violence-uefa-europa-league"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261127-f33dcea9",
+   "date": "2026-11-27",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇯🇵"
+   ],
+   "countryCodes": [
+    "JP"
+   ],
+   "primaryCountry": "JP",
+   "title": "일리아 말리닌, 쇼트 프로그램 세계 기록",
+   "brief": "말리닌, 첸 기록 경신",
+   "place": "도쿄도",
+   "summary": "일리아 말리닌, 도쿄 NHK 트로피서 세계 기록 경신",
+   "details": "일리아 말리닌이 도쿄 NHK 트로피에서 쇼트 프로그램 세계 기록 114.81점을 기록해 네이선 첸의 2022년 동계 올림픽 기록 113.97점을 경신했다.",
+   "originalText": "In figure skating, Ilia Malinin of the United States sets a men's short programme world record with 114.81 points at the NHK Trophy in Tokyo, Japan, surpassing compatriot Nathan Chen's previous record of 113.97 points set at the 2022 Winter Olympics.",
+   "impactScore": 45,
+   "locationName": "도쿄도",
+   "lat": 35.6897,
+   "lng": 139.6922,
+   "parties": [
+    {
+     "code": "JP",
+     "name": "일본",
+     "flag": "🇯🇵",
+     "lat": 35.6897,
+     "lng": 139.6922
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_27"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261127-majestic-malinin-breaks-short-programme-world-record"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-7949d822",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "미국 중부사령부, 오만만 상선 타격",
+   "brief": "이란 항구 봉쇄 시도",
+   "place": "오만만",
+   "summary": "미국 중부사령부, 이란 항구 봉쇄 시도 상선 타격",
+   "details": "미국 중부사령부는 이란 항구 봉쇄를 시도한 팔라우 국적 상선 '피직 아서'를 오만만에서 공격해 비행기로 제지했다.",
+   "originalText": "United States Central Command forces fire at and disable the Palau-flagged merchant vessel Pacific Archer in the Gulf of Oman for attempting to breach the blockade of Iranian ports.",
+   "impactScore": 72,
+   "locationName": "오만만",
+   "lat": 25,
+   "lng": 58,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 25,
+     "lng": 58
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-0864daa5",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪",
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "YE",
+    "SA"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디, 예멘 후티 50개 표적 파괴",
+   "brief": "사우디, 예멘 후티 타격",
+   "place": "예멘",
+   "summary": "사우디, 예멘 후티 표적 50개 파괴",
+   "details": "사우디아라비아는 예멘 사나, 호데이다주, 사다주에서 후티군의 탄도미사일 및 드론 발사장, 무기고, 지휘소 등 50개 군사 표적을 공격해 파괴했다고 밝혔다.",
+   "originalText": "Saudi Arabia says it has destroyed 50 Houthi military targets, including weapons depots, ballistic missile and drone launch sites, and command centres, in airstrikes on Sanaa, Al Hudaydah, and Saada Governorates in Yemen.",
+   "impactScore": 72,
+   "locationName": "예멘",
+   "lat": 15.3483,
+   "lng": 44.2064,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.3483,
+     "lng": 44.2064
+    },
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261126-0864daa5",
+     "startLat": 24.2544,
+     "startLng": 45.1495,
+     "endLat": 15.3483,
+     "endLng": 44.2064,
+     "sourceName": "사우디아라비아",
+     "targetName": "예멘",
+     "sourceFlag": "🇸🇦",
+     "targetFlag": "🇾🇪",
+     "label": "군사 대치",
+     "relationType": "군사 대치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "AFP via AA",
+     "type": "Press",
+     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-50-houthi-military-targets-across-yemen/4139651"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-33cfe10b",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇳🇪"
+   ],
+   "countryCodes": [
+    "NE"
+   ],
+   "primaryCountry": "NE",
+   "title": "니제르, 사헬 전쟁 사망자 13명",
+   "brief": "니제르, 사헬 전쟁 사망자 13명",
+   "place": "산암",
+   "summary": "니제르 국립경비대 13명 사망, 20명 부상",
+   "details": "니제르 국립경비대 13명이 사망하고 20명이 부상했습니다. 사할리아 지역 산암에서 발생한 무장 공격에서 몇몇 총격전 중 수십 명이 사망했습니다.",
+   "originalText": "Thirteen members of the National Guard of Niger are killed and 20 more injured during an armed attack by unknown assailants against their compound in Sanam, Niger. Several gunmen are also killed in the ensuing shootout.",
+   "impactScore": 72,
+   "locationName": "산암",
+   "lat": 14.8333,
+   "lng": 3.9167,
+   "parties": [
+    {
+     "code": "NE",
+     "name": "니제르",
+     "flag": "🇳🇪",
+     "lat": 14.8333,
+     "lng": 3.9167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-ebd710c6",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 나이저주 방화로 30명 사망",
+   "brief": "군인, 방화로 30명 사망",
+   "place": "나이저주",
+   "summary": "군인, 방화로 30명 사망",
+   "details": "군인, 방화로 30명 사망, 주택 파괴",
+   "originalText": "Thirty people are killed and homes are burned by gunmen in Niger State, Nigeria.",
+   "impactScore": 72,
+   "locationName": "나이저주",
+   "lat": 10,
+   "lng": 6,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 10,
+     "lng": 6
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-ca72b242",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "초코주 드론전, 경찰관 1명 사망",
+   "brief": "초코주 경찰서 드론 공격",
+   "place": "초코주",
+   "summary": "초코주 경찰서 드론 공격으로 경찰관 1명 사망, 2명 부상",
+   "details": "초코주 경찰서에 드론 공격으로 경찰관 1명이 사망하고 2명이 부상했습니다. 이는 지난 일주일 만에 두 번째 도시 지역 드론 공격입니다.",
+   "originalText": "A drone strike against a police station in Condoto, Chocó Department, leaves one officer killed and two more wounded, marking the second drone attack in an urban area in the last week.",
+   "impactScore": 72,
+   "locationName": "초코주",
+   "lat": 5.1,
+   "lng": -76.65,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 5.1,
+     "lng": -76.65
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "Cambio Colombia {{small|in Spanish}}",
+     "type": "Press",
+     "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/11/ataque-con-dron-en-condoto-choco-dejo-un-policia-muerto-y-dos-heridos-de-la-espriella-ordeno-perseguir-a-los-responsables"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-d7a7a877",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇹",
+    "🇪🇸"
+   ],
+   "countryCodes": [
+    "MT",
+    "ES"
+   ],
+   "primaryCountry": "MT",
+   "title": "이비사 해역, 몰타 선박 난파 사고",
+   "brief": "몰타, 이비사 해역 난파",
+   "place": "이비사섬",
+   "summary": "몰타 국적 선박 난파로 1명 사망 16명 구조",
+   "details": "몰타 국적 선박이 스페인 이비사 해역에서 난파해 1명이 숨지고 16명이 구조됐다.",
+   "originalText": "One crew member is killed and 16 more are rescued after the sinking of a Malta-flagged tanker off the coast of Ibiza, Spain.",
+   "impactScore": 68,
+   "locationName": "이비사섬",
+   "lat": 35.9,
+   "lng": 14.5167,
+   "parties": [
+    {
+     "code": "MT",
+     "name": "몰타",
+     "flag": "🇲🇹",
+     "lat": 35.9,
+     "lng": 14.5167
+    },
+    {
+     "code": "ES",
+     "name": "스페인",
+     "flag": "🇪🇸",
+     "lat": 39.8476,
+     "lng": -3.1767
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261126-d7a7a877",
+     "startLat": 39.8476,
+     "startLng": -3.1767,
+     "endLat": 35.9,
+     "endLng": 14.5167,
+     "sourceName": "스페인",
+     "targetName": "몰타",
+     "sourceFlag": "🇪🇸",
+     "targetFlag": "🇲🇹",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/business/energy/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-spain-launches-pollution-2026-11-26/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-efa9780a",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇭"
+   ],
+   "countryCodes": [
+    "TH"
+   ],
+   "primaryCountry": "TH",
+   "title": "방콕 오일 시설 폭발 9명 부상",
+   "brief": "방콕 오일 시설 폭발",
+   "place": "방콕",
+   "summary": "방콕 오일 시설에서 폭발과 화재로 9명 부상",
+   "details": "방콕의 뱅크락 코퍼레이션 오일 시설에서 폭발과 화재로 최소 9명이 부상했으며 3명은 중상 상태이다.",
+   "originalText": "At least nine people are injured, including three critically, in an explosion and fire at an Bangchak Corporation oil facility in Bangkok, Thailand.",
+   "impactScore": 68,
+   "locationName": "방콕",
+   "lat": 13.7525,
+   "lng": 100.4942,
+   "parties": [
+    {
+     "code": "TH",
+     "name": "태국",
+     "flag": "🇹🇭",
+     "lat": 13.7525,
+     "lng": 100.4942
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/thailand-bangkok-explosion-oil-facility-e8098146bfb994dffc14448b1027c5d1"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-ba6cfae5",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아, 대통령 선거 일정 확정",
+   "brief": "대통령 선거 일정 확정",
+   "place": "세르비아",
+   "summary": "세르비아 국민의회 대통령 선거 일정을 12월 27일로 확정",
+   "details": "세르비아 국민의회는 전직 대통령 알렉산다르 부치치가 9월에 사퇴한 후 2026년 대통령 선거를 12월 27일로 일정을 확정했다.",
+   "originalText": "The Serbian parliament schedules the upcoming presidential election for December 27 after former president Aleksandar Vučić resigned in September.",
+   "impactScore": 62,
+   "locationName": "세르비아",
+   "lat": 44.8117,
+   "lng": 20.4658,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.8117,
+     "lng": 20.4658
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-4a34f371",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "중국 18개 골프장 운영 중단",
+   "brief": "골프장 운영 중단",
+   "place": "중국",
+   "summary": "중국 18개 골프장 운영 중단, 베이징 10곳 포함",
+   "details": "중국 전역에서 최소 18개 골프장이 운영 중단을 발표했으며, 베이징에는 10곳이 포함됐다. 운영 중단 이유로는 중화인민공화국 국무원의 지침이 제시됐다. 이는 시진핑 최고지도자의 반부패 운동과 관련된 이전 제한 조치에 따른 것이다.",
+   "originalText": "At least 18 golf courses across China announce closures, including ten in Beijing, with many citing government orders following earlier restrictions on golf associated with paramount leader Xi Jinping's anti-corruption campaign.",
+   "impactScore": 62,
+   "locationName": "중국",
+   "lat": 39.9067,
+   "lng": 116.3975,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 39.9067,
+     "lng": 116.3975
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261126-china-shuts-down-golf-courses-in-apparent-new-clampdown"
+    },
+    {
+     "name": "The Daily Telegraph",
+     "type": "Press",
+     "url": "https://www.telegraph.co.uk/world-news/2026/11/26/china-golf-courses-ccp-western-elites-xi-jinping-corruption/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-4a680dbb",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇬🇼"
+   ],
+   "countryCodes": [
+    "GW"
+   ],
+   "primaryCountry": "GW",
+   "title": "기니비사우, 대통령 선거 연기",
+   "brief": "대통령 선거 연기",
+   "place": "기니비사우",
+   "summary": "대통령 선거가 2028년 11월로 연기됨",
+   "details": "기니비사우 군사 정부는 대통령 및 의회 선거를 2026년 12월에서 2028년 11월로 연기함. 자원 부족 및 물류 준비 부족을 이유로 제시함. 2025년 11월 쿠데타 이후 민주화 전환 지연",
+   "originalText": "The Bissau-Guinean military government postpones presidential and legislative elections from December 2026 to November 2028, citing inadequate resources and logistical preparations, delaying its transition to civilian rule following the November 2025 coup.",
+   "impactScore": 62,
+   "locationName": "기니비사우",
+   "lat": 11.8584,
+   "lng": -15.5908,
+   "parties": [
+    {
+     "code": "GW",
+     "name": "기니비사우",
+     "flag": "🇬🇼",
+     "lat": 11.8584,
+     "lng": -15.5908
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/guinea-bissau-delays-elections-extending-military-led-transition-year-after-coup-2026-11-26/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-e7552373",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시, 의류 공장 400곳 폐쇄",
+   "brief": "의류 공장, 최저임금 반대",
+   "place": "방글라데시",
+   "summary": "의류 공장 400곳 폐쇄, 최저임금 반대",
+   "details": "가지푸르구와 방글라데시 타카 17,000 원 최저임금 발표 후 노동자들이 반대하며 도로 차단 및 경찰과 충돌",
+   "originalText": "Around 400 garment factories remain closed across Savar and Gazipur, Bangladesh, as workers rejected a newly announced ৳ 17,000 monthly minimum wage as insufficient block the Dhaka–Mymensingh and Dhaka–Tangail highways and clash with police firing tear gas and stun grenades.",
+   "impactScore": 58,
+   "locationName": "방글라데시",
+   "lat": 23.8583,
+   "lng": 90.2667,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.8583,
+     "lng": 90.2667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/economy/rmg/rmg-workers-clash-police-despite-wage-announcement-400-factories-suspend-production"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-5470a6f3",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇪🇸",
+    "🇫🇷"
+   ],
+   "countryCodes": [
+    "ES",
+    "FR"
+   ],
+   "primaryCountry": "ES",
+   "title": "유럽 중앙은행 신임 총재 선출",
+   "brief": "유럽 중앙은행 총재 선출",
+   "place": "유럽",
+   "summary": "스페인 경제학자 파블로 헤르난데즈 데 코스 유럽 중앙은행 총재로 선출됨.",
+   "details": "스페인 경제학자 파블로 헤르난데즈 데 코스가 유럽 중앙은행 신임 총재로 선출됨. 이는 프랑스 변호사 크리스틴 라가르드의 사임 후 발생한 일임.",
+   "originalText": "Spanish economist Pablo Hernández de Cos is elected as the new president of the European Central Bank, succeeding French lawyer Christine Lagarde after her resignation.",
+   "impactScore": 58,
+   "locationName": "유럽",
+   "lat": 39.8476,
+   "lng": -3.1767,
+   "parties": [
+    {
+     "code": "ES",
+     "name": "스페인",
+     "flag": "🇪🇸",
+     "lat": 39.8476,
+     "lng": -3.1767
+    },
+    {
+     "code": "FR",
+     "name": "프랑스",
+     "flag": "🇫🇷",
+     "lat": 46.7459,
+     "lng": 1.7535
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261126-5470a6f3",
+     "startLat": 46.7459,
+     "startLng": 1.7535,
+     "endLat": 39.8476,
+     "endLng": -3.1767,
+     "sourceName": "프랑스",
+     "targetName": "스페인",
+     "sourceFlag": "🇫🇷",
+     "targetFlag": "🇪🇸",
+     "label": "직무 이양",
+     "relationType": "직무 이양"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "Financial Times",
+     "type": "Press",
+     "url": "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51?syn-25a6b1a6=1"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-51c3b7c7",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "RU"
+   ],
+   "primaryCountry": "RU",
+   "title": "루크오일 국제자산 매각에 엘드리지 연합체 합의",
+   "brief": "루크오일 자산 매입",
+   "place": "러시아",
+   "summary": "미국 자산운용사 엘드리지가 러시아 석유 산업 기업 루크오일의 국제자산을 인수",
+   "details": "미국 기반 자산운용 연합체 엘드리지가 러시아 석유 산업 기업 루크오일의 국제자산을 인수하기로 합의했다. 매수 자산에는 석유층, 정유공장, 파이프라인 등이 포함된다.",
+   "originalText": "A business consortium led by U.S.-based asset management company Eldridge agrees to purchase international assets of Russian oil company Lukoil, including oil and gas fields, refineries, pipelines, and other infrastructure.",
+   "impactScore": 58,
+   "locationName": "러시아",
+   "lat": 59.4247,
+   "lng": 103.6441,
+   "parties": [
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 59.4247,
+     "lng": 103.6441
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-ac2b012b",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "space",
+   "type": "space",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "스페이스X, 100만 개 위성 배치 허가",
+   "brief": "우주 기반 데이터 센터",
+   "place": "미국",
+   "summary": "미국 연방 통신 위원회, 스페이스X 위성 배치 허가",
+   "details": "미국 연방 통신 위원회는 우주 기반 데이터 센터 네트워크를 위한 스페이스X의 100만 개 위성 배치를 승인했습니다. 우주 쓰레기와 천체 관측 방해 우려에도 허가했습니다.",
+   "originalText": "The United States Federal Communications Commission authorizes SpaceX to deploy up to one million satellites for its Starmind space-based data center network, despite concerns about space debris and interference with astronomical objects.",
+   "impactScore": 55,
+   "locationName": "미국",
+   "lat": 38.9033,
+   "lng": -77.0072,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.9033,
+     "lng": -77.0072
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/us-clears-spacex-launch-1-mn-orbital-data-center-satellites"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-89a2d248",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇪🇬"
+   ],
+   "countryCodes": [
+    "EG"
+   ],
+   "primaryCountry": "EG",
+   "title": "카이로, 탱크트럭 충돌 사고로 31명 사망",
+   "brief": "탱크트럭 충돌 사고",
+   "place": "이집트",
+   "summary": "카이로에서 탱크트럭 충돌로 31명 사망, 21명 부상",
+   "details": "이집트 검찰은 어제 카이로 링로드에서 속도를 낸 차량이 탱크트럭과 충돌해 발생한 화재로 31명이 숨지고 21명이 다쳤다는 혐의로 운전사를 체포했다.",
+   "originalText": "Egyptian prosecutors arrest a driver whose speeding car allegedly collided with a tank truck on Cairo's Ring Road yesterday, causing a fire that killed 31 people and injured 21 others.",
+   "impactScore": 45,
+   "locationName": "이집트",
+   "lat": 30.0444,
+   "lng": 31.2358,
+   "parties": [
+    {
+     "code": "EG",
+     "name": "이집트",
+     "flag": "🇪🇬",
+     "lat": 30.0444,
+     "lng": 31.2358
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/egypt-prosecutors-announce-arrest-man-over-deadly-truck-disaster"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261126-06d3f915",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "베이루트 총격전, 2명 사망",
+   "brief": "미니버스 운전자 총격전",
+   "place": "레바논",
+   "summary": "베이루트 거리에서 미니버스 운전자 간 총격전 발생",
+   "details": "베이루트 거리에서 미니버스 운전자 간 다툼이 총격전으로 이어져 2명이 사망하고 3명이 부상했다.",
+   "originalText": "A shootout between minibus drivers after a quarrel on a street in Beirut, Lebanon, kills two people and injures three more.",
+   "impactScore": 45,
+   "locationName": "레바논",
+   "lat": 33.8981,
+   "lng": 35.5058,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.8981,
+     "lng": 35.5058
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "L’Orient Today",
+     "type": "Press",
+     "url": "https://today.lorientlejour.com/article/1555723/minibus-drivers-exchange-gunfire-in-broad-daylight-on-a-south-beirut-street.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-942d5499",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "사우디아라비아 정유공장 후티 공격",
+   "brief": "후티, 사우디 정유공장 타격",
+   "place": "동부주",
+   "summary": "사우디아라비아 동부주 정유공장이 후티 공격으로 손상됨.",
+   "details": "사우디아라비아 동부주에 위치한 라스 탄우라 정유공장이 후티의 공격으로 손상되었다.",
+   "originalText": "The Ras Tanura oil refinery in Saudi Arabia's Eastern Province is damaged in an attack by the Houthis.",
+   "impactScore": 72,
+   "locationName": "동부주",
+   "lat": 26.7064,
+   "lng": 50.0528,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 26.7064,
+     "lng": 50.0528
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261125-942d5499",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 26.7064,
+     "endLng": 50.0528,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "정유공장 공격",
+     "relationType": "정유공장 공격"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "NBC News",
+     "type": "Press",
+     "url": "https://www.nbcnews.com/world/saudi-arabia/yemen-houthi-rebels-attack-saudi-arabia-largest-oil-refinery-rcna611319"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-005827a5",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "하마스 인사, 가자 시내 공습으로 사망",
+   "brief": "하마스, 가자 시내 공습 타격",
+   "place": "가자",
+   "summary": "하마스 안보 고위급 인사가 공습으로 사망. 팔레스타인인 7명도 사망.",
+   "details": "하마스 안보 고위급 인사와 그의 부인, 딸 2명이 가자 시 근처 알-샤티 난민 캠프에서 이스라엘 공습으로 사망했다. 다른 공습에서 팔레스타인인 7명도 사망하고 수명이 다쳤다.",
+   "originalText": "A Hamas security official, his wife, and two daughters, are killed in an Israeli airstrike on the Al-Shati refugee camp near Gaza City. Seven more Palestinians are also killed and several injured in other Israeli airstrikes.",
+   "impactScore": 72,
+   "locationName": "가자",
+   "lat": 31.5322,
+   "lng": 34.4454,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.5322,
+     "lng": 34.4454
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261125-005827a5",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.5322,
+     "endLng": 34.4454,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "군사 대치",
+     "relationType": "군사 대치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/11/25/israeli-strike-kills-hamas-official-his-wife-and-children"
+    },
+    {
+     "name": "Al Jazeera 2",
+     "type": "Press",
+     "url": "https://aje.news/0x4p9q?update=5187000"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-97ec9a45",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇾"
+   ],
+   "countryCodes": [
+    "SY"
+   ],
+   "primaryCountry": "SY",
+   "title": "하사카 차량 폭탄, 2명 살해",
+   "brief": "차량 폭탄, 하사카",
+   "place": "하사카",
+   "summary": "이라크 레반트 이슬람 국가 자살 공격으로 2명 살해, 5명 부상",
+   "details": "이라크 레반트 이슬람 국가 자살 공격자 차량 폭탄으로 하사카 체크포인트에서 2명 살해, 5명 부상",
+   "originalText": "An Islamic State suicide bomber blows himself up on a motorcycle at a checkpoint in Hasakah, Syria, killing two security forces and wounding five more.",
+   "impactScore": 72,
+   "locationName": "하사카",
+   "lat": 36.5117,
+   "lng": 40.7422,
+   "parties": [
+    {
+     "code": "SY",
+     "name": "시리아",
+     "flag": "🇸🇾",
+     "lat": 36.5117,
+     "lng": 40.7422
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AA",
+     "type": "Press",
+     "url": "https://aa.com.tr/en/middle-east/isis-attack-on-military-headquarters-kills-2-in-northeastern-syria-official-says/4138076"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-f209ec30",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "비야비센시오 시청 근처 자동차 폭발",
+   "brief": "메타주 시청 타격",
+   "place": "비야비센시오",
+   "summary": "콜롬비아 분쟁 지역에서 자동차 폭발로 12명 부상",
+   "details": "콜롬비아 메타주 비야비센시오 시청 근처에서 자동차 폭발이 발생해 12명이 부상했습니다.",
+   "originalText": "A car bomb blast near the city hall of Villavicencio, Meta Department, Colombia, wounds 12 people.",
+   "impactScore": 72,
+   "locationName": "비야비센시오",
+   "lat": 4.15,
+   "lng": -73.6333,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 4.15,
+     "lng": -73.6333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "El Universal {{small|in Spanish}}",
+     "type": "Press",
+     "url": "https://www.eluniversal.com.mx/mundo/presidente-de-colombia-acusa-a-disidentes-de-las-farc-de-atentado-que-devasto-villavicencio-ataque-ensombrece-aniversario-de-paz/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-2f23f792",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇲🇽"
+   ],
+   "countryCodes": [
+    "MX"
+   ],
+   "primaryCountry": "MX",
+   "title": "할리스코 카르텔 대규모 사살",
+   "brief": "할리스코주, 무력 충돌",
+   "place": "할리스코주",
+   "summary": "할리스코 카르텔 대마약 조직원 7명 살해, 4명 체포",
+   "details": "할리스코 신세대 카르텔의 주요 인물에 대한 작전에서 할리스코주 조도로스에서 7명의 무력이 살해되고 4명이 체포되었다.",
+   "originalText": "An operation against a Jalisco New Generation Cartel ringleader leaves seven gunmen killed and four detained in Jilotlán de los Dolores, Jalisco, México.",
+   "impactScore": 72,
+   "locationName": "할리스코주",
+   "lat": 19.3719,
+   "lng": -103.0193,
+   "parties": [
+    {
+     "code": "MX",
+     "name": "멕시코",
+     "flag": "🇲🇽",
+     "lat": 19.3719,
+     "lng": -103.0193
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "Proceso {{small|in Spanish}}",
+     "type": "Press",
+     "url": "https://www.proceso.com.mx/nacional/estados/2026/11/25/operativo-en-jilotlan-jalisco-deja-siete-muertos-y-cuatro-detenidos-384350.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-7378c070",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇬"
+   ],
+   "countryCodes": [
+    "EG"
+   ],
+   "primaryCountry": "EG",
+   "title": "카이로, 탱크트럭 사고로 31명 사망",
+   "brief": "탱크트럭, 카이로 고속도로 사고",
+   "place": "이집트",
+   "summary": "카이로 고속도로에서 탱크트럭이 뒤집혀 폭발해 31명 사망, 21명 부상",
+   "details": "카이로 고속도로에서 탱크트럭이 뒤집혀 폭발해 31명이 숨지고 21명이 부상했습니다.",
+   "originalText": "Thirty-one people are killed and 21 more injured after the overturn and explosion of a fuel tanker on Ring Road in Cairo, Egypt.",
+   "impactScore": 68,
+   "locationName": "이집트",
+   "lat": 30.0444,
+   "lng": 31.2358,
+   "parties": [
+    {
+     "code": "EG",
+     "name": "이집트",
+     "flag": "🇪🇬",
+     "lat": 30.0444,
+     "lng": 31.2358
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/cairo-highway-fire-ring-road-89e4cd3d3d53016c9c35440b57c5ea1e"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-73ac1d95",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미시시피주 어로 가족 비행기 추락 6명 사망",
+   "brief": "어로 가족 비행기 추락",
+   "place": "미시시피주",
+   "summary": "미시시피주 어로 가족이 탑승한 비행기 추락 사고로 6명이 숨졌습니다.",
+   "details": "미시시피주 어로 가족이 탑승한 Cessna 210 Centurion이 어로 여행 중 Horn Island 근처에서 추락해 6명이 숨졌습니다.",
+   "originalText": "Six people die in the crash of a Cessna 210 Centurion carrying a family from a fishing trip near Horn Island, Mississippi, United States.",
+   "impactScore": 68,
+   "locationName": "미시시피주",
+   "lat": 30.2333,
+   "lng": -88.6667,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 30.2333,
+     "lng": -88.6667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/11/24/us/plane-crash-mississippi-horn-island"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-bc22f50a",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 카라치 건물 붕괴 사망자 4명",
+   "brief": "건물 붕괴, 카라치",
+   "place": "카라치",
+   "summary": "카라치에서 6층 건물 붕괴로 4명 사망 14명 부상",
+   "details": "파키스탄 신드주 카라치에서 6층 건물이 붕괴해 최소 4명이 사망하고 14명이 부상했으며 17명은 쓰레기 산더름 속에 갇혀 있습니다.",
+   "originalText": "At least four people are killed, 14 people are injured, and 17 others remain trapped under rubble when a six-story building collapses in Karachi, Sindh, Pakistan.",
+   "impactScore": 68,
+   "locationName": "카라치",
+   "lat": 24.86,
+   "lng": 67.01,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 24.86,
+     "lng": 67.01
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/pakistan-construction-building-collapse-karachi-3b1555a055cfee2e3299edde37c821b9"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-e6e75c87",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "아이오와주 미군 아자이드화 납 폭발",
+   "brief": "미군, 아자이드화 납 폭발",
+   "place": "아이오와주",
+   "summary": "미국 육군이 아이오와주 미군 물자창고에서 5톤 가량의 아자이드화 납을 폭발시켰다.",
+   "details": "미국 육군은 아이오와주 미들턴에 있는 아이오와군 물자창고에서 5톤 가량의 아자이드화 납을 폭발시켰다. 이는 자발적 폭발 위험을 이유로 했다.",
+   "originalText": "The United States Army detonates nearly 5 tons of degrading lead azide at the Iowa Army Ammunition Plant in Middletown, Iowa, citing spontaneous explosion risks.",
+   "impactScore": 68,
+   "locationName": "아이오와주",
+   "lat": 40.7906,
+   "lng": -91.2447,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 40.7906,
+     "lng": -91.2447
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/us-army-detonates-toxic-explosives-iowa-despite-contamination-fears"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/11/25/us/live-news/iowa-lead-azide-detonation"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-466222ec",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇸🇧",
+    "🇦🇺",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "SB",
+    "AU",
+    "CN"
+   ],
+   "primaryCountry": "SB",
+   "title": "호주, 솔로몬 제도 주요 안보 파트너 지정",
+   "brief": "호주, 솔로몬 제도 안보 파트너…",
+   "place": "솔로몬 제도",
+   "summary": "호주, 솔로몬 제도와 주요 안보 파트너로 지정",
+   "details": "솔로몬 제도 총리 매튜 웨이가 앤서니 앨버니지 호주 총리와 협약을 맺어 호주를 주요 안보 파트너로 지정",
+   "originalText": "Solomon Islands prime minister Matthew Wale signs a treaty with Australian prime minister Anthony Albanese to designate Australia as the \"primary security partner\" after ending the 2022 security pact with China.",
+   "impactScore": 62,
+   "locationName": "솔로몬 제도",
+   "lat": -7.9292,
+   "lng": 159.0643,
+   "parties": [
+    {
+     "code": "SB",
+     "name": "솔로몬 제도",
+     "flag": "🇸🇧",
+     "lat": -7.9292,
+     "lng": 159.0643
+    },
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261125-466222ec",
+     "startLat": -24.852,
+     "startLng": 133.4542,
+     "endLat": -7.9292,
+     "endLng": 159.0643,
+     "sourceName": "호주",
+     "targetName": "솔로몬 제도",
+     "sourceFlag": "🇦🇺",
+     "targetFlag": "🇸🇧",
+     "label": "안보 협약",
+     "relationType": "안보 협약"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "NBC News",
+     "type": "Press",
+     "url": "https://www.nbcnews.com/world/asia/solomon-islands-signs-treaty-australia-checks-chinas-influence-pacific-rcna611254"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-805c34cc",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 최저임금 17,000타카로 상향",
+   "brief": "최저임금 결정 반발",
+   "place": "방글라데시",
+   "summary": "방글라데시 노동조합, 최저임금 18,000타카 요구",
+   "details": "방글라데시 최저임금위원회가 의류노동자 최저임금을 12,500타카에서 17,000타카로 상향 조정했으나 노동조합이 반발하며 파업과 공장 폐쇄가 이어지고 있다.",
+   "originalText": "Bangladesh's Minimum Wage Board raises the monthly minimum wage for garment workers from ৳12,500 to ৳17,000 following a 4–2 vote, a decision rejected by labour unions demanding at least ৳18,000 amid nearly a month of labour unrest and hundreds of factory closures.",
+   "impactScore": 58,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/bangladesh-garment-workers-win-wage-rise-after-weeks-protests"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/bangladesh/news/new-rmg-pay-scale-minimum-wage-set-tk-17k-after-vote-4332751"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-e6e1045a",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 최저임금 반발, 140개 공장 폐쇄",
+   "brief": "공장 폐쇄, 고속도로 차단",
+   "place": "방글라데시",
+   "summary": "방글라데시 최저임금 반발로 140개 공장 폐쇄",
+   "details": "가지푸르구, 사바르, 아슐리아 지역에서 최저임금 반발로 최소 140개 공장이 폐쇄되며, 다카-마이멘싱하, 다카-타글라이 고속도로 차단 및 경찰과 충돌",
+   "originalText": "At least 140 garment factories close across Gazipur, Savar, and Ashulia, after workers reject the newly announced minimum wage as insufficient, blocking the Dhaka–Mymensingh and Dhaka–Tangail highways and clashing with police firing tear gas and stun grenades.",
+   "impactScore": 58,
+   "locationName": "방글라데시",
+   "lat": 24,
+   "lng": 90.43,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 24,
+     "lng": 90.43
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/economy/rmg/police-fire-tear-gas-sound-grenades-garment-workers-block-dhaka-tangail-highway-1613231"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/news/87-garment-factories-shut-amid-protests-gazipur-savar-ashulia-4332861"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-3afee158",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇬🇷"
+   ],
+   "countryCodes": [
+    "GR"
+   ],
+   "primaryCountry": "GR",
+   "title": "그리스 전역 노동자 파업",
+   "brief": "상여금, 교육 의료 확대 요구",
+   "place": "아테네",
+   "summary": "공공부문 상여금 복원 요구 파업",
+   "details": "그리스 전역 수만 명 노동자가 임금 상승, 공공부문 상여금 복원, 교육 의료 확대를 요구하며 파업에 나섰다. 아테네에서는 약 15,000명의 시위대가 모였다.",
+   "originalText": "Thousands of workers across Greece stage a strike demanding higher wages, restored public-sector bonuses, and increased funding for education and healthcare, disrupting ferry, metro, and air services. Police report approximately 15,000 demonstrators in Athens.",
+   "impactScore": 58,
+   "locationName": "아테네",
+   "lat": 37.9842,
+   "lng": 23.7281,
+   "parties": [
+    {
+     "code": "GR",
+     "name": "그리스",
+     "flag": "🇬🇷",
+     "lat": 37.9842,
+     "lng": 23.7281
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261125-greece-cost-of-living-strike-hits-trains-and-planes"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-3705aa0c",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇲🇾",
+    "🇮🇩",
+    "🇹🇭"
+   ],
+   "countryCodes": [
+    "MY",
+    "ID",
+    "TH"
+   ],
+   "primaryCountry": "MY",
+   "title": "엔비디아, 중국 AI 제한 위한 수출규제 강화",
+   "brief": "엔비디아 DGX 수출 중단",
+   "place": "미국",
+   "summary": "엔비디아, 중국 AI 제한 위해 수출규제 강화",
+   "details": "미국 반도체 기업 엔비디아가 인도네시아, 말레이시아, 싱가포르, 태국으로의 엔비디아 DGX 서버 수출을 중단하라고 지시했습니다. 이는 중국이 고급 인공지능 하드웨어에 접근하지 못하도록 하기 위한 미국 수출규제 강화 때문입니다.",
+   "originalText": "American chipmaker Nvidia directs its manufacturing partners to pause shipments of servers containing its chips to Indonesia, Malaysia, Singapore, and Thailand, following increased U.S. export control aimed at preventing China from accessing advanced AI hardware.",
+   "impactScore": 58,
+   "locationName": "미국",
+   "lat": 1.2833,
+   "lng": 103.8333,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 1.2833,
+     "lng": 103.8333
+    },
+    {
+     "code": "ID",
+     "name": "인도네시아",
+     "flag": "🇮🇩",
+     "lat": -2.0151,
+     "lng": 122.0041
+    },
+    {
+     "code": "TH",
+     "name": "태국",
+     "flag": "🇹🇭",
+     "lat": 13.0546,
+     "lng": 101.4825
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261125-3705aa0c",
+     "startLat": -2.0151,
+     "startLng": 122.0041,
+     "endLat": 1.2833,
+     "endLng": 103.8333,
+     "sourceName": "인도네시아",
+     "targetName": "말레이시아",
+     "sourceFlag": "🇮🇩",
+     "targetFlag": "🇲🇾",
+     "label": "수출규제",
+     "relationType": "수출규제"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "Financial Times",
+     "type": "Press",
+     "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-07c38249",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "space",
+   "type": "space",
+   "flags": [
+    "🇵🇰",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "PK",
+    "CN"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 첫 우주비행사, 톈궁 우주정거장 도착",
+   "brief": "파키스탄, 톈궁 우주정거장",
+   "place": "중국",
+   "summary": "파키스탄 우주비행사가 중국 우주정거장에 도착해 과학 실험 수행",
+   "details": "파키스탄 우주비행사가 중국 우주정거장에 도착해 과학 실험 수행",
+   "originalText": "Pakistani astronaut Muhammad Zeeshan Ali becomes the first Pakistani to reach orbit and the first foreign national to board China's Tiangong space station, arriving aboard the Shenzhou-24 spacecraft alongside two Chinese astronauts to conduct scientific experiments during a five-day mission.",
+   "impactScore": 55,
+   "locationName": "중국",
+   "lat": 30.4125,
+   "lng": 69.3558,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 30.4125,
+     "lng": 69.3558
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261125-07c38249",
+     "startLat": 36.8706,
+     "startLng": 104.3508,
+     "endLat": 30.4125,
+     "endLng": 69.3558,
+     "sourceName": "중국",
+     "targetName": "파키스탄",
+     "sourceFlag": "🇨🇳",
+     "targetFlag": "🇵🇰",
+     "label": "우주비행사 파견",
+     "relationType": "우주비행사 파견"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/china-space-station-receives-pakistani-astronaut-historic-mission"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-first-foreign-2026-11-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-c81fa56b",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "메이시스 퍼레이드 100주년 행사 28일로 연기",
+   "brief": "폭풍으로 인한 행사 연기",
+   "place": "뉴욕",
+   "summary": "메이시스 퍼레이드 100주년 행사가 폭풍으로 인해 연기됨",
+   "details": "뉴욕에서 열릴 메이시스 추수감사절 퍼레이드가 폭풍으로 인해 11월 28일로 연기됨. 이는 퍼레이드 역사상 첫 날씨 관련 연기임",
+   "originalText": "The 100th Macy's Thanksgiving Day Parade in New York City, New York, United States, is postponed to November 28 due to a severe coastal storm bringing heavy rain, coastal flooding, and wind gusts of up to . It is the first weather-related postponement in the parade's history.",
+   "impactScore": 45,
+   "locationName": "뉴욕",
+   "lat": 40.7128,
+   "lng": -74.0061,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 40.7128,
+     "lng": -74.0061
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "Axios",
+     "type": "Press",
+     "url": "https://www.axios.com/2026/11/25/macys-thanksgiving-parade-2026-balloons-weather"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-e44191ae",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시, 소대 108개 배치",
+   "brief": "소대 108개 배치",
+   "place": "다카",
+   "summary": "방글라데시, 주요 시설 및 산업 지역 감시 강화",
+   "details": "경비대 방글라데시는 주택부 장관의 지침에 따라 다카와 7개 다른 구역, 특히 고팔간지구에 108개 소대를 배치해 주요 시설 및 산업 지역 감시를 강화하고 있다.",
+   "originalText": "Border Guard Bangladesh deploys 108 platoons across Dhaka and seven other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to step up surveillance at key installations and industrial zones.",
+   "impactScore": 45,
+   "locationName": "다카",
+   "lat": 23.7644,
+   "lng": 90.3889,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7644,
+     "lng": 90.3889
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/news/bgb-deploys-108-platoons-eight-districts-4332856"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-8b4fe629",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇪🇸",
+    "🇺🇸",
+    "🇸🇻"
+   ],
+   "countryCodes": [
+    "ES",
+    "US",
+    "SV"
+   ],
+   "primaryCountry": "ES",
+   "title": "아브레고, 스페인 도착",
+   "brief": "미국 강제 추방 후 스페인",
+   "place": "마드리드",
+   "summary": "아브레고, 미국 강제 추방 후 스페인 도착",
+   "details": "엘살바도르 국적인 키르마 아브레고 가르시아는 미국에서의 법적 분쟁으로 인해 2025년 3월 강제 추방 후 스페인 마드리드에 도착했다.",
+   "originalText": "Salvadoran national Kilmar Abrego Garcia arrives in Madrid, Spain, after voluntarily leaving the United States following a legal dispute over his wrongful deportation to El Salvador in March 2025.",
+   "impactScore": 45,
+   "locationName": "마드리드",
+   "lat": 40.4169,
+   "lng": -3.7033,
+   "parties": [
+    {
+     "code": "ES",
+     "name": "스페인",
+     "flag": "🇪🇸",
+     "lat": 40.4169,
+     "lng": -3.7033
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "SV",
+     "name": "엘살바도르",
+     "flag": "🇸🇻",
+     "lat": 13.7866,
+     "lng": -88.9095
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261125-8b4fe629",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 40.4169,
+     "endLng": -3.7033,
+     "sourceName": "미국",
+     "targetName": "스페인",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇪🇸",
+     "label": "강제 추방",
+     "relationType": "강제 추방"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/international-news/20261125-wrongly-deported-salvadoran-man-arrives-in-spain-from-us"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/americas/salvadoran-migrant-kilmar-abrego-garcia-lands-spain-after-us-departure-deal-2026-11-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-2263d76e",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "US",
+    "IR"
+   ],
+   "primaryCountry": "US",
+   "title": "화웨이, 뉴욕서 10개 혐의 유죄 판결",
+   "brief": "화웨이, 돈세탁 등 유죄",
+   "place": "브루클린",
+   "summary": "화웨이, 뉴욕서 10개 혐의 유죄 판결",
+   "details": "브루클린 지방법원에서 화웨이와 3개 자회사가 12개 혐의 중 10개에 대해 유죄 판결받음. 혐의는 은행사기, 전자통신사기, 돈세탁, 영업비밀 도용 음모, 국제비상경제권한법 위반 등",
+   "originalText": "A federal jury in Brooklyn, New York, United States, finds Huawei and three of its subsidiaries guilty on 10 of 12 counts, including bank fraud, wire fraud, money laundering, conspiracy to steal trade secrets, and violating the International Emergency Economic Powers Act by misleading banks about its business in Iran.",
+   "impactScore": 45,
+   "locationName": "브루클린",
+   "lat": 40.65,
+   "lng": -73.95,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 40.65,
+     "lng": -73.95
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261125-2263d76e",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 40.65,
+     "endLng": -73.95,
+     "sourceName": "이란",
+     "targetName": "미국",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇺🇸",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/legal/litigation/chinas-huawei-convicted-us-criminal-trial-stemming-iran-business-2026-11-24/"
+    },
+    {
+     "name": "Time",
+     "type": "Press",
+     "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-9e25a164",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇶"
+   ],
+   "countryCodes": [
+    "IQ"
+   ],
+   "primaryCountry": "IQ",
+   "title": "이라크, 쿠르드 자치구 석유 감독 허용",
+   "brief": "중앙정부 석유 감독",
+   "place": "이라크",
+   "summary": "이라크 중앙정부가 쿠르드 자치구 석유 감독 권한 부여",
+   "details": "이라크 연방대법원이 이라크 중앙정부가 쿠르드 자치구 국경에 군을 파견하고 석유 산업을 감독·감사할 수 있음을 판결했다. 이는 알리 알자이디 이라크 총리가 석유 자원과 국경 통과구를 중앙정부에 통제하려고 하루 전에 발표한 직후다.",
+   "originalText": "The Federal Supreme Court rules that the federal government of Iraq can deploy troops to the country's borders and can oversee and audit the oil industry in the Kurdistan Region, a day after Iraqi prime minister Ali al-Zaidi announced he is placing the region's oilfields and border crossings under federal control to combat oil smuggling.",
+   "impactScore": 45,
+   "locationName": "이라크",
+   "lat": 36.0831,
+   "lng": 44.6297,
+   "parties": [
+    {
+     "code": "IQ",
+     "name": "이라크",
+     "flag": "🇮🇶",
+     "lat": 36.0831,
+     "lng": 44.6297
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/11/25/iraqs-top-court-rules-government-can-take-over-kurdish-borders-oil-fields"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-7e3e2b61",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺"
+   ],
+   "countryCodes": [
+    "AU"
+   ],
+   "primaryCountry": "AU",
+   "title": "베이 라마르-콘던, 제이스 라이어드 살인 유죄",
+   "brief": "호주, 살인 유죄 판결",
+   "place": "호주",
+   "summary": "호주에서 베이 라마르-콘던이 제이스 라이어드 살인 유죄 판결 받음",
+   "details": "베이 라마르-콘던이 호주에서 제이스 라이어드와 루크 데이비즈 살인으로 유죄 판결 받음",
+   "originalText": "Beau Lamarre-Condon is found guilty of murdering Australian television presenter Jesse Baird and his partner Luke Davies in 2024.",
+   "impactScore": 45,
+   "locationName": "호주",
+   "lat": -24.852,
+   "lng": 133.4542,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/25/beau-lamarre-condon-trial-verdict-former-police-officer-jesse-baird-luke-davies-ntwnfb"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261125-4d1d001f",
+   "date": "2026-11-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇰🇪"
+   ],
+   "countryCodes": [
+    "KE"
+   ],
+   "primaryCountry": "KE",
+   "title": "케냐, 폭행죄로 마크렌지 구금",
+   "brief": "마크렌지, 아동 학대 유죄",
+   "place": "케냐",
+   "summary": "케냐 몸바사에서 마크렌지 폭행죄 유죄 판결",
+   "details": "케냐 몸바사의 사법 당국이 마크렌지에게 폭행죄와 아동 학대죄를 인정해 기존 200년 형에 추가",
+   "originalText": "A magistrates' court in Mombasa, Kenya, finds jailed cult leader Paul Mackenzie, founder of the Good News International Church, guilty of assault and cruelty to children, which will add to his existing sentence of 200 years in prison for mass murder.",
+   "impactScore": 45,
+   "locationName": "케냐",
+   "lat": -4.05,
+   "lng": 39.6667,
+   "parties": [
+    {
+     "code": "KE",
+     "name": "케냐",
+     "flag": "🇰🇪",
+     "lat": -4.05,
+     "lng": 39.6667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_25"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/kenya-cult-leader-paul-mackenzie-conviction-e4024cd1ff2e2ddce24b89ee0756b2c4"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-87078b33",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "SA"
+   ],
+   "primaryCountry": "SA",
+   "title": "리야드 공공 투자 기금 타워 폭격 사상자 11명",
+   "brief": "사우디아라비아, 리야드 타워 타격",
+   "place": "리야드",
+   "summary": "사우디 민방위, 리야드 공공 투자 기금 타워 폭격 사상자 11명 발표",
+   "details": "사우디 민방위는 리야드의 공공 투자 기금 타워에 대한 공격으로 11명이 다쳤다고 발표했습니다.",
+   "originalText": "The Saudi Civil Defense announces that 11 people are injured in a strike on the Public Investment Fund Tower in Riyadh.",
+   "impactScore": 72,
+   "locationName": "리야드",
+   "lat": 24.7628,
+   "lng": 46.6403,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.7628,
+     "lng": 46.6403
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-9c2b5405",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱",
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "IL",
+    "PS"
+   ],
+   "primaryCountry": "IL",
+   "title": "이스라엘, 가자 공습으로 하마스 안보 고위직 살해",
+   "brief": "하마스, 가자 항구 타격",
+   "place": "가자",
+   "summary": "이스라엘은 가자 지역에서 하마스 안보 고위직을 공습으로 살해했습니다.",
+   "details": "이스라엘은 가자 지역에서 하마스의 안보 고위직인 나임 아부 나이엘을 공습으로 살해했습니다.",
+   "originalText": "Israel kills Hamas security official Naeem Abu Nahel in an airstrike in the Gaza Strip.",
+   "impactScore": 72,
+   "locationName": "가자",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261124-9c2b5405",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
+     "label": "군사 대치",
+     "relationType": "군사 대치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "The Washington Post",
+     "type": "Press",
+     "url": "https://www.washingtonpost.com/world/2026/11/24/israel-kills-hamas-internal-security-chief-gaza/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-c02f4b4a",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "자포리자 공습, 46명 부상",
+   "brief": "자포리자 전투",
+   "place": "우크라이나",
+   "summary": "러시아 공습, 2명 사망 44명 부상",
+   "details": "러시아 연방군이 우크라이나 자포리자에서 다층 아파트 건물을 공습해 2명을 살해하고 44명을 부상시켰다.",
+   "originalText": "A Russian airstrike hits a five-story apartment building in Zaporizhzhia, Ukraine, killing two people and wounding 44 others.",
+   "impactScore": 72,
+   "locationName": "우크라이나",
+   "lat": 47.85,
+   "lng": 35.1175,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 47.85,
+     "lng": 35.1175
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-88ef7a11",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇳🇪"
+   ],
+   "countryCodes": [
+    "NE"
+   ],
+   "primaryCountry": "NE",
+   "title": "니제르, 보코 하람 공격으로 11명 사망",
+   "brief": "보코 하람, 디파주 공격",
+   "place": "디파주",
+   "summary": "보코 하람이 디파주에서 군 순찰대를 공격해 11명 사망, 5명 부상",
+   "details": "보코 하람 무장이 니제르 디파주에서 군 순찰대를 공격해 11명이 숨지고 5명이 부상했다.",
+   "originalText": "Eleven soldiers are killed and five more injured during an attack by Boko Haram gunmen against a military patrol in Baroua, Diffa Region, Niger.",
+   "impactScore": 72,
+   "locationName": "디파주",
+   "lat": 14,
+   "lng": 13,
+   "parties": [
+    {
+     "code": "NE",
+     "name": "니제르",
+     "flag": "🇳🇪",
+     "lat": 14,
+     "lng": 13
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-fb6fae4b",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇦🇪"
+   ],
+   "countryCodes": [
+    "AE"
+   ],
+   "primaryCountry": "AE",
+   "title": "라스알카이마 버스-트럭 충돌 사고",
+   "brief": "버스-트럭 충돌 사고",
+   "place": "라스알카이마",
+   "summary": "버스와 트럭 충돌로 13명 사망 14명 부상",
+   "details": "라스알카이마에서 버스와 정체 중인 트럭이 충돌해 13명이 숨지고 14명이 부상했습니다.",
+   "originalText": "Thirteen people are killed and fourteen others are injured when a bus collides with a stationary truck in Ras Al Khaimah, United Arab Emirates.",
+   "impactScore": 68,
+   "locationName": "라스알카이마",
+   "lat": 25.7886,
+   "lng": 55.9431,
+   "parties": [
+    {
+     "code": "AE",
+     "name": "아랍에미리트",
+     "flag": "🇦🇪",
+     "lat": 25.7886,
+     "lng": 55.9431
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "Gulf News",
+     "type": "Press",
+     "url": "https://gulfnews.com/uae/emergencies/ras-al-khaimah-bus-truck-crash-death-toll-rises-to-13-14-injured-what-we-know-so-far-1.500752440"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-0b5576cb",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇻🇳"
+   ],
+   "countryCodes": [
+    "VN"
+   ],
+   "primaryCountry": "VN",
+   "title": "하노이 훠궈 레스토랑 가스 폭발",
+   "brief": "가스 폭발 사고",
+   "place": "하노이",
+   "summary": "하노이 훠궈 레스토랑에서 가스 폭발로 7명 사망 9명 부상",
+   "details": "베트남 하노이의 훠궈 레스토랑에서 연료 가스 폭발로 7명이 숨지고 9명이 부상했습니다.",
+   "originalText": "Seven people are killed and nine others are injured in a cooking gas explosion at a hot pot restaurant in Hanoi, Vietnam.",
+   "impactScore": 68,
+   "locationName": "하노이",
+   "lat": 21,
+   "lng": 105.85,
+   "parties": [
+    {
+     "code": "VN",
+     "name": "베트남",
+     "flag": "🇻🇳",
+     "lat": 21,
+     "lng": 105.85
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "VnExpress",
+     "type": "Press",
+     "url": "https://e.vnexpress.net/news/news/death-toll-from-hanoi-eatery-blast-rises-to-7-5148312.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-62ead1da",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "TR"
+   ],
+   "primaryCountry": "TR",
+   "title": "에스키셰히르 공군 헬리콥터 추락",
+   "brief": "공군 헬리콥터 추락",
+   "place": "에스키셰히르",
+   "summary": "튀르키예 공군 헬리콥터 추락, 5명 사망",
+   "details": "튀르키예 공군 헬리콥터가 에스키셰히르에서 훈련 비행 중 추락해 5명의 승무원이 숨졌습니다.",
+   "originalText": "A Turkish Air Force helicopter crashes during a training flight in Eskişehir, Turkey, killing five crew members.",
+   "impactScore": 68,
+   "locationName": "에스키셰히르",
+   "lat": 39.7714,
+   "lng": 30.5183,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 39.7714,
+     "lng": 30.5183
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/turkey-military-helicopter-crash-eskisehir-d807011ff565dcfbce78fcf44d338994"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-3e854a6e",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "2026년 영국, 최대 열중증 사망자 기록",
+   "brief": "열중증 사망자 최다",
+   "place": "영국",
+   "summary": "2026년 영국, 열중증 사망자 5,258명 기록",
+   "details": "영국 보건안전청은 2026년 영국에서 열중증으로 인한 사망자가 5,258명으로 기록돼 이전 기록인 2022년보다 많다고 밝혔다.",
+   "originalText": "The UK Health Security Agency says it recorded the highest number of heat-related deaths in the United Kingdom on record in 2026 at 5,258, surpassing the previous record in 2022.",
+   "impactScore": 68,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/business/environment/uk-records-highest-number-heat-related-deaths-2026-2026-11-24/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-9361c70f",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시, 최저임금 분쟁에 맞선 노동자 시위 진압",
+   "brief": "섬광탄, 최루제로 시위 진압",
+   "place": "방글라데시",
+   "summary": "방글라데시, 최저임금 분쟁으로 481개 공장 생산 중단",
+   "details": "방글라데시 가지푸르구, 사바르, 아슐리아에서 최루제와 섬광탄으로 시위하는 의류 노동자들을 진압 중이다. 최저임금 분쟁으로 481개 공장이 생산을 중단했다.",
+   "originalText": "Police fire tear gas and stun grenades to disperse protesting garment workers across Gazipur, Savar, and Ashulia, Bangladesh, as production halts at 481 factories amid minimum wage disputes.",
+   "impactScore": 58,
+   "locationName": "방글라데시",
+   "lat": 24,
+   "lng": 90.43,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 24,
+     "lng": 90.43
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/economy/rmg/production-halted-481-garment-factories-amid-minimum-wage-negotiations-1612891"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-451712c5",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇵🇷"
+   ],
+   "countryCodes": [
+    "PR"
+   ],
+   "primaryCountry": "PR",
+   "title": "미스 유니버스 2026, 푸에르토리코 출신 Jennifer Barreto 선정",
+   "brief": "미스 유니버스 2026, 푸에르…",
+   "place": "산후안",
+   "summary": "푸에르토리코 Jennifer Barreto, 미스 유니버스 2026 선정",
+   "details": "푸에르토리코의 제니퍼 바레토가 산후안에서 미스 유니버스 2026에 선정되어 6번째 푸에르토리코 여성으로 기록",
+   "originalText": "Jennifer Barreto of Puerto Rico is crowned Miss Universe in San Juan, Puerto Rico, becoming the sixth Puerto-Rican woman, the first mother and married woman to win the title.",
+   "impactScore": 45,
+   "locationName": "산후안",
+   "lat": 18.4064,
+   "lng": -66.0639,
+   "parties": [
+    {
+     "code": "PR",
+     "name": "푸에르토리코",
+     "flag": "🇵🇷",
+     "lat": 18.4064,
+     "lng": -66.0639
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "The Indian Express",
+     "type": "Press",
+     "url": "https://indianexpress.com/article/explained/explained-culture/miss-universe-2026-controversies-ownership-judging-five-problems-10977410/"
+    },
+    {
+     "name": "People",
+     "type": "Press",
+     "url": "https://people.com/miss-universe-2026-winner-jennifer-barreto-12267491"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-40016dbf",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시, 주요 시설에 경비 강화",
+   "brief": "경비 강화, 주요 시설",
+   "place": "다카",
+   "summary": "방글라데시 경비대, 주요 시설 및 산업 지역 경비 강화",
+   "details": "경비대는 다카 및 7개 지구에서 101개 소대를 배치, 고팔간지구에 2개 대대를 파견해 주요 시설 및 산업 지역을 감시 강화",
+   "originalText": "Border Guard Bangladesh deploys 101 platoons across Dhaka and seven other districts, including two battalions in Gopalganj, following instructions from the home ministry to increase surveillance at key installations and industrial areas.",
+   "impactScore": 45,
+   "locationName": "다카",
+   "lat": 23.7644,
+   "lng": 90.3889,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7644,
+     "lng": 90.3889
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/news/bgb-deploys-101-platoons-dhaka-7-districts-4331806"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-3ed9472b",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "카르타헤나 볼모 사태 해결",
+   "brief": "장갑차 강도, 볼모 구조",
+   "place": "카르타헤나",
+   "summary": "장갑차 강도 사건으로 인해 볼모 20명 구조",
+   "details": "장갑차 강도 사건으로 인해 볼모 20명이 구조되었으며, 1명은 보안군에 의해 살해되고 나머지는 체포되었다.",
+   "originalText": "Twenty people are rescued after a hostage-taking at a supermarket by armed men in Cartagena, Colombia, after a failed armored-car robbery. One assailant is killed by security forces, while the others are arrested.",
+   "impactScore": 45,
+   "locationName": "카르타헤나",
+   "lat": 10.4,
+   "lng": -75.5,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 10.4,
+     "lng": -75.5
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/amp/news/2026/11/24/hostage-situation-reported-in-colombia-as-armed-men-flee-into-supermarket"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261124-1e7cf785",
+   "date": "2026-11-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇪🇬"
+   ],
+   "countryCodes": [
+    "EG"
+   ],
+   "primaryCountry": "EG",
+   "title": "세네갈, 아프리카 네이션스컵 우승 확정",
+   "brief": "스포츠 중재 재판소, 아프리카…",
+   "place": "세네갈",
+   "summary": "세네갈 축구 국가대표팀, 모로코에 1-0 승리로 2025년 아프리카 네이션스컵 우승 확정",
+   "details": "스포츠 중재 재판소가 세네갈 축구 연맹의 요청을 받아들여 아프리카 축구 연맹의 결정을 반전, 세네갈이 2025년 아프리카 네이션스컵 우승자로 인정",
+   "originalText": "In association football, the Court of Arbitration for Sport rules in favor of the Senegalese Football Federation and against the Confederation of African Football, and reverses the latter's controversial decision to overturn Senegal's 1–0 victory against Morocco in the 2025 Africa Cup of Nations final, thereby restoring Senegal as the 2025 Africa Cup of Nations champions.",
+   "impactScore": 45,
+   "locationName": "세네갈",
+   "lat": 29.9942,
+   "lng": 30.9633,
+   "parties": [
+    {
+     "code": "EG",
+     "name": "이집트",
+     "flag": "🇪🇬",
+     "lat": 29.9942,
+     "lng": 30.9633
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_24"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/africa-cup-final-afcon-senegal-morocco-cas-d3804e3923ec1b7e5ca846806e8d6040"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas"
     }
    ],
    "tags": [],
