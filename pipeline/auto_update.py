@@ -8,6 +8,8 @@ Two sources, two destinations:
   python pipeline/auto_update.py --push          ... and commit + push that file (GitHub Pages redeploys)
   python pipeline/auto_update.py --source rss --feed URL [--post http://localhost:8080]
                                                  a news RSS feed -> your own server's POST /api/events
+  python pipeline/auto_update.py --reviewed-only  Wikipedia, publishing only stories whose Korean text
+                                                 is in pipeline/editorial.json (written or checked by an editor)
 
 How a story is made:
 - Where it happens and its category come from rules: the Wikipedia links of each item (country
@@ -16,6 +18,10 @@ How a story is made:
 - A language model writes the Korean headline, map label, summary and the relation between two
   countries: a local model through Ollama (default qwen3:8b) or an LLM API (--llm openai|anthropic,
   see pipeline/llm.py). Answers that aren't usable Korean are dropped.
+- Reviewed text: pipeline/editorial.json ({"editor": name, "stories": {story id: {title, brief,
+  summary, detail, place, relation[, country]}}}) replaces the model's text for those stories. Every
+  Wikipedia run lists the stories that have none in pipeline/logs/pending.json, for the editor.
+  With --reviewed-only no model is called and only reviewed stories are published.
 - Nothing is published when a run looks wrong (no source, too few stories, too many dropped):
   the previous data file stays and the run ends with an error code, logged for monitoring.
 
@@ -62,6 +68,10 @@ WIKI_PAGE = "https://en.wikipedia.org/wiki/{}"
 
 # story ids (one per line, "#" comments) that must not be published, e.g. ones a reviewer found wrong
 BLOCKLIST_FILE = os.path.join(HERE, "blocklist.txt")
+# Korean text written or checked by an editor, per story id; it wins over the model's text
+EDITORIAL_FILE = os.path.join(HERE, "editorial.json")
+PENDING_FILE = os.path.join(LOG_DIR, "pending.json")
+EDITORIAL_KEYS = ("title", "brief", "summary", "detail", "place", "relation", "country")
 MAX_EVENTS = 250
 MIN_EVENTS = 5
 MAX_DROP_RATIO = 0.5
@@ -282,6 +292,9 @@ def korean_names(item, ko_titles, limit=12):
             title = m.group(1).strip().replace("_", " ")
             shown = (m.group(2) or title).strip()
             ko = ko_titles.get(title, "")
+            # "[[Car bomb|on a motorcycle]]": a lower-case link text is a plain phrase, not the article's name
+            if shown != title and shown[:1].islower():
+                continue
             if ko and shown not in seen and HANGUL_RE.search(ko):
                 seen.add(shown)
                 out.append((shown if shown == title else f"{shown} ({title})", ko))
@@ -313,7 +326,10 @@ def locate(item, coords):
     return countries, point
 
 
-def wikipedia_events(days, cache):
+def wikipedia_events(days, cache, editorial=None, reviewed_only=False):
+    """-> (events, dropped, item count, pending). pending: stories without reviewed text, for the editor;
+    with reviewed_only they are held back instead of written by the model."""
+    editorial = editorial or {}
     today = dt.datetime.now(dt.timezone.utc).date()
     items, fetched = [], 0
     for k in range(days):
@@ -333,7 +349,7 @@ def wikipedia_events(days, cache):
     titles = [t for it in items for w in [it["wiki"]] + it["parents"] for t in links(w) if not geo.country_of_title(t)]
     coords = coordinates(titles)
     ko_titles = korean_titles(titles)
-    events, dropped = [], []
+    events, dropped, pending = [], [], []
     for it in items:
         text = plain(it["wiki"])
         if len(text) < 25:
@@ -341,15 +357,23 @@ def wikipedia_events(days, cache):
         context = " / ".join(plain(p) for p in it["parents"])[:200]
         countries, point = locate(it, coords)
         names = korean_names(it, ko_titles)
-        k = cache.key("wiki", text, context, ",".join(countries[:3]), json.dumps(names, ensure_ascii=False))
-        ko = cache.get(k)
+        sid = story_id(it, text)
+        ko = editorial.get(sid)
         if ko is None:
-            try:
-                ko = llm.write_korean(text, context, [(c, geo.ko_name(c)) for c in countries[:3]], names=names)
-            except llm.LLMError as exc:
-                dropped.append((text[:80], str(exc)))
+            pending.append({"id": sid, "date": it["date"], "section": it["heading"], "text": text, "topic": context,
+                            "countries": [[c, geo.ko_name(c)] for c in countries[:3]], "names": names,
+                            "page": WIKI_PAGE.format(urllib.parse.quote(it["page"]))})
+            if reviewed_only:
                 continue
-            cache.put(k, ko)
+            k = cache.key("wiki", text, context, ",".join(countries[:3]), json.dumps(names, ensure_ascii=False))
+            ko = cache.get(k)
+            if ko is None:
+                try:
+                    ko = llm.write_korean(text, context, [(c, geo.ko_name(c)) for c in countries[:3]], names=names)
+                except llm.LLMError as exc:
+                    dropped.append((text[:80], str(exc)))
+                    continue
+                cache.put(k, ko)
         if not countries and ko.get("country") and geo.centroid(ko["country"]):
             countries = [ko["country"]]
         if not countries:
@@ -364,7 +388,23 @@ def wikipedia_events(days, cache):
         if cat == "tech" and SPACE_WORDS.search(text):
             cat = "space"
         events.append(build_event(it, text, ko, cat, countries[:3], primary, lat, lng))
-    return events, dropped, len(items)
+    return events, dropped, len(items), pending
+
+
+def story_id(it, text):
+    return "wiki-" + it["date"].replace("-", "") + "-" + hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+
+
+def load_editorial():
+    """(editor name, {story id: Korean text}) from pipeline/editorial.json; entries need a Korean title and summary."""
+    data = load_json(EDITORIAL_FILE, {})
+    stories = {}
+    for sid, v in (data.get("stories") or {}).items():
+        if isinstance(v, dict) and HANGUL_RE.search(str(v.get("title", ""))) and HANGUL_RE.search(str(v.get("summary", ""))):
+            stories[sid] = {k: str(v.get(k) or "").strip() for k in EDITORIAL_KEYS}
+            stories[sid]["brief"] = stories[sid]["brief"] or stories[sid]["title"][:14]
+            stories[sid]["country"] = stories[sid]["country"].upper()[:2]
+    return str(data.get("editor") or "").strip(), stories
 
 
 def impact(cat, text):
@@ -384,7 +424,7 @@ def build_event(it, text, ko, cat, countries, primary, lat, lng):
         pts[c] = (lat, lng) if c == primary else geo.centroid(c)
     parties = [{"code": c, "name": geo.ko_name(c), "flag": flag(c), "lat": round(pts[c][0], 4), "lng": round(pts[c][1], 4)}
                for c in countries if pts.get(c)]
-    eid = "wiki-" + it["date"].replace("-", "") + "-" + hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+    eid = story_id(it, text)
     ev = {
         "id": eid,
         "date": it["date"],
@@ -422,22 +462,26 @@ def build_event(it, text, ko, cat, countries, primary, lat, lng):
 
 
 def write_data_file(events, meta):
-    made_by = "a local AI model" if llm.is_local() else "an AI model (LLM API)"
+    translator = meta.get("translator") or ("local" if llm.is_local() else "api")
+    editor = meta.get("editor") or ""
+    made_by = {"local": "a local AI model", "api": "an AI model (LLM API)"}.get(translator)
+    credit = (f"The Korean text is a machine translation and summary made by {made_by}." if made_by else
+              f"The Korean text was written by {editor or 'an editor'} from the English original and checked against it.")
     payload = {"updatedAt": meta["updatedAt"], "source": "Wikipedia: Portal:Current events",
                "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events", "license": "CC BY-SA 4.0",
                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-               "note": f"Korean titles, labels and summaries are machine translations by {made_by}.",
-               "translator": "local" if llm.is_local() else "api", "events": events}
+               "note": credit,
+               "translator": translator, **({"editor": editor} if translator == "editor" else {}), "events": events}
     old = None
     if os.path.exists(DATA_FILE):
         m = re.search(r"window\.LIVE_NEWS = (\{.*\});\s*$", open(DATA_FILE, encoding="utf-8").read(), re.S)
         old = json.loads(m.group(1)) if m else None
-    if old and old.get("events") == events:
+    if old and {k: v for k, v in old.items() if k != "updatedAt"} == {k: v for k, v in payload.items() if k != "updatedAt"}:
         return False
     os.makedirs(os.path.dirname(DATA_FILE), exist_ok=True)
     body = ("// Generated by pipeline/auto_update.py - do not edit by hand.\n"
             "// Source: Wikipedia \"Portal:Current events\" (https://en.wikipedia.org/wiki/Portal:Current_events), CC BY-SA 4.0.\n"
-            f"// The Korean text is a machine translation and summary made by {made_by}.\n"
+            f"// {credit}\n"
             "// This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).\n"
             "window.LIVE_NEWS = " + json.dumps(payload, ensure_ascii=False, indent=1) + ";\n")
     tmp = DATA_FILE + ".tmp"
@@ -551,6 +595,10 @@ def main(argv=None):
     ap.add_argument("--llm", choices=llm.BACKENDS, help="who writes the Korean text: ollama (local, default), "
                     "openai (any OpenAI-compatible API) or anthropic (Claude API); env SPINNING_NEWS_LLM")
     ap.add_argument("--model", help="model name for that backend; env SPINNING_NEWS_MODEL")
+    ap.add_argument("--reviewed-only", action="store_true",
+                    default=os.environ.get("SPINNING_NEWS_REVIEWED_ONLY", "").lower() in ("1", "true", "yes"),
+                    help="Wikipedia: publish only stories with reviewed text in pipeline/editorial.json (no model "
+                         "is called); env SPINNING_NEWS_REVIEWED_ONLY=1")
     args = ap.parse_args(argv)
     llm.configure(args.llm, args.model)
 
@@ -558,7 +606,8 @@ def main(argv=None):
     status = {"source": args.source, "startedAt": started.isoformat(), "ok": False, "llm": llm.BACKEND, "model": llm.MODEL}
     cache = Cache("llm.json")
     try:
-        missing = llm.problem()
+        reviewed_only = args.reviewed_only and args.source == "wikipedia"
+        missing = "" if reviewed_only else llm.problem()
         if missing:
             raise RuntimeError(missing)
         if args.source == "rss":
@@ -568,7 +617,11 @@ def main(argv=None):
             status.update(ok=True, posted=sent, dropped=len(dropped), droppedSamples=dropped[:5])
             log(f"rss: posted {sent}, dropped {len(dropped)}")
         else:
-            events, dropped, total = wikipedia_events(max(1, min(args.days, 7)), cache)
+            editor, editorial = load_editorial()
+            events, dropped, total, pending = wikipedia_events(max(1, min(args.days, 7)), cache, editorial, reviewed_only)
+            save_json(PENDING_FILE, pending)
+            status.update(reviewedOnly=reviewed_only, reviewed=sum(1 for e in events if e["id"] in editorial),
+                          pending=len(pending))
             blocked = set()
             if os.path.exists(BLOCKLIST_FILE):
                 blocked = {ln.split("#")[0].strip() for ln in open(BLOCKLIST_FILE, encoding="utf-8")} - {""}
@@ -582,13 +635,16 @@ def main(argv=None):
                 raise RuntimeError(f"only {len(events)} usable stories (minimum {MIN_EVENTS}); keeping the previous data")
             if total and len(dropped) / total > MAX_DROP_RATIO:
                 raise RuntimeError(f"{len(dropped)} of {total} stories dropped; keeping the previous data")
-            changed = write_data_file(events, {"updatedAt": started.isoformat()})
+            all_reviewed = bool(events) and all(e["id"] in editorial for e in events)
+            changed = write_data_file(events, {"updatedAt": started.isoformat(),
+                                               **({"translator": "editor", "editor": editor} if all_reviewed else {})})
             status["dataChanged"] = changed
             if args.push:
                 # also commits a file an earlier run without --push wrote but did not commit
                 status["push"] = git_push()
             status["ok"] = True
-            log(f"wikipedia: {len(events)} stories from {total} items, dropped {len(dropped)}, "
+            log(f"wikipedia: {len(events)} stories from {total} items ({status['reviewed']} reviewed, "
+                f"{len(pending)} waiting for review{', held' if reviewed_only else ''}), dropped {len(dropped)}, "
                 f"data {'updated' if changed else 'unchanged'}{', ' + status['push'] if args.push else ''}")
     except Exception as exc:
         status["error"] = str(exc)

@@ -662,9 +662,12 @@ function applyLiveNewsFile() {
   return true;
 }
 
-// Who wrote the Korean text of data/live-news.js: a model on the pipeline's computer or an LLM API
+// Who wrote the Korean text of data/live-news.js: a model on the pipeline's computer, an LLM API,
+// or an editor who wrote and checked every story (pipeline/editorial.json)
 function liveTranslatorName() {
-  return window.LIVE_NEWS && window.LIVE_NEWS.translator === "api" ? "AI" : "로컬 AI";
+  const live = window.LIVE_NEWS || {};
+  if (live.translator === "editor") return String(live.editor || "편집자").slice(0, 24);
+  return live.translator === "api" ? "AI" : "로컬 AI";
 }
 
 // The header "데모" badge is shown while at least one demo story is loaded
@@ -3498,7 +3501,7 @@ function renderTimelineDensity() {
     const cnt = b.querySelector(".tl-count");
     if (bar) {
       const h = day.total ? Math.max(18, (day.total / max) * 100) : 0;
-      bar.style.height = `${(h / 100) * (window.innerWidth < 1024 ? 16 : 22)}px`;
+      bar.style.height = `${(h / 100) * (window.innerWidth < 1024 ? 16 : 19)}px`;
       bar.innerHTML = order.filter(k => day[k]).map(k =>
         `<i style="--c:${CATEGORY_META[k].color};flex:${day[k]} 1 0"></i>`).join("");
       bar.title = day.total ? order.filter(k => day[k]).map(k => `${CATEGORY_META[k].short} ${day[k]}`).join(" · ") : "소식 없음";

@@ -44,7 +44,7 @@ Modern news aggregation is broken: flat lists of headlines, endless twitter doom
 **SPINNING NEWS** transforms global news wires into a live, cybernetic 3D situational awareness console. Whether you are tracking **military conflicts, bilateral treaties, macro economic shifts, or disaster zones**, Spinning News connects events across continents using delicate, luminous fiber-optic filament curves inspired by aerospace mission control rooms.
 
 > [!NOTE]
-> **Where the stories come from** — the live demo shows world events from Wikipedia's [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) portal, translated and summarised into Korean by a local AI model and refreshed hourly (see [Automatic Updates](#-automatic-updates-wikipedia--ai)). The app marks them with a **위키** badge and a source note (CC BY-SA 4.0). The demo uses Wikipedia, not news articles, for copyright reasons; the code can still bring news articles into your own server (RSS feeds or `POST /api/events`), with a local model or an LLM API writing the Korean text. The stories bundled in `news-data.js` are **fictional scenarios made for the demo, not real news**: they appear with a **데모** badge when no generated file is present, or with `?data=demo` in the address.
+> **Where the stories come from** — the live demo shows world events from Wikipedia's [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) portal, the last 7 days, with Korean headlines, summaries and full translations. For now an AI editor (Claude) writes and checks each story against the English original before it is published; the pipeline can also let a local model or an LLM API write them (see [Automatic Updates](#-automatic-updates-wikipedia--ai)). The app marks them with a **위키** badge and a source note (CC BY-SA 4.0). The demo uses Wikipedia, not news articles, for copyright reasons; the code can still bring news articles into your own server (RSS feeds or `POST /api/events`), with a local model or an LLM API writing the Korean text. The stories bundled in `news-data.js` are **fictional scenarios made for the demo, not real news**: they appear with a **데모** badge when no generated file is present, or with `?data=demo` in the address.
 
 ---
 
@@ -246,6 +246,14 @@ python pipeline/auto_update.py --llm openai --model <loaded model>
 ```
 
 With an API, each new story's Wikipedia sentence (or news headline, in RSS mode) is sent to that provider and billed by it. Answers are cached in `pipeline/.cache/`, so an hourly run only asks about new stories. The app's source note then says the text was written by "AI" instead of "로컬 AI".
+
+**Reviewed text** — an editor (a person, or an AI checking each story against the original) can write the Korean text in `pipeline/editorial.json`; it wins over the model's text for those stories:
+
+```json
+{"editor": "편집부", "stories": {"wiki-20261130-93208080": {"title": "...", "brief": "...", "summary": "...", "detail": "...", "place": "...", "relation": "..."}}}
+```
+
+Every Wikipedia run lists the stories that have no reviewed text yet in `pipeline/logs/pending.json` (English original, countries and Korean Wikipedia names), ready for the editor. `pipeline/editorial.py` handles the file: `pending` prints those stories, `add NEW.json` checks new entries (length limits, clean Korean, no stray scripts or untranslated words) and merges the good ones, `check` re-checks everything and `prune` drops old stories. With `--reviewed-only` (or `SPINNING_NEWS_REVIEWED_ONLY=1`) no model is called and only reviewed stories are published; the app then credits the editor's name in the source note.
 
 **Showing it on another site** — `python tools/export_static.py OUT_DIR` writes a static copy of the front end for any web host. The copy makes no `/api` calls and loads its stories from the GitHub Pages demo, so it follows the hourly updates without being redeployed (`--data-url` points it elsewhere).
 

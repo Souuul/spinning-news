@@ -75,7 +75,7 @@
 
   /* Layout (overridden per breakpoint) */
   --header-h: 52px;
-  --footer-h: 92px;
+  --footer-h: 98px;
   --gutter: 24px;
   --left-w: 320px;
   --right-w: 400px;
@@ -1375,7 +1375,7 @@ button.party-chip:hover { background: var(--surface-active); border-color: var(-
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
   gap: 6px;
-  height: 64px;
+  height: 70px;
 }
 .tl-day {
   position: relative;
@@ -1394,7 +1394,7 @@ button.party-chip:hover { background: var(--surface-active); border-color: var(-
 .tl-bar {
   width: 100%;
   max-width: 30px;
-  height: 22px;
+  height: 19px;
   display: flex;
   flex-direction: column-reverse;
   justify-content: flex-start;
@@ -1405,7 +1405,8 @@ button.party-chip:hover { background: var(--surface-active); border-color: var(-
 }
 .tl-bar i { display: block; width: 100%; min-height: 3px; background: var(--c, #94a3b8); }
 .tl-bar i + i { box-shadow: 0 1px 0 rgba(5, 6, 12, 0.85); }
-.tl-label { display: inline-flex; align-items: baseline; gap: 4px; margin-top: 9px; font: 500 11px/14px var(--font-mono); color: var(--text-3); white-space: nowrap; }
+/* the gap above the dates is the slider's own lane, so the handle never sits on a date */
+.tl-label { display: inline-flex; align-items: baseline; gap: 4px; margin-top: 18px; font: 500 11px/14px var(--font-mono); color: var(--text-3); white-space: nowrap; }
 .tl-wd { font-family: var(--font-ui); font-size: 12px; line-height: 14px; }
 .tl-label em { font: 700 11px var(--font-ui); font-style: normal; color: var(--accent-text); }
 .tl-day.is-included .tl-bar { opacity: 1; }
@@ -1419,7 +1420,7 @@ button.party-chip:hover { background: var(--surface-active); border-color: var(-
   position: absolute;
   left: calc((100% - var(--tl-gaps, 36px)) / var(--tl-n2, 14) - 7px);
   right: calc((100% - var(--tl-gaps, 36px)) / var(--tl-n2, 14) - 7px);
-  bottom: 11px;
+  bottom: 17px;
   height: 14px;
   margin: 0;
   background: transparent;
@@ -2009,7 +2010,7 @@ button.party-chip:hover { background: var(--surface-active); border-color: var(-
   .speed-group, .timeline-head { display: none; }
   .play-btn { height: 40px; width: 40px; padding: 0; justify-content: center; }
   .play-btn span { display: none; }
-  .timeline-bars { height: 44px; gap: 3px; }
+  .timeline-bars { height: 52px; gap: 3px; }
   .tl-count, .tl-label em { display: none; }
   .tl-bar { height: 16px; }
   .live-toast { top: calc(var(--header-h) + 8px); width: calc(100vw - 32px); }
