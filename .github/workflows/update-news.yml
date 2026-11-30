@@ -1,0 +1,89 @@
+# Keeps the live demo current: every hour it reads Wikipedia "Current events" (last 7 days),
+# lets the Gemini API (free tier) write the Korean text of new stories, commits data/live-news.js
+# when it changed and asks GitHub Pages to rebuild.
+#
+# Setup: add a repository secret GEMINI_API_KEY (a key from https://aistudio.google.com/apikey).
+# Optional repository variable GEMINI_MODEL (default gemini-flash-lite-latest).
+# Stories with reviewed text in pipeline/editorial.json keep that text; see README "Automatic Updates".
+name: Update news
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour (GitHub may start scheduled runs a few minutes late)
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit data/live-news.js
+  pages: write      # request a Pages build (pushes made with GITHUB_TOKEN don't start one)
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.key.outputs.ready }}
+    steps:
+      - id: key
+        env:
+          KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$KEY" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Add a GEMINI_API_KEY repository secret to turn on the automatic news update."
+          fi
+
+  update:
+    needs: check
+    if: needs.check.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SPINNING_NEWS_LLM: openai
+      SPINNING_NEWS_API_BASE: https://generativelanguage.googleapis.com/v1beta/openai
+      SPINNING_NEWS_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SPINNING_NEWS_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
+      SPINNING_NEWS_API_MIN_INTERVAL: "5"   # free tiers allow only a few requests a minute
+      SPINNING_NEWS_CONTACT: https://github.com/${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # model answers and Korean Wikipedia names from earlier runs: only new stories go to the API
+      - uses: actions/cache@v5
+        with:
+          path: pipeline/.cache
+          key: pipeline-cache-${{ github.run_id }}
+          restore-keys: pipeline-cache-
+
+      - name: Update the stories
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python pipeline/auto_update.py --push
+
+      - name: Rebuild GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pushed=$(python -c "import json; print(json.load(open('pipeline/logs/last-run.json')).get('push', ''))")
+          if [ "$pushed" = "pushed" ]; then
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent && echo "Pages build requested"
+          else
+            echo "No new data: nothing to rebuild"
+          fi
+
+      - name: Keep the run log
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: run-log
+          path: pipeline/logs/
+          retention-days: 7

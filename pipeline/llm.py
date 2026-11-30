@@ -15,6 +15,7 @@ the openai backend needs it set, because every provider names its models differe
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -71,6 +72,10 @@ BACKEND = "ollama"
 MODEL = DEFAULT_MODEL["ollama"]
 # request features a provider rejected once (HTTP 400) are left out for the rest of the run
 _plain = set()
+# SPINNING_NEWS_API_MIN_INTERVAL: seconds between API requests (e.g. 5 for a free tier with 15 requests a minute)
+MIN_INTERVAL = float(os.environ.get("SPINNING_NEWS_API_MIN_INTERVAL") or 0)
+_last_call = 0.0
+_rate_limited = False
 
 
 class LLMError(Exception):
@@ -79,13 +84,14 @@ class LLMError(Exception):
 
 def configure(backend=None, model=None):
     """Picks the backend and model: arguments first, then the environment, then the defaults."""
-    global BACKEND, MODEL
+    global BACKEND, MODEL, _rate_limited
     backend = (backend or os.environ.get("SPINNING_NEWS_LLM") or "ollama").strip().lower()
     if backend not in BACKENDS:
         raise ValueError(f"unknown LLM backend {backend!r} (choose one of {', '.join(BACKENDS)})")
     BACKEND = backend
     MODEL = (model or os.environ.get("SPINNING_NEWS_MODEL") or DEFAULT_MODEL[backend]).strip()
     _plain.clear()
+    _rate_limited = False
 
 
 def is_local():
@@ -211,14 +217,41 @@ class _HTTPError(LLMError):
         self.code = code
 
 
+def _retry_delay(exc, detail, attempt):
+    """Seconds to wait after HTTP 429: the Retry-After header, Gemini's "retryDelay", or a growing pause."""
+    after = (exc.headers.get("Retry-After") or "").strip() if exc.headers else ""
+    if after.isdigit():
+        return min(int(after), 90)
+    m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', detail)
+    if m:
+        return min(float(m.group(1)) + 1, 90)
+    return 10 * 2 ** attempt
+
+
 def _post(url, body, headers, timeout):
-    req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"),
-                                 headers={"Content-Type": "application/json", **headers})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        raise _HTTPError(exc.code, exc.read(4000).decode("utf-8", "replace").strip())
+    global _last_call, _rate_limited
+    if _rate_limited:
+        raise LLMError("the API's rate limit was reached earlier in this run; the next run tries again")
+    for attempt in range(4):
+        # free tiers allow only a few requests a minute: keep the calls apart
+        wait = MIN_INTERVAL - (time.monotonic() - _last_call)
+        if wait > 0:
+            time.sleep(wait)
+        _last_call = time.monotonic()
+        req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"),
+                                     headers={"Content-Type": "application/json", **headers})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            detail = exc.read(4000).decode("utf-8", "replace").strip()
+            if exc.code == 429 and attempt < 3:
+                time.sleep(_retry_delay(exc, detail, attempt))
+                continue
+            if exc.code == 429:
+                # still limited (e.g. the daily quota is used up): stop asking for the rest of this run
+                _rate_limited = True
+            raise _HTTPError(exc.code, detail)
 
 
 def _json_object(text):

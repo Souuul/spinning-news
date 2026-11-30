@@ -20,8 +20,6 @@ Thumbs.db
 .idea/
 *.bak
 
-# Auto-update pipeline: model-answer cache and run logs stay on this computer
+# Auto-update pipeline: model-answer cache and run logs stay where the pipeline runs
 pipeline/.cache/
 pipeline/logs/
-pipeline/blocklist.txt
-pipeline/editorial.json

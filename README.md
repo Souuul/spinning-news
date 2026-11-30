@@ -44,7 +44,7 @@ Modern news aggregation is broken: flat lists of headlines, endless twitter doom
 **SPINNING NEWS** transforms global news wires into a live, cybernetic 3D situational awareness console. Whether you are tracking **military conflicts, bilateral treaties, macro economic shifts, or disaster zones**, Spinning News connects events across continents using delicate, luminous fiber-optic filament curves inspired by aerospace mission control rooms.
 
 > [!NOTE]
-> **Where the stories come from** — the live demo shows world events from Wikipedia's [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) portal, the last 7 days, with Korean headlines, summaries and full translations. For now an AI editor (Claude) writes and checks each story against the English original before it is published; the pipeline can also let a local model or an LLM API write them (see [Automatic Updates](#-automatic-updates-wikipedia--ai)). The app marks them with a **위키** badge and a source note (CC BY-SA 4.0). The demo uses Wikipedia, not news articles, for copyright reasons; the code can still bring news articles into your own server (RSS feeds or `POST /api/events`), with a local model or an LLM API writing the Korean text. The stories bundled in `news-data.js` are **fictional scenarios made for the demo, not real news**: they appear with a **데모** badge when no generated file is present, or with `?data=demo` in the address.
+> **Where the stories come from** — the live demo shows world events from Wikipedia's [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) portal, the last 7 days, with Korean headlines, summaries and full translations. An hourly GitHub Actions job lets the Gemini API (free tier) write the Korean text of new stories; stories an editor wrote and checked against the English original (`pipeline/editorial.json`, the first week by Claude) keep that text. The pipeline can also use a local model or another LLM API (see [Automatic Updates](#-automatic-updates-wikipedia--ai)). The app marks them with a **위키** badge and a source note (CC BY-SA 4.0). The demo uses Wikipedia, not news articles, for copyright reasons; the code can still bring news articles into your own server (RSS feeds or `POST /api/events`), with a local model or an LLM API writing the Korean text. The stories bundled in `news-data.js` are **fictional scenarios made for the demo, not real news**: they appear with a **데모** badge when no generated file is present, or with `?data=demo` in the address.
 
 ---
 
@@ -216,6 +216,17 @@ python pipeline/auto_update.py --push    # ... and commits + pushes it when it c
 
 Run it on a schedule, e.g. hourly with Windows Task Scheduler (`pythonw.exe pipeline\auto_update.py --push`) or cron. A local model only runs while that computer is on; in between, the site keeps the last published stories.
 
+#### Running it on GitHub Actions (free Gemini API)
+
+`.github/workflows/update-news.yml` runs the update every hour on GitHub, so no computer has to stay on. It uses the Gemini API's free tier through its OpenAI-compatible endpoint:
+
+1. Create an API key at [Google AI Studio](https://aistudio.google.com/apikey).
+2. In the repository: **Settings → Secrets and variables → Actions → New repository secret**, name `GEMINI_API_KEY`.
+3. Optional: a repository variable `GEMINI_MODEL` to pin a model (default `gemini-flash-lite-latest`, the newest Flash-Lite, which has the most generous free limits).
+4. **Actions → Update news → Run workflow** to try it; after that it runs hourly by itself.
+
+Model answers and Korean Wikipedia names are cached between runs (`actions/cache`), so only new stories (about 15–30 a day) are sent to the API. Requests are spaced 5 s apart, HTTP 429 answers are retried after the delay Gemini asks for, and when the daily quota is used up the run stops asking and the remaining stories wait for the next run. Commits pushed with `GITHUB_TOKEN` don't start a Pages build, so the workflow requests one after a push. Without the secret the workflow does nothing. On the free tier Google may use the requests to improve its products; only the public Wikipedia sentences are sent.
+
 #### Choosing the model
 
 `--llm` (or `SPINNING_NEWS_LLM`) picks who writes the Korean text, `--model` (or `SPINNING_NEWS_MODEL`) the model. The rules, checks and safety net are the same for every backend.
@@ -328,6 +339,7 @@ How to build a business or generate revenue around this repository:
 - [x] Secure-by-default server (local only, token when exposed, SSRF-safe RSS)
 - [x] Hourly auto-update from Wikipedia "Current events" with a local AI (rules + Qwen3 8B)
 - [x] Korean text from a local model (Ollama) or an LLM API (OpenAI-compatible, Claude)
+- [x] Hourly update on GitHub Actions with the free Gemini API; reviewed text kept per story
 - [ ] GDELT Project live conflict database connector
 - [ ] Twitter / X firehose keyword streaming agent
 - [ ] Docker & Docker-Compose 1-click image
