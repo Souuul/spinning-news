@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-01T03:57:18+00:00",
+ "updatedAt": "2026-12-01T22:46:50+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,412 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261201-c988b134",
+   "id": "wiki-20261201-7fdb7f17",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇴🇲",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "OM",
+    "IR"
+   ],
+   "primaryCountry": "OM",
+   "title": "호르무즈 해협서 유조선 3척 기뢰 피격",
+   "brief": "유조선 기뢰 피격",
+   "place": "호르무즈 해협",
+   "summary": "이란 이슬람 혁명 수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 피격되었다고 밝혔다.",
+   "details": "이란의 이슬람 혁명 수비대는 3척의 유조선이 호르무즈 해협에서 기뢰에 부딪혔다고 밝혔다.",
+   "originalText": "Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
+   "impactScore": 72,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
+   "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261201-7fdb7f17",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 26.6,
+     "endLng": 56.5,
+     "sourceName": "이란",
+     "targetName": "오만",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇴🇲",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-efdc7fcc",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱",
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "IL",
+    "LB"
+   ],
+   "primaryCountry": "IL",
+   "title": "유엔 조사, 이스라엘 레바논서 전쟁범죄 결론",
+   "brief": "이스라엘 전쟁범죄 조사",
+   "place": "레바논",
+   "summary": "유엔 조사 결과 이스라엘이 레바논에서 살해와 강제 이주 등 전쟁범죄를 저질렀을 가능성이 있다고 결론지었습니다.",
+   "details": "유엔의 한 조사는 이스라엘이 레바논에서 민간인의 살해와 강제 이주를 포함하여 전쟁범죄를 저질렀을 가능성이 있다고 결론지었습니다.",
+   "originalText": "A United Nations investigation concludes that Israel likely committed war crimes in Lebanon, including murder and forcible transfer of civilians.",
+   "impactScore": 72,
+   "locationName": "레바논",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.867,
+     "lng": 35.8689
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261201-efdc7fcc",
+     "startLat": 33.867,
+     "startLng": 35.8689,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "레바논",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇱🇧",
+     "targetFlag": "🇮🇱",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-236d3e71",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "러시아의 키이우 공습으로 5명 이상 사망",
+   "brief": "키이우 공습 사망",
+   "place": "키이우",
+   "summary": "러시아의 야간 미사일 및 드론 공격으로 키이우에서 5명 이상이 사망하고 수십 명이 부상당했습니다.",
+   "details": "우크라이나 키이우에 대한 하룻밤 사이의 러시아 미사일 및 드론 공격으로 최소 5명이 사망하고 수십 명이 부상당했습니다. 러시아의 공습은 체르카시의 다리도 파괴했습니다.",
+   "originalText": "An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least five people and wounds dozens more. A Russian airstrike also destroys a bridge in Cherkasy.",
+   "impactScore": 72,
+   "locationName": "키이우",
+   "lat": 50.45,
+   "lng": 30.5233,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 50.45,
+     "lng": 30.5233
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-00baddf7",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇱🇾"
+   ],
+   "countryCodes": [
+    "LY"
+   ],
+   "primaryCountry": "LY",
+   "title": "리비아 알이브라크 공군기지 근처서 안토노프 An-26 추락",
+   "brief": "리비아 수송기 추락",
+   "place": "알이브라크 공군기지",
+   "summary": "리비아의 알이브라크 공군기지 근처에서 안토노프 An-26 수송기가 추락하여 여러 명의 승무원이 사망했습니다.",
+   "details": "리비아의 안토노프 An-26이 알이브라크 공군기지 근처에서 추락하여 여러 명의 승무원이 사망했다.",
+   "originalText": "A Libyan Antonov An-26 crashes near Al-Abraq Air Base, killing multiple crew members.",
+   "impactScore": 68,
+   "locationName": "알이브라크 공군기지",
+   "lat": 32.7886,
+   "lng": 21.9642,
+   "parties": [
+    {
+     "code": "LY",
+     "name": "리비아",
+     "flag": "🇱🇾",
+     "lat": 32.7886,
+     "lng": 21.9642
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261202/5676daec45e54ec89a62b6d73b355867/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-0d2e911d",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "김정은 위원장, 태양호 타고 베이징시 방문",
+   "brief": "김정은 베이징시 방문",
+   "place": "베이징시",
+   "summary": "조선민주주의인민공화국의 최고령도자 김정은이 태양호 장갑열차를 타고 베이징시에 도착해 중국을 국빈 방문했습니다.",
+   "details": "조선민주주의인민공화국의 최고령도자 김정은이 태양호 장갑열차를 타고 베이징시에 도착하여 중국을 처음으로 국빈 방문했습니다. 이번 고위급 방문은 양국 간의 경제 및 무역 관계 증진에 초점을 맞출 것으로 보입니다.",
+   "originalText": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The high-level visit will reportedly focus on promoting economic and trade ties between both countries.",
+   "impactScore": 62,
+   "locationName": "베이징시",
+   "lat": 39.9067,
+   "lng": 116.3975,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 39.9067,
+     "lng": 116.3975
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-26579024",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇪🇪",
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "EE",
+    "RU"
+   ],
+   "primaryCountry": "EE",
+   "title": "에스토니아, 러시아 국경 통행로 5곳 전면 폐쇄",
+   "brief": "국경 통행로 폐쇄",
+   "place": "에스토니아",
+   "summary": "에스토니아가 방위산업체를 겨냥한 사보타주 시도 이후 러시아와의 국경 통행로 5곳을 모두 폐쇄했습니다.",
+   "details": "에스토니안 인테르날 시큐리티 서비시스는 방위산업체를 겨냥한 사보타주 시도의 배후로 러시아 정보기관을 지목했으며, 에스토니아는 러시아와의 5개 국경 통행로를 모두 폐쇄했습니다.",
+   "originalText": "Estonia closes all five border crossings with Russia following an attempted sabotage targeting Estonian defence manufacturers. The Estonian Internal Security Service attributes the incidents to Russian intelligence agencies.",
+   "impactScore": 62,
+   "locationName": "에스토니아",
+   "lat": 58.5428,
+   "lng": 25.7357,
+   "parties": [
+    {
+     "code": "EE",
+     "name": "에스토니아",
+     "flag": "🇪🇪",
+     "lat": 58.5428,
+     "lng": 25.7357
+    },
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 59.4247,
+     "lng": 103.6441
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261201-26579024",
+     "startLat": 59.4247,
+     "startLng": 103.6441,
+     "endLat": 58.5428,
+     "endLng": 25.7357,
+     "sourceName": "러시아",
+     "targetName": "에스토니아",
+     "sourceFlag": "🇷🇺",
+     "targetFlag": "🇪🇪",
+     "label": "국경 폐쇄",
+     "relationType": "국경 폐쇄"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-0daf47eb",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "IL"
+   ],
+   "primaryCountry": "IL",
+   "title": "이스라엘 야샤르당, 연립정부 구성 합의 발표",
+   "brief": "연립정부 구성 합의",
+   "place": "이스라엘",
+   "summary": "가디 아이젠코트의 야샤르당이 야권 지도자들과 연립정부 구성에 합의했습니다.",
+   "details": "전직 이스라엘 방위군 장군 가디 아이젠코트가 이끄는 이스라엘의 야샤르당은 야권 지도자인 나프탈리 베네트 및 야이르 라피드와 연립정부 협정에 도달했으며 차기 이스라엘 내각을 구성할 준비가 되었다고 밝혔습니다.",
+   "originalText": "Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot, says it has reached a coalition agreement with opposition leaders Naftali Bennett and Yair Lapid and is ready to form the next Israeli government.",
+   "impactScore": 62,
+   "locationName": "이스라엘",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-08307d08",
    "date": "2026-12-01",
    "time": "",
    "category": "treaty",
@@ -26,12 +431,12 @@ window.LIVE_NEWS = {
    "primaryCountry": "AU",
    "title": "빅토리아 녹색당, 주 의회 야당 형성 전망",
    "brief": "녹색당 야당 형성 전망",
-   "place": "빅토리아",
-   "summary": "빅토리아 녹색당이 빅토리아주 의회에서 야당을 형성할 것으로 전망되며, 이는 호주 현대 정치사상 최초의 기록입니다.",
-   "details": "Victorian Greens는 Victorian Legislative Assembly에서 야당을 형성할 것으로 예상되며, 이는 호주 현대 정치사상 Australian Labor Party와 Liberal–National Coalition 외의 정당이 주 또는 연방 수준에서 야당을 형성하는 최초의 정당이 되는 것입니다.",
-   "originalText": "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first political party to form opposition on a state or federal level outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
+   "place": "호주",
+   "summary": "빅토리아 녹색당이 빅토리아주 의회에서 야당을 형성할 것으로 전망되어 호주 현대 역사상 최초의 기록을 세웠습니다.",
+   "details": "빅토리아 녹색당은 빅토리아주 의회에서 야당을 형성할 것으로 전망되며, 이는 주 또는 연방 차원에서 녹색당 정당이 야당을 형성하는 최초의 사례이자 오스트레일리아 노동당과 자유국민연합 외의 정당으로는 현대 호주 역사상 최초입니다.",
+   "originalText": "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first Green political party to form opposition on a state or federal level, and the first outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
    "impactScore": 62,
-   "locationName": "빅토리아",
+   "locationName": "호주",
    "lat": -24.852,
    "lng": 133.4542,
    "parties": [
@@ -51,9 +456,110 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
     },
     {
-     "name": "ABC",
+     "name": "ABC News Australia",
      "type": "Press",
-     "url": "https://www.abc.net.au/news/2026-12-01/victoria-election-results-greens-opposition-williamstown-victory/107445198"
+     "url": "https://www.abc.net.au/news/2026-12-01/ellen-sandell-victorian-greens-opposition-leader/107447104"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/c6wy07zjwkkro"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261201-bcaf07a1",
+   "date": "2026-12-01",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 로크 사바, 하원 의석 확대 법안 통과",
+   "brief": "의석 확대 법안 통과",
+   "place": "인도",
+   "summary": "인도의 로크 사바가 하원 의석을 550석에서 850석으로 확대하는 법안을 통과시켰습니다. 이 법안은 이제 승인을 위해 라지야 사바호 향합니다.",
+   "details": "인의 로크 사바는 의석을 550석에서 850석으로 확대하는 법안을 통과시켰습니다. 이 법안은 이제 승인을 위해 라지야 사바로 향합니다.",
+   "originalText": "The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the Rajya Sabha for approval.",
+   "impactScore": 62,
+   "locationName": "인도",
+   "lat": 28.6175,
+   "lng": 77.2083,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 28.6175,
+     "lng": 77.2083
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
+    },
+    {
+     "name": "Saudi Gazette",
+     "type": "Press",
+     "url": "https://saudigazette.com.sa/article/666667/world/modi-governments-bills-to-expand-parliament-clear-first-hurdle"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261130-95f9ce22",
+   "date": "2026-11-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇯🇲"
+   ],
+   "countryCodes": [
+    "JM"
+   ],
+   "primaryCountry": "JM",
+   "title": "미군의 카리브해 마약 선박 공습으로 6명 사망",
+   "brief": "카리브해 공습 사망",
+   "place": "카리브해",
+   "summary": "카리브해의 마약 의심 선박을 향한 미군의 공습으로 6명이 숨지며 누적 사망자는 246명이 되었습니다.",
+   "details": "카리브해에서 마약 밀매 용의 선박을 상대로 한 미군의 공습으로 6명이 사망했으며, 이번 공격으로 공습 시작 이후 사망한 총인원은 246명으로 늘어났습니다.",
+   "originalText": "Six people are killed in an American airstrike against an alleged drug boat in the Caribbean Sea, bringing the total number of people killed since the strikes began to 246.",
+   "impactScore": 72,
+   "locationName": "카리브해",
+   "lat": 15,
+   "lng": -75,
+   "parties": [
+    {
+     "code": "JM",
+     "name": "자메이카",
+     "flag": "🇯🇲",
+     "lat": 15,
+     "lng": -75
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1"
     }
    ],
    "tags": [],
@@ -252,61 +758,38 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261130-730eeb42",
+   "id": "wiki-20261130-1945b24c",
    "date": "2026-11-30",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇯🇲",
-    "🇺🇸"
+    "🇵🇸"
    ],
    "countryCodes": [
-    "JM",
-    "US"
+    "PS"
    ],
-   "primaryCountry": "JM",
-   "title": "미국 공습으로 카리브해 마약 의심 선박서 6명 사망",
-   "brief": "카리브해 공습 사망",
-   "place": "카리브해",
-   "summary": "카리브해에서 미국의 마약 의심 선박 공습으로 6명이 사망했습니다.",
-   "details": "카리브해 해역에서 마약 의심 선박을 향한 미국의 공습으로 6명이 사망했습니다.",
-   "originalText": "Six people are killed during an American airstrike against an alleged drug boat in the waters of the Caribbean Sea.",
+   "primaryCountry": "PS",
+   "title": "가자지구 이스라엘 공습으로 여성 등 사망",
+   "brief": "가자지구 공습 사망",
+   "place": "가자지구",
+   "summary": "가자지구에서 이스라엘의 포격과 드론 공습으로 여성과 어린이 등 3명이 사망했습니다.",
+   "details": "가자지구 민방위 기관에 따르면, 팔레스타인 칸유니스에서 이스라엘군의 포격으로 여성과 그녀의 3살 된 딸이 사망했습니다. 또한 데이르알발라주의 알자와이다에서는 별도의 이스라엘 드론 공습으로 14세 소년이 사망했습니다.",
+   "originalText": "Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in Az-Zawayda, Deir al-Balah Governorate.",
    "impactScore": 72,
-   "locationName": "카리브해",
-   "lat": 15,
-   "lng": -75,
+   "locationName": "가자지구",
+   "lat": 31.3444,
+   "lng": 34.3031,
    "parties": [
     {
-     "code": "JM",
-     "name": "자메이카",
-     "flag": "🇯🇲",
-     "lat": 15,
-     "lng": -75
-    },
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.3444,
+     "lng": 34.3031
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261130-730eeb42",
-     "startLat": 37.2345,
-     "startLng": -95.8259,
-     "endLat": 15,
-     "endLng": -75,
-     "sourceName": "미국",
-     "targetName": "자메이카",
-     "sourceFlag": "🇺🇸",
-     "targetFlag": "🇯🇲",
-     "label": "군사 작전",
-     "relationType": "군사 작전"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -314,16 +797,16 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
     },
     {
-     "name": "AP",
+     "name": "AFP via France 24",
      "type": "Press",
-     "url": "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1"
+     "url": "https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20261130-0af9ee13",
+   "id": "wiki-20261130-44f67bbc",
    "date": "2026-11-30",
    "time": "",
    "category": "crisis",
@@ -335,23 +818,23 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "IN",
-   "title": "인도 마디아프라데시주 버스-덤프트럭 충돌로 26명 사망",
-   "brief": "인도 교통사고",
-   "place": "마디아프라데시주",
-   "summary": "인도 마디아프라데시주에서 버스와 덤프트럭이 정면으로 충돌하여 26명이 사망하고 12명이 부상했습니다.",
-   "details": "인도 마디아프라데시주에서 버스와 덤프트럭이 정면으로 충돌하는 사고가 발생하여 26명이 숨지고 12명이 부상을 입었습니다.",
-   "originalText": "Twenty-six people are killed and 12 others are injured in a head-on collision between a bus and a dumpster truck in Madhya Pradesh, India.",
+   "title": "인도 버스-트럭 충돌로 26명 사망",
+   "brief": "인도 버스 사고",
+   "place": "사트나 지구",
+   "summary": "인도 마디아프라데시주 사트나 지구에서 버스와 덤프트럭이 정면으로 충돌하여 26명이 숨지고 12명이 부상했습니다.",
+   "details": "인도 마디아프라데시주 Satna 지구에서 버스와 덤프트럭이 정면으로 충돌하는 사고가 발생해 26명이 사망하고 12명이 부상했습니다.",
+   "originalText": "Twenty-six people are killed and 12 others are injured in a head-on collision between a bus and a dumpster truck in Satna district, Madhya Pradesh, India.",
    "impactScore": 68,
-   "locationName": "마디아프라데시주",
-   "lat": 21.7298,
-   "lng": 82.7896,
+   "locationName": "사트나 지구",
+   "lat": 24.34,
+   "lng": 80.55,
    "parties": [
     {
      "code": "IN",
      "name": "인도",
      "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
+     "lat": 24.34,
+     "lng": 80.55
     }
    ],
    "arcs": [],
@@ -365,130 +848,6 @@ window.LIVE_NEWS = {
      "name": "AFP and Xinhua",
      "type": "Press",
      "url": "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-32718e97",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇲🇲"
-   ],
-   "countryCodes": [
-    "MM"
-   ],
-   "primaryCountry": "MM",
-   "title": "미얀마 만달레에서 버스 추락으로 24명 사망",
-   "brief": "미얀마 버스 추락 사고",
-   "place": "만달레",
-   "summary": "미얀마 만달레에서 불교 행사 후 돌아오던 버스가 계곡으로 떨어져 24명이 숨지고 14명이 다쳤습니다.",
-   "details": "불교 행에서 돌아오던 버스가 미얀마 만달레에서 산을 벗어나 계곡으로 추락해 24명이 사망하고 14명이 부상을 입었습니다.",
-   "originalText": "A bus returning from a Buddhist ceremony veers off a mountains and falls in to a ravine in Mandalay, Myanmar, killing 24 people and wounding 14 more.",
-   "impactScore": 68,
-   "locationName": "만달레",
-   "lat": 21.9831,
-   "lng": 96.0844,
-   "parties": [
-    {
-     "code": "MM",
-     "name": "미얀마",
-     "flag": "🇲🇲",
-     "lat": 21.9831,
-     "lng": 96.0844
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-7a85339b",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇺🇸",
-    "🇨🇭"
-   ],
-   "countryCodes": [
-    "US",
-    "CH"
-   ],
-   "primaryCountry": "US",
-   "title": "미 FDA, 최초 매독 분자진단 검사 긴급사용승인",
-   "brief": "매독 진단 검사 승인",
-   "place": "미국",
-   "summary": "미국 식품의약국이 매독, 헤르페스, 엠폭스를 검출하는 로슈의 새로운 진단 검사에 긴급사용승인을 내렸다.",
-   "details": "미국 식품의약국은 인간의 매독, 헤르페스 심플렉스 바이러스 1형 및 2형, 엠폭스를 검출하기 위한 새로운 검사법인 호프만 라 로슈의 레지언 패널에 대해 긴급사용승인을 발급했으며, 이는 매독에 대한 최초의 FDA 승인 분자 검사가 되었다.",
-   "originalText": "The U.S. Food and Drug Administration issues an emergency use authorization for Roche's Lesion panel, a novel test to detect syphilis, HSV-1 and HSV-2, and Mpox in humans, becoming the first FDA-authorized molecular test for syphilis.",
-   "impactScore": 68,
-   "locationName": "미국",
-   "lat": 39.0353,
-   "lng": -76.9831,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 39.0353,
-     "lng": -76.9831
-    },
-    {
-     "code": "CH",
-     "name": "스위스",
-     "flag": "🇨🇭",
-     "lat": 46.8039,
-     "lng": 8.2327
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261130-7a85339b",
-     "startLat": 46.8039,
-     "startLng": 8.2327,
-     "endLat": 39.0353,
-     "endLng": -76.9831,
-     "sourceName": "스위스",
-     "targetName": "미국",
-     "sourceFlag": "🇨🇭",
-     "targetFlag": "🇺🇸",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "Roche",
-     "type": "Press",
-     "url": "https://www.roche.com/media/releases/med-cor-2026-11-30"
-    },
-    {
-     "name": "Yahoo!",
-     "type": "Press",
-     "url": "https://finance.yahoo.com/healthcare/articles/roche-receives-fda-emergency-authorization-112422710.html"
     }
    ],
    "tags": [],
@@ -548,6 +907,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261130-f7808c73",
+   "date": "2026-11-30",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇱"
+   ],
+   "countryCodes": [
+    "PL"
+   ],
+   "primaryCountry": "PL",
+   "title": "폴란드 대통령, 낙태 관련 법안 2건 거부",
+   "brief": "낙태 법안 거부",
+   "place": "폴란드",
+   "summary": "카롤 나브로츠키 폴란드 대통령이 태아 이상 시 낙태 허용 및 낙태 지원 비범죄화 법안 2건에 거부권을 행사했습니다.",
+   "details": "카롤 나브로츠키 폴란드 대통령이 태아 이상 시 낙태를 허용하고 낙태 조력 행위를 비범죄화하는 법안 2건에 거부권을 행사했습니다.",
+   "originalText": "Polish president Karol Nawrocki vetoes two bills that would have permitted abortion in cases of fetal abnormalities and decriminalized assistance in obtaining abortions.",
+   "impactScore": 62,
+   "locationName": "폴란드",
+   "lat": 51.9395,
+   "lng": 19.0523,
+   "parties": [
+    {
+     "code": "PL",
+     "name": "폴란드",
+     "flag": "🇵🇱",
+     "lat": 51.9395,
+     "lng": 19.0523
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261130-5a63332d",
    "date": "2026-11-30",
    "time": "",
@@ -596,35 +1003,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261130-f5258da8",
+   "id": "wiki-20261130-202e6e60",
    "date": "2026-11-30",
    "time": "",
-   "category": "other",
-   "type": "other",
+   "category": "tech",
+   "type": "tech",
    "flags": [
-    "🇺🇸"
+    "🇬🇧"
    ],
    "countryCodes": [
-    "US"
+    "GB"
    ],
-   "primaryCountry": "US",
-   "title": "연방 판사, 포트 후드 총기 난사범 사형 집행 중단",
-   "brief": "사형 집행 중단",
-   "place": "미국",
-   "summary": "연방 판사가 2009년 포트 후드 총기 난사 사건의 범인 니달 하산의 사형 집행을 중단시켰습니다.",
-   "details": "한 연방 판사가 2009년 포트 후드 총기 난사 사건의 범인인 니달 하산의 예정된 사형 집행을 중단시켰습니다.",
-   "originalText": "A federal judge halts the scheduled execution of Nidal Hasan, the perpatrator behind the 2009 Fort Hood shooting.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 31.1425,
-   "lng": -97.7964,
+   "primaryCountry": "GB",
+   "title": "영국 총리, 인공지능 사이버 공격 경고",
+   "brief": "인공지능 사이버 공격",
+   "place": "영국",
+   "summary": "영국 총리 앤디 버넘은 노동연금부에 대한 사이버 공격이 인공지능으로 가능해졌다고 확인했습니다.",
+   "details": "영국의 앤디 버넘 총리는 지난주 노동연금부를 향한 사이버 공격이 인공지능을 이용해 가능해졌다고 확언하며, 앞으로 더 많은 인공지능 기반 공격이 발생할 것이라고 경고했다. 수백만 명의 복지 수혜자들은 여전히 온라인 서비스 이용이 차단된 상태이다.",
+   "originalText": "British prime minister Andy Burnham confirms that last week's cyberattack on the Department for Work and Pensions was enabled using AI and warns of further AI-enabled attacks to come. Millions of welfare recipients remain locked out of online services.",
+   "impactScore": 55,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
    "parties": [
     {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 31.1425,
-     "lng": -97.7964
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
     }
    ],
    "arcs": [],
@@ -635,9 +1042,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
     },
     {
-     "name": "The Washington Post",
+     "name": "The Guardian",
      "type": "Press",
-     "url": "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/"
+     "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
     }
    ],
    "tags": [],
@@ -715,7 +1122,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261130-58c8f239",
+   "id": "wiki-20261130-b7234de2",
    "date": "2026-11-30",
    "time": "",
    "category": "other",
@@ -727,12 +1134,12 @@ window.LIVE_NEWS = {
     "FR"
    ],
    "primaryCountry": "FR",
-   "title": "사르코지, 리비아 자금 수수 관련 항소심도 유죄",
-   "brief": "사르코지 유죄 유지",
+   "title": "프랑스 항소법원, 사르코지 전 대통령 유죄 확정",
+   "brief": "사르코지 유죄 확정",
    "place": "파리",
-   "summary": "파리 항소법원이 사르코지 전 프랑스 대통령의 공모죄 유죄 판결을 유지하고 징역 5년 등을 선고했다.",
-   "details": "파리 항소법원은 사르코지-카다피 사건의 공모죄 유죄 판결을 유지한다. 니콜라 사르코지 전 프랑스 대통령은 징역 5년, 10만 유로의 벌금, 5년간 공직 출마 금지, 추가로 5년간 투표권 박탈형을 다시 선고받았다. 브리스 오르퇴프 전 내무장관의 전자팔찌 부착 2년형은 유지되었고, 클로드 게앙 전 참모의장의 징역형은 5년으로 감형되었다.",
-   "originalText": "The Court of Appeal of Paris upholds the criminal conspiracy convictions in the Sarkozy–Qaddafi case. Former French president Nicolas Sarkozy is again sentenced to five years in prison, a 100,000 fine, a five-year ban from holding public office, and an additional five-year loss of voting rights. Former interior minister Brice Hortefeux's two-year sentence for electronic tagging is upheld, while former adviser Claude Guéant's prison sentence is reduced to five years.",
+   "summary": "파리 항소법원이 니콜라 사르코지 전 프랑스 대통령의 공모죄 유죄를 유지하고 징역 5년 등을 선고했다.",
+   "details": "파리 항소법원은 니콜라 사르코지 전 프랑스 대통령의 공모죄 유죄 판결을 유지하며 다시 징역 5년, 벌금 10만 유로, 5년간 공직 피선거권 박탈 및 5년간 투표권 박탈을 선고했다. 브리스 오르트푀 전 내무장관의 전자팔찌 부착 2년형도 유지되었으며, 클로드 게앙 전 참모총장의 징역형은 5년으로 감형되었다.",
+   "originalText": "The Court of Appeal of Paris upholds the criminal conspiracy convictions for former French president Nicolas Sarkozy, who is again sentenced to five years in prison, a 100,000 fine, a five-year ban from holding public office, and an additional five-year loss of voting rights. Former interior minister Brice Hortefeux's two-year sentence for electronic tagging is also upheld, while former adviser Claude Guéant's prison sentence is reduced to five years.",
    "impactScore": 45,
    "locationName": "파리",
    "lat": 48.856,
@@ -763,6 +1170,125 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261130-317270d2",
+   "date": "2026-11-30",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇸🇾"
+   ],
+   "countryCodes": [
+    "SY"
+   ],
+   "primaryCountry": "SY",
+   "title": "프랑스 법원, IS 모집책 에밀리 코니그에 징역 16년 선고",
+   "brief": "에밀리 코니그 징역 16년",
+   "place": "프랑스",
+   "summary": "프랑스 법원이 여성들의 시리아 이동을 도운 전 IS 선전·모집책 에밀리 코니그에게 테러 공모 혐의로 징역 16년을 선고했습니다.",
+   "details": "프랑스 법원은 여성들이 시리아로 이동하는 것을 도운 혐의로 테러 범죄 공모죄를 적용해 전 이라크 레반트 이슬람 국가 선전 및 모집책인 에밀리 코니그에게 징역 16년을 선고했습니다.",
+   "originalText": "A French court sentences former Islamic State propagandist and recruiter Emilie König to 16 years in prison for criminal terrorist conspiracy by assisting women to travel to Syria.",
+   "impactScore": 45,
+   "locationName": "프랑스",
+   "lat": 34.7714,
+   "lng": 39.0252,
+   "parties": [
+    {
+     "code": "SY",
+     "name": "시리아",
+     "flag": "🇸🇾",
+     "lat": 34.7714,
+     "lng": 39.0252
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cj04wgw4z6zno"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261129-cc6414b4",
+   "date": "2026-11-29",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱",
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "IL",
+    "PS"
+   ],
+   "primaryCountry": "IL",
+   "title": "이스라엘, 가자지구 안정화군 초기 배치 승인",
+   "brief": "안정화군 가자 배치 승인",
+   "place": "가자지구",
+   "summary": "이스라엘 안보 내각이 하마스 무장 해제로 임무를 제한해 국제안정화군의 가자지구 초기 배치를 승인했습니다.",
+   "details": "이스라엘의 안보 내각은 유엔 안전 보장 이사회의 광범위한 임무 부여에도 불구하고 작전을 하마스 무장 해제로 제한하면서 가자지구로의 국제안정화군 초기 배치를 승인했습니다.",
+   "originalText": "Israel's security cabinet approves an initial deployment of the International Stabilization Force into the Gaza Strip, restricting the operation to disarming Hamas, despite the force's broader mandate under a United Nations Security Council resolution.",
+   "impactScore": 72,
+   "locationName": "가자지구",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261129-cc6414b4",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
+     "label": "군사 배치",
+     "relationType": "군사 배치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261130-israel-approves-pilot-deployment-of-gaza-stabilisation-force"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261129-783fa72b",
    "date": "2026-11-29",
    "time": "",
@@ -779,11 +1305,11 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄, 사우디에 병력 100명 파견",
-   "brief": "파키스탄 군대 사우디 파견",
+   "title": "파키스탄, 사우디에 군 병력 100명 파견",
+   "brief": "사우디 파키스탄 군대 파견",
    "place": "사우디아라비아",
-   "summary": "파키스탄은 후티의 공격에 대응해 기존 협정에 따라 사우디아라비아에 파키스탄 육군 Lahore Corps 병력 100명을 파견한다고 발표했다.",
-   "details": "파키스탄은 후티의 사우디아라비아 공격 속에서 기존 협정에 따라 파키스탄 육군의 Lahore Corps 병력 100명을 사우디아라비아에 파견한다고 발표했다.",
+   "summary": "파키스탄은 후티의 공격에 직면한 사우디아라비아에 기존 협정에 따라 파키스탄 육군 라호르 군단 소속 병력 100명을 파견한다고 발표했다.",
+   "details": "파키스탄은 후티의 사우디아라비아 공격이 이어지는 가운데, 기존 협정에 따라 파키스탄 육군 라호르 군단 소속 병력 100명을 사우디아라비아에 파견한다고 발표했다.",
    "originalText": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country from the Houthis.",
    "impactScore": 72,
    "locationName": "사우디아라비아",
@@ -992,7 +1518,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261129-01cee761",
+   "id": "wiki-20261129-8b77601f",
    "date": "2026-11-29",
    "time": "",
    "category": "crisis",
@@ -1004,23 +1530,23 @@ window.LIVE_NEWS = {
     "MM"
    ],
    "primaryCountry": "MM",
-   "title": "미얀마 만달레도서 차량 협곡 추락…22명 사망",
-   "brief": "차량 추락 22명 사망",
-   "place": "만달레도",
-   "summary": "미얀마 만달레도에서 차량이 협곡으로 추락해 22명이 숨지고 14명이 다쳤다.",
-   "details": "미얀마 만달레도에서 차량 1대가 협곡으로 추락해 22명이 숨지고 14명이 다쳤다.",
-   "originalText": "Twenty-two people are killed and 14 others are injured after a vehicle plunges into a ravine in Mandalay Region, Myanmar.",
+   "title": "미얀마 만달레도 삔울륀서 차량 계곡 추락으로 24명 사망",
+   "brief": "차량 계곡 추락 사고",
+   "place": "삔울륀",
+   "summary": "미얀마 만달레도의 삔울륀에서 차량이 계곡으로 추락해 24명이 사망하고 14명이 부상했습니다.",
+   "details": "미얀마 만달레도 삔울륀에서 차량이 계곡으로 추락해 24명이 사망하고 14명이 부상하는 사고가 발생했습니다.",
+   "originalText": "Twenty-four people are killed and 14 others are injured after a vehicle plunges into a ravine in Pyin Oo Lwin, Mandalay Region, Myanmar.",
    "impactScore": 68,
-   "locationName": "만달레도",
-   "lat": 21,
-   "lng": 95.75,
+   "locationName": "삔울륀",
+   "lat": 22.0345,
+   "lng": 96.4587,
    "parties": [
     {
      "code": "MM",
      "name": "미얀마",
      "flag": "🇲🇲",
-     "lat": 21,
-     "lng": 95.75
+     "lat": 22.0345,
+     "lng": 96.4587
     }
    ],
    "arcs": [],
@@ -1031,16 +1557,16 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
     },
     {
-     "name": "Xinhua",
+     "name": "AP",
      "type": "Press",
-     "url": "https://english.news.cn/20261130/9ff22c13bd1644c2bc0e49259a894f7c/c.html"
+     "url": "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20261129-cbc3d03f",
+   "id": "wiki-20261129-41ffbe3f",
    "date": "2026-11-29",
    "time": "",
    "category": "crisis",
@@ -1052,23 +1578,23 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "IN",
-   "title": "인도 자르칸드주서 교통사고…13명 사망",
-   "brief": "교통사고 13명 사망",
-   "place": "자르칸드주",
-   "summary": "인도 자르칸드주에서 교통사고가 발생해 13명이 숨지고 1명이 다쳤다.",
-   "details": "인도 자르칸드주에서 교통사고가 발생해 13명이 숨지고 1명이 다쳤다.",
-   "originalText": "Thirteen people are killed and one other person is injured after a road accident in Jharkhand, India.",
+   "title": "인도 자르칸드주 교통사고로 13명 사망",
+   "brief": "인도 교통사고 사망",
+   "place": "람가르 지구",
+   "summary": "인도 자르칸드주 람가르 지구에서 도로 교통사고로 13명이 사망하고 1명이 부상당했습니다.",
+   "details": "인도 자르칸드주 람가르 지구에서 발생한 도로 교통사고로 13명이 사망하고 다른 1명이 부상당했습니다.",
+   "originalText": "Thirteen people are killed and one other person is injured after a road accident in Ramgarh district, Jharkhand, India.",
    "impactScore": 68,
-   "locationName": "자르칸드주",
-   "lat": 23.35,
-   "lng": 85.33,
+   "locationName": "람가르 지구",
+   "lat": 23.62,
+   "lng": 85.52,
    "parties": [
     {
      "code": "IN",
      "name": "인도",
      "flag": "🇮🇳",
-     "lat": 23.35,
-     "lng": 85.33
+     "lat": 23.62,
+     "lng": 85.52
     }
    ],
    "arcs": [],
@@ -4138,6 +4664,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261126-cafc0ef5",
+   "date": "2026-11-26",
+   "time": "",
+   "category": "tech",
+   "type": "tech",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "영국 DWP 사이버 공격으로 연금 서비스 중단",
+   "brief": "영국 DWP 사이버 공격",
+   "place": "영국",
+   "summary": "영국 정부의 일·연금부에 대한 사이버 공격으로 연금 및 수당 관련 서비스가 중단되었습니다.",
+   "details": "영국 정부의 일·연금부(DWP)에 대한 사이버 공격으로 수당 및 연금 관련 서비스가 오프라인 상태가 되었습니다. 국립사이버안보센터는 공격의 배후가 누구이며 DWP 시스템에 어떻게 무단으로 접근했는지 조사 중이라고 밝혔습니다.",
+   "originalText": "A cyberattack on the British government's Department for Work and Pensions (DWP) brings services related to benefits and pensions offline. The National Cyber Security Centre says it is investigating who was behind the attack and how they gained unauthorised access to the DWP's systems.",
+   "impactScore": 55,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_26"
+    },
+    {
+     "name": "ITV News",
+     "type": "Press",
+     "url": "https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261126-a1e06de4",
    "date": "2026-11-26",
    "time": "",
@@ -4477,7 +5051,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261125-f209ec30",
+   "id": "wiki-20261125-bc1c28da",
    "date": "2026-11-25",
    "time": "",
    "category": "conflict",
@@ -4489,14 +5063,14 @@ window.LIVE_NEWS = {
     "CO"
    ],
    "primaryCountry": "CO",
-   "title": "콜롬비아 비야비센시오 시청 인근 차량 폭탄 폭발…12명 부상",
-   "brief": "비야비센시오 차량 폭탄",
-   "place": "메타주 비야비센시오",
-   "summary": "콜롬비아 메타주 비야비센시오 시청 인근에서 차량 폭탄이 터져 12명이 다쳤다.",
-   "details": "콜롬비아 메타주 비야비센시오의 시청 인근에서 차량 폭탄이 폭발해 12명이 다쳤다.",
-   "originalText": "A car bomb blast near the city hall of Villavicencio, Meta Department, Colombia, wounds 12 people.",
+   "title": "콜롬비아 비야비센시오서 차량 폭탄 폭발로 12명 부상",
+   "brief": "콜롬비아 차량 폭탄 테러",
+   "place": "비야비센시오",
+   "summary": "콜롬비아 메타주 비야비센시오 시청 인근에서 차량 폭탄이 터져 12명이 부상했습니다.",
+   "details": "콜롬비아 메타주 비야비센시오 시청 인근에서 발생한 차량 폭탄 테러로 인해 12명이 부상당했습니다.",
+   "originalText": "A car bombing near the city hall of Villavicencio, Meta Department, Colombia, wounds 12 people.",
    "impactScore": 72,
-   "locationName": "메타주 비야비센시오",
+   "locationName": "비야비센시오",
    "lat": 4.15,
    "lng": -73.6333,
    "parties": [
@@ -5185,7 +5759,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261125-dcca0267",
+   "id": "wiki-20261125-24406032",
    "date": "2026-11-25",
    "time": "",
    "category": "trade",
@@ -5198,11 +5772,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "GB",
    "title": "영국 파운드랜드 법정 관리 신청",
-   "brief": "파운드랜드 관리 신청",
+   "brief": "파운드랜드 파산",
    "place": "영국",
-   "summary": "영국 잡화점 파운드랜드가 법정 관리에 들어가며 약 600개 매장과 1만 1000개의 일자리가 위기에 처했습니다.",
-   "details": "영국의 버라이어티 스토어 파운드랜드가 고든 브라더스로부터 새로운 인수자를 확보하지 못한 후 법정 관리에 들어가며, 약 600개의 매장이 폐쇄될 위험에 처했고 1만 1000개의 일자리가 사라질 위기에 놓였습니다.",
-   "originalText": "British variety store Poundland collapses into administation, putting around 600 of stores at risk of closure along with 11,000 job losses after failing to secure a new buyer from the Gordon Brothers.",
+   "summary": "영국 잡화점 파운드랜드가 법정 관리에 들어가며 약 600개 매장과 1만 1천 명의 일자리가 위기에 처했다.",
+   "details": "영국의 잡화점 체인 파운드랜드가 Gordon Brothers로부터 새로운 인수를 성사시키지 못한 후 법정 관리에 돌입했으며, 이로 인해 약 600개의 매장이 폐쇄될 위험에 처하고 1만 1천 개의 일자리가 사라질 위기에 놓였다.",
+   "originalText": "British variety store Poundland collapses into administation, putting around 600 of its stores at risk of closure along with 11,000 job losses after failing to secure a new buyer from the Gordon Brothers.",
    "impactScore": 58,
    "locationName": "영국",
    "lat": 54.2975,
