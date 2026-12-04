@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-04T10:21:05+00:00",
+ "updatedAt": "2026-12-04T19:46:36+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,365 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261204-3b6f8e4d",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇩"
+   ],
+   "countryCodes": [
+    "ID"
+   ],
+   "primaryCountry": "ID",
+   "title": "인도네시아 파푸아 폭동 사상자 증가",
+   "brief": "파푸아 폭동 사상자 증가",
+   "place": "서뉴기니",
+   "summary": "인도네시아 서뉴기니의 자야푸라와 파니아이 군에서 발생한 폭동으로 사망 62명, 부상 69명이 되었습니다.",
+   "details": "인도네시아의 서뉴기니 지역인 자야푸라와 파니아이 군에서 발생한 폭동으로 인한 사상자 수가 사망 62명, 부상 69명으로 증가했습니다.",
+   "originalText": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
+   "impactScore": 86,
+   "locationName": "서뉴기니",
+   "lat": -2.533,
+   "lng": 140.717,
+   "parties": [
+    {
+     "code": "ID",
+     "name": "인도네시아",
+     "flag": "🇮🇩",
+     "lat": -2.533,
+     "lng": 140.717
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-ec68b941",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇺"
+   ],
+   "countryCodes": [
+    "CU"
+   ],
+   "primaryCountry": "CU",
+   "title": "쿠바 아바나 상공에 정체불명 소형기 전단 살포",
+   "brief": "반정부 전단 살포",
+   "place": "아바나",
+   "summary": "출처가 불분명한 소형 비행기가 아바나 상공에 반정부 전단을 살포하자 쿠바 당국이 전투기를 출격시켰습니다.",
+   "details": "출처가 불분명한 소형 비행기가 쿠바 아바나 상공에 대량의 반정부 전단을 살포했습니다. 쿠바 당국은 이 사건을 국가 영공 침해로 규정하고 대응하기 위해 전투기를 출격시켰습니다.",
+   "originalText": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of the national airspace, and scrambles fighter jets to respond.",
+   "impactScore": 72,
+   "locationName": "아바나",
+   "lat": 23.1367,
+   "lng": -82.3589,
+   "parties": [
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 23.1367,
+     "lng": -82.3589
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-d64b707b",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "RU"
+   ],
+   "primaryCountry": "RU",
+   "title": "러시아 핵 시설 사고로 5명 사망",
+   "brief": "핵 시설 사고",
+   "place": "사로프",
+   "summary": "러시아 사로프의 핵 연구 시설에서 사고가 발생해 5명이 사망했습니다.",
+   "details": "러시아 니즈니노브고로드주 사로프에 위치한 전러시아 실험물리학 과학연구소 핵 시설에서 발생한 사고로 5명이 사망했습니다.",
+   "originalText": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
+   "impactScore": 68,
+   "locationName": "사로프",
+   "lat": 54.92,
+   "lng": 43.32,
+   "parties": [
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 54.92,
+     "lng": 43.32
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "NBC",
+     "type": "Press",
+     "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-f788e5c0",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "RU"
+   ],
+   "primaryCountry": "RU",
+   "title": "러시아 캄차카 변경주 시벨루치산 분화",
+   "brief": "시벨루치산 분화",
+   "place": "캄차카 변경주",
+   "summary": "러시아 캄차카 변경주의 시벨루치산이 분화하여 해발 10km 상공까지 화산재 기둥이 치솟았습니다.",
+   "details": "러시아의 캄차카 변경주에 위치한 시벨루치산 성층 화산이 수개월간의 지진 활동 끝에 분화하여, 해발 10킬로미터 상공까지 화산재 기둥을 뿜어냈습니다.",
+   "originalText": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
+   "impactScore": 68,
+   "locationName": "캄차카 변경주",
+   "lat": 56.6533,
+   "lng": 161.3617,
+   "parties": [
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 56.6533,
+     "lng": 161.3617
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "Times Now News",
+     "type": "Press",
+     "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-971e2a66",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇹"
+   ],
+   "countryCodes": [
+    "AT"
+   ],
+   "primaryCountry": "AT",
+   "title": "오스트리아, 2027년부터 남성 의무 복무 9개월로 확대",
+   "brief": "병역 의무 확대",
+   "place": "오스트리아",
+   "summary": "오스트리아는 러시아 연방군의 위협을 이유로 2027년 1월부터 남성 의무 복무 기간을 6개월에서 9개월로 확대합니다.",
+   "details": "오스트리아는 러시아 연방군의 군사적 위협이 커지는 것을 이유로 2027년 1월부터 자국 남성 시민을 위한 의무 군 복무 기간을 6개월에서 9개월로 확대한다고 발표했습니다.",
+   "originalText": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+   "impactScore": 45,
+   "locationName": "오스트리아",
+   "lat": 47.7354,
+   "lng": 13.2298,
+   "parties": [
+    {
+     "code": "AT",
+     "name": "오스트리아",
+     "flag": "🇦🇹",
+     "lat": 47.7354,
+     "lng": 13.2298
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-2a1adfb0",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇲🇲",
+    "🇳🇱"
+   ],
+   "countryCodes": [
+    "MM",
+    "NL"
+   ],
+   "primaryCountry": "MM",
+   "title": "미얀마서 로힝야 제노사이드 판결 항의 시위",
+   "brief": "로힝야 판결 항의 시위",
+   "place": "미얀마",
+   "summary": "미얀마의 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 판결에 항의하는 수백 명의 시위 행진이 열렸습니다.",
+   "details": "수백 명의 시위대가 미얀마의 두 최대 도시인 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 사건 판결에 항의하여 행진했습니다. 이 행진은 애국 미얀마 승려 연합과 민족주의 형제자매 단체가 조직했습니다.",
+   "originalText": "Hundreds of demonstrators march through Myanmar's two largest cities, Yangon and Mandalay, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
+   "impactScore": 45,
+   "locationName": "미얀마",
+   "lat": 16.795,
+   "lng": 96.16,
+   "parties": [
+    {
+     "code": "MM",
+     "name": "미얀마",
+     "flag": "🇲🇲",
+     "lat": 16.795,
+     "lng": 96.16
+    },
+    {
+     "code": "NL",
+     "name": "네덜란드",
+     "flag": "🇳🇱",
+     "lat": 52.1571,
+     "lng": 5.2035
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261204-2a1adfb0",
+     "startLat": 52.1571,
+     "startLng": 5.2035,
+     "endLat": 16.795,
+     "endLng": 96.16,
+     "sourceName": "네덜란드",
+     "targetName": "미얀마",
+     "sourceFlag": "🇳🇱",
+     "targetFlag": "🇲🇲",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-abc19fce",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "존 볼턴 전 보좌관, 기밀 유출로 징역 6개월 선고",
+   "brief": "존 볼턴 징역형",
+   "place": "미국",
+   "summary": "도널드 트럼프 미국 대통령의 전 국가안보보좌관 존 볼턴이 기밀정보 유출 혐의로 징역 6개월을 선고받았다.",
+   "details": "미국 대통령 도널드 트럼프의 전 국가안보보좌관인 존 볼턴이 기밀정보 유출 혐의로 징역 6개월을 선고받았다.",
+   "originalText": "John Bolton, former National Security Adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "Politico",
+     "type": "Press",
+     "url": "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261203-64ff45b5",
    "date": "2026-12-03",
@@ -379,6 +738,77 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261203-4375a2ba",
+   "date": "2026-12-03",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇺🇦",
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "UA",
+    "RU"
+   ],
+   "primaryCountry": "UA",
+   "title": "독일, 러시아 대사 소환",
+   "brief": "러시아 대사 소환",
+   "place": "독일",
+   "summary": "독일 정부가 키이우의 독일 대사관을 파손한 러시아의 드론 공격에 대응해 세르게이 네차예프 러시아 대사를 소환했습니다.",
+   "details": "독일 연방내각은 하루 전 키이우에서 독일 대사관에 피해를 준 러시아의 드론 공격에 대응하여 세르게이 네차예프 러시아 대사를 소환했다. 보리스 피스토리우스 독일 국방장관은 이번 사건이 블라디미르 푸틴에 의해 유럽을 상대로 벌어지는 광범위한 하이브리드 전쟁 캠페인의 일부라고 밝혔다.",
+   "originalText": "The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which damaged the German embassy the day before. German defence minister Boris Pistorius says the incident is part of a wider hybrid warfare campaign being waged against Europe by Vladimir Putin.",
+   "impactScore": 62,
+   "locationName": "독일",
+   "lat": 50.45,
+   "lng": 30.5233,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 50.45,
+     "lng": 30.5233
+    },
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 59.4247,
+     "lng": 103.6441
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261203-4375a2ba",
+     "startLat": 59.4247,
+     "startLng": 103.6441,
+     "endLat": 50.45,
+     "endLng": 30.5233,
+     "sourceName": "러시아",
+     "targetName": "우크라이나",
+     "sourceFlag": "🇷🇺",
+     "targetFlag": "🇺🇦",
+     "label": "외교 갈등",
+     "relationType": "외교 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261203-d13288c5",
    "date": "2026-12-03",
    "time": "",
@@ -509,29 +939,29 @@ window.LIVE_NEWS = {
    "category": "treaty",
    "type": "treaty",
    "flags": [
-    "🇻🇪"
+    "🇪🇸"
    ],
    "countryCodes": [
-    "VE"
+    "ES"
    ],
-   "primaryCountry": "VE",
-   "title": "곤살레스, 스페인 망명 마치고 베네수엘라 귀국 선언",
+   "primaryCountry": "ES",
+   "title": "베네수엘라 야권 지도자 곤살레스, 스페인 망명 마치고 귀국 선언",
    "brief": "곤살레스 귀국 선언",
-   "place": "베네수엘라",
-   "summary": "베네수엘라 야권 지도자이자 논란이 되는 대통령인 에드문도 곤살레스가 스페인 망명 생활을 마치고 베네수엘라로 돌아간다고 발표했다.",
-   "details": "베네수엘라의 야권 지도자이자 논란이 있는 베네수엘라 대통령인 Edmundo Gonzalez가 스페인에서의 망명 생활을 끝내고 베네수엘라로 돌아간다고 발표했다.",
+   "place": "스페인",
+   "summary": "베네수엘라의 야권 지도자이자 논란이 된 베네수엘라 대통령 에드문도 곤살레스가 스페인 망명 생활을 끝내고 베네수엘라로 돌아간다고 발표했다.",
+   "details": "베네수엘라의 야권 지도자이자 논란이 된 베네수엘라 대통령 에드문도 곤살레스가 스페인에서의 망명 생활을 마치고 베네수엘라로 귀국한다고 발표했다.",
    "originalText": "Venezuelan opposition leader and disputed president of Venezuela Edmundo González announces he is returning to Venezuela from exile in Spain.",
    "impactScore": 62,
-   "locationName": "베네수엘라",
-   "lat": 6.4434,
-   "lng": -66.5316,
+   "locationName": "스페인",
+   "lat": 39.8476,
+   "lng": -3.1767,
    "parties": [
     {
-     "code": "VE",
-     "name": "베네수엘라",
-     "flag": "🇻🇪",
-     "lat": 6.4434,
-     "lng": -66.5316
+     "code": "ES",
+     "name": "스페인",
+     "flag": "🇪🇸",
+     "lat": 39.8476,
+     "lng": -3.1767
     }
    ],
    "arcs": [],
@@ -872,6 +1302,82 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261202-c4d172fe",
+   "date": "2026-12-02",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇭🇹",
+    "🇸🇻"
+   ],
+   "countryCodes": [
+    "HT",
+    "SV"
+   ],
+   "primaryCountry": "HT",
+   "title": "아이티 경찰과 엘살바도르군, 카르푸르 발전소 장악",
+   "brief": "발전소 및 본부 장악",
+   "place": "카르푸르",
+   "summary": "아이티 경찰과 해안경비대가 엘살바도르군의 지원을 받아 갱단으로부터 카르푸르의 발전소와 해안경비대본부를 장악했습니다.",
+   "details": "아이티 경찰과 해안경비대가 엘살바도르군의 지원을 받아 포르토프랭스의 카르푸르에 있는 발전소와 해안경비대 본부를 갱단으로부터 통제하에 두었습니다.",
+   "originalText": "The Haitian police and coast guard, supported by Salvadoran troops, take control of a power plant and the coast guard headquarters in Carrefour, Port-au-Prince, from gangs.",
+   "impactScore": 72,
+   "locationName": "카르푸르",
+   "lat": 18.5942,
+   "lng": -72.3072,
+   "parties": [
+    {
+     "code": "HT",
+     "name": "아이티",
+     "flag": "🇭🇹",
+     "lat": 18.5942,
+     "lng": -72.3072
+    },
+    {
+     "code": "SV",
+     "name": "엘살바도르",
+     "flag": "🇸🇻",
+     "lat": 13.7866,
+     "lng": -88.9095
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261202-c4d172fe",
+     "startLat": 13.7866,
+     "startLng": -88.9095,
+     "endLat": 18.5942,
+     "endLng": -72.3072,
+     "sourceName": "엘살바도르",
+     "targetName": "아이티",
+     "sourceFlag": "🇸🇻",
+     "targetFlag": "🇭🇹",
+     "label": "군사 협력",
+     "relationType": "군사 협력"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
+    },
+    {
+     "name": "UPI",
+     "type": "Press",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/"
+    },
+    {
+     "name": "Miami Herald",
+     "type": "Press",
+     "url": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261202-b2175a4a",
    "date": "2026-12-02",
    "time": "",
@@ -1135,82 +1641,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261202-c4d172fe",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇭🇹",
-    "🇸🇻"
-   ],
-   "countryCodes": [
-    "HT",
-    "SV"
-   ],
-   "primaryCountry": "HT",
-   "title": "아이티 경찰과 엘살바도르군, 카르푸르 발전소 장악",
-   "brief": "발전소 및 본부 장악",
-   "place": "카르푸르",
-   "summary": "아이티 경찰과 해안경비대가 엘살바도르군의 지원을 받아 갱단으로부터 카르푸르의 발전소와 해안경비대본부를 장악했습니다.",
-   "details": "아이티 경찰과 해안경비대가 엘살바도르군의 지원을 받아 포르토프랭스의 카르푸르에 있는 발전소와 해안경비대 본부를 갱단으로부터 통제하에 두었습니다.",
-   "originalText": "The Haitian police and coast guard, supported by Salvadoran troops, take control of a power plant and the coast guard headquarters in Carrefour, Port-au-Prince, from gangs.",
-   "impactScore": 72,
-   "locationName": "카르푸르",
-   "lat": 18.5942,
-   "lng": -72.3072,
-   "parties": [
-    {
-     "code": "HT",
-     "name": "아이티",
-     "flag": "🇭🇹",
-     "lat": 18.5942,
-     "lng": -72.3072
-    },
-    {
-     "code": "SV",
-     "name": "엘살바도르",
-     "flag": "🇸🇻",
-     "lat": 13.7866,
-     "lng": -88.9095
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261202-c4d172fe",
-     "startLat": 13.7866,
-     "startLng": -88.9095,
-     "endLat": 18.5942,
-     "endLng": -72.3072,
-     "sourceName": "엘살바도르",
-     "targetName": "아이티",
-     "sourceFlag": "🇸🇻",
-     "targetFlag": "🇭🇹",
-     "label": "군사 협력",
-     "relationType": "군사 협력"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "UPI",
-     "type": "Press",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/"
-    },
-    {
-     "name": "Miami Herald",
-     "type": "Press",
-     "url": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261202-44162683",
    "date": "2026-12-02",
    "time": "",
@@ -1446,15 +1876,15 @@ window.LIVE_NEWS = {
    "originalText": "The Wallis Annenberg Wildlife Crossing opens on the Ventura Freeway in Los Angeles, California, U.S., making it the world's largest wildlife crossing.",
    "impactScore": 68,
    "locationName": "로스앤젤레스",
-   "lat": 34.138,
-   "lng": -118.729,
+   "lat": 34.1381,
+   "lng": -118.7289,
    "parties": [
     {
      "code": "US",
      "name": "미국",
      "flag": "🇺🇸",
-     "lat": 34.138,
-     "lng": -118.729
+     "lat": 34.1381,
+     "lng": -118.7289
     }
    ],
    "arcs": [],
