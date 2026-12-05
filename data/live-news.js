@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-04T19:46:36+00:00",
+ "updatedAt": "2026-12-05T02:31:05+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -60,7 +60,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261204-ec68b941",
+   "id": "wiki-20261204-f0e597d8",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇴🇲"
+   ],
+   "countryCodes": [
+    "OM"
+   ],
+   "primaryCountry": "OM",
+   "title": "호르무즈 해협서 F-16 격추",
+   "brief": "F-16 격추",
+   "place": "호르무즈 해협",
+   "summary": "호르무즈 해협 상공에서 미군 F-16 파이팅 팰컨이 격추되었으나 조종사는 무인정에 의해 구조되었습니다.",
+   "details": "제너럴 다이내믹스 F-16 파이팅 팰컨 1대가 호르무즈 해협 상공에서 격추되었습니다. 조종사는 무인정에 의해 구조되었습니다.",
+   "originalText": "A US F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
+   "impactScore": 72,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
+   "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "CBS",
+     "type": "Press",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-a288c4cd",
    "date": "2026-12-04",
    "time": "",
    "category": "conflict",
@@ -72,12 +120,12 @@ window.LIVE_NEWS = {
     "CU"
    ],
    "primaryCountry": "CU",
-   "title": "쿠바 아바나 상공에 정체불명 소형기 전단 살포",
-   "brief": "반정부 전단 살포",
+   "title": "쿠바 아바나 상공 반정부 전단 살포",
+   "brief": "아바나 전단 살포",
    "place": "아바나",
-   "summary": "출처가 불분명한 소형 비행기가 아바나 상공에 반정부 전단을 살포하자 쿠바 당국이 전투기를 출격시켰습니다.",
-   "details": "출처가 불분명한 소형 비행기가 쿠바 아바나 상공에 대량의 반정부 전단을 살포했습니다. 쿠바 당국은 이 사건을 국가 영공 침해로 규정하고 대응하기 위해 전투기를 출격시켰습니다.",
-   "originalText": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of the national airspace, and scrambles fighter jets to respond.",
+   "summary": "출처가 불분명한 소형 비행기가 아바나 상공에 반정부 전단을 살포하자, 쿠바 당국은 전투기를 출격시켰습니다.",
+   "details": "출처가 불분명한 소형 비행기가 쿠바의 아바나 상공에 다량의 반정부 전단을 살포했습니다. 쿠바 당국은 이 사건을 국가 영공 침조로 규정하고 대응하기 위해 전투기를 긴급 출격시켰습니다.",
+   "originalText": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
    "impactScore": 72,
    "locationName": "아바나",
    "lat": 23.1367,
@@ -147,7 +195,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
     },
     {
-     "name": "NBC",
+     "name": "NBC News",
      "type": "Press",
      "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
     }
@@ -195,9 +243,176 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
     },
     {
-     "name": "Times Now News",
+     "name": "Times Now",
      "type": "Press",
      "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-200d7d04",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇺🇿"
+   ],
+   "countryCodes": [
+    "UZ"
+   ],
+   "primaryCountry": "UZ",
+   "title": "우즈베키스탄 여당, 사이다 미르지요예바 선출",
+   "brief": "여당 지도부 개편",
+   "place": "우즈베키스탄",
+   "summary": "우즈베키스탄 집권당이 사이다 미르지요예바를 당대표로 선출하고 당명을 변경했습니다.",
+   "details": "우즈베키스탄의 집권 자유민주당은 샤브카트 미르지요예프 대통령의 장녀이자 비서실장인 사이다 미르지요예바를 당대표로 만장일치로 선출하고, 당명을 우즈베키스탄 자유민주당으로 개칭했습니다.",
+   "originalText": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
+   "impactScore": 62,
+   "locationName": "우즈베키스탄",
+   "lat": 41.3659,
+   "lng": 64.4922,
+   "parties": [
+    {
+     "code": "UZ",
+     "name": "우즈베키스탄",
+     "flag": "🇺🇿",
+     "lat": 41.3659,
+     "lng": 64.4922
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-31fe30e1",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇰🇷",
+    "🇰🇵"
+   ],
+   "countryCodes": [
+    "KR",
+    "KP"
+   ],
+   "primaryCountry": "KR",
+   "title": "서울고법, 윤석열 전 대통령 징역 23년으로 감형",
+   "brief": "윤석열 징역 23년 선고",
+   "place": "서울특별시",
+   "summary": "서울고등법원은 무인기 침투 등 혐의로 기소된 윤석열 전 대통령의 형량을 징역 30년에서 23년으로 감형했습니다.",
+   "details": "서울고등법원은 긴장을 유발하고 2024년 12월 계엄 선포를 정당화하기 위해 북한에 무인기를 침투하도록 지시한 윤석열 전 대통령의 형량을 징역 30년에서 23년으로 감형했습니다.",
+   "originalText": "The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for ordering drone incursions into North Korea to provoke tensions and justify his December 2024 declaration of martial law.",
+   "impactScore": 45,
+   "locationName": "서울특별시",
+   "lat": 37.56,
+   "lng": 126.99,
+   "parties": [
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 37.56,
+     "lng": 126.99
+    },
+    {
+     "code": "KP",
+     "name": "북한",
+     "flag": "🇰🇵",
+     "lat": 40.3272,
+     "lng": 127.5228
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261204-31fe30e1",
+     "startLat": 40.3272,
+     "startLng": 127.5228,
+     "endLat": 37.56,
+     "endLng": 126.99,
+     "sourceName": "북한",
+     "targetName": "한국",
+     "sourceFlag": "🇰🇵",
+     "targetFlag": "🇰🇷",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-0ed65f39",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "홍콩 고등법원, 애비 초이 살해범 3명에 종신형 선고",
+   "brief": "애비 초이 살해 사건",
+   "place": "홍콩",
+   "summary": "홍콩 고등법원은 2023년 모델 애비 초이를 살해하고 시신을 훼손한 전 남편 일가족 3명에게 종신형을 선고했다.",
+   "details": "홍콩 고등법원은 모델 Abby Choi를 살해하고 2023년 2월 금전적 분쟁 끝에 시신을 훼손한 Abby Choi의 전 남편, 그의 아버지, 그의 형에게 종신형을 선고했다.",
+   "originalText": "The Hong Kong High Court sentences model Abby Choi's ex-husband, his father, and his brother to life imprisonment for murdering Choi and dismembering her body in February 2023 following a financial dispute.",
+   "impactScore": 45,
+   "locationName": "홍콩",
+   "lat": 22.3,
+   "lng": 114.2,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 22.3,
+     "lng": 114.2
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model"
     }
    ],
    "tags": [],
@@ -252,7 +467,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261204-2a1adfb0",
+   "id": "wiki-20261204-12927b0a",
    "date": "2026-12-04",
    "time": "",
    "category": "other",
@@ -266,12 +481,12 @@ window.LIVE_NEWS = {
     "NL"
    ],
    "primaryCountry": "MM",
-   "title": "미얀마서 로힝야 제노사이드 판결 항의 시위",
-   "brief": "로힝야 판결 항의 시위",
+   "title": "미얀마서 로힝야 관련 ICJ 판결 항의 시위",
+   "brief": "미얀마 항의 시위",
    "place": "미얀마",
-   "summary": "미얀마의 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 판결에 항의하는 수백 명의 시위 행진이 열렸습니다.",
-   "details": "수백 명의 시위대가 미얀마의 두 최대 도시인 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 사건 판결에 항의하여 행진했습니다. 이 행진은 애국 미얀마 승려 연합과 민족주의 형제자매 단체가 조직했습니다.",
-   "originalText": "Hundreds of demonstrators march through Myanmar's two largest cities, Yangon and Mandalay, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
+   "summary": "미얀마 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 판결에 항의하는 수백 명의 시위가 벌어졌다.",
+   "details": "수백 명의 시위대가 미얀마의 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 사건 판결에 항의하며 행진했다. 이 행진은 Patriotic Myanmar Monks Union과 Nationalist Brothers and Sisters 그룹에 의해 조직되었다.",
+   "originalText": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
    "impactScore": 45,
    "locationName": "미얀마",
    "lat": 16.795,
@@ -294,7 +509,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261204-2a1adfb0",
+     "id": "arc-wiki-20261204-12927b0a",
      "startLat": 52.1571,
      "startLng": 5.2035,
      "endLat": 16.795,
@@ -323,7 +538,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261204-abc19fce",
+   "id": "wiki-20261204-1a6c3966",
    "date": "2026-12-04",
    "time": "",
    "category": "other",
@@ -336,11 +551,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "US",
    "title": "존 볼턴 전 보좌관, 기밀 유출로 징역 6개월 선고",
-   "brief": "존 볼턴 징역형",
+   "brief": "존 볼턴 징역 6개월",
    "place": "미국",
    "summary": "도널드 트럼프 미국 대통령의 전 국가안보보좌관 존 볼턴이 기밀정보 유출 혐의로 징역 6개월을 선고받았다.",
-   "details": "미국 대통령 도널드 트럼프의 전 국가안보보좌관인 존 볼턴이 기밀정보 유출 혐의로 징역 6개월을 선고받았다.",
-   "originalText": "John Bolton, former National Security Adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+   "details": "도널드 트럼프 미국 대통령의 전 국가안보보좌관인 존 볼턴이 기밀정보를 유출한 혐의로 징역 6개월을 선고받았다.",
+   "originalText": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
    "impactScore": 45,
    "locationName": "미국",
    "lat": 37.2345,
@@ -362,9 +577,62 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
     },
     {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison"
+    },
+    {
      "name": "Politico",
      "type": "Press",
      "url": "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-68239ea4",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "루안드레 프레토리스, 최연소 국제 3개 부문 세추리 달성",
+   "brief": "최연소 세추리 달성",
+   "place": "방글라데시",
+   "summary": "남아프리카공화국 타자 루안드레 프레토리스가 방글라데시와의 경기에서 최연소로 국제 크리켓 세개 부문 세추리를 기록했다.",
+   "details": "크리켓에서 남아프리카공화국의 타자 Lhuan-dre Pretorius는 방글라데시를 상대로 한 원 데이 인터내셔널에서 124득점을 기록하며, 20세 252일의 나이로 모든 국제 세개 부문에서 세추리를 기록한 최연소 남성 크리켓 선수가 되었다.",
+   "originalText": "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
+   "impactScore": 45,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
     }
    ],
    "tags": [],
@@ -1605,14 +1873,14 @@ window.LIVE_NEWS = {
     "ID"
    ],
    "primaryCountry": "ID",
-   "title": "인도네시아 파푸아 충돌 및 방화로 17명 사망",
-   "brief": "파푸아 충돌 및 방화",
-   "place": "서뉴기니",
-   "summary": "인도네시아 서뉴기니 파푸아 지역의 방화와 충돌로 어린이 6명과 경찰관을 포함해 최소 17명이 숨지고 수십 명이 부상당했습니다.",
-   "details": "인도네시아의 서뉴기니 파푸아 지역에 있는 자야푸라와 파니아이 리젠시 전역에서 발생한 방화 공격과 충돌로 어린이를 포함한 6명과 경찰관 1명을 비롯해 최소 17명이 사망하고 수십 명이 부상당했습니다.",
+   "title": "인도네시아 파푸아 지역 충돌 및 방화로 17명 사망",
+   "brief": "파푸아 방화 및 충돌",
+   "place": "자야푸라",
+   "summary": "인도네시아 파푸아 지역의 자야푸라와 파니아이 리젠시에서 방화와 충돌이 발생해 어린이 6명과 경찰관을 포함해 최소 17명이 사망하고 수십 명이 부상당했습니다.",
+   "details": "인도네시아의 서뉴기니 파푸아 지역에 있는 자야푸라와 파니아이 리젠시 전역에서 발생한 방화 공격과 충돌로 경찰관 1명을 포함해 어린이기 6명을 비롯한 최소 17명이 숨지고 수십 명이 부상당했습니다.",
    "originalText": "At least 17 people, including six children and a police officer, are killed and dozens are injured in arson attacks and clashes across Jayapura and Paniai Regency in Indonesia's Papua region.",
    "impactScore": 72,
-   "locationName": "서뉴기니",
+   "locationName": "자야푸라",
    "lat": -2.533,
    "lng": 140.717,
    "parties": [
@@ -2305,8 +2573,8 @@ window.LIVE_NEWS = {
    "title": "호르무즈 해협서 유조선 3척 기뢰 피격",
    "brief": "유조선 기뢰 피격",
    "place": "호르무즈 해협",
-   "summary": "이란 이슬람 혁명 수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 피격되었다고 밝혔다.",
-   "details": "이란의 이슬람 혁명 수비대는 3척의 유조선이 호르무즈 해협에서 기뢰에 부딪혔다고 밝혔다.",
+   "summary": "이란 이슬람 혁명 수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혔다고 밝혔다.",
+   "details": "이란의 이슬람 혁명 수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 피격당했다고 밝혔다.",
    "originalText": "Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
    "impactScore": 72,
    "locationName": "호르무즈 해협",
@@ -2339,8 +2607,8 @@ window.LIVE_NEWS = {
      "targetName": "오만",
      "sourceFlag": "🇮🇷",
      "targetFlag": "🇴🇲",
-     "label": "",
-     "relationType": ""
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
     }
    ],
    "sources": [
@@ -2424,77 +2692,6 @@ window.LIVE_NEWS = {
      "name": "CNN",
      "type": "Press",
      "url": "https://edition.cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-edc9591d",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪",
-    "🇸🇦"
-   ],
-   "countryCodes": [
-    "YE",
-    "SA"
-   ],
-   "primaryCountry": "YE",
-   "title": "사우디 국경 후티 미사일 공격으로 예멘군 60명 사망",
-   "brief": "후티 미사일 공격",
-   "place": "사우디아라비아",
-   "summary": "사우디아라비아 국경 인근에서 후티의 미사일 공격으로 예멘 정부군 60명이 사망하고 150명이 부상당했습니다.",
-   "details": "사우디아라비아 내 예멘 국경 인근에서 후티의 미사일 공격이 발생하여 예멘 정부군 60명이 사망하고 150명이 부상했습니다.",
-   "originalText": "A missile attack by the Houthis in Saudi Arabia, near the border with Yemen, kills 60 Yemeni government troops and injures 150.",
-   "impactScore": 72,
-   "locationName": "사우디아라비아",
-   "lat": 15.793,
-   "lng": 47.8567,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    },
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.2544,
-     "lng": 45.1495
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261201-edc9591d",
-     "startLat": 24.2544,
-     "startLng": 45.1495,
-     "endLat": 15.793,
-     "endLng": 47.8567,
-     "sourceName": "사우디아라비아",
-     "targetName": "예멘",
-     "sourceFlag": "🇸🇦",
-     "targetFlag": "🇾🇪",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
     }
    ],
    "tags": [],
@@ -4822,1015 +5019,6 @@ window.LIVE_NEWS = {
      "name": "The Daily Star",
      "type": "Press",
      "url": "https://www.thedailystar.net/news/news/120-bgb-platoons-deployed-dhaka-6-other-districts-4335701"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-ef6d4d4b",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "이스라엘 드론 공격에 국경없는의사회 경비원 2명 사망",
-   "brief": "가자 진료소 드론 공격",
-   "place": "가자",
-   "summary": "국경없는의사회는 이스라엘 드론 공격으로 가자 진료소의 경비원 2명이 숨졌다고 밝혔다. 이스라엘은 이들을 하마스 대원으로 지목했다.",
-   "details": "국경없는의사회는 이스라엘의 드론 공격으로 가자의 한 진료소에서 자체 경비원 2명이 숨졌다고 밝혔다. 이스라엘은 이들을 하마스 대원으로 지목했고, 국경없는의사회는 자체 직원이라고 설명했다.",
-   "originalText": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as its employees.",
-   "impactScore": 72,
-   "locationName": "가자",
-   "lat": 31.5075,
-   "lng": 34.4597,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.5075,
-     "lng": 34.4597
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261128-ef6d4d4b",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.5075,
-     "endLng": 34.4597,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "드론 공격",
-     "relationType": "드론 공격"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
-    },
-    {
-     "name": "The Independent",
-     "type": "Press",
-     "url": "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-0d21c471",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "이스라엘 정착민들의 팔레스타인인 습격 및 폭행",
-   "brief": "정착민 습격",
-   "place": "라말라",
-   "summary": "서안 지구 등지에서 이스라엘 정착민들의 습격으로 팔레스타인인 다수가 부상당했습니다.",
-   "details": "서안 지구의 라말라 인근 알무가이르와 데이르자리르에서 복면을 쓴 수십 명의 이스라엘 정착민들이 팔레스타인인 6명을 공격해 부상을 입히고 여러 명을 폭행했으며, 주택 3채를 압류하고 건물 1동을 파괴했습니다. 별도의 사건으로 알말하와 헤브론 인근에서도 이스라엘 정착민들에게 구타당한 팔레스타인인 5명이 입원했습니다.",
-   "originalText": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. In a separate incident, five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
-   "impactScore": 72,
-   "locationName": "라말라",
-   "lat": 32.0194,
-   "lng": 35.3461,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 32.0194,
-     "lng": 35.3461
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261128-0d21c471",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 32.0194,
-     "endLng": 35.3461,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "주민 충돌",
-     "relationType": "주민 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AA",
-     "type": "Press",
-     "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-1293ad82",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇲🇲"
-   ],
-   "countryCodes": [
-    "MM"
-   ],
-   "primaryCountry": "MM",
-   "title": "미얀마군, 사흘간 4차례 공습…60명 넘게 사망",
-   "brief": "미얀마군 4차례 공습",
-   "place": "모바이",
-   "summary": "미얀마군이 사흘 동안 4차례 공습을 가해 샨주와 라카인주, 머궤도에서 60명 넘게 숨졌다고 목격자들과 국민통합정부가 밝혔다.",
-   "details": "목격자들과 야권인 미얀마 국민통합정부에 따르면 미얀마군(따머도)이 사흘 동안 4차례 공습을 가해 샨주 모바이와 라카인주, 머궤도에서 60명 넘게 숨졌다.",
-   "originalText": "Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition National Unity Government.",
-   "impactScore": 72,
-   "locationName": "모바이",
-   "lat": 19.7461,
-   "lng": 97.09,
-   "parties": [
-    {
-     "code": "MM",
-     "name": "미얀마",
-     "flag": "🇲🇲",
-     "lat": 19.7461,
-     "lng": 97.09
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-7dadc916",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 고속도로 충돌",
-   "brief": "고속도로 충돌",
-   "place": "코밀라구",
-   "summary": "방글라데시 코밀라구에서 아와미 연맹이 경찰 등과 충돌해 차량을 파손하고 타이어에 불을 질렀습니다.",
-   "details": "방글라데시 코밀라구 초우다그램 우파질라의 다카-차토그람 고속도로를 따라 아와미 연맹이 경찰, 방글라데시 민족주의당, 그리고 Bangladesh Jamaat-e-Islami와 충돌하여 여러 대의 차량을 파괴하고 타이어에 불을 질렀으며, 경찰은 이들을 해산하기 위해 최루제를 발사했습니다.",
-   "originalText": "The Awami League clashes with police, the Bangladesh Nationalist Party (BNP), and Bangladesh Jamaat-e-Islami along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh, vandalizing several vehicles and setting tires on fire, with police firing tear gas to disperse them.",
-   "impactScore": 72,
-   "locationName": "코밀라구",
-   "lat": 23.2283,
-   "lng": 91.3133,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.2283,
-     "lng": 91.3133
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "Dhaka Tribune",
-     "type": "Press",
-     "url": "https://www.dhakatribune.com/bangladesh/nation/426033/vehicles-vandalised-in-blockade-attempt-on"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-988ba04f",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 바게르하트구 충돌로 부상자 발생",
-   "brief": "바게르하트구 충돌 발생",
-   "place": "바게르하트구",
-   "summary": "방글라데시 바게르하트구의 몰라핫 우파질라에서 두 그룹 간 충돌로 부상자가 발생했습니다.",
-   "details": "방글라데시 바게르하트구의 몰라핫 우파질라에서 두 그룹 간의 충돌로 여러 명이 부상을 입었으며, 경찰은 이들을 해산하기 위해 섬광탄을 발사했습니다.",
-   "originalText": "Several people are injured in clashes between the two groups in Mollahat Upazila, Bagerhat District, with police firing stun grenades to disperse them.",
-   "impactScore": 72,
-   "locationName": "바게르하트구",
-   "lat": 22.9417,
-   "lng": 89.7,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 22.9417,
-     "lng": 89.7
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "The Financial Express",
-     "type": "Press",
-     "url": "https://thefinancialexpress.com.bd/politics/al-men-clash-with-bnp-activists-in-bagerhat"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-8701f0ca",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 야당 의원 자택에 화염병 투척",
-   "brief": "의원 자택 화염병 투척",
-   "place": "실렛구",
-   "summary": "방글라데시 실렛구 닥신 수르마에서 BNP 국회의원 자택 지붕에 화염병이 던져졌습니다.",
-   "details": "신원 미상의 공격자들이 실렛구 닥신 수르마에 위치한 BNP 국회의원 Mohammad Abdul Malek의 주택 지붕 위로 화염병을 던졌습니다.",
-   "originalText": "Unidentified attackers throw a petrol bomb onto the roof of BNP parliament member Mohammad Abdul Malek's residence in Dakshin Surma, Sylhet District.",
-   "impactScore": 72,
-   "locationName": "실렛구",
-   "lat": 24.8194,
-   "lng": 91.8764,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.8194,
-     "lng": 91.8764
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "New Age",
-     "type": "Press",
-     "url": "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-fa1bd108",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 전직 의원 주택 방화",
-   "brief": "전직 의원 주택 방화",
-   "place": "방글라데시",
-   "summary": "방글라데시 실렛구와 네트로코나구에서 군중이 아와미 연맹 전직 의원들의 주택을 파괴하고 불태웠습니다.",
-   "details": "실렛구의 닥신 수르마와 네트로코나구의 푸르바달라에서 군중이 아와미 연맹의 전직 국회의원인 하비부르 라흐만 하비브와 아마드 호사인의 주택을 파괴하고 방화했습니다.",
-   "originalText": "Crowds vandalize and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 24.8194,
-   "lng": 91.8764,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.8194,
-     "lng": 91.8764
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "Prothom Alo",
-     "type": "Press",
-     "url": "https://en.prothomalo.com/bangladesh/politics/ym7bq4u26w"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/former-al-mp-ahmad-hossains-house-torched-after-attack-jubo-dal-leader-netrokona-4335446"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-5f7dd3f1",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪",
-    "🇸🇴",
-    "🇵🇦"
-   ],
-   "countryCodes": [
-    "YE",
-    "SO",
-    "PA"
-   ],
-   "primaryCountry": "YE",
-   "title": "예멘 해역서 소말리아 무장괴한들 상선 납치",
-   "brief": "예멘 해역 상선 납치",
-   "place": "발하프",
-   "summary": "예멘의 난민으로 위장한 소말리아 무장괴한 6명이 발하프 앞바다에서 상선을 납치했습니다.",
-   "details": "예멘의 난민들 사이에 숨어 있던 소말리아 출신의 무장괴한 6명이 발하프 앞바다에서 파나마 국적이고 아랍에미리트가 운영하는 상선 Marsa Virgo를 납치했습니다.",
-   "originalText": "Six gunmen from Somalia hiding among refugees in Yemen hijack the Panama-flagged and United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf.",
-   "impactScore": 72,
-   "locationName": "발하프",
-   "lat": 14.0056,
-   "lng": 48.1794,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 14.0056,
-     "lng": 48.1794
-    },
-    {
-     "code": "SO",
-     "name": "소말리아",
-     "flag": "🇸🇴",
-     "lat": 9.7295,
-     "lng": 45.7535
-    },
-    {
-     "code": "PA",
-     "name": "파나마",
-     "flag": "🇵🇦",
-     "lat": 8.4161,
-     "lng": -80.1042
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261128-5f7dd3f1",
-     "startLat": 9.7295,
-     "startLng": 45.7535,
-     "endLat": 14.0056,
-     "endLng": 48.1794,
-     "sourceName": "소말리아",
-     "targetName": "예멘",
-     "sourceFlag": "🇸🇴",
-     "targetFlag": "🇾🇪",
-     "label": "해상 납치",
-     "relationType": "해상 납치"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AFP via Arab News",
-     "type": "Press",
-     "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-8965c5b5",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇦🇫"
-   ],
-   "countryCodes": [
-    "AF"
-   ],
-   "primaryCountry": "AF",
-   "title": "아프가니스탄 폭발물 창고 폭발…인근 학교 학생 10명 사망",
-   "brief": "폭발물 창고 폭발",
-   "place": "아사다바드",
-   "summary": "아프가니스탄 쿠나르주 아사다바드의 폭발물 창고에서 폭발이 일어나 인근 학교 학생 10명이 숨지고 110명이 다쳤다.",
-   "details": "아프가니스탄 쿠나르주 아사다바드의 한 창고에서 광산 회사들 소유의 폭발물이 터져 인근 학교의 학생 10명이 숨지고 110명이 다쳤다.",
-   "originalText": "Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
-   "impactScore": 68,
-   "locationName": "아사다바드",
-   "lat": 34.8742,
-   "lng": 71.1528,
-   "parties": [
-    {
-     "code": "AF",
-     "name": "아프가니스탄",
-     "flag": "🇦🇫",
-     "lat": 34.8742,
-     "lng": 71.1528
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-bab5af21",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇭🇳"
-   ],
-   "countryCodes": [
-    "HN"
-   ],
-   "primaryCountry": "HN",
-   "title": "온두라스 버스 충돌 후 낭떠러지 추락…9명 사망",
-   "brief": "버스 추락 9명 사망",
-   "place": "시과테페케",
-   "summary": "온두라스 코마야과주 시과테페케 인근에서 버스가 낭떠러지로 추락해 9명이 숨지고 28명이 다쳤다.",
-   "details": "온두라스 코마야과주 시과테페케 인근에서 버스가 다른 차량과 충돌한 뒤 낭떠러지로 추락해 9명이 숨지고 28명이 다쳤다.",
-   "originalText": "Nine people are killed and 28 more injured after a bus crashes with another vehicle and falls into an abyss near Siguatepeque, Comayagua Department, Honduras.",
-   "impactScore": 68,
-   "locationName": "시과테페케",
-   "lat": 14.6,
-   "lng": -87.8333,
-   "parties": [
-    {
-     "code": "HN",
-     "name": "온두라스",
-     "flag": "🇭🇳",
-     "lat": 14.6,
-     "lng": -87.8333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-b2d3c232",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇩🇪",
-    "🇦🇷",
-    "🇬🇧"
-   ],
-   "countryCodes": [
-    "DE",
-    "AR",
-    "GB"
-   ],
-   "primaryCountry": "DE",
-   "title": "국제해양법법원, 포클랜드 인근 석유 사업 중단 요청 기각",
-   "brief": "아르헨티나 요청 기각",
-   "place": "함부르크",
-   "summary": "국제해양법법원이 포클랜드 제도 인근 시라이언 유전의 영국·이스라엘 석유 사업을 중단해 달라는 아르헨티나의 요청을 기각했다.",
-   "details": "국제해양법법원이 분쟁 지역인 포클랜드 제도 인근 시라이언 유전의 영국·이스라엘 석유 사업을 중단해 달라는 아르헨티나의 요청을 기각했다. 법원은 주권 문제와 관련한 관할권의 한계를 이유로 들었다.",
-   "originalText": "The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional limits concerning sovereignty.",
-   "impactScore": 62,
-   "locationName": "함부르크",
-   "lat": 53.5511,
-   "lng": 9.8508,
-   "parties": [
-    {
-     "code": "DE",
-     "name": "독일",
-     "flag": "🇩🇪",
-     "lat": 53.5511,
-     "lng": 9.8508
-    },
-    {
-     "code": "AR",
-     "name": "아르헨티나",
-     "flag": "🇦🇷",
-     "lat": -37.0911,
-     "lng": -63.5219
-    },
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 54.2975,
-     "lng": -2.2342
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261128-b2d3c232",
-     "startLat": -37.0911,
-     "startLng": -63.5219,
-     "endLat": 53.5511,
-     "endLng": 9.8508,
-     "sourceName": "아르헨티나",
-     "targetName": "독일",
-     "sourceFlag": "🇦🇷",
-     "targetFlag": "🇩🇪",
-     "label": "요청 기각",
-     "relationType": "요청 기각"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-52ab2767",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇬🇪"
-   ],
-   "countryCodes": [
-    "GE"
-   ],
-   "primaryCountry": "GE",
-   "title": "조지아 트빌리시서 수만 명 반정부 시위",
-   "brief": "조지아 반정부 시위",
-   "place": "트빌리시",
-   "summary": "유럽 연합 가입 중단 2주년을 맞아 트빌리시에서 수만 명이 반정부 시위를 벌였습니다.",
-   "details": "조지아의 조지아의 꿈-민주 조지아 정부가 유럽 연합 가입 신청을 중단한 지 2주년이 되는 날, 조지아 트빌리시에서 수만 명의 사람들이 집회를 열었습니다. 이는 지속적인 반정부 시위와 강화되는 국가의 탄압을 촉발했습니다.",
-   "originalText": "Tens of thousands of people rally in Tbilisi, Georgia, on the second anniversary of the Georgian Dream government halting its European Union accession bid, which sparked continuous anti-government demonstrations and an escalating state crackdown.",
-   "impactScore": 62,
-   "locationName": "트빌리시",
-   "lat": 41.7225,
-   "lng": 44.7925,
-   "parties": [
-    {
-     "code": "GE",
-     "name": "조지아",
-     "flag": "🇬🇪",
-     "lat": 41.7225,
-     "lng": 44.7925
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "Euronews",
-     "type": "Press",
-     "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-b94b69c9",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇹🇼"
-   ],
-   "countryCodes": [
-    "TW"
-   ],
-   "primaryCountry": "TW",
-   "title": "대만 지방 선거 실시…22개 시·현서 약 1만 1천 개 자리 선출",
-   "brief": "대만 지방 선거",
-   "place": "대만",
-   "summary": "대만이 22개 시·현에서 시장과 현장, 지방의회 의원 등 약 1만 1천 개 자리를 뽑는 지방 선거를 실시했다.",
-   "details": "대만이 22개 시·현에서 약 1만 1천 개 자리를 뽑는 지방 선거를 실시했다. 선거 대상은 시장, 현장, 지방의회 의원, 향·진장과 향·진 대표, 원주민구 구장과 의원, 촌·리장이다.",
-   "originalText": "Taiwan holds local elections for city mayors, county magistrates, local councilors, township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough chiefs, filling approximately 11,000 positions across 22 cities and counties.",
-   "impactScore": 62,
-   "locationName": "대만",
-   "lat": 23.633,
-   "lng": 121.0287,
-   "parties": [
-    {
-     "code": "TW",
-     "name": "대만",
-     "flag": "🇹🇼",
-     "lat": 23.633,
-     "lng": 121.0287
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor"
-    },
-    {
-     "name": "DW",
-     "type": "Press",
-     "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-9c7056e0",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇹🇼"
-   ],
-   "countryCodes": [
-    "TW"
-   ],
-   "primaryCountry": "TW",
-   "title": "대만 지방선거, 민주진보당 10곳·중국국민당 12곳 승리",
-   "brief": "대만 지방선거 결과",
-   "place": "대만",
-   "summary": "집권 민주진보당이 22개 지방정부 중 10곳을 차지해 이전보다 늘렸고, 야당 중국국민당은 12곳으로 줄었다.",
-   "details": "집권 민주진보당이 전국 22개 지방정부 가운데 10곳을 차지해 이전 선거보다 점유율을 늘렸다. 야당인 중국국민당은 12곳에서 승리했으나 이전 선거보다 줄었다.",
-   "originalText": "The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
-   "impactScore": 62,
-   "locationName": "대만",
-   "lat": 23.633,
-   "lng": 121.0287,
-   "parties": [
-    {
-     "code": "TW",
-     "name": "대만",
-     "flag": "🇹🇼",
-     "lat": 23.633,
-     "lng": 121.0287
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-7fbc1719",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "호주 빅토리아주 선거, 캐럴 주총리 노동당 4연속 집권 도전",
-   "brief": "빅토리아주 선거 투표",
-   "place": "빅토리아주",
-   "summary": "호주 빅토리아주 주민들이 주의회 선거에서 투표했다. 벤 캐럴 주총리는 노동당의 4회 연속 집권에 도전했다.",
-   "details": "호주 빅토리아주 주민들이 빅토리아주 의회 하원 88석과 상원 40석을 뽑는 투표를 했다. 현직 주총리 벤 캐럴은 제스 윌슨 야당 대표가 이끄는 자유-국민 연합을 상대로 노동당의 4회 연속 집권에 도전했다.",
-   "originalText": "Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council. Incumbent premier Ben Carroll seeks to win a fourth consecutive Labor government over the Liberal–National Coalition, led by opposition leader Jess Wilson.",
-   "impactScore": 62,
-   "locationName": "빅토리아주",
-   "lat": -36.8542,
-   "lng": 144.2811,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -36.8542,
-     "lng": 144.2811
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "ABC News Australia",
-     "type": "Press",
-     "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-0c0e7282",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "캐럴 빅토리아주 총리 패배 인정, 자유당 윌슨 승리",
-   "brief": "캐럴 주총리 패배 인정",
-   "place": "빅토리아주",
-   "summary": "벤 캐럴 빅토리아주 총리가 자유당 제스 윌슨 대표에게 패배를 인정했다. 잠정 결과 노동당 득표가 크게 줄었다.",
-   "details": "빅토리아주 총리이자 노동당 대표인 벤 캐럴이 자유당 대표 제스 윌슨에게 패배를 인정했다. 잠정 결과에서는 노동당 득표가 크게 줄어든 것으로 나타났다. 윌슨은 빅토리아주를 이끄는 첫 밀레니얼 세대이자, 총선 승리로 주를 이끄는 첫 여성이 될 예정이다.",
-   "originalText": "Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
-   "impactScore": 62,
-   "locationName": "빅토리아주",
-   "lat": -24.852,
-   "lng": 133.4542,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "ABC News Australia",
-     "type": "Press",
-     "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-5f2fad22",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 인디애나주 유나이티드 피델리티 은행 폐쇄",
-   "brief": "은행 폐쇄",
-   "place": "인디애나주",
-   "summary": "미국 통화감독청이 부채 불이행 가능성이 높은 인디애나주의 유나이티드 피델리티 은행을 폐쇄했습니다.",
-   "details": "미국 통화감독청은 규제 당국이 부채를 불이행할 가능성이 높다고 판단한 미국 인디애나주의 유나이티드 피델리티 은행을 폐쇄했습니다. 약 59억 미국 달러의 자산을 가진 이 은행은 2023년 퍼스트 리퍼블릭 은행 이후 미국에서 발생한 가장 큰 규모의 은행 파산입니다.",
-   "originalText": "The Office of the Comptroller of the Currency shuts down United Fidelity Bank in Indiana, United States, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank in 2023.",
-   "impactScore": 58,
-   "locationName": "인디애나주",
-   "lat": 40,
-   "lng": -86,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 40,
-     "lng": -86
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261128-8ca588d8",
-   "date": "2026-11-28",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇱"
-   ],
-   "countryCodes": [
-    "AL"
-   ],
-   "primaryCountry": "AL",
-   "title": "알바니아 티라나서 시위대 충돌로 30여 명 부상",
-   "brief": "티라나 시위 충돌",
-   "place": "티라나",
-   "summary": "에디 라마 총리의 사임을 요구하는 시위가 티라나에서 경찰과 충돌하여 30여 명이 부상하고 3명이 체포되었습니다.",
-   "details": "에디 라마 알바니아 총리의 사임을 요구하는 수천 명의 사람들이 티라나에서 경찰과 충돌하여 적어도 30명이 부상하고 3명의 시위대가 체포되었습니다. 경찰은 군중을 해산하기 위해 최루제와 물대포를 사용했습니다.",
-   "originalText": "At least 30 people are injured, and three protesters are arrested when thousands of people demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons to disperse the crowds.",
-   "impactScore": 45,
-   "locationName": "티라나",
-   "lat": 41.3283,
-   "lng": 19.8181,
-   "parties": [
-    {
-     "code": "AL",
-     "name": "알바니아",
-     "flag": "🇦🇱",
-     "lat": 41.3283,
-     "lng": 19.8181
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_28"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3"
     }
    ],
    "tags": [],
