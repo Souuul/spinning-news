@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-05T12:12:19+00:00",
+ "updatedAt": "2026-12-05T20:39:40+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,198 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261205-b3e0d1ca",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 레코 디크 광산서 무장 괴한 총격… 8명 사망",
+   "brief": "레코 디크 광산 피습",
+   "place": "발루치스탄주",
+   "summary": "파키스탄 발루치스탄주의 레코 디크 광산에서 무장 괴한들의 총격으로 외국인 3명을 포함해 8명이 사망했습니다.",
+   "details": "Balochistan Liberation Front 무장 괴한들이 파키스탄 발루치스탄주의 Reko Diq Mine에서 총격을 가하고 볼모로 잡았으며, 외국인 3명을 포함해 8명이 사망하고 14명이 부상당했습니다. 모든 공격자는 군과의 총격전 끝에 사망했습니다.",
+   "originalText": "Balochistan Liberation Front gunmen open fire and takes hostages at the Reko Diq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing shootout with the army.",
+   "impactScore": 72,
+   "locationName": "발루치스탄주",
+   "lat": 29,
+   "lng": 62.405,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 29,
+     "lng": 62.405
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261205-a8b1363e",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "Nidal Hasan 사형 집행",
+   "brief": "Nidal Hasan 사형",
+   "place": "미국",
+   "summary": "Nidal Hasan이 총기 난사 사건 가담으로 미국 육군 총살형에 의해 처형되었습니다.",
+   "details": "Nidal Hasan은 총기 난사 사건 가담으로 미국 육군 총살형에 의해 처형되었습니다.",
+   "originalText": "Nidal Hasan is executed by a United States Army firing squad for his involvement in the shooting.",
+   "impactScore": 72,
+   "locationName": "미국",
+   "lat": 31.1425,
+   "lng": -97.7964,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 31.1425,
+     "lng": -97.7964
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261205-5f27918d",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇫🇯"
+   ],
+   "countryCodes": [
+    "FJ"
+   ],
+   "primaryCountry": "FJ",
+   "title": "나오에로, 피지 여행객 대상 의무 HIV 검사 도입",
+   "brief": "HIV 검사 의무화",
+   "place": "나오에로",
+   "summary": "나오에로는 피지의 HIV 감염 증가에 따른 보건 비상사태 선포 이후 피지 여행객에게 의무 HIV 검사를 도입했습니다.",
+   "details": "피지의 증가하는 HIV 감염으로 인한 공중보건 비상사태 선포에 따라, 나오에로는 피지에서 오는 여행객에게 의무 HIV/AIDS의 진단을 도입했습니다. 여행객들은 3개월 이내의 검사 결과를 제출하거나 도착 후 48시간 이내에 검사를 받아야 합니다.",
+   "originalText": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
+   "impactScore": 68,
+   "locationName": "나오에로",
+   "lat": -17.814,
+   "lng": 178.0016,
+   "parties": [
+    {
+     "code": "FJ",
+     "name": "피지",
+     "flag": "🇫🇯",
+     "lat": -17.814,
+     "lng": 178.0016
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261205-be46a1d0",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇬🇲"
+   ],
+   "countryCodes": [
+    "GM"
+   ],
+   "primaryCountry": "GM",
+   "title": "감비아 대선 투표 실시",
+   "brief": "감비아 대통령 선거",
+   "place": "감비아",
+   "summary": "높은 실업률과 물가 위기 속에서 감비아 유권자들이 대통령 선거 투표를 진행 중이다.",
+   "details": "감비아인들이 높은 실업률과 생활비 위기 속에서 대통령을 선출하기 위해 투표하고 있다. 현직 대통령이자 NPP 지도자인 아다마 바로는 UDP 지도자 우사이누 다르보와 UNITE 지도자 탈리프 아메드 벤수다 양측의 도전에 직면해 있다.",
+   "originalText": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and NPP leader Adama Barrow faces challenges from both UDP leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+   "impactScore": 62,
+   "locationName": "감비아",
+   "lat": 13.5034,
+   "lng": -15.3432,
+   "parties": [
+    {
+     "code": "GM",
+     "name": "감비아",
+     "flag": "🇬🇲",
+     "lat": 13.5034,
+     "lng": -15.3432
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261204-3b6f8e4d",
    "date": "2026-12-04",
@@ -26,12 +218,12 @@ window.LIVE_NEWS = {
    "primaryCountry": "ID",
    "title": "인도네시아 파푸아 폭동 사상자 증가",
    "brief": "파푸아 폭동 사상자 증가",
-   "place": "서뉴기니",
-   "summary": "인도네시아 서뉴기니의 자야푸라와 파니아이 군에서 발생한 폭동으로 사망 62명, 부상 69명이 되었습니다.",
-   "details": "인도네시아의 서뉴기니 지역인 자야푸라와 파니아이 군에서 발생한 폭동으로 인한 사상자 수가 사망 62명, 부상 69명으로 증가했습니다.",
+   "place": "자야푸라",
+   "summary": "인도네시아 파푸아 지역의 폭동으로 인한 사상자가 사망 62명, 부상 69명으로 늘어났습니다.",
+   "details": "인도네시아의 서뉴기니 지역에 있는 자야푸라와 파니아이 리젠시의 폭동으로 인한 사상자 수가 사망 62명, 부상 69명으로 증가했습니다.",
    "originalText": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
    "impactScore": 86,
-   "locationName": "서뉴기니",
+   "locationName": "자야푸라",
    "lat": -2.533,
    "lng": 140.717,
    "parties": [
@@ -60,7 +252,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261204-f0e597d8",
+   "id": "wiki-20261204-a2355a02",
    "date": "2026-12-04",
    "time": "",
    "category": "conflict",
@@ -72,12 +264,12 @@ window.LIVE_NEWS = {
     "OM"
    ],
    "primaryCountry": "OM",
-   "title": "호르무즈 해협서 미군 F-16 피격 추락",
-   "brief": "F-16 피격 추락",
+   "title": "호르무즈 해협서 미 F-16 전투기 격추",
+   "brief": "F-16 격추",
    "place": "호르무즈 해협",
-   "summary": "호르무즈 해협 상공에서 미군 F-16 전투기가 격추되었으나 조종사는 무인정에 의해 구조되었습니다.",
-   "details": "호르무즈 해협 상공에서 제너럴 다이내믹스 F-16 파이팅 팰컨 미군기가 격추되었습니다. 조종사는 무인정에 의해 구조되었습니다.",
-   "originalText": "A US F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
+   "summary": "호르무즈 해협 상공에서 미국 공군의 F-16 파이팅 팰컨 전투기가 격추되었습니다. 파일럿은 무인 보트에 의해 구조되었습니다.",
+   "details": "미국 공군의 제너럴 다이내믹스 F-16 파이팅 팰컨이 호르무즈 해협 상공에서 격추되었습니다. 파일럿은 무인 보트에 의해 구조되었습니다.",
+   "originalText": "A United States F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
    "impactScore": 72,
    "locationName": "호르무즈 해협",
    "lat": 26.6,
@@ -99,9 +291,85 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
     },
     {
-     "name": "CBS",
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+    },
+    {
+     "name": "CBS News",
      "type": "Press",
      "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-85043221",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱",
+    "🇸🇾"
+   ],
+   "countryCodes": [
+    "IL",
+    "SY"
+   ],
+   "primaryCountry": "IL",
+   "title": "시리아 남부서 이스라엘군, 무장대원 6명 사살",
+   "brief": "이스라엘군, 시리아서 6명 사살",
+   "place": "시리아",
+   "summary": "시리아 남부에서 이스라엘 드론에 발포한 무장대원 6명이 이스라엘군에 의해 사살되었습니다.",
+   "details": "시리아 남부에서 이스라엘 드론을 향해 발포한 무장대원 6명이 이스라엘군에 의해 사망했다. 헬리콥터 한 대도 소총 사격에 피격되었다.",
+   "originalText": "Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone. A helicopter is also hit by small-arms fire.",
+   "impactScore": 72,
+   "locationName": "시리아",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "SY",
+     "name": "시리아",
+     "flag": "🇸🇾",
+     "lat": 34.7714,
+     "lng": 39.0252
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261204-85043221",
+     "startLat": 34.7714,
+     "startLng": 39.0252,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "시리아",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇸🇾",
+     "targetFlag": "🇮🇱",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/"
     }
    ],
    "tags": [],
@@ -120,11 +388,11 @@ window.LIVE_NEWS = {
     "CU"
    ],
    "primaryCountry": "CU",
-   "title": "쿠바 아바나 상공 반정부 전단 살포",
-   "brief": "아바나 전단 살포",
+   "title": "쿠바 아바나 상공에 반정부 전단 살포",
+   "brief": "반정부 전단 살포",
    "place": "아바나",
-   "summary": "출처가 불분명한 소형 비행기가 아바나 상공에 반정부 전단을 살포하자, 쿠바 당국은 전투기를 출격시켰습니다.",
-   "details": "출처가 불분명한 소형 비행기가 쿠바의 아바나 상공에 다량의 반정부 전단을 살포했습니다. 쿠바 당국은 이 사건을 국가 영공 침조로 규정하고 대응하기 위해 전투기를 긴급 출격시켰습니다.",
+   "summary": "출처가 불분명한 소형 비행기가 아바나 상공에 반정부 전단을 살포하자 쿠바 당국이 전투기를 출격시켰습니다.",
+   "details": "출처가 불분명한 소형 비행기가 쿠바의 아바나 상공에 대량의 반정부 전단을 살포했습니다. 쿠바의 정치는 이 사건을 국가 영공 침간으로 규정하고 대응하기 위해 전투기를 출격시켰습니다.",
    "originalText": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
    "impactScore": 72,
    "locationName": "아바나",
@@ -150,6 +418,102 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-ef23e5c7",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 반다르반구에서 매복 공격 발생",
+   "brief": "매복 공격으로 4명 사망",
+   "place": "반다르반구",
+   "summary": "방글라데시 반다르반구에서 Kuki-Chin National Front의 매복으로 군경 4명이 사망하고 3명이 인질로 잡혔습니다.",
+   "details": "방글라데시 반다르반구에서 Kuki-Chin National Front의 매복 공격으로 방글라데시 국경경비대(BGB) 인원 3명과 방글라데시 육군 인원 1명이 사망했으며, BGB 인원 1명과 민간인 2명이 인질로 잡혔습니다.",
+   "originalText": "Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage.",
+   "impactScore": 72,
+   "locationName": "반다르반구",
+   "lat": 21.8,
+   "lng": 92.4,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 21.8,
+     "lng": 92.4
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "Prothom Alo",
+     "type": "Press",
+     "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261204-956fa874",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "중국 푸젠성 터널 트럭 화재로 26명 사망",
+   "brief": "푸젠성 터널 화재",
+   "place": "푸젠성",
+   "summary": "중국 푸젠성의 한 고속도로 터널 안에서 세미 트레일러 트럭 화재로 26명이 숨지고 10명이 입원했습니다.",
+   "details": "중국 푸젠성의 G15 Shenyang–Haikou Expressway 터널 안에서 세미 트레일러 트럭에 불이 붙어 26명이 사망하고 다른 10명이 병원에 입원했습니다. 경찰은 트럭 운전사를 포함하여 5명을 구금했습니다.",
+   "originalText": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China. Police detain five people, including the truck driver.",
+   "impactScore": 68,
+   "locationName": "푸젠성",
+   "lat": 25.9,
+   "lng": 118.3,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 25.9,
+     "lng": 118.3
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"
     }
    ],
    "tags": [],
@@ -1398,7 +1762,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261203-84d0a24f",
+   "id": "wiki-20261203-c43a5967",
    "date": "2026-12-03",
    "time": "",
    "category": "other",
@@ -1412,12 +1776,12 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "US",
-   "title": "세르비아, 불법 암호화폐 돈세탁 혐의 러시아인 체포",
-   "brief": "러시아인 체포",
+   "title": "세르비아 경찰, 암호화폐 돈세탁 혐의 러시아인 2명 체포",
+   "brief": "러시아인 돈세탁 체포",
    "place": "세르비아",
-   "summary": "세르비아 경찰이 독일, 체코, 미국과의 공조로 불법 암호화폐 돈세탁을 운영한 러시아인 2명을 체포했습니다.",
-   "details": "독일, 체코, 미국과의 합동 작전에서 세르비아 경찰은 불법 암호화폐 돈세탁 조직을 운영한 혐의를 받는 러시아인 2명을 체포하고 전자 장비와 약 21,900달러 상당의 암호화폐, 그리고 유로, 러시아 루블, 세르비아 디나르로 된 22,000달러어치의 현금을 압수했습니다.",
-   "originalText": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around $21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
+   "summary": "세르비아 경찰이 독일, 체코, 미국과 공조하여 불법 암호화폐 돈세탁을 운영한 러시아인 2명을 체포하고 장비와 자금을 압수했다.",
+   "details": "독일의 법집행, 체코, 연방수사국과 공동 작전으로, 세르비아 경찰은 불법 암호화폐 돈세탁 작전을 운영한 혐의를 받는 러시아인 2명을 체포하고, 전자 장비와 약 21,900 미국 달러 상당의 암호화폐 및 유로, 러시아 루블, 세르비아 디나르 현금 22,000달러를 압수했다.",
+   "originalText": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around US$21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
    "impactScore": 45,
    "locationName": "세르비아",
    "lat": 38.8953,
@@ -1440,7 +1804,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261203-84d0a24f",
+     "id": "arc-wiki-20261203-c43a5967",
      "startLat": 44.2085,
      "startLng": 20.9079,
      "endLat": 38.8953,
