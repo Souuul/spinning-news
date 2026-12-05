@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-05T02:31:05+00:00",
+ "updatedAt": "2026-12-05T12:12:19+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -72,11 +72,11 @@ window.LIVE_NEWS = {
     "OM"
    ],
    "primaryCountry": "OM",
-   "title": "호르무즈 해협서 F-16 격추",
-   "brief": "F-16 격추",
+   "title": "호르무즈 해협서 미군 F-16 피격 추락",
+   "brief": "F-16 피격 추락",
    "place": "호르무즈 해협",
-   "summary": "호르무즈 해협 상공에서 미군 F-16 파이팅 팰컨이 격추되었으나 조종사는 무인정에 의해 구조되었습니다.",
-   "details": "제너럴 다이내믹스 F-16 파이팅 팰컨 1대가 호르무즈 해협 상공에서 격추되었습니다. 조종사는 무인정에 의해 구조되었습니다.",
+   "summary": "호르무즈 해협 상공에서 미군 F-16 전투기가 격추되었으나 조종사는 무인정에 의해 구조되었습니다.",
+   "details": "호르무즈 해협 상공에서 제너럴 다이내믹스 F-16 파이팅 팰컨 미군기가 격추되었습니다. 조종사는 무인정에 의해 구조되었습니다.",
    "originalText": "A US F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
    "impactScore": 72,
    "locationName": "호르무즈 해협",
