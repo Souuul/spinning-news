@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-06T12:09:03+00:00",
+ "updatedAt": "2026-12-06T20:41:03+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,77 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261206-df4535f9",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "가자 공습으로 어린이 포함 팔레스타인인 6명 사망",
+   "brief": "가자 공습 사망",
+   "place": "가자",
+   "summary": "가자 지구 건물을 향한 이스라엘의 공습으로 어린이를 포함해 6명이 사망하고 9명이 부상당했습니다.",
+   "details": "가자 지구 가자 시티의 한 건물을 겨냥한 이스라엘의 공습으로 Nafez Sabih와 어린이 2명을 포함한 6명의 팔레스타인인이 사망하고 9명이 부상당했습니다. Sabih는 이스라엘-하마스 전쟁 발발 이후 암살당한 5번째 이즈 앗딘 알카삼 여단 지휘관입니다.",
+   "originalText": "Six Palestinians, including Nafez Sabih and two children, are killed and nine more injured in an Israeli airstrike against a building in Gaza City, Gaza Strip. Sabih is the fifth Al-Qassam Brigades' commander who has been assassinated since the start of the Gaza war.",
+   "impactScore": 72,
+   "locationName": "가자",
+   "lat": 31.5075,
+   "lng": 34.4597,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.5075,
+     "lng": 34.4597
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-df4535f9",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.5075,
+     "endLng": 34.4597,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261206-9b387339",
    "date": "2026-12-06",
@@ -24,14 +95,14 @@ window.LIVE_NEWS = {
     "SD"
    ],
    "primaryCountry": "SD",
-   "title": "니아라 공항서 신속지원군 수송기 파괴",
-   "brief": "신속지원군 수송기 파괴",
-   "place": "니아라",
-   "summary": "신속지원군 소유로 알려진 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 후 파괴되었습니다.",
-   "details": "신속지원군 소유로 보도된 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 후 파괴되었습니다.",
+   "title": "니아라 공항서 일류신 Il-76TD 화물기 파괴",
+   "brief": "니아라 공항 화물기 파괴",
+   "place": "니아라 공항",
+   "summary": "신속지원군 소유로 추정되는 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 뒤 파괴되었습니다.",
+   "details": "신속지원군 소유로 전해진 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 후에 파괴되었습니다.",
    "originalText": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
    "impactScore": 72,
-   "locationName": "니아라",
+   "locationName": "니아라 공항",
    "lat": 12.0536,
    "lng": 24.9561,
    "parties": [
@@ -54,6 +125,59 @@ window.LIVE_NEWS = {
      "name": "Defense Blog",
      "type": "Press",
      "url": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-139285ef",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇬🇲"
+   ],
+   "countryCodes": [
+    "GM"
+   ],
+   "primaryCountry": "GM",
+   "title": "감비아 대선, 아다마 바로 대통령 3선 확정",
+   "brief": "감비아 대선 결과",
+   "place": "감비아",
+   "summary": "감비아 선거위원회는 아다마 바로 대통령이 3선에 성공했다고 발표했다.",
+   "details": "감비아 선거위원회는 현직 대통령이자 국가인민당(National People's Party) 대표인 아다마 바로가 통일민주당(United Democratic Party) 대표 우사이누 다르보를 꺾고 임기 3선을 확보했다고 선언했다.",
+   "originalText": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow secured a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
+   "impactScore": 62,
+   "locationName": "감비아",
+   "lat": 13.5034,
+   "lng": -15.3432,
+   "parties": [
+    {
+     "code": "GM",
+     "name": "감비아",
+     "flag": "🇬🇲",
+     "lat": 13.5034,
+     "lng": -15.3432
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
+    },
+    {
+     "name": "APA",
+     "type": "Press",
+     "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
     }
    ],
    "tags": [],
@@ -107,6 +231,54 @@ window.LIVE_NEWS = {
      "name": "Policypress",
      "type": "Press",
      "url": "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-f2e02178",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "가디 아이젠코트, 정부 구성 의사 밝혀",
+   "brief": "정부 구성 의사 표명",
+   "place": "이스라엘",
+   "summary": "가디 아이젠코트는 이스라엘 대통령에게 크네세트에서 정부를 구성할 수 있다고 조언했다.",
+   "details": "가디 아이젠코트는 이스라엘 대통령 이츠하크 헤르초그에게 크네세트에서 정부를 구성하여 이스라엘 총리가 될 수 있는 위치에 있다고 조언했다.",
+   "originalText": "Gadi Eisenkot has advised the President of Israel Isaac Herzog that he is in a position to form a government in the Knesset and become the Prime Minister of Israel.",
+   "impactScore": 62,
+   "locationName": "이스라엘",
+   "lat": 31.7767,
+   "lng": 35.2053,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.7767,
+     "lng": 35.2053
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "Times Now",
+     "type": "Press",
+     "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500"
     }
    ],
    "tags": [],
