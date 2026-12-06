@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-06T02:25:47+00:00",
+ "updatedAt": "2026-12-06T12:09:03+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,108 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261205-80655979",
+   "id": "wiki-20261206-9b387339",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "니아라 공항서 신속지원군 수송기 파괴",
+   "brief": "신속지원군 수송기 파괴",
+   "place": "니아라",
+   "summary": "신속지원군 소유로 알려진 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 후 파괴되었습니다.",
+   "details": "신속지원군 소유로 보도된 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 후 파괴되었습니다.",
+   "originalText": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
+   "impactScore": 72,
+   "locationName": "니아라",
+   "lat": 12.0536,
+   "lng": 24.9561,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 12.0536,
+     "lng": 24.9561
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "Defense Blog",
+     "type": "Press",
+     "url": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-e67fcc0e",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇾"
+   ],
+   "countryCodes": [
+    "CY"
+   ],
+   "primaryCountry": "CY",
+   "title": "북키프로스 조기 총선 실시",
+   "brief": "북키프로스 조기 총선",
+   "place": "키프로스",
+   "summary": "연립정부 불안정으로 튀르키예계 키프로스인이 50석의 지역 의회 조기 총선에서 투표를 진행합니다.",
+   "details": "Filo Jet이 30월 30일에 침몰한 이후 연립정부 내의 불안정으로 인해 앞당겨진 50석 규모의 지역 의회 조기 총선을 위해 북키프로스의 튀르키예계 키프로스인들이 투표를 실시합니다.",
+   "originalText": "Turkish Cypriots in Northern Cyprus vote in early parliamentary elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
+   "impactScore": 62,
+   "locationName": "키프로스",
+   "lat": 35.1908,
+   "lng": 33.3319,
+   "parties": [
+    {
+     "code": "CY",
+     "name": "키프로스",
+     "flag": "🇨🇾",
+     "lat": 35.1908,
+     "lng": 33.3319
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "Ilkha",
+     "type": "Press",
+     "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337"
+    },
+    {
+     "name": "Policypress",
+     "type": "Press",
+     "url": "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261205-4e7160e4",
    "date": "2026-12-05",
    "time": "",
    "category": "conflict",
@@ -24,12 +125,12 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 광산서 무장 괴한 총격… 8명 사망",
-   "brief": "리코딕 광산 피습",
+   "title": "파키스탄 광산서 무장 괴한 총격… 외국인 포함 8명 사망",
+   "brief": "파키스탄 광산 피습",
    "place": "발루치스탄주",
-   "summary": "파키스탄 발루치스탄주의 리코딕 광산에서 무장 괴한의 총격으로 외국인 3명을 포함해 8명이 사망했습니다.",
-   "details": "Balochistan Liberation Front 무장 괴한들이 파키스탄 발루치스탄주의 Rikodiq Mine에 난입해 총격을 가하고 볼모로 잡아 외국인 3명을 포함해 8명이 사망하고 14명이 부상했습니다. 이어지는 군과의 총격전에서 모든 공격자가 사망했습니다.",
-   "originalText": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing shootout with the army.",
+   "summary": "파키스탄 발루치스탄주의 레코 디크 광산에서 무장 괴한들의 총격과 인질극으로 외국인을 포함해 8명이 사망했습니다.",
+   "details": "발루치스탄 해방전선 무장 괴한들이 파키스탄 발루치스탄주의 Rikodiq Mine에서 총격을 가하고 볼모로 삼아 외국인 3명을 포함해 8명을 살해하고 14명을 부상 입혔다. 이어지는 총격전에서 7명의 공격수와 군인 1명도 사망했다.",
+   "originalText": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
    "impactScore": 72,
    "locationName": "발루치스탄주",
    "lat": 29,
@@ -300,35 +401,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261205-751927b7",
+   "id": "wiki-20261205-e5fc4e1d",
    "date": "2026-12-05",
    "time": "",
    "category": "other",
    "type": "other",
    "flags": [
-    "🇬🇧"
+    "🇫🇷"
    ],
    "countryCodes": [
-    "GB"
+    "FR"
    ],
-   "primaryCountry": "GB",
-   "title": "이자크 아자르, 아부다비 그랑프리서 첫 폴 포지션",
-   "brief": "아자르 폴 포지션",
-   "place": "아부다비",
-   "summary": "포뮬러 원 레이싱의 레드불 레이싱 드라이버 이자크 아자르가 2026 아부다비 그랑프리에서 생애 첫 폴 포지션을 차지했습니다.",
-   "details": "포뮬러 원 레이싱에서 레드불 레이싱 드라이버 이자크 아자르가 자신의 경력상 처음으로 2026 아부다비 그랑프리에서 폴 포지션을 차지했습니다.",
-   "originalText": "In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career.",
+   "primaryCountry": "FR",
+   "title": "1892년 파리 인간 동물원 희생자 유해 귀환",
+   "brief": "유해 귀환 및 매장",
+   "place": "이라쿠보",
+   "summary": "파리 인간 동물원에서 사망한 아메리카 원주민 6명의 유해가 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
+   "details": "1892년 프랑스 파리의 인간 동물원에서 전시되다 사망한 칼리나족과 아라와크족 아메리카 원주민 6명의 유해가 인류 박물관에서 송환되어 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
+   "originalText": "The remains of six Amerindians of the Kalina and Arawak peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
    "impactScore": 45,
-   "locationName": "아부다비",
-   "lat": 52.0081,
-   "lng": -0.6925,
+   "locationName": "이라쿠보",
+   "lat": 48.8567,
+   "lng": 2.3522,
    "parties": [
     {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 52.0081,
-     "lng": -0.6925
+     "code": "FR",
+     "name": "프랑스",
+     "flag": "🇫🇷",
+     "lat": 48.8567,
+     "lng": 2.3522
     }
    ],
    "arcs": [],
@@ -339,9 +440,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
     },
     {
-     "name": "Road and Track",
+     "name": "AP",
      "type": "Press",
-     "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
+     "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14"
     }
    ],
    "tags": [],
@@ -396,7 +497,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261204-a2355a02",
+   "id": "wiki-20261204-b9ecac04",
    "date": "2026-12-04",
    "time": "",
    "category": "conflict",
@@ -408,12 +509,12 @@ window.LIVE_NEWS = {
     "OM"
    ],
    "primaryCountry": "OM",
-   "title": "호르무즈 해협서 미 F-16 전투기 격추",
-   "brief": "F-16 격추",
+   "title": "호르무즈 해협 인근서 미 F-16 추락",
+   "brief": "F-16 추락 및 구조",
    "place": "호르무즈 해협",
-   "summary": "호르무즈 해협 상공에서 미국 공군의 F-16 파이팅 팰컨 전투기가 격추되었습니다. 파일럿은 무인 보트에 의해 구조되었습니다.",
-   "details": "미국 공군의 제너럴 다이내믹스 F-16 파이팅 팰컨이 호르무즈 해협 상공에서 격추되었습니다. 파일럿은 무인 보트에 의해 구조되었습니다.",
-   "originalText": "A United States F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
+   "summary": "호르무즈 해협 인근에서 미국 공군의 F-16 파이팅 팰컨이 추락했으나 파일럿은 무인정에 의해 구조되었다.",
+   "details": "미국 공군의 제너럴 다이내믹스 F-16 파이팅 팰컨이 호르무즈 해협 인근에서 추락했다. 파일럿은 무인정에 의해 구조되었다.",
+   "originalText": "A United States F-16 Fighting Falcon crashes near the Strait of Hormuz. The pilot is rescued by a drone boat.",
    "impactScore": 72,
    "locationName": "호르무즈 해협",
    "lat": 26.6,
@@ -2700,15 +2801,15 @@ window.LIVE_NEWS = {
    "originalText": "The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville. Incumbent prime minister James Marape proposes to Bougainville a 15-year self-government period before another parliamentary vote.",
    "impactScore": 62,
    "locationName": "파푸아뉴기니",
-   "lat": -6.6263,
-   "lng": 145.9009,
+   "lat": -6,
+   "lng": 155,
    "parties": [
     {
      "code": "PG",
      "name": "파푸아뉴기니",
      "flag": "🇵🇬",
-     "lat": -6.6263,
-     "lng": 145.9009
+     "lat": -6,
+     "lng": 155
     }
    ],
    "arcs": [],
