@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-05T20:39:40+00:00",
+ "updatedAt": "2026-12-06T02:25:47+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,7 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261205-b3e0d1ca",
+   "id": "wiki-20261205-80655979",
    "date": "2026-12-05",
    "time": "",
    "category": "conflict",
@@ -24,12 +24,12 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 레코 디크 광산서 무장 괴한 총격… 8명 사망",
-   "brief": "레코 디크 광산 피습",
+   "title": "파키스탄 광산서 무장 괴한 총격… 8명 사망",
+   "brief": "리코딕 광산 피습",
    "place": "발루치스탄주",
-   "summary": "파키스탄 발루치스탄주의 레코 디크 광산에서 무장 괴한들의 총격으로 외국인 3명을 포함해 8명이 사망했습니다.",
-   "details": "Balochistan Liberation Front 무장 괴한들이 파키스탄 발루치스탄주의 Reko Diq Mine에서 총격을 가하고 볼모로 잡았으며, 외국인 3명을 포함해 8명이 사망하고 14명이 부상당했습니다. 모든 공격자는 군과의 총격전 끝에 사망했습니다.",
-   "originalText": "Balochistan Liberation Front gunmen open fire and takes hostages at the Reko Diq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing shootout with the army.",
+   "summary": "파키스탄 발루치스탄주의 리코딕 광산에서 무장 괴한의 총격으로 외국인 3명을 포함해 8명이 사망했습니다.",
+   "details": "Balochistan Liberation Front 무장 괴한들이 파키스탄 발루치스탄주의 Rikodiq Mine에 난입해 총격을 가하고 볼모로 잡아 외국인 3명을 포함해 8명이 사망하고 14명이 부상했습니다. 이어지는 군과의 총격전에서 모든 공격자가 사망했습니다.",
+   "originalText": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing shootout with the army.",
    "impactScore": 72,
    "locationName": "발루치스탄주",
    "lat": 29,
@@ -60,7 +60,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261205-a8b1363e",
+   "id": "wiki-20261205-9f900b99",
    "date": "2026-12-05",
    "time": "",
    "category": "conflict",
@@ -73,22 +73,22 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "US",
    "title": "Nidal Hasan 사형 집행",
-   "brief": "Nidal Hasan 사형",
-   "place": "미국",
-   "summary": "Nidal Hasan이 총기 난사 사건 가담으로 미국 육군 총살형에 의해 처형되었습니다.",
-   "details": "Nidal Hasan은 총기 난사 사건 가담으로 미국 육군 총살형에 의해 처형되었습니다.",
-   "originalText": "Nidal Hasan is executed by a United States Army firing squad for his involvement in the shooting.",
+   "brief": "사형 집행",
+   "place": "텍사스주",
+   "summary": "13명을 살해한 Nidal Hasan이 미국 육군에 의해 사형되었습니다.",
+   "details": "Nidal Hasan은 미국 텍사스주 킬린 인근의 포트 카바조스에서 13명을 살해하고 32명을 부상 입힌 총기 난사 사건의 범행으로 미국 육군 총살대에 의해 처형되었습니다.",
+   "originalText": "Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.",
    "impactScore": 72,
-   "locationName": "미국",
-   "lat": 31.1425,
-   "lng": -97.7964,
+   "locationName": "텍사스주",
+   "lat": 31.1397,
+   "lng": -97.7658,
    "parties": [
     {
      "code": "US",
      "name": "미국",
      "flag": "🇺🇸",
-     "lat": 31.1425,
-     "lng": -97.7964
+     "lat": 31.1397,
+     "lng": -97.7658
     }
    ],
    "arcs": [],
@@ -102,6 +102,102 @@ window.LIVE_NEWS = {
      "name": "BBC News",
      "type": "Press",
      "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261205-be841f06",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇺🇬"
+   ],
+   "countryCodes": [
+    "UG"
+   ],
+   "primaryCountry": "UG",
+   "title": "우간다 카산다 지역 버스-택시 충돌로 10명 사망",
+   "brief": "우간다 교통사고",
+   "place": "카산다 District",
+   "summary": "우간다 카산다 District에서 버스와 택시가 충돌하여 10명이 사망하고 6명이 중상을 입었습니다.",
+   "details": "우간다 Kassanda District에서 버스와 택시가 충돌한 후 10명이 사망하고 다른 6명이 심각한 부상을 입었습니다.",
+   "originalText": "Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in Kassanda District, Uganda.",
+   "impactScore": 68,
+   "locationName": "카산다 District",
+   "lat": 0.5333,
+   "lng": 31.75,
+   "parties": [
+    {
+     "code": "UG",
+     "name": "우간다",
+     "flag": "🇺🇬",
+     "lat": 0.5333,
+     "lng": 31.75
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261205-ac823e30",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇦🇫"
+   ],
+   "countryCodes": [
+    "AF"
+   ],
+   "primaryCountry": "AF",
+   "title": "아프가니스탄 쿠나르주 산사태로 3명 사망",
+   "brief": "쿠나르주 산사태 발생",
+   "place": "쿠나르주",
+   "summary": "아프가니스탄 쿠나르주에서 산사태가 주택을 덮쳐 3명이 사망하고 2명이 부상했습니다.",
+   "details": "아프가니스탄 쿠나르주에서 산사태가 한 주택을 강타하여 3명이 숨지고 다른 2명이 부상을 입었습니다.",
+   "originalText": "Three people are killed and two others are injured after a landslide struck a house in Kunar Province, Afghanistan.",
+   "impactScore": 68,
+   "locationName": "쿠나르주",
+   "lat": 35,
+   "lng": 71.2,
+   "parties": [
+    {
+     "code": "AF",
+     "name": "아프가니스탄",
+     "flag": "🇦🇫",
+     "lat": 35,
+     "lng": 71.2
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html"
     }
    ],
    "tags": [],
@@ -156,7 +252,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261205-be46a1d0",
+   "id": "wiki-20261205-7bda26d2",
    "date": "2026-12-05",
    "time": "",
    "category": "treaty",
@@ -169,11 +265,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "GM",
    "title": "감비아 대선 투표 실시",
-   "brief": "감비아 대통령 선거",
+   "brief": "감비아 대선 투표",
    "place": "감비아",
-   "summary": "높은 실업률과 물가 위기 속에서 감비아 유권자들이 대통령 선거 투표를 진행 중이다.",
-   "details": "감비아인들이 높은 실업률과 생활비 위기 속에서 대통령을 선출하기 위해 투표하고 있다. 현직 대통령이자 NPP 지도자인 아다마 바로는 UDP 지도자 우사이누 다르보와 UNITE 지도자 탈리프 아메드 벤수다 양측의 도전에 직면해 있다.",
-   "originalText": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and NPP leader Adama Barrow faces challenges from both UDP leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+   "summary": "감비아에서 실업과 생활비 위기 속 대통령 선거 투표가 시작되었습니다.",
+   "details": "감비아 유권자들이 높은 실업률과 생활비 위기 속에 대통령을 선출하기 위해 투표를 진행합니다. 현직 대통령이자 국가인민당 대표인 아다마 바로는 통일민주당 대표 우사이누 다르보와 UNITE 대표 탈리프 아메드 벤수다의 도전을 받고 있습니다.",
+   "originalText": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
    "impactScore": 62,
    "locationName": "감비아",
    "lat": 13.5034,
@@ -198,6 +294,54 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261205-751927b7",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "이자크 아자르, 아부다비 그랑프리서 첫 폴 포지션",
+   "brief": "아자르 폴 포지션",
+   "place": "아부다비",
+   "summary": "포뮬러 원 레이싱의 레드불 레이싱 드라이버 이자크 아자르가 2026 아부다비 그랑프리에서 생애 첫 폴 포지션을 차지했습니다.",
+   "details": "포뮬러 원 레이싱에서 레드불 레이싱 드라이버 이자크 아자르가 자신의 경력상 처음으로 2026 아부다비 그랑프리에서 폴 포지션을 차지했습니다.",
+   "originalText": "In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career.",
+   "impactScore": 45,
+   "locationName": "아부다비",
+   "lat": 52.0081,
+   "lng": -0.6925,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 52.0081,
+     "lng": -0.6925
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "Road and Track",
+     "type": "Press",
+     "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
     }
    ],
    "tags": [],
@@ -4679,710 +4823,6 @@ window.LIVE_NEWS = {
      "name": "BBC News",
      "type": "Press",
      "url": "https://www.bbc.com/news/articles/cj04wgw4z6zno"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-cc6414b4",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇱",
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "IL",
-    "PS"
-   ],
-   "primaryCountry": "IL",
-   "title": "이스라엘, 가자지구 안정화군 초기 배치 승인",
-   "brief": "안정화군 가자 배치 승인",
-   "place": "가자지구",
-   "summary": "이스라엘 안보 내각이 하마스 무장 해제로 임무를 제한해 국제안정화군의 가자지구 초기 배치를 승인했습니다.",
-   "details": "이스라엘의 안보 내각은 유엔 안전 보장 이사회의 광범위한 임무 부여에도 불구하고 작전을 하마스 무장 해제로 제한하면서 가자지구로의 국제안정화군 초기 배치를 승인했습니다.",
-   "originalText": "Israel's security cabinet approves an initial deployment of the International Stabilization Force into the Gaza Strip, restricting the operation to disarming Hamas, despite the force's broader mandate under a United Nations Security Council resolution.",
-   "impactScore": 72,
-   "locationName": "가자지구",
-   "lat": 31.3894,
-   "lng": 35.0509,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    },
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261129-cc6414b4",
-     "startLat": 31.943,
-     "startLng": 35.2365,
-     "endLat": 31.3894,
-     "endLng": 35.0509,
-     "sourceName": "팔레스타인",
-     "targetName": "이스라엘",
-     "sourceFlag": "🇵🇸",
-     "targetFlag": "🇮🇱",
-     "label": "군사 배치",
-     "relationType": "군사 배치"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261130-israel-approves-pilot-deployment-of-gaza-stabilisation-force"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-783fa72b",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇰",
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "PK",
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "PK",
-   "title": "파키스탄, 사우디에 군 병력 100명 파견",
-   "brief": "사우디 파키스탄 군대 파견",
-   "place": "사우디아라비아",
-   "summary": "파키스탄은 후티의 공격에 직면한 사우디아라비아에 기존 협정에 따라 파키스탄 육군 라호르 군단 소속 병력 100명을 파견한다고 발표했다.",
-   "details": "파키스탄은 후티의 사우디아라비아 공격이 이어지는 가운데, 기존 협정에 따라 파키스탄 육군 라호르 군단 소속 병력 100명을 사우디아라비아에 파견한다고 발표했다.",
-   "originalText": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country from the Houthis.",
-   "impactScore": 72,
-   "locationName": "사우디아라비아",
-   "lat": 30.4125,
-   "lng": 69.3558,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 30.4125,
-     "lng": 69.3558
-    },
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.2544,
-     "lng": 45.1495
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261129-783fa72b",
-     "startLat": 24.2544,
-     "startLng": 45.1495,
-     "endLat": 30.4125,
-     "endLng": 69.3558,
-     "sourceName": "사우디아라비아",
-     "targetName": "파키스탄",
-     "sourceFlag": "🇸🇦",
-     "targetFlag": "🇵🇰",
-     "label": "병력 파견",
-     "relationType": "병력 파견"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-da5dd200",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 충돌로 2명 사망",
-   "brief": "방글라데시 충돌 사망",
-   "place": "Zajira Upazila",
-   "summary": "방글라데시 파드마 교 근처에서 아와미 연맹과 방글라데시 민족주의당 간 충돌로 최소 2명이 사망하고 여러 명이 부상당했습니다.",
-   "details": "방글라데시 Zajira Upazila의 파드마 교 근처에서 아와미 연맹과 방글라데시 민족주의당 간의 충돌로 최소 2명이 사망하고 여러 명이 부상당했으며, 현장에는 Sayeed Ahmed Aslam 국회의원이 있었습니다. 수백 개의 사제 폭탄이 폭발하고 식당과 최대 25대의 모터사이클에 불이 붙은 후 경찰이 최루탄과 섬광탄으로 군중을 해산했습니다.",
-   "originalText": "At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party near the Padma Bridge in Zajira Upazila, Bangladesh, with MP Sayeed Ahmed Aslam present at the scene. Hundreds of crude bombs are detonated and a restaurant and up to 25 motorcycles are set on fire before police disperse the crowd with tear gas and stun grenades.",
-   "impactScore": 72,
-   "locationName": "Zajira Upazila",
-   "lat": 23.4443,
-   "lng": 90.261,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.4443,
-     "lng": 90.261
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "AA",
-     "type": "Press",
-     "url": "https://www.aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933"
-    },
-    {
-     "name": "Prothom Alo",
-     "type": "Press",
-     "url": "https://en.prothomalo.com/bangladesh/ejwwvbv7lm"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-43ed30d2",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "아와미 리그 지지자들, 파브나구 경찰서 습격",
-   "brief": "파브나구 경찰서 습격",
-   "place": "파브나구",
-   "summary": "방글라데시 파브나구에서 아와미 리그 지지자들이 경찰서를 습격해 경찰이 진압했습니다.",
-   "details": "아와미 리그 지지자들이 파브나구 베라의 경찰서를 창과 조잡한 폭탄으로 공격하고 경찰 오토바이에 불을 질렀으며, 이에 경찰은 최루탄과 고무탄을 발사해 이들을 해산시켰습니다.",
-   "originalText": "Awami League supporters attack a police station in Bera, Pabna District, with spears and crude bombs, setting a police motorcycle on fire before police disperse them with tear gas and rubber bullets.",
-   "impactScore": 72,
-   "locationName": "파브나구",
-   "lat": 24.0667,
-   "lng": 89.625,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.0667,
-     "lng": 89.625
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "Prothom Alo",
-     "type": "Press",
-     "url": "https://en.prothomalo.com/bangladesh/id8vrv8i7x"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-8c122b87",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇲🇽"
-   ],
-   "countryCodes": [
-    "MX"
-   ],
-   "primaryCountry": "MX",
-   "title": "로스 레예스 카르텔 우두머리 사체 발견",
-   "brief": "카르텔 우두머리 사체 발견",
-   "place": "로스 레예스",
-   "summary": "멕시코 미초아칸주 로스 레예스에서 로스 레예스 카르텔의 지도자 윌리엄 페르난도 알바레스의 시신이 발견되었습니다.",
-   "details": "당국은 로스 레예스 카르텔의 지도자인 윌리엄 페르난도 알바레스의 시신을 발견했으며, 그의 사망이 이번 주 초 멕시코 미초아칸주 로스 레예스에서 카르텔 조직원 7명을 사살하고 10명을 구금한 작전의 결과였다고 확인했습니다.",
-   "originalText": "Authorities find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in Los Reyes, Michoacán, Mexico, that killed seven cartel members and had ten others detained.",
-   "impactScore": 72,
-   "locationName": "로스 레예스",
-   "lat": 19.5833,
-   "lng": -102.4667,
-   "parties": [
-    {
-     "code": "MX",
-     "name": "멕시코",
-     "flag": "🇲🇽",
-     "lat": 19.5833,
-     "lng": -102.4667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "TV Azteca {{small|in Spanish}}",
-     "type": "Press",
-     "url": "https://www.tvazteca.com/aztecanoticias/podria-ser-el-maniaco-william-fernando-alvarez-del-cartel-de-los-reyes-investigan-identidad-de-hombre-ejecutado-en-los-reyes-michoacan/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-8b77601f",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇲🇲"
-   ],
-   "countryCodes": [
-    "MM"
-   ],
-   "primaryCountry": "MM",
-   "title": "미얀마 만달레도 삔울륀서 차량 계곡 추락으로 24명 사망",
-   "brief": "차량 계곡 추락 사고",
-   "place": "삔울륀",
-   "summary": "미얀마 만달레도의 삔울륀에서 차량이 계곡으로 추락해 24명이 사망하고 14명이 부상했습니다.",
-   "details": "미얀마 만달레도 삔울륀에서 차량이 계곡으로 추락해 24명이 사망하고 14명이 부상하는 사고가 발생했습니다.",
-   "originalText": "Twenty-four people are killed and 14 others are injured after a vehicle plunges into a ravine in Pyin Oo Lwin, Mandalay Region, Myanmar.",
-   "impactScore": 68,
-   "locationName": "삔울륀",
-   "lat": 22.0345,
-   "lng": 96.4587,
-   "parties": [
-    {
-     "code": "MM",
-     "name": "미얀마",
-     "flag": "🇲🇲",
-     "lat": 22.0345,
-     "lng": 96.4587
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-41ffbe3f",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 자르칸드주 교통사고로 13명 사망",
-   "brief": "인도 교통사고 사망",
-   "place": "람가르 지구",
-   "summary": "인도 자르칸드주 람가르 지구에서 도로 교통사고로 13명이 사망하고 1명이 부상당했습니다.",
-   "details": "인도 자르칸드주 람가르 지구에서 발생한 도로 교통사고로 13명이 사망하고 다른 1명이 부상당했습니다.",
-   "originalText": "Thirteen people are killed and one other person is injured after a road accident in Ramgarh district, Jharkhand, India.",
-   "impactScore": 68,
-   "locationName": "람가르 지구",
-   "lat": 23.62,
-   "lng": 85.52,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.62,
-     "lng": 85.52
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261129/a3b12c3b98464219ad8c49a6529cb08c/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-3cc1a4d8",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "PK"
-   ],
-   "primaryCountry": "PK",
-   "title": "파키스탄 카라치 건물 붕괴 사망자 16명으로 늘어",
-   "brief": "카라치 붕괴 16명 사망",
-   "place": "카라치",
-   "summary": "파키스탄 카라치 발로치 콜로니에서 공사 중이던 6층 건물이 무너진 사고의 사망자가 16명으로 늘었다.",
-   "details": "파키스탄 카라치 발로치 콜로니에서 공사 중이던 6층 건물이 붕괴한 사고의 사망자가 16명으로 늘었다.",
-   "originalText": "The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.",
-   "impactScore": 68,
-   "locationName": "카라치",
-   "lat": 24.85,
-   "lng": 67.05,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 24.85,
-     "lng": 67.05
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-208e96f8",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 마긴다나오델노르테주 고속도로서 SUV 전복 사고",
-   "brief": "필리핀 SUV 사고",
-   "place": "다투 오딘 신수아트",
-   "summary": "필리핀 마긴다나오델노르테주에서 SUV가 충돌해 운전자를 포함해 5명이 숨지고 2명이 다쳤습니다.",
-   "details": "필리핀 마긴다나오델노르테주의 다투 오딘 신수아트 고속도로에서 남코타바토주 코로나달에서 집으로 향하던 스포츠 유틸리티 자동차(SUV)가 충돌하여 운전자를 포함한 5명이 사망하고 다른 2명이 부상을 입었습니다.",
-   "originalText": "Five people, including the driver, are killed and two others are injured after an SUV, traveling home from Koronadal, South Cotabato, crashes along a highway in Datu Odin Sinsuat, Maguindanao del Norte, Philippines.",
-   "impactScore": 68,
-   "locationName": "다투 오딘 신수아트",
-   "lat": 6.5,
-   "lng": 124.85,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 6.5,
-     "lng": 124.85
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "The Philippine Star",
-     "type": "Press",
-     "url": "https://www.philstar.com/nation/2026/11/30/2573696/5-killed-maguindanao-del-norte-highway-crash"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-0b4402b6",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇲🇩"
-   ],
-   "countryCodes": [
-    "MD"
-   ],
-   "primaryCountry": "MD",
-   "title": "몰도바 가가우지아 주지사에 무소속 스토야노글로 당선",
-   "brief": "가가우지아 주지사 선출",
-   "place": "가가우지아",
-   "summary": "몰도바 가가우지아 주지사 선거 결선 투표에서 무소속 알렉산드르 스토야노글로 후보가 당선됐다.",
-   "details": "몰도바에서 무소속 알렉산드르 스토야노글로 후보가 결선 투표에서 몰도바 공화국 사회주의당의 표도르 가가우즈 후보를 꺾고 가가우지아 주지사로 당선됐다.",
-   "originalText": "In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz.",
-   "impactScore": 62,
-   "locationName": "가가우지아",
-   "lat": 46.9777,
-   "lng": 28.322,
-   "parties": [
-    {
-     "code": "MD",
-     "name": "몰도바",
-     "flag": "🇲🇩",
-     "lat": 46.9777,
-     "lng": 28.322
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "type": "Press",
-     "url": "https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-8979f27c",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇪🇸"
-   ],
-   "countryCodes": [
-    "ES"
-   ],
-   "primaryCountry": "ES",
-   "title": "스페인 총선 국민당 제1당 차지",
-   "brief": "국민당 승리",
-   "place": "스페인",
-   "summary": "알베르토 누녜스 페이호가 이끄는 보수 성향 국민당이 스페인 의회에서 최다 의석을 차지했습니다.",
-   "details": "높은 투표율 속에 야당 지도자 알베르토 누녜스 페이호가 이끄는 보수 성향 국민당이 스페인 의회에서 최다 의석을 차지하며 페드로 산체스의 총리직을 끝낼 가능성이 높아졌습니다. 페이호는 집권을 위해 우익 포퓰리즘 정당 복스의 지지가 필요할 것으로 예상됩니다.",
-   "originalText": "Amid a high turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales, likely ending the premiership of Pedro Sánchez. Feijóo is expected to need the support of the populist right party Vox to govern.",
-   "impactScore": 62,
-   "locationName": "스페인",
-   "lat": 39.8476,
-   "lng": -3.1767,
-   "parties": [
-    {
-     "code": "ES",
-     "name": "스페인",
-     "flag": "🇪🇸",
-     "lat": 39.8476,
-     "lng": -3.1767
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
-    },
-    {
-     "name": "BBC",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
-    },
-    {
-     "name": "Razón y Saber",
-     "type": "Press",
-     "url": "https://www.razonysaber.com/en/2026/world/spain-election-2026-november-29-results/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-23f85bb4",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇭"
-   ],
-   "countryCodes": [
-    "CH"
-   ],
-   "primaryCountry": "CH",
-   "title": "스위스, 연금 및 무기 수출 등 국민투표 실시",
-   "brief": "스위스 국민투표 결과",
-   "place": "스위스",
-   "summary": "스위스에서 연금 재원 부가가치세 인상, 불꽃놀이 제한 등 4개 안건에 대한 국민투표가 실시되었습니다.",
-   "details": "스위스 시민들이 연금 재원 마련을 위한 부가가치세 인상, 소음 공해 감소를 위한 불꽃놀이 제한 제안, 부부 세금 개편, 무기 수출 규제 완화 가능성을 포함한 4가지 국민투표 안건에 투표했다. 불꽃놀이 발의안과 무기 수출 규제 완화는 가결되었으며, 부가가치세 인상과 부부 공동 과세는 부결되었다.",
-   "originalText": "Swiss citizens vote on four ballot measures, including on increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
-   "impactScore": 62,
-   "locationName": "스위스",
-   "lat": 46.8039,
-   "lng": 8.2327,
-   "parties": [
-    {
-     "code": "CH",
-     "name": "스위스",
-     "flag": "🇨🇭",
-     "lat": 46.8039,
-     "lng": 8.2327
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "AFP via MSN",
-     "type": "Press",
-     "url": "https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"
-    },
-    {
-     "name": "Swissinfo",
-     "type": "Press",
-     "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261129-88d3313c",
-   "date": "2026-11-29",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 국경수비대, 다카 등 7개 구에 120개 소대 배치",
-   "brief": "120개 소대 배치",
-   "place": "다카",
-   "summary": "방글라데시 국경수비대가 내무부 지시에 따라 다카 등 7개 구에 120개 소대를 배치했다. 고팔간지구에만 56개 소대가 투입됐다.",
-   "details": "방글라데시 국경수비대가 내무부 지시에 따라 주요 시설과 산업 지구의 경비와 감시를 강화하기 위해 다카와 다른 6개 구에 120개 소대를 배치했다. 이 가운데 56개 소대는 고팔간지구에 배치됐다.",
-   "originalText": "Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and surveillance at key installations and industrial zones.",
-   "impactScore": 45,
-   "locationName": "다카",
-   "lat": 23.7644,
-   "lng": 90.3889,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.7644,
-     "lng": 90.3889
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_29"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/news/120-bgb-platoons-deployed-dhaka-6-other-districts-4335701"
     }
    ],
    "tags": [],
