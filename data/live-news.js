@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-07T02:39:50+00:00",
+ "updatedAt": "2026-12-07T13:45:04+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261207-8a86d592",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇾"
+   ],
+   "countryCodes": [
+    "CY"
+   ],
+   "primaryCountry": "CY",
+   "title": "북키프로스 총선, 공화정당 25석 획득",
+   "brief": "북키프로스 총선 결과",
+   "place": "북키프로스",
+   "summary": "어제 치러진 북키프로스 총선에서 공화정당이 25석을 차지하며 과반에 1석 못 미쳤고, 국민통일당은 18석으로 야당이 되었다.",
+   "details": "어제 북키프로스에서 열린 선거 결과, 공화정당은 50석 중 25석을 얻어 과반에서 1석 부족한 결과를 기록했다. 국민통일당은 18석을 확보하며 야당으로 가게 되었다.",
+   "originalText": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
+   "impactScore": 62,
+   "locationName": "북키프로스",
+   "lat": 35.336,
+   "lng": 33.6541,
+   "parties": [
+    {
+     "code": "CY",
+     "name": "키프로스",
+     "flag": "🇨🇾",
+     "lat": 35.336,
+     "lng": 33.6541
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "AFP via France24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261206-89c560bc",
    "date": "2026-12-06",
@@ -77,6 +125,54 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-8746c647",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇯🇲"
+   ],
+   "countryCodes": [
+    "JM"
+   ],
+   "primaryCountry": "JM",
+   "title": "미군, 카리브해 마약 밀매 연루 의혹 선박 공습",
+   "brief": "마약 선박 공습",
+   "place": "카리브 제도",
+   "summary": "미군이 카리브 제도에서 마약 밀매 연루 의혹 선박을 공습해 2명이 사망했습니다.",
+   "details": "미군이 카리브 제도에서 마약 밀매와 연관된 것으로 알려진 선박을 상대로 공습을 감수하여 탑승자 2명이 사망했습니다.",
+   "originalText": "The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+   "impactScore": 72,
+   "locationName": "카리브 제도",
+   "lat": 14.5256,
+   "lng": -75.8183,
+   "parties": [
+    {
+     "code": "JM",
+     "name": "자메이카",
+     "flag": "🇯🇲",
+     "lat": 14.5256,
+     "lng": -75.8183
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "DW",
+     "type": "Press",
+     "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
     }
    ],
    "tags": [],
@@ -227,6 +323,107 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261206-3eec130a",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "파리드푸르구 폭력 충돌로 1명 사망",
+   "brief": "방글라데시 충돌",
+   "place": "방글라데시",
+   "summary": "방글라데시 파리드푸르구에서 정파 간 충돌로 1명이 사망하고 20~25명이 부상당했습니다.",
+   "details": "방글라데시 파리드푸르구의 살타 우파질라에서 양파 경작 농지와 지역 패권을 차지하기 위한 권력 다툼 속에서 방글라데시 민족주의당과 아와미 연맹 지지자들이 현지 제조 무기를 동원해 충돌한 결과, 최소 1명이 사망하고 20~25명이 부상당했으며 여러 채의 주택이 파손되었습니다.",
+   "originalText": "At least one person is killed, 20-25 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.5583,
+   "lng": 90.0833,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5583,
+     "lng": 90.0833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-f2c6e597",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 대학교서 정부 계획 항의 시위 충돌",
+   "brief": "다카 대학교 시위 충돌",
+   "place": "다카",
+   "summary": "방글라데시 다카의 한 대학교에서 정부의 비서실 이전 계획에 반대하는 시위 중 경찰과 충돌이 발생해 다수의 부상자와 체포자가 나왔다.",
+   "details": "방글라데시 다카의 Sher-e-Bangla Nagar에 위치한 Sher-e-Bangla Agricultural University에서 정부의 Bangladesh Secretariat 이전 계획에 반대하는 시위가 벌어졌다. 이 과정에서 경찰이 섬광탄과 최루제를 발사하며 시위대와 충돌해 최소 20~30명의 학생과 교사가 부상당하고 여러 명이 구금되었다.",
+   "originalText": "At least 20-30 students and teachers are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
+   "impactScore": 72,
+   "locationName": "다카",
+   "lat": 23.7714,
+   "lng": 90.3754,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7714,
+     "lng": 90.3754
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816"
+    },
+    {
+     "name": "New Age",
+     "type": "Press",
+     "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261206-47ea27d9",
    "date": "2026-12-06",
    "time": "",
@@ -317,6 +514,86 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-f0b8b077",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇺",
+    "🇨🇦",
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "CU",
+    "CA",
+    "US"
+   ],
+   "primaryCountry": "CU",
+   "title": "캐나다인 조종사, 미국 에버글레이즈서 추락 실종",
+   "brief": "캐나다인 조종사 추락 실종",
+   "place": "에버글레이즈 국립공원",
+   "summary": "쿠바 아바나 상공에서 전단을 살포한 캐나다인 조종사가 미국 플로리다주 에버글레이즈 국립공원에서 비행기 추락 후 실종되었습니다.",
+   "details": "미국 언론 보도에 따르면, 12월 4일 쿠바 아바나 상공에서 정치적 변화를 촉구하는 전단을 배포했던 캐나다인 조종사가 미국 플로리다주의 에버글레이즈 국립공원에서 자신의 항공기가 추락한 뒤 실종되었습니다.",
+   "originalText": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida, U.S.",
+   "impactScore": 68,
+   "locationName": "에버글레이즈 국립공원",
+   "lat": 23.1367,
+   "lng": -82.3589,
+   "parties": [
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 23.1367,
+     "lng": -82.3589
+    },
+    {
+     "code": "CA",
+     "name": "캐나다",
+     "flag": "🇨🇦",
+     "lat": 56.7978,
+     "lng": -98.3406
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-f0b8b077",
+     "startLat": 56.7978,
+     "startLng": -98.3406,
+     "endLat": 23.1367,
+     "endLng": -82.3589,
+     "sourceName": "캐나다",
+     "targetName": "쿠바",
+     "sourceFlag": "🇨🇦",
+     "targetFlag": "🇨🇺",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/pilot-who-dropped-leaflets-over-cuba-missing-after-crash-us-media"
     }
    ],
    "tags": [],
@@ -571,7 +848,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
     },
     {
-     "name": "Arab News",
+     "name": "AFP via Arab News",
      "type": "Press",
      "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406"
     }
@@ -645,6 +922,91 @@ window.LIVE_NEWS = {
      "name": "ESPN",
      "type": "Press",
      "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-eb4ed8be",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸",
+    "🇨🇭",
+    "🇧🇷"
+   ],
+   "countryCodes": [
+    "US",
+    "CH",
+    "BR"
+   ],
+   "primaryCountry": "US",
+   "title": "오더마트, 월드컵 남자 대회전 우승",
+   "brief": "알파인 스키 우승",
+   "place": "비버크릭",
+   "summary": "스위스의 마르코 오더마트가 미국 비버크릭에서 열린 알파인 스키 월드컵 남자 대회전에서 우승하며 통산 56승을 달성했다.",
+   "details": "알파인 스키에서 스위스의 마르코 오더마트가 미국 콜로라도주 비버크릭에서 열린 남자 대회전에서 우승하여 브라질의 루카스 피녜이루 브라텡을 꺾고 통산 56번째 월드컵 승리로 스위스 신기록을 세웠다.",
+   "originalText": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, United States, defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
+   "impactScore": 45,
+   "locationName": "비버크릭",
+   "lat": 39.605,
+   "lng": -106.5153,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 39.605,
+     "lng": -106.5153
+    },
+    {
+     "code": "CH",
+     "name": "스위스",
+     "flag": "🇨🇭",
+     "lat": 46.8039,
+     "lng": 8.2327
+    },
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -14.2619,
+     "lng": -54.3586
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-eb4ed8be",
+     "startLat": 46.8039,
+     "startLng": 8.2327,
+     "endLat": 39.605,
+     "endLng": -106.5153,
+     "sourceName": "스위스",
+     "targetName": "미국",
+     "sourceFlag": "🇨🇭",
+     "targetFlag": "🇺🇸",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/odermatt-takes-giant-slalom-title-beaver-creek"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/sports/odermatt-beats-pinheiro-braathen-beaver-creek-giant-slalom-win-sets-swiss-record-2026-12-06/"
     }
    ],
    "tags": [],
@@ -1685,6 +2047,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261204-e951822e",
+   "date": "2026-12-04",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇷"
+   ],
+   "countryCodes": [
+    "BR"
+   ],
+   "primaryCountry": "BR",
+   "title": "브라질 법원, 성인 인증 사용자 대상 디스코드 라이브스트리밍 허용",
+   "brief": "디스코드 라이브스트리밍 허용",
+   "place": "브라질",
+   "summary": "브라질 연방 법원이 성인 인증된 사용자에 한해 소셜 미디어 디스코드의 라이브스트리밍 서비스 재개를 잠정 허용했습니다.",
+   "details": "브라질 연방 법원은 13세 소녀의 자살 사건 이후 2026년 8월 내려졌던 전국적 서비스 중단 조치 이후, 성인으로 인증된 사용자들에 한해서만 소셜 미디어 디스코드의 라이브스트리밍 서비스 재개를 잠정적으로 허용했습니다.",
+   "originalText": "A Brazilian federal court provisionally authorizes social platform Discord to resume live streaming services exclusively for users verified as adults, following a nationwide suspension imposed in August 2026 after a 13-year-old girl died by suicide.",
+   "impactScore": 45,
+   "locationName": "브라질",
+   "lat": -14.2619,
+   "lng": -54.3586,
+   "parties": [
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -14.2619,
+     "lng": -54.3586
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
+    },
+    {
+     "name": "AFP via The Manila Times",
+     "type": "Press",
+     "url": "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261204-12927b0a",
    "date": "2026-12-04",
    "time": "",
@@ -1851,6 +2261,59 @@ window.LIVE_NEWS = {
      "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261203-3b7605de",
+   "date": "2026-12-03",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 실렛 쇼핑몰 화재로 3명 사망",
+   "brief": "실렛 쇼핑몰 화재",
+   "place": "실렛",
+   "summary": "방글라데시 실렛의 한 쇼핑몰에서 화재가 발생해 최소 3명이 숨지고 15명이 부상했습니다.",
+   "details": "방글라데시 실렛의 한 쇼핑몰에서 화재가 발생해 창문으로 뛰어내려 탈출한 사람들을 포함해 최소 3명이 사망하고 15명이 부상했습니다.",
+   "originalText": "At least 3 people are killed and 15 other are injured, including several who jumped from windows to escape, after a fire breaks out in a shopping mall in Sylhet, Bangladesh.",
+   "impactScore": 74,
+   "locationName": "실렛",
+   "lat": 24.9,
+   "lng": 91.8667,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 24.9,
+     "lng": 91.8667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed"
+    },
+    {
+     "name": "New Age",
+     "type": "Press",
+     "url": "https://www.newagebd.net/post/country/325782/another-victim-of-sylhet-shopping-mall-fire-dies-death-toll-reaches-three"
     }
    ],
    "tags": [],
@@ -2094,59 +2557,6 @@ window.LIVE_NEWS = {
      "name": "ITV",
      "type": "Press",
      "url": "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-1c51d409",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 실렛 쇼핑몰 화재로 1명 사망",
-   "brief": "실렛 쇼핑몰 화재",
-   "place": "실렛",
-   "summary": "방글라데시 실렛의 한 쇼핑몰에서 화재가 발생해 1명이 숨지고 15명이 부상을 입었습니다.",
-   "details": "방글라데시 실렛의 한 쇼핑몰에서 화재가 발생해 창문으로 뛰어내려 탈출한 사람들을 포함하여 최소 1명이 사망하고 15명이 부상을 입었습니다.",
-   "originalText": "At least one person is killed and 15 people are injured, including several who jumped from windows to escape, after a fire breaks out in a shopping mall in Sylhet, Bangladesh.",
-   "impactScore": 68,
-   "locationName": "실렛",
-   "lat": 24.9,
-   "lng": 91.8667,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.9,
-     "lng": 91.8667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/accidents-and-fires/news/youth-injured-sylhet-market-fire-dies-4339906"
     }
    ],
    "tags": [],
