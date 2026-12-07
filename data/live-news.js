@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-06T20:41:03+00:00",
+ "updatedAt": "2026-12-07T02:39:50+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,7 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261206-df4535f9",
+   "id": "wiki-20261206-89c560bc",
    "date": "2026-12-06",
    "time": "",
    "category": "conflict",
@@ -26,12 +26,12 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "PS",
-   "title": "가자 공습으로 어린이 포함 팔레스타인인 6명 사망",
-   "brief": "가자 공습 사망",
+   "title": "이스라엘 공습으로 가자서 6명 사망",
+   "brief": "가자 공습으로 6명 사망",
    "place": "가자",
-   "summary": "가자 지구 건물을 향한 이스라엘의 공습으로 어린이를 포함해 6명이 사망하고 9명이 부상당했습니다.",
-   "details": "가자 지구 가자 시티의 한 건물을 겨냥한 이스라엘의 공습으로 Nafez Sabih와 어린이 2명을 포함한 6명의 팔레스타인인이 사망하고 9명이 부상당했습니다. Sabih는 이스라엘-하마스 전쟁 발발 이후 암살당한 5번째 이즈 앗딘 알카삼 여단 지휘관입니다.",
-   "originalText": "Six Palestinians, including Nafez Sabih and two children, are killed and nine more injured in an Israeli airstrike against a building in Gaza City, Gaza Strip. Sabih is the fifth Al-Qassam Brigades' commander who has been assassinated since the start of the Gaza war.",
+   "summary": "이스라엘의 가자 공습으로 어린이 2명을 포함해 팔레스타인인 6명이 사망하고 9명이 부상당했습니다.",
+   "details": "나페즈 사비와 어린이 2명을 포함한 팔레스타인인 6명이 가자의 한 건물을 겨냥한 이스라엘의 공습으로 사망하고 9명이 부상당했습니다. 사비는 전쟁 발발 이후 암살당한 5번째 알카삼 여단 지휘관입니다.",
+   "originalText": "Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades' commander to be assassinated since the start of the war.",
    "impactScore": 72,
    "locationName": "가자",
    "lat": 31.5075,
@@ -54,7 +54,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261206-df4535f9",
+     "id": "arc-wiki-20261206-89c560bc",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.5075,
@@ -83,6 +83,102 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261206-0cdc4d8a",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 플래토주 무장 괴한 습격으로 최소 72명 사망",
+   "brief": "나이지리아 습격",
+   "place": "플래토주",
+   "summary": "나이지리아 플래토주에서 무장 괴한들의 동시 습격으로 최소 72명이 사망하고 1천 채 이상의 주택이 파괴되었습니다.",
+   "details": "나이지리아 플래토주 전역에서 마스크를 쓴 무장 괴한들이 동시 습격하여 최소 72명이 사망하고 1,000채가 넘는 주택이 파괴되었으며, 배후를 자처한 단체는 아직 없습니다.",
+   "originalText": "Masked gunmen kill at least 72 people and destroy over 1,000 homes in simultaneous attacks across Plateau State, Nigeria, with no group claiming responsibility.",
+   "impactScore": 72,
+   "locationName": "플래토주",
+   "lat": 9.1667,
+   "lng": 9.75,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 9.1667,
+     "lng": 9.75
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-85364e2f",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇴"
+   ],
+   "countryCodes": [
+    "SO"
+   ],
+   "primaryCountry": "SO",
+   "title": "소말리아 바이다보 교전으로 1명 사망",
+   "brief": "바이다보 교전 발생",
+   "place": "바이다보",
+   "summary": "소말리아 바이다보에서 정부군과 전 대통령 지지 세력 간 교전으로 1명이 사망하고 28명이 부상당했습니다.",
+   "details": "소말리아 남서부주 바이다보에서 정부군과 압디아지즈 라프타가린 전 주 대통령의 충성파 간의 전투로 1명이 사망하고 다른 28명이 부상을 입었습니다.",
+   "originalText": "One person is killed and 28 others are wounded in fighting between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia.",
+   "impactScore": 72,
+   "locationName": "바이다보",
+   "lat": 3.1167,
+   "lng": 43.65,
+   "parties": [
+    {
+     "code": "SO",
+     "name": "소말리아",
+     "flag": "🇸🇴",
+     "lat": 3.1167,
+     "lng": 43.65
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261206-9b387339",
    "date": "2026-12-06",
    "time": "",
@@ -95,14 +191,14 @@ window.LIVE_NEWS = {
     "SD"
    ],
    "primaryCountry": "SD",
-   "title": "니아라 공항서 일류신 Il-76TD 화물기 파괴",
-   "brief": "니아라 공항 화물기 파괴",
-   "place": "니아라 공항",
-   "summary": "신속지원군 소유로 추정되는 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 뒤 파괴되었습니다.",
-   "details": "신속지원군 소유로 전해진 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 후에 파괴되었습니다.",
+   "title": "니아라 공항서 신속지원군 소속 화물기 파괴",
+   "brief": "화물기 파괴",
+   "place": "니아라",
+   "summary": "신속지원군 소속으로 알려진 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 뒤 파괴되었습니다.",
+   "details": "신속지원군 소속으로 전해진 일류신 Il-76TD 화물기 한 대가 니아라 공항에 착륙한 이후 파괴되었습니다.",
    "originalText": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
    "impactScore": 72,
-   "locationName": "니아라 공항",
+   "locationName": "니아라",
    "lat": 12.0536,
    "lng": 24.9561,
    "parties": [
@@ -131,7 +227,103 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-139285ef",
+   "id": "wiki-20261206-47ea27d9",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇨"
+   ],
+   "countryCodes": [
+    "EC"
+   ],
+   "primaryCountry": "EC",
+   "title": "에콰도르 산토도밍고데로스차칠라스주 산사태로 어린이 5명 사망",
+   "brief": "에콰도르 산사태 사망",
+   "place": "에콰도르",
+   "summary": "에콰도르 산토도밍고데로스차칠라스주의 누에보 이스라엘에서 폭우로 인한 산사태가 발생해 어린이 최소 5명이 숨졌습니다.",
+   "details": "에콰도르 산토도밍고데로스차칠라스주의 누에보 이스라엘에서 슈퍼 엘니뇨로 인한 전국의 위험한 기상 경보 속 폭우로 산사태가 발생해 적어도 5명의 어린이가 숨졌습니다.",
+   "originalText": "At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas Province, Ecuador, amid a national alert of dangerous weather due to the super El Niño.",
+   "impactScore": 68,
+   "locationName": "에콰도르",
+   "lat": -0.3333,
+   "lng": -79.25,
+   "parties": [
+    {
+     "code": "EC",
+     "name": "에콰도르",
+     "flag": "🇪🇨",
+     "lat": -0.3333,
+     "lng": -79.25
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-5bbe5b51",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇩"
+   ],
+   "countryCodes": [
+    "ID"
+   ],
+   "primaryCountry": "ID",
+   "title": "인도네시아 동자와주 시장 건물 붕괴로 2명 사망",
+   "brief": "시장 건물 붕괴",
+   "place": "싱고사리",
+   "summary": "인도네시아 동자와주 말랑군 싱고사리에서 시장 건물 일부가 붕괴되어 2명이 사망했습니다.",
+   "details": "인도네시아 동자와주 말랑군 싱고사리에서 시장 건물의 한 부분이 붕괴되면서 2명이 사망했습니다.",
+   "originalText": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
+   "impactScore": 68,
+   "locationName": "싱고사리",
+   "lat": -7.8925,
+   "lng": 112.6658,
+   "parties": [
+    {
+     "code": "ID",
+     "name": "인도네시아",
+     "flag": "🇮🇩",
+     "lat": -7.8925,
+     "lng": 112.6658
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-64976863",
    "date": "2026-12-06",
    "time": "",
    "category": "treaty",
@@ -144,11 +336,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "GM",
    "title": "감비아 대선, 아다마 바로 대통령 3선 확정",
-   "brief": "감비아 대선 결과",
+   "brief": "감비아 대선 바로 승리",
    "place": "감비아",
-   "summary": "감비아 선거위원회는 아다마 바로 대통령이 3선에 성공했다고 발표했다.",
-   "details": "감비아 선거위원회는 현직 대통령이자 국가인민당(National People's Party) 대표인 아다마 바로가 통일민주당(United Democratic Party) 대표 우사이누 다르보를 꺾고 임기 3선을 확보했다고 선언했다.",
-   "originalText": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow secured a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
+   "summary": "감비아 선거관리위원회가 아다마 바로 대통령의 3선 승리를 선언했습니다.",
+   "details": "감비아 선거관리위원회는 현직 대통령이자 국가인민당(National People's Party) 대표인 아다마 바로가 통일민주당(United Democratic Party) 대표 우사이누 다르보를 꺾고 임기 3선을 차지했다고 선언했습니다.",
+   "originalText": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
    "impactScore": 62,
    "locationName": "감비아",
    "lat": 13.5034,
@@ -184,7 +376,78 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-e67fcc0e",
+   "id": "wiki-20261206-3b805b9a",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "가디 아이젠코트, 정부 구성 의사 표명",
+   "brief": "정부 구성 의사 표명",
+   "place": "이스라엘",
+   "summary": "가디 아이젠코트 정치인이 이츠하크 헤르초그 이스라엘 대통령에게 정부를 구성할 수 있다고 알렸습니다.",
+   "details": "야샤르의 가디 아이젠코트 정치인은 이츠하크 헤르초그 이스라엘 대통령에게 자신이 크네세트에서 정부를 구성하고 총리가 될 수 있는 위치에 있다고 알렸다.",
+   "originalText": "Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in the Knesset and become prime minister.",
+   "impactScore": 62,
+   "locationName": "이스라엘",
+   "lat": 31.7767,
+   "lng": 35.2053,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.7767,
+     "lng": 35.2053
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-3b805b9a",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.7767,
+     "endLng": 35.2053,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "Times Now",
+     "type": "Press",
+     "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-2a05287b",
    "date": "2026-12-06",
    "time": "",
    "category": "treaty",
@@ -196,12 +459,12 @@ window.LIVE_NEWS = {
     "CY"
    ],
    "primaryCountry": "CY",
-   "title": "북키프로스 조기 총선 실시",
+   "title": "북키프로스, 연정 불안으로 조기 총선 실시",
    "brief": "북키프로스 조기 총선",
    "place": "키프로스",
-   "summary": "연립정부 불안정으로 튀르키예계 키프로스인이 50석의 지역 의회 조기 총선에서 투표를 진행합니다.",
-   "details": "Filo Jet이 30월 30일에 침몰한 이후 연립정부 내의 불안정으로 인해 앞당겨진 50석 규모의 지역 의회 조기 총선을 위해 북키프로스의 튀르키예계 키프로스인들이 투표를 실시합니다.",
-   "originalText": "Turkish Cypriots in Northern Cyprus vote in early parliamentary elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
+   "summary": "연정 불안으로 8월 30일 필로 제트호 침몰 이후 조기 총선이 실시되어 튀르키예계 키프로스인들이 의회 50석을 두고 투표합니다.",
+   "details": "북키프로스의 튀르키예계 키프로스인들이 지역 의회 50석을 위한 조기 선거에 투표합니다. 이번 선거는 8월 30일 필로 제트호의 침몰 이후 연립정부 내의 불안정성으로 인해 앞당겨졌습니다.",
+   "originalText": "Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
    "impactScore": 62,
    "locationName": "키프로스",
    "lat": 35.1908,
@@ -237,38 +500,70 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-f2e02178",
+   "id": "wiki-20261206-d46e05b4",
    "date": "2026-12-06",
    "time": "",
-   "category": "treaty",
-   "type": "treaty",
+   "category": "other",
+   "type": "other",
    "flags": [
-    "🇵🇸"
+    "🇱🇰",
+    "🇨🇳",
+    "🇻🇳"
    ],
    "countryCodes": [
-    "PS"
+    "LK",
+    "CN",
+    "VN"
    ],
-   "primaryCountry": "PS",
-   "title": "가디 아이젠코트, 정부 구성 의사 밝혀",
-   "brief": "정부 구성 의사 표명",
-   "place": "이스라엘",
-   "summary": "가디 아이젠코트는 이스라엘 대통령에게 크네세트에서 정부를 구성할 수 있다고 조언했다.",
-   "details": "가디 아이젠코트는 이스라엘 대통령 이츠하크 헤르초그에게 크네세트에서 정부를 구성하여 이스라엘 총리가 될 수 있는 위치에 있다고 조언했다.",
-   "originalText": "Gadi Eisenkot has advised the President of Israel Isaac Herzog that he is in a position to form a government in the Knesset and become the Prime Minister of Israel.",
-   "impactScore": 62,
-   "locationName": "이스라엘",
-   "lat": 31.7767,
-   "lng": 35.2053,
+   "primaryCountry": "LK",
+   "title": "스리랑카 콜롬보서 스캠 센터 급습... 외국인 120명 체포",
+   "brief": "스리랑카 스캠 센터 단속",
+   "place": "콜롬보",
+   "summary": "스리랑카 경찰이 콜롬보의 한 스캠 센터를 급습해 중국인, 베트남인 등 외국인 120명을 체포했습니다.",
+   "details": "스리랑카 경찰은 콜롬보에 위치한 의심스러운 스캠 센터를 급습하여 중국인 39명, 베트남인 79명, 캄보디아인 2명을 포함한 120명의 외국 국적자를 체포했습니다.",
+   "originalText": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
+   "impactScore": 45,
+   "locationName": "콜롬보",
+   "lat": 6.9344,
+   "lng": 79.8428,
    "parties": [
     {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.7767,
-     "lng": 35.2053
+     "code": "LK",
+     "name": "스리랑카",
+     "flag": "🇱🇰",
+     "lat": 6.9344,
+     "lng": 79.8428
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    },
+    {
+     "code": "VN",
+     "name": "베트남",
+     "flag": "🇻🇳",
+     "lat": 15.9759,
+     "lng": 105.7529
     }
    ],
-   "arcs": [],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-d46e05b4",
+     "startLat": 36.8706,
+     "startLng": 104.3508,
+     "endLat": 6.9344,
+     "endLng": 79.8428,
+     "sourceName": "중국",
+     "targetName": "스리랑카",
+     "sourceFlag": "🇨🇳",
+     "targetFlag": "🇱🇰",
+     "label": "",
+     "relationType": ""
+    }
+   ],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -276,9 +571,151 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
     },
     {
-     "name": "Times Now",
+     "name": "Arab News",
      "type": "Press",
-     "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500"
+     "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-e4ac325c",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇬🇧",
+    "🇦🇪"
+   ],
+   "countryCodes": [
+    "GB",
+    "AE"
+   ],
+   "primaryCountry": "GB",
+   "title": "막스 페르스타펀, 2026 아부다비 그랑프리 우승",
+   "brief": "아부다비 그랑프리 우승",
+   "place": "아부다비",
+   "summary": "오라클 레드불 레이싱 소속 막스 페르스타펀이 2026 아부다비 그랑프리에서 우승하며 야스 마리나 서킷 최다승 신기록을 세웠다.",
+   "details": "포뮬러 원 레이싱에서 오라클 레드불 레이싱 드라이버 막스 페르스타펀이 2026 아부다비 그랑프리에서 통산 6번째 우승을 차지하며, 아랍에미리트 아부다비 야스섬의 야스 마리나 서킷에서 루이스 해밀턴이 세웠던 5회 우승의 세계 기록을 경신했다.",
+   "originalText": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi, United Arab Emirates.",
+   "impactScore": 45,
+   "locationName": "아부다비",
+   "lat": 52.0081,
+   "lng": -0.6925,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 52.0081,
+     "lng": -0.6925
+    },
+    {
+     "code": "AE",
+     "name": "아랍에미리트",
+     "flag": "🇦🇪",
+     "lat": 24.2762,
+     "lng": 53.9882
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-e4ac325c",
+     "startLat": 24.2762,
+     "startLng": 53.9882,
+     "endLat": 52.0081,
+     "endLng": -0.6925,
+     "sourceName": "아랍에미리트",
+     "targetName": "영국",
+     "sourceFlag": "🇦🇪",
+     "targetFlag": "🇬🇧",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "ESPN",
+     "type": "Press",
+     "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-aa58ba6b",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇳",
+    "🇭🇺"
+   ],
+   "countryCodes": [
+    "CN",
+    "HU"
+   ],
+   "primaryCountry": "CN",
+   "title": "세계 수영 선수권 베이징 대회에서 5개 신기록",
+   "brief": "세계 수영 신기록",
+   "place": "베이징시",
+   "summary": "중국 베이징에서 열린 세계 수영 선수권 대회에서 미국과 헝가리 선수들이 5개의 세계 기록을 경신했습니다.",
+   "details": "중국 베이징시에서 열린 세계 쇼트 코스 수영 선수권 대회에서 미국과 헝가리 수영 선수들이 여자 50m 자유형, 남녀 배영 200m, 남녀 4×100m 혼계영 종목에서 5개의 세계 기록을 경신했습니다.",
+   "originalText": "In competitive swimming, American and Hungarian swimmers break five world records in women's 50-metre freestyle, men's and women's 200-metre backstroke, and men's and women's 4×100-metre medley relays at the World Aquatics Swimming Championships (25m) in Beijing, China.",
+   "impactScore": 45,
+   "locationName": "베이징시",
+   "lat": 39.9067,
+   "lng": 116.3975,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 39.9067,
+     "lng": 116.3975
+    },
+    {
+     "code": "HU",
+     "name": "헝가리",
+     "flag": "🇭🇺",
+     "lat": 47.1917,
+     "lng": 19.4564
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-aa58ba6b",
+     "startLat": 47.1917,
+     "startLng": 19.4564,
+     "endLat": 39.9067,
+     "endLng": 116.3975,
+     "sourceName": "헝가리",
+     "targetName": "중국",
+     "sourceFlag": "🇭🇺",
+     "targetFlag": "🇨🇳",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing"
     }
    ],
    "tags": [],
@@ -297,23 +734,23 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 광산서 무장 괴한 총격… 외국인 포함 8명 사망",
-   "brief": "파키스탄 광산 피습",
+   "title": "파키스탄 광산 인질극 및 총격전으로 16명 사망",
+   "brief": "광산 인질극 발생",
    "place": "발루치스탄주",
-   "summary": "파키스탄 발루치스탄주의 레코 디크 광산에서 무장 괴한들의 총격과 인질극으로 외국인을 포함해 8명이 사망했습니다.",
-   "details": "발루치스탄 해방전선 무장 괴한들이 파키스탄 발루치스탄주의 Rikodiq Mine에서 총격을 가하고 볼모로 삼아 외국인 3명을 포함해 8명을 살해하고 14명을 부상 입혔다. 이어지는 총격전에서 7명의 공격수와 군인 1명도 사망했다.",
+   "summary": "발루치스탄 해방전선 무장대원의 리코디크 광산 인질극과 총격전으로 외국인 3명을 포함해 16명이 사망했다.",
+   "details": "Balochistan Liberation Front 무장대원들이 파키스탄 발루치스탄주의 Rikodiq Mine에서 총격을 가하고 볼모로 잡으며 외국인 3명을 포함해 8명이 사망하고 14명이 부상당했다. 이어진 총격전에서 7명의 공격수와 군인 1명도 사망했다.",
    "originalText": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
    "impactScore": 72,
    "locationName": "발루치스탄주",
-   "lat": 29,
-   "lng": 62.405,
+   "lat": 27.7,
+   "lng": 65.7,
    "parties": [
     {
      "code": "PK",
      "name": "파키스탄",
      "flag": "🇵🇰",
-     "lat": 29,
-     "lng": 62.405
+     "lat": 27.7,
+     "lng": 65.7
     }
    ],
    "arcs": [],
@@ -573,7 +1010,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261205-e5fc4e1d",
+   "id": "wiki-20261205-e349fc82",
    "date": "2026-12-05",
    "time": "",
    "category": "other",
@@ -585,12 +1022,12 @@ window.LIVE_NEWS = {
     "FR"
    ],
    "primaryCountry": "FR",
-   "title": "1892년 파리 인간 동물원 희생자 유해 귀환",
-   "brief": "유해 귀환 및 매장",
+   "title": "파리 인간 동물원 희생자 유해, 프랑스령 기아나로 송환",
+   "brief": "유해 송환 및 매장",
    "place": "이라쿠보",
-   "summary": "파리 인간 동물원에서 사망한 아메리카 원주민 6명의 유해가 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
-   "details": "1892년 프랑스 파리의 인간 동물원에서 전시되다 사망한 칼리나족과 아라와크족 아메리카 원주민 6명의 유해가 인류 박물관에서 송환되어 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
-   "originalText": "The remains of six Amerindians of the Kalina and Arawak peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
+   "summary": "1892년 파리 인간 동물원에서 사망한 칼리나족과 로코노족 아메리카 원주민 6명의 유해가 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
+   "details": "1892년 파리 프랑스의 인간 동물원에서 전시되다 사망한 칼리나족과 로코노족 아메리카 원주민 6명의 유해가 인류 박물관에서 송환되어 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
+   "originalText": "The remains of six Amerindians of the Kalina and Lokono peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
    "impactScore": 45,
    "locationName": "이라쿠보",
    "lat": 48.8567,
@@ -4277,825 +4714,6 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/sports/mlb-lock-out-players-after-labor-talks-fail-produce-deal-2026-12-02/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-1945b24c",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "PS"
-   ],
-   "primaryCountry": "PS",
-   "title": "가자지구 이스라엘 공습으로 여성 등 사망",
-   "brief": "가자지구 공습 사망",
-   "place": "가자지구",
-   "summary": "이스라엘의 포격과 드론 공습으로 팔레스타인 가자지구에서 여성, 3세 여아, 14세 소년 등 3명이 사망했습니다.",
-   "details": "가자지구 민방위대에 따르면, 칸유니스에서 이스라엘의 포격으로 여성과 3세 딸이 사망했으며, 데이르알발라주의 알자와이다에서는 별도의 이스라엘 드론 공습으로 14세 소년이 사망했습니다.",
-   "originalText": "Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in Az-Zawayda, Deir al-Balah Governorate.",
-   "impactScore": 72,
-   "locationName": "가자지구",
-   "lat": 31.3444,
-   "lng": 34.3031,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.3444,
-     "lng": 34.3031
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-c509117c",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "SA",
-   "title": "사우디 아시르주 후티 미사일 공격으로 60명 사망",
-   "brief": "후티 미사일 사우디 타격",
-   "place": "아시르주",
-   "summary": "사우디아라비아 아시르주에서 후티의 미사일 공격으로 예멘 군부대원 60명이 사망하고 150명 이상이 부상했다.",
-   "details": "사우디아라비아 아시르주에서 발생한 후티의 예멘 군부대 미사일 공격으로 60명의 군인이 사망하고 150명 이상이 부상했습니다.",
-   "originalText": "A Houthi missile attack on a Yemeni military unit in Asir, Saudi Arabia, kills 60 soldiers and injures more than 150 others.",
-   "impactScore": 72,
-   "locationName": "아시르주",
-   "lat": 19,
-   "lng": 43,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 19,
-     "lng": 43
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261130-c509117c",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 19,
-     "endLng": 43,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-to-afp"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-95f9ce22",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇯🇲"
-   ],
-   "countryCodes": [
-    "JM"
-   ],
-   "primaryCountry": "JM",
-   "title": "미군의 카리브해 마약 선박 공습으로 6명 사망",
-   "brief": "카리브해 공습 사망",
-   "place": "카리브해",
-   "summary": "카리브해의 마약 의심 선박을 향한 미군의 공습으로 6명이 숨지며 누적 사망자는 246명이 되었습니다.",
-   "details": "카리브해에서 마약 밀매 용의 선박을 상대로 한 미군의 공습으로 6명이 사망했으며, 이번 공격으로 공습 시작 이후 사망한 총인원은 246명으로 늘어났습니다.",
-   "originalText": "Six people are killed in an American airstrike against an alleged drug boat in the Caribbean Sea, bringing the total number of people killed since the strikes began to 246.",
-   "impactScore": 72,
-   "locationName": "카리브해",
-   "lat": 15,
-   "lng": -75,
-   "parties": [
-    {
-     "code": "JM",
-     "name": "자메이카",
-     "flag": "🇯🇲",
-     "lat": 15,
-     "lng": -75
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-62e941ea",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇩"
-   ],
-   "countryCodes": [
-    "SD"
-   ],
-   "primaryCountry": "SD",
-   "title": "수단군, 청나일주서 방공시스템 파괴 주장",
-   "brief": "청나일주 충돌",
-   "place": "청나일주",
-   "summary": "수단군은 청나일주에서 FB-10 방공시스템을 파괴했다고 밝혔으며, 신속지원군은 이 지역의 한 마을을 장악했다고 주장했습니다.",
-   "details": "수단군은 청나일주 지역에서 FB-10 방공시스템을 파괴했다고 밝혔습니다. 추가로 신속지원군은 이 지역의 한 마을을 장악했다고 밝혔습니다.",
-   "originalText": "The Sudanese Army says that it has destroyed a FB-10 air defence system in the Blue Nile region. Additionally, the Rapid Support Forces says that they have seized control of a town in the region.",
-   "impactScore": 72,
-   "locationName": "청나일주",
-   "lat": 11.2667,
-   "lng": 34.0667,
-   "parties": [
-    {
-     "code": "SD",
-     "name": "수단",
-     "flag": "🇸🇩",
-     "lat": 11.2667,
-     "lng": 34.0667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "Sudan Tribune",
-     "type": "Press",
-     "url": "https://sudantribune.com/article/321812"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-30f3268d",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 정당 충돌로 주택과 상점 파괴",
-   "brief": "방글라데시 정당 충돌",
-   "place": "랑가발리 우파질라",
-   "summary": "방글라데시 민족주의당과 아와미 연맹 간의 충돌로 주택과 상점이 파괴 및 방화되었습니다.",
-   "details": "방글라데시 파투아칼리구 랑가발리 우파질라에서 방글라데시 민족주의당과 아와미 연맹 간의 충돌이 발생한 후, 정부 쉼터 프로젝트의 주택 20~25채와 여러 상점이 파괴, 약탈 및 방화되었으며 이 과정에서 유니언 파리샤드 회의실도 불탔습니다.",
-   "originalText": "Between 20 and 25 houses in a government shelter project and multiple shops are vandalised, looted, and set on fire in Rangabali Upazila, Patuakhali District, Bangladesh, following clashes between the Bangladesh Nationalist Party and the Awami League, during which a union parishad hall room is also burned.",
-   "impactScore": 72,
-   "locationName": "랑가발리 우파질라",
-   "lat": 21.9333,
-   "lng": 90.4333,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 21.9333,
-     "lng": 90.4333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "Prothom Alo",
-     "type": "Press",
-     "url": "https://en.prothomalo.com/bangladesh/crime-and-law/t9atfkbjfv"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-15fa83bd",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 문시간지구 아와미 연맹 시위",
-   "brief": "아와미 연맹 시위",
-   "place": "문시간지구",
-   "summary": "아와미 연맹원들이 경찰에 화염병을 던지고 도로를 봉쇄했으며, 경찰은 산탄총으로 해산했습니다.",
-   "details": "문시간지구의 가자리야 우파질라에서 아와미 연맹 회원들이 경찰을 향해 휘발유 폭탄과 사제 폭탄을 던지고 나무를 쓰러뜨려 다카-치타공 고속도로를 봉쇄했으며, 이에 경찰이 이들을 해산하기 위해 산탄총을 발사했다.",
-   "originalText": "Members of the Awami League hurl petrol bombs and crude bombs at police and block the Dhaka–Chattogram highway by felling trees in Gazaria Upazila, Munshiganj District, with police firing shotgun rounds to disperse them.",
-   "impactScore": 72,
-   "locationName": "문시간지구",
-   "lat": 23.5417,
-   "lng": 90.6083,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5417,
-     "lng": 90.6083
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/awami-league-activists-hurl-petrol-bombs-police-block-dhaka-ctg-highway-munshiganj"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-112da3f3",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "무라드 하산 전 장관 자택 방화",
-   "brief": "전 장관 자택 방화",
-   "place": "자말푸르구",
-   "summary": "방글라데시 자말푸르구 사리샤바리 우파질라에서 무라드 하산 전 정보장관의 자택이 파괴되고 방화되었습니다.",
-   "details": "방글라데시 자말푸르구 자말푸르구의 Sarishabari Upazila에서 전 정보장관 Murad Hasan의 거주지가 파괴되고 불탔습니다.",
-   "originalText": "The residence of former information minister Murad Hasan is vandalised and set on fire in Sarishabari Upazila, Jamalpur District.",
-   "impactScore": 72,
-   "locationName": "자말푸르구",
-   "lat": 24.7417,
-   "lng": 89.8333,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.7417,
-     "lng": 89.8333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/ex-al-minister-murads-house-vandalised-set-ablaze-jamalpur-4336926"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-44f67bbc",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 버스-트럭 충돌로 26명 사망",
-   "brief": "인도 버스 사고",
-   "place": "사트나 지구",
-   "summary": "인도 마디아프라데시주 사트나 지구에서 버스와 덤프트럭이 정면으로 충돌하여 26명이 숨지고 12명이 부상했습니다.",
-   "details": "인도 마디아프라데시주 Satna 지구에서 버스와 덤프트럭이 정면으로 충돌하는 사고가 발생해 26명이 사망하고 12명이 부상했습니다.",
-   "originalText": "Twenty-six people are killed and 12 others are injured in a head-on collision between a bus and a dumpster truck in Satna district, Madhya Pradesh, India.",
-   "impactScore": 68,
-   "locationName": "사트나 지구",
-   "lat": 24.34,
-   "lng": 80.55,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 24.34,
-     "lng": 80.55
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AFP and Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-436de240",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇸🇪"
-   ],
-   "countryCodes": [
-    "SE"
-   ],
-   "primaryCountry": "SE",
-   "title": "울프 크리스테르손, 스웨덴 총리 연임",
-   "brief": "크리스테르손 총리 연임",
-   "place": "스웨덴",
-   "summary": "스웨덴 의회가 울프 크리스테르손을 총리로 재선출했습니다.",
-   "details": "스웨덴 의회는 중앙당의 분열과 스웨덴 민주당의 기권에 따라 울프 크리스테르손을 스웨덴 총리로 두 번째 임기 연속 선출했습니다.",
-   "originalText": "The Riksdag elects Ulf Kristersson for a second consecutive term as Swedish prime minister, following a split in the Centre Party and the abstention of the Sweden Democrats.",
-   "impactScore": 62,
-   "locationName": "스웨덴",
-   "lat": 59.3275,
-   "lng": 18.0675,
-   "parties": [
-    {
-     "code": "SE",
-     "name": "스웨덴",
-     "flag": "🇸🇪",
-     "lat": 59.3275,
-     "lng": 18.0675
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/europe/swedish-parliament-expected-approve-centre-rights-kristersson-new-prime-minister-2026-11-30/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-f7808c73",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇵🇱"
-   ],
-   "countryCodes": [
-    "PL"
-   ],
-   "primaryCountry": "PL",
-   "title": "폴란드 대통령, 낙태 관련 법안 2건 거부",
-   "brief": "낙태 법안 거부",
-   "place": "폴란드",
-   "summary": "카롤 나브로츠키 폴란드 대통령이 태아 이상 시 낙태 허용 및 낙태 지원 비범죄화 법안 2건에 거부권을 행사했습니다.",
-   "details": "카롤 나브로츠키 폴란드 대통령이 태아 이상 시 낙태를 허용하고 낙태 조력 행위를 비범죄화하는 법안 2건에 거부권을 행사했습니다.",
-   "originalText": "Polish president Karol Nawrocki vetoes two bills that would have permitted abortion in cases of fetal abnormalities and decriminalized assistance in obtaining abortions.",
-   "impactScore": 62,
-   "locationName": "폴란드",
-   "lat": 51.9395,
-   "lng": 19.0523,
-   "parties": [
-    {
-     "code": "PL",
-     "name": "폴란드",
-     "flag": "🇵🇱",
-     "lat": 51.9395,
-     "lng": 19.0523
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-5a63332d",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇧🇴"
-   ],
-   "countryCodes": [
-    "BO"
-   ],
-   "primaryCountry": "BO",
-   "title": "볼리비아, 디젤 가격 인상 항의 총파업 앞두고 군대 배치",
-   "brief": "볼리비아 군대 예방적 배치",
-   "place": "볼리비아",
-   "summary": "볼리비아는 디젤 가격 인상에 항의하는 노동조합들의 전국 무기한 총파업을 앞두고 군대의 예방적 배치를 명령했습니다.",
-   "details": "볼리비아는 최근 디젤 가격 인상에 항의하기 위해 여러 노동조합이 벌이는 전국적인 무기한 총파업을 앞두고 군대의 예방적 배치를 명령했습니다.",
-   "originalText": "Bolivia orders a preventive deployment of its armed forces ahead of a nationwide indefinite general strike by several trade unions to protest a recent increase in diesel prices.",
-   "impactScore": 62,
-   "locationName": "볼리비아",
-   "lat": -16.3175,
-   "lng": -63.5444,
-   "parties": [
-    {
-     "code": "BO",
-     "name": "볼리비아",
-     "flag": "🇧🇴",
-     "lat": -16.3175,
-     "lng": -63.5444
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/americas/bolivia-orders-military-deployment-nationwide-strikes-kick-off-2026-11-30/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-202e6e60",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "tech",
-   "type": "tech",
-   "flags": [
-    "🇬🇧"
-   ],
-   "countryCodes": [
-    "GB"
-   ],
-   "primaryCountry": "GB",
-   "title": "영국 총리, 인공지능 사이버 공격 경고",
-   "brief": "인공지능 사이버 공격",
-   "place": "영국",
-   "summary": "영국 총리 앤디 버넘은 노동연금부에 대한 사이버 공격이 인공지능으로 가능해졌다고 확인했습니다.",
-   "details": "영국의 앤디 버넘 총리는 지난주 노동연금부를 향한 사이버 공격이 인공지능을 이용해 가능해졌다고 확언하며, 앞으로 더 많은 인공지능 기반 공격이 발생할 것이라고 경고했다. 수백만 명의 복지 수혜자들은 여전히 온라인 서비스 이용이 차단된 상태이다.",
-   "originalText": "British prime minister Andy Burnham confirms that last week's cyberattack on the Department for Work and Pensions was enabled using AI and warns of further AI-enabled attacks to come. Millions of welfare recipients remain locked out of online services.",
-   "impactScore": 55,
-   "locationName": "영국",
-   "lat": 54.2975,
-   "lng": -2.2342,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 54.2975,
-     "lng": -2.2342
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-12ba8df5",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "tech",
-   "type": "tech",
-   "flags": [
-    "🇨🇦"
-   ],
-   "countryCodes": [
-    "CA"
-   ],
-   "primaryCountry": "CA",
-   "title": "캐나다 정부, 연방 네트워크 대상 인공지능 사이버공격 의심",
-   "brief": "캐나다 사이버공격",
-   "place": "캐나다",
-   "summary": "캐나다 정부는 인공지능이 활용된 것으로 의심되는 사이버공격이 연방 네트워크를 겨냥했다고 밝혔습니다.",
-   "details": "캐나다 정부는 수출 허가 시스템을 포함한 연방 네트워크를 겨냥한 인공지능 지원 사이버공격 의심 정황을 보고했으며, 보안 조치가 시행되는 동안 일부 정부 웹사이트와 온라인 서비스가 일시 중단될 수 있다고 경고했습니다.",
-   "originalText": "The government of Canada reports a suspected artificial intelligence-assisted cyberattack targeting federal networks, including an export permit system, and warns that some government websites and online services may be temporarily suspended while security measures are implemented.",
-   "impactScore": 55,
-   "locationName": "캐나다",
-   "lat": 56.7978,
-   "lng": -98.3406,
-   "parties": [
-    {
-     "code": "CA",
-     "name": "캐나다",
-     "flag": "🇨🇦",
-     "lat": 56.7978,
-     "lng": -98.3406
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AFP via ABS-CBN News",
-     "type": "Press",
-     "url": "https://www.abs-cbn.com/news/world/2026/12/1/canada-says-it-was-targeted-by-ai-enabled-cyberattack-1252"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-cddc7e5f",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇳🇱",
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "NL",
-    "PH"
-   ],
-   "primaryCountry": "NL",
-   "title": "국제형사재판소, 로드리고 두테르테 재판 개시",
-   "brief": "두테르테 재판 개시",
-   "place": "네덜란드",
-   "summary": "국제형사재판소가 마약과의 전쟁 관련 혐의로 로드리고 두테르테 전 필리핀 대통령에 대한 재판을 시작했다.",
-   "details": "국제형사재판소는 다바오 시장 재임 시절과 이후 필리핀 대통령 재임 시절 벌어진 마약과의 전쟁에서 비롯된 인도에 반한 죄 3가지 혐의로 아시아 국가 전직 지도자로서는 최초로 재판을 받는 로드리고 두테르테의 재판을 시작한다.",
-   "originalText": "The International Criminal Court begins the trial of Rodrigo Duterte, the first former leader of an Asian nation to stand trial before the court, on three counts of crimes against humanity stemming from his war on drugs as Davao City mayor and later as president of the Philippines.",
-   "impactScore": 45,
-   "locationName": "네덜란드",
-   "lat": 52.1056,
-   "lng": 4.3178,
-   "parties": [
-    {
-     "code": "NL",
-     "name": "네덜란드",
-     "flag": "🇳🇱",
-     "lat": 52.1056,
-     "lng": 4.3178
-    },
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 15.521,
-     "lng": 122.0325
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261130-cddc7e5f",
-     "startLat": 15.521,
-     "startLng": 122.0325,
-     "endLat": 52.1056,
-     "endLng": 4.3178,
-     "sourceName": "필리핀",
-     "targetName": "네덜란드",
-     "sourceFlag": "🇵🇭",
-     "targetFlag": "🇳🇱",
-     "label": "재판 개최",
-     "relationType": "재판 개최"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AFP via ABS-CBN News",
-     "type": "Press",
-     "url": "https://www.abs-cbn.com/news/nation/2026/11/30/duterte-pleads-not-guilty-at-start-of-icc-trial-1719"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-b7234de2",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇫🇷"
-   ],
-   "countryCodes": [
-    "FR"
-   ],
-   "primaryCountry": "FR",
-   "title": "프랑스 항소법원, 사르코지 전 대통령 유죄 확정",
-   "brief": "사르코지 유죄 확정",
-   "place": "파리",
-   "summary": "파리 항소법원이 니콜라 사르코지 전 프랑스 대통령의 공모죄 유죄를 유지하고 징역 5년 등을 선고했다.",
-   "details": "파리 항소법원은 니콜라 사르코지 전 프랑스 대통령의 공모죄 유죄 판결을 유지하며 다시 징역 5년, 벌금 10만 유로, 5년간 공직 피선거권 박탈 및 5년간 투표권 박탈을 선고했다. 브리스 오르트푀 전 내무장관의 전자팔찌 부착 2년형도 유지되었으며, 클로드 게앙 전 참모총장의 징역형은 5년으로 감형되었다.",
-   "originalText": "The Court of Appeal of Paris upholds the criminal conspiracy convictions for former French president Nicolas Sarkozy, who is again sentenced to five years in prison, a 100,000 fine, a five-year ban from holding public office, and an additional five-year loss of voting rights. Former interior minister Brice Hortefeux's two-year sentence for electronic tagging is also upheld, while former adviser Claude Guéant's prison sentence is reduced to five years.",
-   "impactScore": 45,
-   "locationName": "파리",
-   "lat": 48.856,
-   "lng": 2.345,
-   "parties": [
-    {
-     "code": "FR",
-     "name": "프랑스",
-     "flag": "🇫🇷",
-     "lat": 48.856,
-     "lng": 2.345
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261130-317270d2",
-   "date": "2026-11-30",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇸🇾"
-   ],
-   "countryCodes": [
-    "SY"
-   ],
-   "primaryCountry": "SY",
-   "title": "프랑스 법원, IS 모집책 에밀리 코니그에 징역 16년 선고",
-   "brief": "에밀리 코니그 징역 16년",
-   "place": "프랑스",
-   "summary": "프랑스 법원이 여성들의 시리아 이동을 도운 전 IS 선전·모집책 에밀리 코니그에게 테러 공모 혐의로 징역 16년을 선고했습니다.",
-   "details": "프랑스 법원은 여성들이 시리아로 이동하는 것을 도운 혐의로 테러 범죄 공모죄를 적용해 전 이라크 레반트 이슬람 국가 선전 및 모집책인 에밀리 코니그에게 징역 16년을 선고했습니다.",
-   "originalText": "A French court sentences former Islamic State propagandist and recruiter Emilie König to 16 years in prison for criminal terrorist conspiracy by assisting women to travel to Syria.",
-   "impactScore": 45,
-   "locationName": "프랑스",
-   "lat": 34.7714,
-   "lng": 39.0252,
-   "parties": [
-    {
-     "code": "SY",
-     "name": "시리아",
-     "flag": "🇸🇾",
-     "lat": 34.7714,
-     "lng": 39.0252
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_November_30"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cj04wgw4z6zno"
     }
    ],
    "tags": [],
