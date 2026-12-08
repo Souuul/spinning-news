@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-07T13:45:04+00:00",
+ "updatedAt": "2026-12-08T03:37:30+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,292 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261207-f67dd118",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪",
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "YE",
+    "SA"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디 공습으로 예멘서 9명 사망",
+   "brief": "사우디 공습으로 9명 사망",
+   "place": "예멘",
+   "summary": "후티는 사우디의 리야드 타격 보복으로 사우디 공습으로 9명이 사망했다고 주장했습니다.",
+   "details": "후티는 전날 사우디아라비아 리야드의 알 파이살리아 타워를 향한 후티의 드론 공격에 대한 보복으로 사우디아라비아의 공습이 예멘의 달리주, 이브주, 사나, 타이즈주 전역에서 감행되어 9명이 사망했다고 주장했습니다.",
+   "originalText": "Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in Yemen, in retaliation for a Houthi drone strike on Al Faisaliah Tower in Riyadh, Saudi Arabia, the day before.",
+   "impactScore": 72,
+   "locationName": "예멘",
+   "lat": 13.7,
+   "lng": 44.7167,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 13.7,
+     "lng": 44.7167
+    },
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261207-f67dd118",
+     "startLat": 24.2544,
+     "startLng": 45.1495,
+     "endLat": 13.7,
+     "endLng": 44.7167,
+     "sourceName": "사우디아라비아",
+     "targetName": "예멘",
+     "sourceFlag": "🇸🇦",
+     "targetFlag": "🇾🇪",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-b02afe5d",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇼"
+   ],
+   "countryCodes": [
+    "MW"
+   ],
+   "primaryCountry": "MW",
+   "title": "말라위 릴롱궤 불법 금광 붕괴로 6명 사망",
+   "brief": "금광 붕괴 사고",
+   "place": "릴롱궤",
+   "summary": "말라위 릴롱궤의 불법 금광이 붕괴해 미성년자 2명을 포함해 6명이 숨지고 3명이 부상당했습니다.",
+   "details": "말라위 릴롱궤에서 불법 금광이 붕괴하여 미성년자 2명을 포함한 6명이 사망하고 3명이 부상당했습니다.",
+   "originalText": "An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more.",
+   "impactScore": 68,
+   "locationName": "릴롱궤",
+   "lat": -13.9864,
+   "lng": 33.7681,
+   "parties": [
+    {
+     "code": "MW",
+     "name": "말라위",
+     "flag": "🇲🇼",
+     "lat": -13.9864,
+     "lng": 33.7681
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-bdade158",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "TR"
+   ],
+   "primaryCountry": "TR",
+   "title": "튀르키예 바르틴주 탄광 폭발로 14명 사망",
+   "brief": "탄광 폭발 사고",
+   "place": "바르틴주",
+   "summary": "튀르키예 바르틴주의 한 탄광에서 폭발이 일어나 14명이 사망했습니다.",
+   "details": "튀르키예의 바르틴주에 있는 탄광에서 폭발 사고가 발생하여 14명이 숨졌습니다.",
+   "originalText": "Fourteen people in the Bartın Province of Turkey are killed after a explosion at a coal mine.",
+   "impactScore": 68,
+   "locationName": "바르틴주",
+   "lat": 41.6044,
+   "lng": 32.5111,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 41.6044,
+     "lng": 32.5111
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "Turkiye Today",
+     "type": "Press",
+     "url": "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-c788f72e",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬",
+    "🇨🇭"
+   ],
+   "countryCodes": [
+    "NG",
+    "CH"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아, 에볼라 청정국 선언",
+   "brief": "나이지리아 에볼라 청정국",
+   "place": "나이지리아",
+   "summary": "나이지리아 정부가 확진 환자의 스위스 이송 후 에볼라 청정국을 선언했습니다.",
+   "details": "나이지리아 정부는 유일한 확진 환자가 10월에 스위스로 의료 이송된 후 자국을 에볼라 청정국으로 선언했다.",
+   "originalText": "The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
+   "impactScore": 68,
+   "locationName": "나이지리아",
+   "lat": 9.0533,
+   "lng": 8.6344,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 9.0533,
+     "lng": 8.6344
+    },
+    {
+     "code": "CH",
+     "name": "스위스",
+     "flag": "🇨🇭",
+     "lat": 46.8039,
+     "lng": 8.2327
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261207-c788f72e",
+     "startLat": 46.8039,
+     "startLng": 8.2327,
+     "endLat": 9.0533,
+     "endLng": 8.6344,
+     "sourceName": "스위스",
+     "targetName": "나이지리아",
+     "sourceFlag": "🇨🇭",
+     "targetFlag": "🇳🇬",
+     "label": "환자 이송",
+     "relationType": "환자 이송"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "All Africa",
+     "type": "Press",
+     "url": "https://allafrica.com/stories/202612070242.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-1a77d5d7",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 무인기 방글라데시 영공 침범",
+   "brief": "인도 무인기 영공 침범",
+   "place": "방글라데시",
+   "summary": "인도 의심 무인 항공기 9대가 방글라데시 영공을 침범했다가 공군의 대응으로 철수했습니다.",
+   "details": "9대의 인도 의심 무인 항공기가 방글라데시 영공을 침범한 뒤 방글라데시 공군의 대응 조치에 따라 철수했습니다.",
+   "originalText": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
+   "impactScore": 62,
+   "locationName": "방글라데시",
+   "lat": 21.7298,
+   "lng": 82.7896,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261207-8a86d592",
    "date": "2026-12-07",
@@ -51,7 +337,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
     },
     {
-     "name": "AFP via France24",
+     "name": "AFP via France 24",
      "type": "Press",
      "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
     }
@@ -60,7 +346,108 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-89c560bc",
+   "id": "wiki-20261207-44c30cfe",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "space",
+   "type": "space",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 항공 우주국, 로먼 우주망원경 첫 과학 이미지 공개",
+   "brief": "로먼 우주망원경 이미지",
+   "place": "미국",
+   "summary": "미국 항공 우주국이 낸시 그레이스 로먼 우주망원경이 촬영한 첫 과학 이미지를 공개했다.",
+   "details": "미국 항공 우주국은 낸시 그레이스 로먼 우주망원경이 촬영한 최초의 과학 이미지를 공개했다.",
+   "originalText": "NASA releases the first science images taken by the Nancy Grace Roman Space Telescope.",
+   "impactScore": 55,
+   "locationName": "미국",
+   "lat": 38.8831,
+   "lng": -77.0164,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8831,
+     "lng": -77.0164
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "Space.com",
+     "type": "Press",
+     "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+    },
+    {
+     "name": "ABC News",
+     "type": "Press",
+     "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-a06d03d8",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "페이턴 젠드런 연방 사형 재판 모두발언 시작",
+   "brief": "사형 재판 모두발언",
+   "place": "미국",
+   "summary": "페이턴 젠드런의 연방 사형 재판에서 모두발언이 시작되었습니다.",
+   "details": "페이턴 젠드런의 연방 사형 재판에서 모두발언이 시작되었습니다.",
+   "originalText": "Opening statements begin in the federal death penalty trial of Payton Gendron.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 42.9097,
+   "lng": -78.8528,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 42.9097,
+     "lng": -78.8528
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/buffalo-grocery-store-death-penalty-payton-gendron-8c44ef5ff3f08e30b78a25d8ac1e847b"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-abe78f93",
    "date": "2026-12-06",
    "time": "",
    "category": "conflict",
@@ -75,11 +462,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "PS",
    "title": "이스라엘 공습으로 가자서 6명 사망",
-   "brief": "가자 공습으로 6명 사망",
+   "brief": "가자 공습으로 사망",
    "place": "가자",
-   "summary": "이스라엘의 가자 공습으로 어린이 2명을 포함해 팔레스타인인 6명이 사망하고 9명이 부상당했습니다.",
-   "details": "나페즈 사비와 어린이 2명을 포함한 팔레스타인인 6명이 가자의 한 건물을 겨냥한 이스라엘의 공습으로 사망하고 9명이 부상당했습니다. 사비는 전쟁 발발 이후 암살당한 5번째 알카삼 여단 지휘관입니다.",
-   "originalText": "Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades' commander to be assassinated since the start of the war.",
+   "summary": "이스라엘의 가자 공습으로 사령관과 어린이 2명을 포함해 팔레스타인인 6명이 사망했습니다.",
+   "details": "이즈 앗딘 알카삼 여단 사령관 나페즈 사비와 어린이 2명을 포함한 팔레스타인인 6명이 가자의 한 건물을 겨냥한 이스라엘의 공습으로 사망하고 9명이 부상당했습니다. 사비는 전쟁 발발 이후 암살된 다섯 번째 이즈 앗딘 알카삼 여단 사령관입니다.",
+   "originalText": "Six Palestinians, including the commander of Al-Qassam Brigades Nafez Sabih, as well as two children, are killed and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
    "impactScore": 72,
    "locationName": "가자",
    "lat": 31.5075,
@@ -102,7 +489,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261206-89c560bc",
+     "id": "arc-wiki-20261206-abe78f93",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.5075,
@@ -111,8 +498,8 @@ window.LIVE_NEWS = {
      "targetName": "팔레스타인",
      "sourceFlag": "🇮🇱",
      "targetFlag": "🇵🇸",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
     }
    ],
    "sources": [
@@ -131,35 +518,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-8746c647",
+   "id": "wiki-20261206-cca44716",
    "date": "2026-12-06",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇯🇲"
+    "🇧🇩"
    ],
    "countryCodes": [
-    "JM"
+    "BD"
    ],
-   "primaryCountry": "JM",
-   "title": "미군, 카리브해 마약 밀매 연루 의혹 선박 공습",
-   "brief": "마약 선박 공습",
-   "place": "카리브 제도",
-   "summary": "미군이 카리브 제도에서 마약 밀매 연루 의혹 선박을 공습해 2명이 사망했습니다.",
-   "details": "미군이 카리브 제도에서 마약 밀매와 연관된 것으로 알려진 선박을 상대로 공습을 감수하여 탑승자 2명이 사망했습니다.",
-   "originalText": "The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+   "primaryCountry": "BD",
+   "title": "방글라데시 양파 농지 갈등으로 1명 사망",
+   "brief": "방글라데시 정치 충돌",
+   "place": "파리드푸르구",
+   "summary": "방글라데시 파리드푸르구 살타우파질라에서 방글라데시 민족주의당과 아와미 연맹 지지자들이 충돌하여 1명이 사망하고 20명이 부상당했습니다.",
+   "details": "방글라데시 파리드푸르구 살타우파질라에서 양파 경작 농지와 지역 패권을 차지하기 위한 권력 다툼으로 방글라데시 민족주의당과 아와미 연맹 지지자들이 사제 무기를 동원해 충돌한 결과, 적어도 1명이 사망하고 20명이 부상당했으며 여러 채의 주택이 파손되었습니다.",
+   "originalText": "At least one person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
    "impactScore": 72,
-   "locationName": "카리브 제도",
-   "lat": 14.5256,
-   "lng": -75.8183,
+   "locationName": "파리드푸르구",
+   "lat": 23.5583,
+   "lng": 90.0833,
    "parties": [
     {
-     "code": "JM",
-     "name": "자메이카",
-     "flag": "🇯🇲",
-     "lat": 14.5256,
-     "lng": -75.8183
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5583,
+     "lng": 90.0833
     }
    ],
    "arcs": [],
@@ -170,9 +557,62 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
     },
     {
-     "name": "DW",
+     "name": "The Business Standard",
      "type": "Press",
-     "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
+     "url": "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-0f5d57a1",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 대학가 충돌로 20여 명 부상",
+   "brief": "대학가 충돌로 부상",
+   "place": "다카",
+   "summary": "방글라데시 다카의 농업대학교에서 정부의 청사 이전 계획에 반대하는 시위 중 경찰과 충돌이 발생해 학생과 교사 20여 명이 부상당했습니다.",
+   "details": "방글라데시 다카의 Sher-e-Bangla Nagar에 위치한 Sher-e-Bangla Agricultural University에서 방글라데시 사무처를 대학 할당 부지로 이전하려는 정부 계획에 반대하는 시위가 일어났습니다. 이 과정에서 경찰이 섬광탄과 최루제를 발사하며 충돌이 발생해 최소 20명의 학생과 교사 부상당하고 여러 명이 구금되었습니다.",
+   "originalText": "At least 20 students and teachers are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
+   "impactScore": 72,
+   "locationName": "다카",
+   "lat": 23.7714,
+   "lng": 90.3754,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7714,
+     "lng": 90.3754
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816"
+    },
+    {
+     "name": "New Age",
+     "type": "Press",
+     "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
     }
    ],
    "tags": [],
@@ -323,107 +763,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-3eec130a",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "파리드푸르구 폭력 충돌로 1명 사망",
-   "brief": "방글라데시 충돌",
-   "place": "방글라데시",
-   "summary": "방글라데시 파리드푸르구에서 정파 간 충돌로 1명이 사망하고 20~25명이 부상당했습니다.",
-   "details": "방글라데시 파리드푸르구의 살타 우파질라에서 양파 경작 농지와 지역 패권을 차지하기 위한 권력 다툼 속에서 방글라데시 민족주의당과 아와미 연맹 지지자들이 현지 제조 무기를 동원해 충돌한 결과, 최소 1명이 사망하고 20~25명이 부상당했으며 여러 채의 주택이 파손되었습니다.",
-   "originalText": "At least one person is killed, 20-25 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 23.5583,
-   "lng": 90.0833,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5583,
-     "lng": 90.0833
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-f2c6e597",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 대학교서 정부 계획 항의 시위 충돌",
-   "brief": "다카 대학교 시위 충돌",
-   "place": "다카",
-   "summary": "방글라데시 다카의 한 대학교에서 정부의 비서실 이전 계획에 반대하는 시위 중 경찰과 충돌이 발생해 다수의 부상자와 체포자가 나왔다.",
-   "details": "방글라데시 다카의 Sher-e-Bangla Nagar에 위치한 Sher-e-Bangla Agricultural University에서 정부의 Bangladesh Secretariat 이전 계획에 반대하는 시위가 벌어졌다. 이 과정에서 경찰이 섬광탄과 최루제를 발사하며 시위대와 충돌해 최소 20~30명의 학생과 교사가 부상당하고 여러 명이 구금되었다.",
-   "originalText": "At least 20-30 students and teachers are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
-   "impactScore": 72,
-   "locationName": "다카",
-   "lat": 23.7714,
-   "lng": 90.3754,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.7714,
-     "lng": 90.3754
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816"
-    },
-    {
-     "name": "New Age",
-     "type": "Press",
-     "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261206-47ea27d9",
    "date": "2026-12-06",
    "time": "",
@@ -466,6 +805,102 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-e91d990d",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 아칸소주 실로엄스프링스 토네이도 발생",
+   "brief": "토네이도 피해",
+   "place": "실로엄스프링스",
+   "summary": "미국 아칸소주 실로엄스프링스에 토네이도가 강타하여 최소 25명이 부상당하고 여러 채의 건물이 파괴되었습니다.",
+   "details": "미국 아칸소주 실로엄스프링스에 토네이도가 강타하면서 최소 25명이 부상당하고 여러 채의 건물이 파괴되었습니다.",
+   "originalText": "At least 25 people are injured and several buildings are destroyed when a tornado makes impact in Siloam Springs, Arkansas, United States.",
+   "impactScore": 68,
+   "locationName": "실로엄스프링스",
+   "lat": 36.1869,
+   "lng": -94.5414,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 36.1869,
+     "lng": -94.5414
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "Macomb Daily",
+     "type": "Press",
+     "url": "https://www.macombdaily.com/2026/12/07/arkansas-tornado-injures-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-9fe04973",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇦"
+   ],
+   "countryCodes": [
+    "MA"
+   ],
+   "primaryCountry": "MA",
+   "title": "모로코서 버스 전복 사고 발생... 10명 사망·40명 부상",
+   "brief": "모로코 버스 전복 사고",
+   "place": "모로코",
+   "summary": "모로코의 겔밈과 티즈니트 사이 국도에서 버스가 전복되어 10명이 사망하고 40명이 부상당했습니다.",
+   "details": "모로코의 겔밈과 티즈니트 사이의 국도에서 버스가 전복되어 10명이 숨지고 40명이 부상했습니다.",
+   "originalText": "Ten people are killed and 40 others are injured after a bus overturned on the national road between Guelmim and Tiznit, Morocco.",
+   "impactScore": 68,
+   "locationName": "모로코",
+   "lat": 28.9833,
+   "lng": -10.0667,
+   "parties": [
+    {
+     "code": "MA",
+     "name": "모로코",
+     "flag": "🇲🇦",
+     "lat": 28.9833,
+     "lng": -10.0667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261207/2ab2652017004a75b8c98d1e49072238/c.html"
     }
    ],
    "tags": [],
@@ -520,7 +955,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-f0b8b077",
+   "id": "wiki-20261206-912e199f",
    "date": "2026-12-06",
    "time": "",
    "category": "crisis",
@@ -536,14 +971,14 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "CU",
-   "title": "캐나다인 조종사, 미국 에버글레이즈서 추락 실종",
-   "brief": "캐나다인 조종사 추락 실종",
-   "place": "에버글레이즈 국립공원",
-   "summary": "쿠바 아바나 상공에서 전단을 살포한 캐나다인 조종사가 미국 플로리다주 에버글레이즈 국립공원에서 비행기 추락 후 실종되었습니다.",
-   "details": "미국 언론 보도에 따르면, 12월 4일 쿠바 아바나 상공에서 정치적 변화를 촉구하는 전단을 배포했던 캐나다인 조종사가 미국 플로리다주의 에버글레이즈 국립공원에서 자신의 항공기가 추락한 뒤 실종되었습니다.",
-   "originalText": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida, U.S.",
+   "title": "캐나다 조종사, 플로리다 추락 후 실종",
+   "brief": "조종사 추락 실종",
+   "place": "플로리다주",
+   "summary": "쿠바 상공에서 전단지를 배포한 캐나다 조종사가 플로리다주 에버글레이즈 국립공원에서 항공기 추락 후 실종되었습니다.",
+   "details": "미국 언론 보도에 따르면, 12월 4일 쿠바 아바나 상공에서 정치적 변화를 촉구하는 전단지를 배포했던 캐나다 조종사가 플로리다주 에버글레이즈 국립공원에서 항공기가 추락한 뒤 실종되었습니다.",
+   "originalText": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida.",
    "impactScore": 68,
-   "locationName": "에버글레이즈 국립공원",
+   "locationName": "플로리다주",
    "lat": 23.1367,
    "lng": -82.3589,
    "parties": [
@@ -571,7 +1006,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261206-f0b8b077",
+     "id": "arc-wiki-20261206-912e199f",
      "startLat": 56.7978,
      "startLng": -98.3406,
      "endLat": 23.1367,
@@ -928,7 +1363,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-eb4ed8be",
+   "id": "wiki-20261206-5d45e704",
    "date": "2026-12-06",
    "time": "",
    "category": "other",
@@ -944,12 +1379,12 @@ window.LIVE_NEWS = {
     "BR"
    ],
    "primaryCountry": "US",
-   "title": "오더마트, 월드컵 남자 대회전 우승",
+   "title": "오더마트, 미국 비버크릭 대회서 우승",
    "brief": "알파인 스키 우승",
    "place": "비버크릭",
-   "summary": "스위스의 마르코 오더마트가 미국 비버크릭에서 열린 알파인 스키 월드컵 남자 대회전에서 우승하며 통산 56승을 달성했다.",
-   "details": "알파인 스키에서 스위스의 마르코 오더마트가 미국 콜로라도주 비버크릭에서 열린 남자 대회전에서 우승하여 브라질의 루카스 피녜이루 브라텡을 꺾고 통산 56번째 월드컵 승리로 스위스 신기록을 세웠다.",
-   "originalText": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, United States, defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
+   "summary": "알파인 스키 선수 마르코 오더마트가 미국 비버크릭에서 열린 대회 남자 대회전에서 우승하며 통산 56번째 월드컵 승리를 거뒀다.",
+   "details": "알파인 스키에서 스위스의 마르코 오더마트가 미국 콜로라도주 비버크릭에서 열린 남자 대회전에서 브라질의 루카스 피녜이루 브라텡을 꺾고 우승을 차지하며, 통산 56번째 월드컵 승리로 스위스 신기록을 세웠다.",
+   "originalText": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
    "impactScore": 45,
    "locationName": "비버크릭",
    "lat": 39.605,
@@ -979,7 +1414,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261206-eb4ed8be",
+     "id": "arc-wiki-20261206-5d45e704",
      "startLat": 46.8039,
      "startLng": 8.2327,
      "endLat": 39.605,
@@ -4178,952 +4613,6 @@ window.LIVE_NEWS = {
      "name": "CBS Sports",
      "type": "Press",
      "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-7fdb7f17",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇴🇲",
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "OM",
-    "IR"
-   ],
-   "primaryCountry": "OM",
-   "title": "호르무즈 해협서 유조선 3척 기뢰 피격",
-   "brief": "유조선 기뢰 피격",
-   "place": "호르무즈 해협",
-   "summary": "이란 이슬람 혁명 수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혔다고 밝혔다.",
-   "details": "이란의 이슬람 혁명 수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 피격당했다고 밝혔다.",
-   "originalText": "Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
-   "impactScore": 72,
-   "locationName": "호르무즈 해협",
-   "lat": 26.6,
-   "lng": 56.5,
-   "parties": [
-    {
-     "code": "OM",
-     "name": "오만",
-     "flag": "🇴🇲",
-     "lat": 26.6,
-     "lng": 56.5
-    },
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261201-7fdb7f17",
-     "startLat": 32.3956,
-     "startLng": 53.7129,
-     "endLat": 26.6,
-     "endLng": 56.5,
-     "sourceName": "이란",
-     "targetName": "오만",
-     "sourceFlag": "🇮🇷",
-     "targetFlag": "🇴🇲",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-efdc7fcc",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇱",
-    "🇱🇧"
-   ],
-   "countryCodes": [
-    "IL",
-    "LB"
-   ],
-   "primaryCountry": "IL",
-   "title": "유엔 조사, 이스라엘의 레바논 전쟁범죄 결론",
-   "brief": "유엔의 이스라엘 전쟁범죄 조사",
-   "place": "레바논",
-   "summary": "유엔 조사 결과 이스라엘이 레바논에서 살해와 강제 이주 등 전쟁범죄를 저지른 것으로 나타났다.",
-   "details": "유엔 조사 결과 이스라엘은 살해와 민간인 강제 이주를 포함하여 레바논에서 전쟁범죄를 저지른 것으로 결론지어졌다.",
-   "originalText": "A United Nations investigation concludes that Israel likely committed war crimes in Lebanon, including murder and forcible transfer of civilians.",
-   "impactScore": 72,
-   "locationName": "레바논",
-   "lat": 31.3894,
-   "lng": 35.0509,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    },
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.867,
-     "lng": 35.8689
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261201-efdc7fcc",
-     "startLat": 33.867,
-     "startLng": 35.8689,
-     "endLat": 31.3894,
-     "endLng": 35.0509,
-     "sourceName": "레바논",
-     "targetName": "이스라엘",
-     "sourceFlag": "🇱🇧",
-     "targetFlag": "🇮🇱",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://edition.cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-c86fbd22",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "러시아 미사일·드론 공습으로 키이우서 6명 사망",
-   "brief": "키이우 공습 피해",
-   "place": "키이우",
-   "summary": "러시아의 야간 미사일과 드론 공습으로 우크라이나 키이우에서 최소 6명이 숨지고 약 27명이 부상당했습니다.",
-   "details": "우크라이나 키이우에 대한 야간 러시아 연방군의 미사일 및 드론 공격으로 최소 6명이 사망하고 약 27명이 부상당했습니다. 또한 러시아 연방군의 공습으로 체르카시의 다리 하나가 파괴되었습니다.",
-   "originalText": "An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least six people and wounds around 27. A Russian airstrike also destroys a bridge in Cherkasy.",
-   "impactScore": 72,
-   "locationName": "키이우",
-   "lat": 50.45,
-   "lng": 30.5233,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 50.45,
-     "lng": 30.5233
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-55400107",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇲🇽"
-   ],
-   "countryCodes": [
-    "MX"
-   ],
-   "primaryCountry": "MX",
-   "title": "멕시코 사카테카스주 연이은 차량 폭탄 테러 발생",
-   "brief": "차량 폭탄 폭발",
-   "place": "사카테카스주",
-   "summary": "멕시코 사카테카스주의 빌라누에바와 타바스코에서 차량 폭탄이 폭발해 차량이 파손되고 1명이 부상당했습니다.",
-   "details": "사카테카스주의 빌라누에바 지방자체단체에서 차량 폭탄이 폭발했습니다. 약 65킬로미터 떨어진 타바스코 지방자체단체에서도 정오 직후 두 번째 폭발이 발생하여 차량 두 대가 파손되고 한 명이 부상당했습니다.",
-   "originalText": "A car bomb explodes in the municipality of Villanueva, Zacatecas. A second explosion occurred shortly after noon in the municipality of Tabasco, about 65 kilometers away, damaging two vehicles and injuring one person.",
-   "impactScore": 72,
-   "locationName": "사카테카스주",
-   "lat": 22.3536,
-   "lng": -102.8831,
-   "parties": [
-    {
-     "code": "MX",
-     "name": "멕시코",
-     "flag": "🇲🇽",
-     "lat": 22.3536,
-     "lng": -102.8831
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "DW",
-     "type": "Press",
-     "url": "https://www.dw.com/es/estallan-coches-bomba-en-zacatecas-una-regi%C3%B3n-clave-para-el-narcotr%C3%A1fico-en-m%C3%A9xico/a-80112182"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-08f2eaeb",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇱🇾"
-   ],
-   "countryCodes": [
-    "LY"
-   ],
-   "primaryCountry": "LY",
-   "title": "리비아 공군 안토노프 An-26 추락",
-   "brief": "리비아 수송기 추락",
-   "place": "데르나주",
-   "summary": "리비아 데르나주의 알이브라크 공군기지 근처에서 리비아 공군의 안토노프 An-26 수송기가 추락하여 다수의 승무원이 사망했습니다.",
-   "details": "리비아 공군의 안토노프 An-26이 리비아 데르나주의 알이브라크 공군기지 근처에서 추락하여 여러 명의 승무원이 사망했습니다.",
-   "originalText": "A Libyan Air Force Antonov An-26 crashes near Al-Abraq Air Base in Derna District, Libya, killing multiple crew members.",
-   "impactScore": 68,
-   "locationName": "데르나주",
-   "lat": 32.7886,
-   "lng": 21.9642,
-   "parties": [
-    {
-     "code": "LY",
-     "name": "리비아",
-     "flag": "🇱🇾",
-     "lat": 32.7886,
-     "lng": 21.9642
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261202/5676daec45e54ec89a62b6d73b355867/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-aebf7b9f",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇧🇼"
-   ],
-   "countryCodes": [
-    "BW"
-   ],
-   "primaryCountry": "BW",
-   "title": "보츠와나 중앙 칼라하리서 코끼리 41마리 폐사",
-   "brief": "코끼리 폐사",
-   "place": "Central Kalahari Game Reserve",
-   "summary": "보츠와나 정부는 중앙 칼라하리 동물 보호구역에서 코끼리 최소 41마리가 폐사했다고 밝혔습니다.",
-   "details": "보츠와나 정부는 파손된 기반 시설로 인한 장기적인 물 부족으로 인해 중앙 칼라하리 동물 보호구역에서 최소 41마리의 코끼리가 사망했다고 보고했습니다.",
-   "originalText": "Botswana's government reports that at least 41 elephants have died in the Central Kalahari Game Reserve, potentially from prolonged water shortages caused by damaged infrastructure.",
-   "impactScore": 68,
-   "locationName": "Central Kalahari Game Reserve",
-   "lat": -21.8895,
-   "lng": 23.7565,
-   "parties": [
-    {
-     "code": "BW",
-     "name": "보츠와나",
-     "flag": "🇧🇼",
-     "lat": -21.8895,
-     "lng": 23.7565
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/forty-one-elephants-die-suspected-thirst-botswana"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-0be56c93",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇳",
-    "🇰🇵"
-   ],
-   "countryCodes": [
-    "CN",
-    "KP"
-   ],
-   "primaryCountry": "CN",
-   "title": "김정은 위원장, 태양호 타고 베이징시 도착",
-   "brief": "북중 정상회담",
-   "place": "베이징시",
-   "summary": "북한 김정은 위원장이 태양호 장갑열차를 타고 베이징시에 도착해 중국을 국빈 방문했습니다.",
-   "details": "북한의 지도자 김정은이 태양호 장갑열차를 타고 베이징시에 도착하여 중국에 대한 첫 국빈 방문을 시작했습니다. 이번 방문은 양국 간의 경제 및 무역 관계 증진에 초점을 맞출 것으로 보입니다.",
-   "originalText": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The visit will reportedly focus on promoting economic and trade ties between both countries.",
-   "impactScore": 62,
-   "locationName": "베이징시",
-   "lat": 39.9067,
-   "lng": 116.3975,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 39.9067,
-     "lng": 116.3975
-    },
-    {
-     "code": "KP",
-     "name": "북한",
-     "flag": "🇰🇵",
-     "lat": 40.3272,
-     "lng": 127.5228
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261201-0be56c93",
-     "startLat": 40.3272,
-     "startLng": 127.5228,
-     "endLat": 39.9067,
-     "endLng": 116.3975,
-     "sourceName": "북한",
-     "targetName": "중국",
-     "sourceFlag": "🇰🇵",
-     "targetFlag": "🇨🇳",
-     "label": "국빈 방문",
-     "relationType": "국빈 방문"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-26579024",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇪🇪",
-    "🇷🇺"
-   ],
-   "countryCodes": [
-    "EE",
-    "RU"
-   ],
-   "primaryCountry": "EE",
-   "title": "에스토니아, 러시아 국경 통행로 5곳 전면 폐쇄",
-   "brief": "국경 통행로 폐쇄",
-   "place": "에스토니아",
-   "summary": "에스토니아가 방위산업체를 겨냥한 사보타주 시도 이후 러시아와의 국경 통행로 5곳을 모두 폐쇄했습니다.",
-   "details": "에스토니안 인테르날 시큐리티 서비시스는 방위산업체를 겨냥한 사보타주 시도의 배후로 러시아 정보기관을 지목했으며, 에스토니아는 러시아와의 5개 국경 통행로를 모두 폐쇄했습니다.",
-   "originalText": "Estonia closes all five border crossings with Russia following an attempted sabotage targeting Estonian defence manufacturers. The Estonian Internal Security Service attributes the incidents to Russian intelligence agencies.",
-   "impactScore": 62,
-   "locationName": "에스토니아",
-   "lat": 58.5428,
-   "lng": 25.7357,
-   "parties": [
-    {
-     "code": "EE",
-     "name": "에스토니아",
-     "flag": "🇪🇪",
-     "lat": 58.5428,
-     "lng": 25.7357
-    },
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 59.4247,
-     "lng": 103.6441
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261201-26579024",
-     "startLat": 59.4247,
-     "startLng": 103.6441,
-     "endLat": 58.5428,
-     "endLng": 25.7357,
-     "sourceName": "러시아",
-     "targetName": "에스토니아",
-     "sourceFlag": "🇷🇺",
-     "targetFlag": "🇪🇪",
-     "label": "국경 폐쇄",
-     "relationType": "국경 폐쇄"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-6e742685",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇸🇦",
-    "🇶🇦"
-   ],
-   "countryCodes": [
-    "SA",
-    "QA"
-   ],
-   "primaryCountry": "SA",
-   "title": "사우디아라비아와 카타르, 리야드서 방위 협력 협정 체결",
-   "brief": "방위 협력 협정 체결",
-   "place": "리야드",
-   "summary": "사우디아라비아와 카타르가 리야드에서 방위 협력 협정을 체결했다.",
-   "details": "사우디아라비아와 카타르가 리야드에서 방위 협력 협정을 체결했다.",
-   "originalText": "Saudi Arabia and Qatar sign a defense cooperation agreement in Riyadh.",
-   "impactScore": 62,
-   "locationName": "리야드",
-   "lat": 24.6383,
-   "lng": 46.715,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.6383,
-     "lng": 46.715
-    },
-    {
-     "code": "QA",
-     "name": "카타르",
-     "flag": "🇶🇦",
-     "lat": 25.3355,
-     "lng": 51.1753
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261201-6e742685",
-     "startLat": 25.3355,
-     "startLng": 51.1753,
-     "endLat": 24.6383,
-     "endLng": 46.715,
-     "sourceName": "카타르",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇶🇦",
-     "targetFlag": "🇸🇦",
-     "label": "방위 협력",
-     "relationType": "방위 협력"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-96ab1394",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "IL"
-   ],
-   "primaryCountry": "IL",
-   "title": "이스라엘 야샤르당, 차기 연립정부 구성 합의",
-   "brief": "연립정부 구성 합의",
-   "place": "이스라엘",
-   "summary": "이스라엘 야샤르당이 야권 지도자들과 연립정부 구성에 합의하고 차기 정부 출범을 준비 중이다.",
-   "details": "전직 이스라엘 방위군 장군 가디 아이젠코트가 이끄는 이스라엘의 야샤르당은 Together의 나프탈리 베네트, 예시 아티드의 야이르 라피드 등 야권 지도자들과 연립정부 합의에 도달했으며 차기 이스라엘 내각을 구성할 준비가 되었다고 밝혔다.",
-   "originalText": "Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot, says it has reached a coalition agreement with opposition leaders Naftali Bennett of Together and Yair Lapid of Yesh Atid, and is ready to form the next Israeli government.",
-   "impactScore": 62,
-   "locationName": "이스라엘",
-   "lat": 31.3894,
-   "lng": 35.0509,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-c988b134",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "빅토리아 녹색당, 야당 구성 전망",
-   "brief": "녹색당 야당 구성",
-   "place": "빅토리아",
-   "summary": "빅토리아 녹색당이 현대 호주 역사상 양대 정당 외에 최초로 주 단위 야당을 구성할 것으로 전망된다.",
-   "details": "빅토리아 녹색당은 빅토리아주 의회에서 야당을 구성할 것으로 전망되며, 이는 현대 호주 역사상 오스트레일리아 노동당과 자유국민연합 외의 정당으로는 주 또는 연방 수준에서 최초로 야당이 되는 것이다.",
-   "originalText": "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first political party to form opposition on a state or federal level outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
-   "impactScore": 62,
-   "locationName": "빅토리아",
-   "lat": -24.852,
-   "lng": 133.4542,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "ABC News Australia",
-     "type": "Press",
-     "url": "https://www.abc.net.au/news/2026-12-01/ellen-sandell-victorian-greens-opposition-leader/107447104"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/c6wy07zjwkkro"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-04b7db63",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 하원, 의석수 550석에서 850석으로 확대 법안 통과",
-   "brief": "의회 의석수 확대 법안 통과",
-   "place": "인도",
-   "summary": "인도 하원이 의석수를 550석에서 850석으로 확대하는 법안을 통과시켰으며, 법안은 상원으로 향한다.",
-   "details": "인도 의회 하원은 의석을 550석에서 850석으로 확대하는 법안을 통과시켰다. 이 법안은 이제 승인을 위해 상원으로 향한다.",
-   "originalText": "The lower house of the Indian Parliament passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the upper house for approval.",
-   "impactScore": 62,
-   "locationName": "인도",
-   "lat": 28.6175,
-   "lng": 77.2083,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 28.6175,
-     "lng": 77.2083
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "Saudi Gazette",
-     "type": "Press",
-     "url": "https://saudigazette.com.sa/article/666667/world/modi-governments-bills-to-expand-parliament-clear-first-hurdle"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-ccfa99a7",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "tech",
-   "type": "tech",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 연방항공국, 전국 운항 중단 원인 규명",
-   "brief": "항공기 운항 중단 원인",
-   "place": "아칸소주",
-   "summary": "미국 연방항공국장은 아칸소주의 광섬유 선로 내 라우터 설치가 11월 13일 전국 운항 중단을 유발했다고 보고했다.",
-   "details": "미국 연방항공국 관리자 브라이언 베드퍼드는 하원 교통기반시설위원회에 아칸소주의 결함 있는 광섬유 선로에 네트워크 라우터를 설치한 것이 11월 13일 전국적인 항공기 운항 중단의 원인이었다고 보고했다.",
-   "originalText": "United States Federal Aviation Administration administrator Bryan Bedford reports to the House Committee on Transportation and Infrastructure that the installation of a network router on a faulty fiber-optic line in Arkansas caused the November 13 nationwide ground stop.",
-   "impactScore": 55,
-   "locationName": "아칸소주",
-   "lat": 38.8869,
-   "lng": -77.0228,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8869,
-     "lng": -77.0228
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261201-top-us-aviation-regulator-offers-new-details-on-november-outage"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-5b5947e0",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇵🇾"
-   ],
-   "countryCodes": [
-    "PY"
-   ],
-   "primaryCountry": "PY",
-   "title": "파라과이 전 영부인 레티시아 오캄포스 체포",
-   "brief": "전 영부인 체포",
-   "place": "파라과이",
-   "summary": "파라과이 경찰이 우에노 은행 붕괴와 관련된 부당 이득과 돈세탁 혐의로 산티아고 페냐 전 대통령의 아내인 레티시아 오캄포스 전 영부인을 체포했습니다.",
-   "details": "파라과이 경찰은 우에노 은행의 붕괴와 관련하여 불법 부당 축재 및 돈세탁 혐의로 축출된 산티아고 페냐 대통령의 아내인 전 영부인 레티시아 오캄포스를 체포했습니다.",
-   "originalText": "Paraguayan police arrest former first lady Leticia Ocampos, wife of ousted president Santiago Peña, on suspicion of illicit enrichment and money laundering in connection with the collapse of Ueno Bank.",
-   "impactScore": 45,
-   "locationName": "파라과이",
-   "lat": -23.4456,
-   "lng": -58.489,
-   "parties": [
-    {
-     "code": "PY",
-     "name": "파라과이",
-     "flag": "🇵🇾",
-     "lat": -23.4456,
-     "lng": -58.489
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "AFP via RFI",
-     "type": "Press",
-     "url": "https://www.rfi.fr/en/international-news/20261201-paraguayan-former-first-lady-held-over-banking-scandal"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/americas/paraguay-orders-arrest-former-first-lady-leticia-ocampos-money-laundering-probe-2026-12-01/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-83dc28ce",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미 하원, 엡스타인 파일 투명성법 2 통과",
-   "brief": "엡스타인 파일 법안 통과",
-   "place": "미국",
-   "summary": "미국 하원이 엡스타인 피해자들이 법무부를 상대로 소송을 제기할 수 있는 법안을 통과시켰다.",
-   "details": "미국 하원은 제프리 엡스타인의 피해자들이 엡스타인 파일 투명성법 준수 실패에 대해 미국 법무부를 상대로 소송을 제기할 수 있도록 허용하는 엡스타인 파일 투명성법 2를 통과시켰다.",
-   "originalText": "The United States House of Representatives passes the Epstein Files Transparency Act II, which allows victims of Jeffrey Epstein to sue the United States Department of Justice over its failure to comply with the Epstein Files Transparency Act.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 38.8889,
-   "lng": -77.0089,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8889,
-     "lng": -77.0089
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "The Hill",
-     "type": "Press",
-     "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/amp/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-7f7af19e",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇸🇻"
-   ],
-   "countryCodes": [
-    "SV"
-   ],
-   "primaryCountry": "SV",
-   "title": "엘살바도르, 바리오 18 갱단원 563명 대규모 재판",
-   "brief": "갱단원 대규모 재판",
-   "place": "엘살바도르",
-   "summary": "엘살바도르 법원이 테러리즘 등 혐의를 받는 바리오 18 갱단원 563명에 대한 대규모 재판을 시작했습니다.",
-   "details": "엘살바도르 법원이 테러리즘과 반란을 포함한 14,497건의 혐의로 기소된 바리오 18 갱단 용의자 563명에 대한 대규모 재판을 시작했습니다.",
-   "originalText": "An El Salvadoran court begins the mass trial of 563 alleged Barrio 18 gang members accused of 14,497 offences, including terrorism and rebellion.",
-   "impactScore": 45,
-   "locationName": "엘살바도르",
-   "lat": 13.7866,
-   "lng": -88.9095,
-   "parties": [
-    {
-     "code": "SV",
-     "name": "엘살바도르",
-     "flag": "🇸🇻",
-     "lat": 13.7866,
-     "lng": -88.9095
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/mass-trial-alleged-gang-members-starts-el-salvador"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261201-b4e5d963",
-   "date": "2026-12-01",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "메이저 리그 베이스볼 직장폐쇄 발표",
-   "brief": "직장폐쇄 발표",
-   "place": "미국",
-   "summary": "야구 커미셔너 롭 맨프레드가 단체협약 만료 시점에 맞춰 메이저 리그 베이스볼의 선수들에 대한 직장폐쇄를 단행한다고 발표했다.",
-   "details": "야구 커미셔너 롭 맨프레드는 리그와 선수노조 간의 단체협약이 하루 끝에 만료되면 메이저 리그 베이스볼이 선수들에 대해 직장폐쇄를 단행할 것이라고 발표했다.",
-   "originalText": "Commissioner of Baseball Rob Manfred announces that Major League Baseball will lock out its players once the collective bargaining agreement between the league and its players' union expires at the end of the day.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_1"
-    },
-    {
-     "name": "ESPN",
-     "type": "Press",
-     "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/sports/mlb-lock-out-players-after-labor-talks-fail-produce-deal-2026-12-02/"
     }
    ],
    "tags": [],
