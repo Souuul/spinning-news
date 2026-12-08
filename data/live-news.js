@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-08T03:37:30+00:00",
+ "updatedAt": "2026-12-08T15:39:23+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,342 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261208-1666ce79",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 자말푸르에서 충돌 발생",
+   "brief": "자말푸르 충돌 발생",
+   "place": "자말푸르",
+   "summary": "방글라데시 자말푸르에서 아와미 연맹의 선동으로 충돌이 발생해 경찰 등이 진압에 나섰다.",
+   "details": "방글라데시 자말푸르에서 아와미 연맹 회원들이 스피커로 강도 경보를 방송해 군중을 선동한 뒤 충돌이 발생했다. 이에 경찰이 방글라데시 민족주의당 지지들과 손을 잡고 시위대를 향해 최루제, 고무탄, 섬광탄을 발사했다.",
+   "originalText": "Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
+   "impactScore": 72,
+   "locationName": "자말푸르",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-03b63d63",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇯🇵"
+   ],
+   "countryCodes": [
+    "JP"
+   ],
+   "primaryCountry": "JP",
+   "title": "도쿄도, 1875년 이후 연간 강수량 최고 기록 경신",
+   "brief": "도쿄도 연간 최고 강수량",
+   "place": "도쿄도",
+   "summary": "일본 기상청은 2026년 도쿄도의 연간 강수량이 2,230밀리미터를 기록하여 1875년 관측 이래 최고치를 경신했다고 밝혔다.",
+   "details": "일본 기상청에 따르면, 2026년 도쿄도의 연간 강수량은 2,230밀리미터에 달해 1938년에 세워진 이전 기록을 넘어서며 1875년 관측 이래 도쿄도의 가장 높은 연간 강수량을 기록했다.",
+   "originalText": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 millimetres in 2026 and exceeding the previous record set in 1938.",
+   "impactScore": 68,
+   "locationName": "도쿄도",
+   "lat": 35.6658,
+   "lng": 139.7458,
+   "parties": [
+    {
+     "code": "JP",
+     "name": "일본",
+     "flag": "🇯🇵",
+     "lat": 35.6658,
+     "lng": 139.7458
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/central-tokyo-logs-record-annual-rainfall-japan-weather-agency"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-7a6c4878",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇩🇪"
+   ],
+   "countryCodes": [
+    "DE"
+   ],
+   "primaryCountry": "DE",
+   "title": "독일을 위한 대안의 울리히 지크문트, 작센안할트 주총리 당선",
+   "brief": "작센안할트 주총리 당선",
+   "place": "작센안할트",
+   "summary": "독일을 위한 대안의 울리히 지크문트가 작센안할트 주총리로 당선되었습니다. 그는 제2차 세계 대전 이후 처음으로 독일 주를 이끄는 극우 정치인입니다.",
+   "details": "독일을 위한 대안의 Ulrich Siegmund가 작센안할트 주총리로 선출되었습니다. 그는 제2차 세계 대전 이후 독일의 어떤 주를 이끄는 최초의 극우 정치인입니다.",
+   "originalText": "Ulrich Siegmund of Alternative for Germany is elected Minister-President of Saxony-Anhalt. He is the first far-right politician to lead any German state since World War II.",
+   "impactScore": 62,
+   "locationName": "작센안할트",
+   "lat": 51.1428,
+   "lng": 10.5028,
+   "parties": [
+    {
+     "code": "DE",
+     "name": "독일",
+     "flag": "🇩🇪",
+     "lat": 51.1428,
+     "lng": 10.5028
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "SZ.de",
+     "type": "Press",
+     "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-siegmund-afd-cdu-spd-li.3591920"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-d2c0ae3a",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺"
+   ],
+   "countryCodes": [
+    "AU"
+   ],
+   "primaryCountry": "AU",
+   "title": "오스트레일리아 우정공사 사이버 공격으로 개인정보 유출",
+   "brief": "개인정보 유출 사고",
+   "place": "오스트레일리아",
+   "summary": "오스트레일리아 우정공사가 사이버 공격으로 고객 500만 명과 직원 335,000명의 정보가 유출되었다고 발표했습니다.",
+   "details": "오스트레일리아 우정공사는 500만 명의 고객과 335,000명의 직원의 상세 정보가 사이버 공격으로 유출되었다고 발표했습니다.",
+   "originalText": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
+   "impactScore": 45,
+   "locationName": "오스트레일리아",
+   "lat": -24.852,
+   "lng": 133.4542,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-4424b295",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺"
+   ],
+   "countryCodes": [
+    "AU"
+   ],
+   "primaryCountry": "AU",
+   "title": "호주 울워스, 일주일간 두 번째 사이버 공격",
+   "brief": "울워스 사이버 공격",
+   "place": "호주",
+   "summary": "호주 슈퍼마켓 체인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 앱이 다운되었습니다.",
+   "details": "호주의 슈퍼마켓 체인인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 애플리케이션이 중단되었습니다.",
+   "originalText": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, with its website and app being brought down.",
+   "impactScore": 45,
+   "locationName": "호주",
+   "lat": -24.852,
+   "lng": 133.4542,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-6292f6a8",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 경찰, 방화 용의자 2명 체포",
+   "brief": "방화 용의자 체포",
+   "place": "케손시티",
+   "summary": "필리핀 케손시티에서 7명이 사망한 방화 사건과 관련해 경찰이 용의자 2명을 체포했습니다.",
+   "details": "필리핀 경찰이 전날 Mabalacat에서 7명이 사망한 방화 사건과 관련하여 케손시티에서 수색 작전 중 용의자 2명을 체포했습니다.",
+   "originalText": "Philippine police arrests two suspects during a manhunt operation in Quezon City, in relation to an arson attack that killed seven people in Mabalacat the previous day.",
+   "impactScore": 45,
+   "locationName": "케손시티",
+   "lat": 14.65,
+   "lng": 121.0475,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 14.65,
+     "lng": 121.0475
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "Daily Tribune",
+     "type": "Press",
+     "url": "https://tribune.net.ph/2026/12/08/suspected-mabalacat-arsonist-arrested-in-quezon-city"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-7195cad2",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "TR"
+   ],
+   "primaryCountry": "TR",
+   "title": "튀르키예, 이스탄불 시청 관리들 체포",
+   "brief": "이스탄불 시청 관리 체포",
+   "place": "이스탄불",
+   "summary": "튀르키예 당국이 암호화폐를 통한 불법 해외 송금 의혹으로 이스탄불 시청 관리들을 체포했습니다.",
+   "details": "튀르키예 관료들이 암호화폐 플랫폼을 통한 불법 해외 송금 의혹 수사의 일환으로 이스탄불 시청 관리 여러 명을 체포했습니다.",
+   "originalText": "Turkish officials arrest several Istanbul municipality officials as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.",
+   "impactScore": 45,
+   "locationName": "이스탄불",
+   "lat": 41.0136,
+   "lng": 28.955,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 41.0136,
+     "lng": 28.955
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "Hürriyet Daily News",
+     "type": "Press",
+     "url": "https://www.hurriyetdailynews.com/istanbul-officials-detained-in-money-laundering-probe-230296"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261207-f67dd118",
    "date": "2026-12-07",
@@ -26,11 +362,11 @@ window.LIVE_NEWS = {
     "SA"
    ],
    "primaryCountry": "YE",
-   "title": "사우디 공습으로 예멘서 9명 사망",
+   "title": "사우디 공습으로 예멘서 9명 사망 주장",
    "brief": "사우디 공습으로 9명 사망",
    "place": "예멘",
-   "summary": "후티는 사우디의 리야드 타격 보복으로 사우디 공습으로 9명이 사망했다고 주장했습니다.",
-   "details": "후티는 전날 사우디아라비아 리야드의 알 파이살리아 타워를 향한 후티의 드론 공격에 대한 보복으로 사우디아라비아의 공습이 예멘의 달리주, 이브주, 사나, 타이즈주 전역에서 감행되어 9명이 사망했다고 주장했습니다.",
+   "summary": "후티는 사우디의 공습으로 예멘 내 여러 주에서 9명이 사망했다고 주장했습니다.",
+   "details": "후티는 전날 사우디아라비아 리야드의 알 파이살리아 타워에 대한 후티의 드론 공격에 대한 보복으로, 사우디의 공습이 예멘의 달리주, 이브주, 사나, 타이즈주 전역에서 감행되어 9명이 사망했다고 주장했습니다.",
    "originalText": "Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in Yemen, in retaliation for a Houthi drone strike on Al Faisaliah Tower in Riyadh, Saudi Arabia, the day before.",
    "impactScore": 72,
    "locationName": "예멘",
@@ -74,9 +410,352 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
     },
     {
-     "name": "France 24",
+     "name": "AFP via France 24",
      "type": "Press",
      "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-6a74a584",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇦🇫"
+   ],
+   "countryCodes": [
+    "AF"
+   ],
+   "primaryCountry": "AF",
+   "title": "파키스탄, 아프간 님루즈주 공습... 3명 사망",
+   "brief": "파키스탄의 아프간 공습",
+   "place": "님루즈주",
+   "summary": "파키스탄이 아프가니스탄 님루즈주의 보안 초소를 공습하여 최소 3명의 보안 인원이 사망하고 4명이 부상했습니다.",
+   "details": "파키스탄이 아프가니스탄 님루즈주의 한 보안 초소를 상대로 공습을 감행하여, 적어도 3명의 보안 인원이 숨지고 다른 4명이 부상을 입었습니다.",
+   "originalText": "Pakistan launches airstrikes against a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others.",
+   "impactScore": 72,
+   "locationName": "님루즈주",
+   "lat": 31,
+   "lng": 62.5,
+   "parties": [
+    {
+     "code": "AF",
+     "name": "아프가니스탄",
+     "flag": "🇦🇫",
+     "lat": 31,
+     "lng": 62.5
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-dee9c614",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇴",
+    "🇧🇷"
+   ],
+   "countryCodes": [
+    "BO",
+    "BR"
+   ],
+   "primaryCountry": "BO",
+   "title": "볼리비아 경찰, 마약상 구출 시도 격퇴",
+   "brief": "마약상 구출 시도 격퇴",
+   "place": "산타크루스데라시에라",
+   "summary": "볼리비아 경찰이 산타크루스데라시에라의 병원에서 브라질 마약상을 구하려던 괴한들의 습격을 막아냈다.",
+   "details": "볼리비아 경찰이 산타크루스데라시에라의 한 병원에서 브라질 국적의 마약상 Engri Junior de Almeida Maia를 석방시키기 위해 무장 괴한 32명이 감행한 공격을 격퇴했다. 해당 마약상은 범죄인 인도 대기 상태로 경찰의 구금 하에 남아 있다.",
+   "originalText": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
+   "impactScore": 72,
+   "locationName": "산타크루스데라시에라",
+   "lat": -17.8,
+   "lng": -63.1833,
+   "parties": [
+    {
+     "code": "BO",
+     "name": "볼리비아",
+     "flag": "🇧🇴",
+     "lat": -17.8,
+     "lng": -63.1833
+    },
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -14.2619,
+     "lng": -54.3586
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261207-dee9c614",
+     "startLat": -14.2619,
+     "startLng": -54.3586,
+     "endLat": -17.8,
+     "endLng": -63.1833,
+     "sourceName": "브라질",
+     "targetName": "볼리비아",
+     "sourceFlag": "🇧🇷",
+     "targetFlag": "🇧🇴",
+     "label": "마약 범죄",
+     "relationType": "마약 범죄"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-d822ae41",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇴"
+   ],
+   "countryCodes": [
+    "SO"
+   ],
+   "primaryCountry": "SO",
+   "title": "소말리아 바이다보 정부군-충성파 충돌 이틀째... 200명 임박 사망",
+   "brief": "바이다보 충돌",
+   "place": "바이다보",
+   "summary": "소말리아 바이다보에서 정부군과 압디아지즈 라프타가렌 전 주지사 충성파 간 충돌이 이틀째 이어지며 약 200명이 사망했습니다.",
+   "details": "소말리아 남서부주 바이다보에서 정부군과 전임 주지사인 압디아지즈 라프타가렌의 충성파 간의 무력 충돌이 이틀 연속 이어지고 있으며, 총 200명에 육박하는 사망자가 확인되었습니다.",
+   "originalText": "Clashes continues for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with a total of nearly 200 fatalities confirmed.",
+   "impactScore": 72,
+   "locationName": "바이다보",
+   "lat": 3.1167,
+   "lng": 43.65,
+   "parties": [
+    {
+     "code": "SO",
+     "name": "소말리아",
+     "flag": "🇸🇴",
+     "lat": 3.1167,
+     "lng": 43.65
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-840e31e7",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇦🇪",
+    "🇨🇴",
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "AE",
+    "CO",
+    "SD"
+   ],
+   "primaryCountry": "AE",
+   "title": "UAE, 수단 내전에서 용병 훈련 및 지시",
+   "brief": "UAE 용병 훈련 증거",
+   "place": "수단",
+   "summary": "휴먼 라이츠 워치는 아랍에미리트가 수단 내전에서 콜롬비아 용병과 신속지원군을 훈련하고 지침을 내린 증거를 발견했다고 밝혔습니다.",
+   "details": "휴먼 라이츠 워치는 아랍에미리트가 수단 내전 동안 콜롬비아 용병과 신속지원군 대원들을 훈련하고 작전 지침을 내렸다는 증거를 발견했다고 보고합니다.",
+   "originalText": "Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.",
+   "impactScore": 72,
+   "locationName": "수단",
+   "lat": 24.2762,
+   "lng": 53.9882,
+   "parties": [
+    {
+     "code": "AE",
+     "name": "아랍에미리트",
+     "flag": "🇦🇪",
+     "lat": 24.2762,
+     "lng": 53.9882
+    },
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 4.0696,
+     "lng": -72.9336
+    },
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 15.1146,
+     "lng": 30.1734
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261207-840e31e7",
+     "startLat": 4.0696,
+     "startLng": -72.9336,
+     "endLat": 24.2762,
+     "endLng": 53.9882,
+     "sourceName": "콜롬비아",
+     "targetName": "아랍에미리트",
+     "sourceFlag": "🇨🇴",
+     "targetFlag": "🇦🇪",
+     "label": "군사 개입",
+     "relationType": "군사 개입"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-d23ad422",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇲🇽"
+   ],
+   "countryCodes": [
+    "MX"
+   ],
+   "primaryCountry": "MX",
+   "title": "멕시코 콘코르디아 총격전으로 8명 사망",
+   "brief": "로스 차피토 총격전",
+   "place": "콘코르디아",
+   "summary": "멕시코 시날로아주 콘코르디아에서 총격전이 발생해 8명이 사망하고 2명이 체포되었습니다.",
+   "details": "멕시코 시날로아주의 콘코르디아 자치구 시골 지역에서 총격전이 벌어진 후 로스 차피토 소속 무장 괴한 8명이 사망하고 다른 2명이 체포되었습니다.",
+   "originalText": "Eight gunmen for Los Chapito were killed and other two arrested after a gunfight in a rural area of the municipality of Concordia, Sinaloa, México.",
+   "impactScore": 72,
+   "locationName": "콘코르디아",
+   "lat": 23.2883,
+   "lng": -106.0675,
+   "parties": [
+    {
+     "code": "MX",
+     "name": "멕시코",
+     "flag": "🇲🇽",
+     "lat": 23.2883,
+     "lng": -106.0675
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "El Financiero",
+     "type": "Press",
+     "url": "https://www.elfinanciero.com.mx/estados/2026/12/06/operativo-en-concordia-sinaloa-abaten-a-8-agresores-y-detienen-a-2-personas-ligadas-a-los-chapitos/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-0c3012c9",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇨"
+   ],
+   "countryCodes": [
+    "EC"
+   ],
+   "primaryCountry": "EC",
+   "title": "에콰도르 엘니뇨 폭우로 9명 사망 및 실종 발생",
+   "brief": "에콰도르 엘니뇨 홍수",
+   "place": "에콰도르",
+   "summary": "엘니뇨로 인한 폭우와 산사태로 에콰도르 전역에서 어린이 5명을 포함해 최소 9명이 사망했습니다.",
+   "details": "에콰도르 당국은 마나비주 산비센테에서 엘니뇨와 관련된 폭우로 발생한 홍수와 산사태로 실종된 최대 12명을 수색하고 있습니다. 이로 인해 전국적으로 어린이 5명을 포함해 최소 9명이 사망했습니다.",
+   "originalText": "Ecuadorian authorities search for up to 12 missing people in San Vicente, Manabí Province, after heavy rainfall associated with El Niño caused floods and landslides that killed at least nine people nationwide, including five children.",
+   "impactScore": 68,
+   "locationName": "에콰도르",
+   "lat": -1.0522,
+   "lng": -80.4506,
+   "parties": [
+    {
+     "code": "EC",
+     "name": "에콰도르",
+     "flag": "🇪🇨",
+     "lat": -1.0522,
+     "lng": -80.4506
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261207-a-dozen-ecuadorans-missing-in-deadly-el-nino-floods"
     }
    ],
    "tags": [],
@@ -131,7 +810,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261207-bdade158",
+   "id": "wiki-20261207-1cdbfdaf",
    "date": "2026-12-07",
    "time": "",
    "category": "crisis",
@@ -143,23 +822,23 @@ window.LIVE_NEWS = {
     "TR"
    ],
    "primaryCountry": "TR",
-   "title": "튀르키예 바르틴주 탄광 폭발로 14명 사망",
+   "title": "튀르키예 바르틴주 탄광 폭발로 14명 부상",
    "brief": "탄광 폭발 사고",
    "place": "바르틴주",
-   "summary": "튀르키예 바르틴주의 한 탄광에서 폭발이 일어나 14명이 사망했습니다.",
-   "details": "튀르키예의 바르틴주에 있는 탄광에서 폭발 사고가 발생하여 14명이 숨졌습니다.",
-   "originalText": "Fourteen people in the Bartın Province of Turkey are killed after a explosion at a coal mine.",
+   "summary": "튀르키예 바르틴주 아마스라구의 한 탄광에서 폭발이 일어나 14명이 부상을 입었습니다.",
+   "details": "튀르키예 바르틴주 아마스라구의 한 탄광에서 발생한 폭발 사고로 인해 14명이 부상을 입었습니다.",
+   "originalText": "Fourteen people are injured after an explosion at a coal mine in Amasra District, Bartın Province, Turkey.",
    "impactScore": 68,
    "locationName": "바르틴주",
-   "lat": 41.6044,
-   "lng": 32.5111,
+   "lat": 41.7333,
+   "lng": 32.3833,
    "parties": [
     {
      "code": "TR",
      "name": "튀르키예",
      "flag": "🇹🇷",
-     "lat": 41.6044,
-     "lng": 32.5111
+     "lat": 41.7333,
+     "lng": 32.3833
     }
    ],
    "arcs": [],
@@ -170,9 +849,14 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
     },
     {
-     "name": "Turkiye Today",
+     "name": "Türkiye",
      "type": "Press",
      "url": "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261208/848cfb59f7fe4e4bab54adf7804228a3/c.html"
     }
    ],
    "tags": [],
@@ -241,7 +925,12 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
     },
     {
-     "name": "All Africa",
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
+    },
+    {
+     "name": "AllAfrica",
      "type": "Press",
      "url": "https://allafrica.com/stories/202612070242.html"
     }
@@ -346,6 +1035,130 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261207-fb0a513c",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇺🇸",
+    "🇳🇿"
+   ],
+   "countryCodes": [
+    "US",
+    "NZ"
+   ],
+   "primaryCountry": "US",
+   "title": "뉴욕 타임스, 레터박스 3억 3천만 달러에 인수",
+   "brief": "뉴욕 타임스, 레터박스 인수",
+   "place": "뉴질랜드",
+   "summary": "뉴욕 타임스 컴퍼니가 뉴질랜드의 레터박스를 3억 3천만 달러에 인수하기로 합의했습니다.",
+   "details": "미국의 대중매체 기업 뉴욕 타임스 컴퍼니가 뉴질랜드 기반의 온라인 소셜 카탈로깅 플랫폼 레터박스를 3억 3천만 미국 달러(6억 1천만 뉴질랜드 달러)에 인수하기로 합의했다. 이번 거래는 2027년 초에 마무리될 것으로 예상된다.",
+   "originalText": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027.",
+   "impactScore": 58,
+   "locationName": "뉴질랜드",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "NZ",
+     "name": "뉴질랜드",
+     "flag": "🇳🇿",
+     "lat": -38.0695,
+     "lng": 175.5765
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261207-fb0a513c",
+     "startLat": -38.0695,
+     "startLng": 175.5765,
+     "endLat": 37.2345,
+     "endLng": -95.8259,
+     "sourceName": "뉴질랜드",
+     "targetName": "미국",
+     "sourceFlag": "🇳🇿",
+     "targetFlag": "🇺🇸",
+     "label": "기업 인수",
+     "relationType": "기업 인수"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261207-21b78b86",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "tech",
+   "type": "tech",
+   "flags": [
+    "🇧🇷"
+   ],
+   "countryCodes": [
+    "BR"
+   ],
+   "primaryCountry": "BR",
+   "title": "세계 최대 열대 해양 숲 발견",
+   "brief": "열대 해양 숲 발견",
+   "place": "브라질",
+   "summary": "브라질 연구진이 커런트 바이올로지에 세계 최대 규모의 열대 해양 숲을 발견했다고 발표했습니다.",
+   "details": "브라질 연구진이 커런트 바이올로지에 연구 결과를 발표하며 브라질의 바이아주와 이스피리투산투주 해안 등에 걸쳐 적어도 이르는 지역을 커버하는 수중 생태계이자 세계 최대의 열대 해양 숲이라고 규정한 것을 확인했습니다.",
+   "originalText": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least off the coasts of Bahia and Espírito Santo, Brazil.",
+   "impactScore": 55,
+   "locationName": "브라질",
+   "lat": -12,
+   "lng": -41,
+   "parties": [
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -12,
+     "lng": -41
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261207-44c30cfe",
    "date": "2026-12-07",
    "time": "",
@@ -385,49 +1198,49 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
     },
     {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+    },
+    {
      "name": "Space.com",
      "type": "Press",
      "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
-    },
-    {
-     "name": "ABC News",
-     "type": "Press",
-     "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20261207-a06d03d8",
+   "id": "wiki-20261207-046ae79f",
    "date": "2026-12-07",
    "time": "",
    "category": "other",
    "type": "other",
    "flags": [
-    "🇺🇸"
+    "🇵🇭"
    ],
    "countryCodes": [
-    "US"
+    "PH"
    ],
-   "primaryCountry": "US",
-   "title": "페이턴 젠드런 연방 사형 재판 모두발언 시작",
-   "brief": "사형 재판 모두발언",
-   "place": "미국",
-   "summary": "페이턴 젠드런의 연방 사형 재판에서 모두발언이 시작되었습니다.",
-   "details": "페이턴 젠드런의 연방 사형 재판에서 모두발언이 시작되었습니다.",
-   "originalText": "Opening statements begin in the federal death penalty trial of Payton Gendron.",
+   "primaryCountry": "PH",
+   "title": "필리핀 팜팡가주 방화로 어린이 4명 등 7명 사망",
+   "brief": "팜팡가주 방화 참사",
+   "place": "팜팡가주",
+   "summary": "필리핀 팜팡가주의 한 이주민 지역에서 발생한 방화 공격으로 어린이 4명을 포함해 7명이 숨지고 1명이 부상당했습니다.",
+   "details": "필리핀 팜팡가주의 한 이주민 지역에서 발생한 방화 공격으로 어린이 4명을 포함하여 7명이 사망하고 다른 1명이 부상당했습니다.",
+   "originalText": "Seven people are killed, including four children, and another is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
    "impactScore": 45,
-   "locationName": "미국",
-   "lat": 42.9097,
-   "lng": -78.8528,
+   "locationName": "팜팡가주",
+   "lat": 15.22,
+   "lng": 120.58,
    "parties": [
     {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 42.9097,
-     "lng": -78.8528
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.22,
+     "lng": 120.58
     }
    ],
    "arcs": [],
@@ -438,16 +1251,16 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
     },
     {
-     "name": "AP",
+     "name": "Philippine Daily Inquirer",
      "type": "Press",
-     "url": "https://apnews.com/article/buffalo-grocery-store-death-penalty-payton-gendron-8c44ef5ff3f08e30b78a25d8ac1e847b"
+     "url": "https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-abe78f93",
+   "id": "wiki-20261206-fc29d385",
    "date": "2026-12-06",
    "time": "",
    "category": "conflict",
@@ -461,12 +1274,12 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "PS",
-   "title": "이스라엘 공습으로 가자서 6명 사망",
-   "brief": "가자 공습으로 사망",
+   "title": "가자 공습으로 알카삼 여단 지휘관 등 6명 사망",
+   "brief": "가자 공습 사망",
    "place": "가자",
-   "summary": "이스라엘의 가자 공습으로 사령관과 어린이 2명을 포함해 팔레스타인인 6명이 사망했습니다.",
-   "details": "이즈 앗딘 알카삼 여단 사령관 나페즈 사비와 어린이 2명을 포함한 팔레스타인인 6명이 가자의 한 건물을 겨냥한 이스라엘의 공습으로 사망하고 9명이 부상당했습니다. 사비는 전쟁 발발 이후 암살된 다섯 번째 이즈 앗딘 알카삼 여단 사령관입니다.",
-   "originalText": "Six Palestinians, including the commander of Al-Qassam Brigades Nafez Sabih, as well as two children, are killed and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
+   "summary": "이스라엘의 가자 공습으로 알카삼 여단 지휘관과 어린이 등 6명이 사망하고 9명이 부상당했습니다.",
+   "details": "이스라엘의 가자 공습으로 이즈 앗딘 알카삼 여단 지휘관인 Nafez Sabih와 어린이 2명을 포함해 6명의 팔레스타인인이 사망하고 9명이 부상당했습니다. Sabih는 전쟁 시작 이후 암살당한 다섯 번째 이즈 앗딘 알카삼 여단 지휘관입니다.",
+   "originalText": "Six Palestinians are killed, including Nafez Sabih, commander of Al-Qassam Brigades, and two children, and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
    "impactScore": 72,
    "locationName": "가자",
    "lat": 31.5075,
@@ -489,7 +1302,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261206-abe78f93",
+     "id": "arc-wiki-20261206-fc29d385",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.5075,
@@ -498,8 +1311,8 @@ window.LIVE_NEWS = {
      "targetName": "팔레스타인",
      "sourceFlag": "🇮🇱",
      "targetFlag": "🇵🇸",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
+     "label": "교전",
+     "relationType": "교전"
     }
    ],
    "sources": [
@@ -518,7 +1331,78 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-cca44716",
+   "id": "wiki-20261206-e30fc18c",
+   "date": "2026-12-06",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇯🇲",
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "JM",
+    "US"
+   ],
+   "primaryCountry": "JM",
+   "title": "미군, 카리브해 마약 밀매 연루 의혹 선박 공습",
+   "brief": "미군 선박 공습",
+   "place": "카리브 제도",
+   "summary": "미 군경이 카리브 제도에서 마약 밀매 연루 의혹 선박을 공습해 2명이 사망했습니다.",
+   "details": "미국 군대는 카리브 제도에서 마약 밀매와 연관된 것으로 추정되는 선박을 상대로 공습을 감수하여 승선 중이던 2명을 살해했습니다.",
+   "originalText": "The United States military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+   "impactScore": 72,
+   "locationName": "카리브 제도",
+   "lat": 14.5256,
+   "lng": -75.8183,
+   "parties": [
+    {
+     "code": "JM",
+     "name": "자메이카",
+     "flag": "🇯🇲",
+     "lat": 14.5256,
+     "lng": -75.8183
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261206-e30fc18c",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 14.5256,
+     "endLng": -75.8183,
+     "sourceName": "미국",
+     "targetName": "자메이카",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇯🇲",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
+    },
+    {
+     "name": "DW",
+     "type": "Press",
+     "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261206-d4ddb1db",
    "date": "2026-12-06",
    "time": "",
    "category": "conflict",
@@ -530,12 +1414,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 양파 농지 갈등으로 1명 사망",
-   "brief": "방글라데시 정치 충돌",
+   "title": "방글라데시 파리드푸르구 정치 폭력으로 1명 사망",
+   "brief": "방글라데시 충돌 사망",
    "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구 살타우파질라에서 방글라데시 민족주의당과 아와미 연맹 지지자들이 충돌하여 1명이 사망하고 20명이 부상당했습니다.",
-   "details": "방글라데시 파리드푸르구 살타우파질라에서 양파 경작 농지와 지역 패권을 차지하기 위한 권력 다툼으로 방글라데시 민족주의당과 아와미 연맹 지지자들이 사제 무기를 동원해 충돌한 결과, 적어도 1명이 사망하고 20명이 부상당했으며 여러 채의 주택이 파손되었습니다.",
-   "originalText": "At least one person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
+   "summary": "방글라데시 파리드푸르구에서 방글라데시 민족주의당과 아와미 연맹 지지자들의 충돌로 1명이 사망하고 20명이 부상당했습니다.",
+   "details": "방글라데시 파리드푸르구 살타우파질라에서 양파 경작 농경지와 지역 우위를 차지하기 위한 권력 다툼으로 방글라데시 민족주의당과 아와미 연맹 지지자들이 사제 무기를 동원해 충돌하여 1명이 사망하고 20명이 부상당했으며 여러 채의 주택이 파손되었습니다.",
+   "originalText": "One person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
    "impactScore": 72,
    "locationName": "파리드푸르구",
    "lat": 23.5583,
@@ -859,7 +1743,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261206-9fe04973",
+   "id": "wiki-20261206-9ebfe620",
    "date": "2026-12-06",
    "time": "",
    "category": "crisis",
@@ -871,12 +1755,12 @@ window.LIVE_NEWS = {
     "MA"
    ],
    "primaryCountry": "MA",
-   "title": "모로코서 버스 전복 사고 발생... 10명 사망·40명 부상",
+   "title": "모로코 버스 전복 사고로 10명 사망",
    "brief": "모로코 버스 전복 사고",
    "place": "모로코",
-   "summary": "모로코의 겔밈과 티즈니트 사이 국도에서 버스가 전복되어 10명이 사망하고 40명이 부상당했습니다.",
-   "details": "모로코의 겔밈과 티즈니트 사이의 국도에서 버스가 전복되어 10명이 숨지고 40명이 부상했습니다.",
-   "originalText": "Ten people are killed and 40 others are injured after a bus overturned on the national road between Guelmim and Tiznit, Morocco.",
+   "summary": "모로코에서 겔밈과 티즈니트 사이 도로에서 버스가 전복되어 10명이 사망하고 40명이 부상당했습니다.",
+   "details": "모로코에서 겔밈과 티즈니트 사이의 도로에서 버스가 전복되어 10명이 사망하고 40명의 부상자가 발생했습니다.",
+   "originalText": "In Morocco, ten people are killed and 40 others are injured as a bus overturns on a road between Guelmim and Tiznit.",
    "impactScore": 68,
    "locationName": "모로코",
    "lat": 28.9833,
@@ -1519,6 +2403,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261205-80a078ce",
+   "date": "2026-12-05",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 오디샤주 불법 주류로 37명 사망",
+   "brief": "인도 주류 사망 사고",
+   "place": "발라소어",
+   "summary": "인도 오디샤주에서 불법 주류를 마신 후 최소 37명이 사망하고 95명이 입원했습니다.",
+   "details": "인도 오디샤주 발라소어 지구에서 메탄올이 오염된 것으로 의심되는 불법 주류를 마신 후 최소 37명이 사망하고 95명이 병원에 입원했습니다.",
+   "originalText": "At least 37 people are killed and 95 others are hospitalized after consuming suspected methanol-contaminated illicit liquor in Balasore district, Odisha, India.",
+   "impactScore": 82,
+   "locationName": "발라소어",
+   "lat": 21.5,
+   "lng": 86.9,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.5,
+     "lng": 86.9
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/world/south-asia/37-die-95-hospitalised-after-suspected-illicit-liquor-consumption-india-1624016"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261205-4e7160e4",
    "date": "2026-12-05",
    "time": "",
@@ -1539,15 +2471,15 @@ window.LIVE_NEWS = {
    "originalText": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
    "impactScore": 72,
    "locationName": "발루치스탄주",
-   "lat": 27.7,
-   "lng": 65.7,
+   "lat": 29,
+   "lng": 62.405,
    "parties": [
     {
      "code": "PK",
      "name": "파키스탄",
      "flag": "🇵🇰",
-     "lat": 27.7,
-     "lng": 65.7
+     "lat": 29,
+     "lng": 62.405
     }
    ],
    "arcs": [],
