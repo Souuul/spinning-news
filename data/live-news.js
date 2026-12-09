@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-09T01:55:42+00:00",
+ "updatedAt": "2026-12-09T15:01:57+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,297 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261209-e6d554b6",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "예멘 후티, 사우디 리야드 킹덤 센터 미사일 공격",
+   "brief": "킹덤 센터 미사일 공격",
+   "place": "리야드",
+   "summary": "예멘 후티가 사우디아라비아 리야드의 킹덤 센터를 미사일로 공격해 마천루가 파손되고 13명이 부상당했습니다.",
+   "details": "예멘의 후티가 사우디아라비아 리야드에 있는 킹덤 센터를 미사일로 공격하여 마천루가 손상되고 13명이 부상당했습니다.",
+   "originalText": "Yemen's Houthis launch a missile attack on Kingdom Centre in Riyadh, Saudi Arabia, damaging the skyscraper and injuring 13 people.",
+   "impactScore": 72,
+   "locationName": "리야드",
+   "lat": 24.7113,
+   "lng": 46.6744,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.7113,
+     "lng": 46.6744
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261209-e6d554b6",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 24.7113,
+     "endLng": 46.6744,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "미사일 공격",
+     "relationType": "미사일 공격"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-1f2ac629",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇭"
+   ],
+   "countryCodes": [
+    "CH"
+   ],
+   "primaryCountry": "CH",
+   "title": "스위스 의회, 마르코 키에사 연방참여의원으로 선출",
+   "brief": "연방참여의원 선출",
+   "place": "스위스",
+   "summary": "스위스 연방의회가 마르코 키에사를 연방참여의원으로 선출했습니다.",
+   "details": "스위스 연방의회는 연말에 은퇴하는 기 파르멜랭 대통령의 후임으로 전주의회 의원인 마르코 키에사를 연방참여의원으로 선출했습니다.",
+   "originalText": "The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
+   "impactScore": 62,
+   "locationName": "스위스",
+   "lat": 46.8039,
+   "lng": 8.2327,
+   "parties": [
+    {
+     "code": "CH",
+     "name": "스위스",
+     "flag": "🇨🇭",
+     "lat": 46.8039,
+     "lng": 8.2327
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/"
+    },
+    {
+     "name": "Swissinfo",
+     "type": "Press",
+     "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-elects-marco-chiesa-to-federal-council/92511081"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-4282b167",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "삼성전자, 모덱서스 145억 달러에 인수",
+   "brief": "삼성전자, 모덱서스 인수",
+   "place": "미국",
+   "summary": "삼성전자가 AI 인프라 사업 확장을 위해 미국의 모덱서스를 145억 달러에 인수하기로 합의했습니다.",
+   "details": "삼성전자는 AI 인프라 사업을 확장하기 위해 미국의 냉각 시스템 제조업체인 모덱서스를 145억 달러(191억 원)에 인수하기로 합의했습니다. 이는 한국 기업의 해외 인수 합병 중 최대 규모가 될 것입니다.",
+   "originalText": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 billion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
+   "impactScore": 58,
+   "locationName": "미국",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/samsung-buy-modexus-solutions-145-bln-ai-data-centre-push"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-95d6d1b9",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 법원, 부정부패 혐의로 로렌 레가르다 상원의원 등 체포 명령",
+   "brief": "부정부패 체포 영장",
+   "place": "필리핀",
+   "summary": "필리핀 법원이 358억 페소 규모의 태양광 계약 비리 혐의로 로렌 레가르다 상원의원 등의 체포를 명령했다.",
+   "details": "필리핀의 Sandiganbayan은 정부가 수주한 358억 페소(5억 5700만 달러) 상당의 태양광 에너지 계약 관련 부정 혐의로 로렌 레가르다 상원의원, 아들 레안드로 레비스테 하원의원, 알폰소 쿠시 전 에너지부 장관에 대한 체포를 명령했다.",
+   "originalText": "The Philippines' Sandiganbayan orders the arrest of Senator Loren Legarda, her son Representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
+   "impactScore": 45,
+   "locationName": "필리핀",
+   "lat": 15.521,
+   "lng": 122.0325,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.521,
+     "lng": 122.0325
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-3eb4f6dc",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇱",
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "IL",
+    "PS"
+   ],
+   "primaryCountry": "IL",
+   "title": "이스라엘군, 팔레스타인 의원 칼리다 자라르 재체포",
+   "brief": "칼리다 자라르 재체포",
+   "place": "라말라",
+   "summary": "이스라엘군이 요르단강 서안 지구 라말라에서 팔레스타인 의원 칼리다 자라르를 다시 체포했습니다.",
+   "details": "이스라엘군은 2025년 1월 가자 전쟁 휴전 합의에 따른 이스라엘 구금 상태 석방 이후, 요르단강 서안 지구 라말라에서 팔레스타인 의원이자 팔레스타인 해방대중전선 회원인 칼리다 자라르를 다시 체포했다.",
+   "originalText": "Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement.",
+   "impactScore": 45,
+   "locationName": "라말라",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261209-3eb4f6dc",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
+     "label": "체포",
+     "relationType": "체포"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261208-1666ce79",
    "date": "2026-12-08",
@@ -108,7 +399,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261208-5b378eb2",
+   "id": "wiki-20261208-485ca7bd",
    "date": "2026-12-08",
    "time": "",
    "category": "crisis",
@@ -120,23 +411,23 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 코하트서 버스 추락으로 9명 사망",
-   "brief": "파키스탄 버스 추락",
-   "place": "코하트",
-   "summary": "파키스탄 카이베르파크툰크와주 코하트에서 여객버스가 협곡으로 추락해 9명이 사망하고 3명이 부상당했다.",
-   "details": "파키스탄 카이베르파크툰크와주 코하트에서 여객버스가 협곡으로 추락하여 9명이 사망하고 3명이 부상당했다.",
-   "originalText": "A passenger bus plunges in to a ravine in Kohat, Khyber Pakhtunkhwa, Pakistan, killing nine people and wounding three more.",
+   "title": "파키스탄 버스 추락 사고로 9명 사망",
+   "brief": "버스 추락 사고",
+   "place": "카이베르파크툰크와주",
+   "summary": "파키스탄 카이베르파크툰크와주에서 버스가 협곡으로 추락해 9명이 사망하고 3명이 부상당했습니다.",
+   "details": "파키스탄 카이베르파크툰크와주의 Lower Kohistan District에서 승객을 태운 버스가 협곡으로 추락하여 9명이 숨지고 3명이 다쳤습니다. 이 차량은 Kohat District의 결혼식장으로 향하던 하객들을 태우고 있었습니다.",
+   "originalText": "A passenger bus plunges into a ravine in Lower Kohistan District, Khyber Pakhtunkhwa, Pakistan, killing nine people and injuring three others. The vehicle was carrying a wedding party on their way to a wedding ceremony in Kohat District.",
    "impactScore": 68,
-   "locationName": "코하트",
-   "lat": 33.59,
-   "lng": 71.4397,
+   "locationName": "카이베르파크툰크와주",
+   "lat": 34,
+   "lng": 71.32,
    "parties": [
     {
      "code": "PK",
      "name": "파키스탄",
      "flag": "🇵🇰",
-     "lat": 33.59,
-     "lng": 71.4397
+     "lat": 34,
+     "lng": 71.32
     }
    ],
    "arcs": [],
@@ -258,19 +549,17 @@ window.LIVE_NEWS = {
    "category": "treaty",
    "type": "treaty",
    "flags": [
-    "🇹🇷",
-    "🇳🇵"
+    "🇹🇷"
    ],
    "countryCodes": [
-    "TR",
-    "NP"
+    "TR"
    ],
    "primaryCountry": "TR",
-   "title": "튀르키예 공장 네팔 노동자들 임금 체불 항의 시위",
+   "title": "튀르키예 앙카라의 네팔 노동자들 임금 체불 항의 시위",
    "brief": "네팔 노동자 시위",
    "place": "앙카라",
-   "summary": "튀르키예의 한 공장에서 네팔 노동자 350여 명이 임금 과소 지급과 초과근무 수당 거부 등에 항의하며 시위를 벌였다.",
-   "details": "튀르키예 앙카라의 한 전기제품 공장에서 350명이 넘는 네팔 노동자들이 공장 주인이 임금을 적게 주고 초과근무 수당을 거부하며 계약상 혜택을 제공하지 않는다며 항의 시위를 벌였다.",
+   "summary": "튀르키예 앙카라의 한 공장에서 350명이 넘는 네팔 노동자들이 임금 저하와 초과근무 수당 미지급 등에 항의하며 시위를 벌였습니다.",
+   "details": "튀르키예 앙카라의 한 가전제품 공장에서 350명이 넘는 네팔 노동자들이 공장 주인이 임금을 적게 주고, 초과근무 수당을 거부하며, 계약상 혜택을 제공하지 않는다고 비난하며 항의 시위를 벌였다.",
    "originalText": "Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of underpaying them, denying overtime wages, and failing to provide benefits in their contracts.",
    "impactScore": 62,
    "locationName": "앙카라",
@@ -283,30 +572,9 @@ window.LIVE_NEWS = {
      "flag": "🇹🇷",
      "lat": 39.9289,
      "lng": 32.8547
-    },
-    {
-     "code": "NP",
-     "name": "네팔",
-     "flag": "🇳🇵",
-     "lat": 28.4103,
-     "lng": 84.1316
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261208-fbfdf602",
-     "startLat": 28.4103,
-     "startLng": 84.1316,
-     "endLat": 39.9289,
-     "endLng": 32.8547,
-     "sourceName": "네팔",
-     "targetName": "튀르키예",
-     "sourceFlag": "🇳🇵",
-     "targetFlag": "🇹🇷",
-     "label": "노동 분쟁",
-     "relationType": "노동 분쟁"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -323,7 +591,60 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261208-b24d840a",
+   "id": "wiki-20261208-f800f6a6",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇦"
+   ],
+   "countryCodes": [
+    "CA"
+   ],
+   "primaryCountry": "CA",
+   "title": "캐나다 오타와서 마크 카니 법안 반대 시위",
+   "brief": "인프라법 반대 시위",
+   "place": "오타와",
+   "summary": "캐나다 원주민이 주도하는 수천 명의 시위대가 오타와에서 마크 카니 총리의 인프라 법안 반대 시위를 벌였다.",
+   "details": "캐나다 원주민 그룹이 주도한 수천 명의 사람들이 캐나다 오타와에서 마크 카니 총리의 주요 인프라 프로젝트 승인 가속화 법안에 반대하는 시위를 벌였다. 이들은 환경 평가 및 원주민 협의 권리에 대한 우려를 제기했다.",
+   "originalText": "Thousands of people, led by Indigenous groups, demonstrate in Ottawa, Canada, against Prime Minister Mark Carney's bill that would accelerate major infrastructure project approvals, citing concerns over environmental assessments and Indigenous consultation rights.",
+   "impactScore": 62,
+   "locationName": "오타와",
+   "lat": 45.4247,
+   "lng": -75.695,
+   "parties": [
+    {
+     "code": "CA",
+     "name": "캐나다",
+     "flag": "🇨🇦",
+     "lat": 45.4247,
+     "lng": -75.695
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/thousands-protest-canada-pms-controversial-major-projects-bill"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-81adb81b",
    "date": "2026-12-08",
    "time": "",
    "category": "treaty",
@@ -335,12 +656,12 @@ window.LIVE_NEWS = {
     "DE"
    ],
    "primaryCountry": "DE",
-   "title": "독일 작센안할트주 극우 극우 극우",
-   "brief": "작센안할트주 극우 총리 선출",
+   "title": "독일을 위한 대안, 작센안할트주 총리 배출",
+   "brief": "작센안할트주 총리 선출",
    "place": "작센안할트주",
    "summary": "독일을 위한 대안의 울리히 지크문트가 작센안할트주 총리로 선출되었습니다.",
-   "details": "독일을 위한 대안당의 Ulrich Siegmund가 독일 작센안할트주의 장관급 총리로 선출되어, 1945년 이후 독일 주를 이끄는 최초의 극우 정치인이 되었습니다.",
-   "originalText": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of the German state of Saxony-Anhalt, becoming the first far-right politician to lead a German state since 1945.",
+   "details": "독일을 위한 대안 정의 울리히 지크문트가 작센안할트주의 총리로 선출되어, 제2차 세계 대전 이후 독일의 주를 이끄는 최초의 극우 정치인이 되었습니다.",
+   "originalText": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first far-right politician to lead a German state since World War II.",
    "impactScore": 62,
    "locationName": "작센안할트주",
    "lat": 52,
@@ -362,9 +683,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
     },
     {
-     "name": "SZ.de",
+     "name": "CNN",
      "type": "Press",
-     "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-siegmund-afd-cdu-spd-li.3591920"
+     "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
     }
    ],
    "tags": [],
@@ -568,7 +889,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261208-7195cad2",
+   "id": "wiki-20261208-7606e119",
    "date": "2026-12-08",
    "time": "",
    "category": "other",
@@ -580,12 +901,12 @@ window.LIVE_NEWS = {
     "TR"
    ],
    "primaryCountry": "TR",
-   "title": "튀르키예, 이스탄불 시청 관리들 체포",
-   "brief": "이스탄불 시청 관리 체포",
+   "title": "튀르키예 이스탄불서 암호화폐 불법 해외송금 연루 간부 체포",
+   "brief": "암호화폐 불법송금 수사",
    "place": "이스탄불",
-   "summary": "튀르키예 당국이 암호화폐를 통한 불법 해외 송금 의혹으로 이스탄불 시청 관리들을 체포했습니다.",
-   "details": "튀르키예 관료들이 암호화폐 플랫폼을 통한 불법 해외 송금 의혹 수사의 일환으로 이스탄불 시청 관리 여러 명을 체포했습니다.",
-   "originalText": "Turkish officials arrest several Istanbul municipality officials as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.",
+   "summary": "튀르키예 이스탄불에서 암호화폐를 통한 불법 해외송금 혐의로 시청 간부들이 체포되었습니다.",
+   "details": "암호화폐 플랫폼을 통한 불법 해외 송금 의혹 수사의 일환으로 튀르키예 이스탄불에서 여러 시청 관계자들이 체포되었습니다.",
+   "originalText": "Several municipality officials are arrested in Istanbul, Turkey, as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.",
    "impactScore": 45,
    "locationName": "이스탄불",
    "lat": 41.0136,
