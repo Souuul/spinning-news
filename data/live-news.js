@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-08T15:39:23+00:00",
+ "updatedAt": "2026-12-09T01:55:42+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -60,7 +60,103 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261208-03b63d63",
+   "id": "wiki-20261208-597b5078",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 비하르주 강에서 보트 전복... 9명 사망",
+   "brief": "보트 전복 사고",
+   "place": "비하르주",
+   "summary": "인도 비하르주의 한 강에서 보트가 전복되어 어린이 5명을 포함해 9명이 사망했습니다.",
+   "details": "인도 비하르주의 한 강에서 보트가 뒤집히면서 어린이 5명을 포함해 9명이 숨졌습니다.",
+   "originalText": "Nine people, including five children, are killed as a boat overturns in a river in Bihar, India.",
+   "impactScore": 68,
+   "locationName": "비하르주",
+   "lat": 25.4,
+   "lng": 85.1,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 25.4,
+     "lng": 85.1
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261209/82487595da214ae1a2b0b27e82f72ccc/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-5b378eb2",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 코하트서 버스 추락으로 9명 사망",
+   "brief": "파키스탄 버스 추락",
+   "place": "코하트",
+   "summary": "파키스탄 카이베르파크툰크와주 코하트에서 여객버스가 협곡으로 추락해 9명이 사망하고 3명이 부상당했다.",
+   "details": "파키스탄 카이베르파크툰크와주 코하트에서 여객버스가 협곡으로 추락하여 9명이 사망하고 3명이 부상당했다.",
+   "originalText": "A passenger bus plunges in to a ravine in Kohat, Khyber Pakhtunkhwa, Pakistan, killing nine people and wounding three more.",
+   "impactScore": 68,
+   "locationName": "코하트",
+   "lat": 33.59,
+   "lng": 71.4397,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 33.59,
+     "lng": 71.4397
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261208/f16909463f9c40359b0460b3dfa07e30/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-8d4f312f",
    "date": "2026-12-08",
    "time": "",
    "category": "crisis",
@@ -72,12 +168,12 @@ window.LIVE_NEWS = {
     "JP"
    ],
    "primaryCountry": "JP",
-   "title": "도쿄도, 1875년 이후 연간 강수량 최고 기록 경신",
-   "brief": "도쿄도 연간 최고 강수량",
+   "title": "도쿄도, 1875년 이후 연간 강수량 최고치 기록",
+   "brief": "도쿄도 연간 강수량 최고",
    "place": "도쿄도",
-   "summary": "일본 기상청은 2026년 도쿄도의 연간 강수량이 2,230밀리미터를 기록하여 1875년 관측 이래 최고치를 경신했다고 밝혔다.",
-   "details": "일본 기상청에 따르면, 2026년 도쿄도의 연간 강수량은 2,230밀리미터에 달해 1938년에 세워진 이전 기록을 넘어서며 1875년 관측 이래 도쿄도의 가장 높은 연간 강수량을 기록했다.",
-   "originalText": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 millimetres in 2026 and exceeding the previous record set in 1938.",
+   "summary": "일본 기상청에 따르면 2026년 도쿄도의 연간 강수량이 1875년 관측 이래 최고치를 기록했다.",
+   "details": "일본 기상청은 2026년 도쿄도의 연간 강수량이 1875년 관측을 시작한 이후 가장 높았으며, 1938년에 세워진 이전 기록을 경신했다고 발표했다.",
+   "originalText": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching in 2026 and exceeding the previous record set in 1938.",
    "impactScore": 68,
    "locationName": "도쿄도",
    "lat": 35.6658,
@@ -108,7 +204,126 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261208-7a6c4878",
+   "id": "wiki-20261208-25fb4125",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "이란 아미르카비르 대학교 반정부 시위",
+   "brief": "반정부 시위",
+   "place": "테헤란",
+   "summary": "이란 테헤란의 아미르카비르 대학교에서 정부 대변인 방문 중 반정부 시위가 벌어졌습니다.",
+   "details": "이란 테헤란의 아미르카비르 대학교 학생들이 정부 대변인 Fatemeh Mohajerani의 방문 기간 동안 반정부 시위를 벌였다.",
+   "originalText": "Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
+   "impactScore": 62,
+   "locationName": "테헤란",
+   "lat": 35.7044,
+   "lng": 51.409,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 35.7044,
+     "lng": 51.409
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-fbfdf602",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇹🇷",
+    "🇳🇵"
+   ],
+   "countryCodes": [
+    "TR",
+    "NP"
+   ],
+   "primaryCountry": "TR",
+   "title": "튀르키예 공장 네팔 노동자들 임금 체불 항의 시위",
+   "brief": "네팔 노동자 시위",
+   "place": "앙카라",
+   "summary": "튀르키예의 한 공장에서 네팔 노동자 350여 명이 임금 과소 지급과 초과근무 수당 거부 등에 항의하며 시위를 벌였다.",
+   "details": "튀르키예 앙카라의 한 전기제품 공장에서 350명이 넘는 네팔 노동자들이 공장 주인이 임금을 적게 주고 초과근무 수당을 거부하며 계약상 혜택을 제공하지 않는다며 항의 시위를 벌였다.",
+   "originalText": "Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of underpaying them, denying overtime wages, and failing to provide benefits in their contracts.",
+   "impactScore": 62,
+   "locationName": "앙카라",
+   "lat": 39.9289,
+   "lng": 32.8547,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 39.9289,
+     "lng": 32.8547
+    },
+    {
+     "code": "NP",
+     "name": "네팔",
+     "flag": "🇳🇵",
+     "lat": 28.4103,
+     "lng": 84.1316
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261208-fbfdf602",
+     "startLat": 28.4103,
+     "startLng": 84.1316,
+     "endLat": 39.9289,
+     "endLng": 32.8547,
+     "sourceName": "네팔",
+     "targetName": "튀르키예",
+     "sourceFlag": "🇳🇵",
+     "targetFlag": "🇹🇷",
+     "label": "노동 분쟁",
+     "relationType": "노동 분쟁"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "Kathmandu Post",
+     "type": "Press",
+     "url": "https://kathmandupost.com/national/2026/12/08/350-nepali-workers-protest-alleged-exploitation-at-turkish-factory"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-b24d840a",
    "date": "2026-12-08",
    "time": "",
    "category": "treaty",
@@ -120,23 +335,23 @@ window.LIVE_NEWS = {
     "DE"
    ],
    "primaryCountry": "DE",
-   "title": "독일을 위한 대안의 울리히 지크문트, 작센안할트 주총리 당선",
-   "brief": "작센안할트 주총리 당선",
-   "place": "작센안할트",
-   "summary": "독일을 위한 대안의 울리히 지크문트가 작센안할트 주총리로 당선되었습니다. 그는 제2차 세계 대전 이후 처음으로 독일 주를 이끄는 극우 정치인입니다.",
-   "details": "독일을 위한 대안의 Ulrich Siegmund가 작센안할트 주총리로 선출되었습니다. 그는 제2차 세계 대전 이후 독일의 어떤 주를 이끄는 최초의 극우 정치인입니다.",
-   "originalText": "Ulrich Siegmund of Alternative for Germany is elected Minister-President of Saxony-Anhalt. He is the first far-right politician to lead any German state since World War II.",
+   "title": "독일 작센안할트주 극우 극우 극우",
+   "brief": "작센안할트주 극우 총리 선출",
+   "place": "작센안할트주",
+   "summary": "독일을 위한 대안의 울리히 지크문트가 작센안할트주 총리로 선출되었습니다.",
+   "details": "독일을 위한 대안당의 Ulrich Siegmund가 독일 작센안할트주의 장관급 총리로 선출되어, 1945년 이후 독일 주를 이끄는 최초의 극우 정치인이 되었습니다.",
+   "originalText": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of the German state of Saxony-Anhalt, becoming the first far-right politician to lead a German state since 1945.",
    "impactScore": 62,
-   "locationName": "작센안할트",
-   "lat": 51.1428,
-   "lng": 10.5028,
+   "locationName": "작센안할트주",
+   "lat": 52,
+   "lng": 11.7,
    "parties": [
     {
      "code": "DE",
      "name": "독일",
      "flag": "🇩🇪",
-     "lat": 51.1428,
-     "lng": 10.5028
+     "lat": 52,
+     "lng": 11.7
     }
    ],
    "arcs": [],
@@ -168,11 +383,11 @@ window.LIVE_NEWS = {
     "AU"
    ],
    "primaryCountry": "AU",
-   "title": "오스트레일리아 우정공사 사이버 공격으로 개인정보 유출",
-   "brief": "개인정보 유출 사고",
+   "title": "오스트레일리아 우정공사, 500만 명 정보 유출",
+   "brief": "사이버 공격으로 정보 유출",
    "place": "오스트레일리아",
-   "summary": "오스트레일리아 우정공사가 사이버 공격으로 고객 500만 명과 직원 335,000명의 정보가 유출되었다고 발표했습니다.",
-   "details": "오스트레일리아 우정공사는 500만 명의 고객과 335,000명의 직원의 상세 정보가 사이버 공격으로 유출되었다고 발표했습니다.",
+   "summary": "오스트레일리아 우정공사는 사이버 공격으로 고객 500만 명과 직원 335,000명의 정보가 유출되었다고 발표했습니다.",
+   "details": "오스트레일리아 우정공사는 사이버 공격으로 500만 명의 고객과 335,000명의 직원 세부 정보가 유출되었다고 발표했습니다.",
    "originalText": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
    "impactScore": 45,
    "locationName": "오스트레일리아",
@@ -204,7 +419,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261208-4424b295",
+   "id": "wiki-20261208-973d3d66",
    "date": "2026-12-08",
    "time": "",
    "category": "other",
@@ -216,12 +431,12 @@ window.LIVE_NEWS = {
     "AU"
    ],
    "primaryCountry": "AU",
-   "title": "호주 울워스, 일주일간 두 번째 사이버 공격",
-   "brief": "울워스 사이버 공격",
+   "title": "호주 울워스, 일주일간 두 번째 사이버공격",
+   "brief": "울워스 사이버공격",
    "place": "호주",
-   "summary": "호주 슈퍼마켓 체인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 앱이 다운되었습니다.",
-   "details": "호주의 슈퍼마켓 체인인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 애플리케이션이 중단되었습니다.",
-   "originalText": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, with its website and app being brought down.",
+   "summary": "호주 대형 슈퍼마켓 체인 울워스가 일주일 만에 두 번째 사이버공격을 받아 웹사이트와 앱이 다운되었습니다.",
+   "details": "호주의 슈퍼마켓 체인인 울워스가 일주일 사이에 두 번째 사이버공격을 받아 웹사이트와 앱이 작동 중지되었습니다.",
+   "originalText": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
    "impactScore": 45,
    "locationName": "호주",
    "lat": -24.852,
@@ -246,6 +461,59 @@ window.LIVE_NEWS = {
      "name": "The Guardian",
      "type": "Press",
      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-ec2f00cc",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇷"
+   ],
+   "countryCodes": [
+    "BR"
+   ],
+   "primaryCountry": "BR",
+   "title": "브라질리아 외교부 밖 차량 폭발 협박범 체포",
+   "brief": "브라질리아 차량 폭발 위협",
+   "place": "브라질리아",
+   "summary": "브라질 외교부 밖에서 차량 폭발을 위협한 남성이 군사경찰에 붙잡혔으며, 이로 인해 이타마라티 궁전이 대피했습니다.",
+   "details": "브라질 군사경찰이 브라질리아에 위치한 브라질 외교부 본부 밖에서 자신의 차량을 폭발시키겠다고 위협한 남성을 구금하였으며, 이로 인해 이타마라티 궁전의 대피와 모누멘탈 축의 임시 폐쇄가 촉발되었습니다.",
+   "originalText": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
+   "impactScore": 45,
+   "locationName": "브라질리아",
+   "lat": -15.801,
+   "lng": -47.867,
+   "parties": [
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -15.801,
+     "lng": -47.867
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "AFP via CNA",
+     "type": "Press",
+     "url": "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/americas/brazil-police-shut-down-key-brasilia-avenue-after-man-threatens-blow-up-car-2026-12-08/"
     }
    ],
    "tags": [],
@@ -467,7 +735,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261207-dee9c614",
+   "id": "wiki-20261207-e7494520",
    "date": "2026-12-07",
    "time": "",
    "category": "conflict",
@@ -481,12 +749,12 @@ window.LIVE_NEWS = {
     "BR"
    ],
    "primaryCountry": "BO",
-   "title": "볼리비아 경찰, 마약상 구출 시도 격퇴",
-   "brief": "마약상 구출 시도 격퇴",
+   "title": "볼리비아 경찰, 병원 습격한 괴한 격퇴",
+   "brief": "병원 습격 격퇴",
    "place": "산타크루스데라시에라",
-   "summary": "볼리비아 경찰이 산타크루스데라시에라의 병원에서 브라질 마약상을 구하려던 괴한들의 습격을 막아냈다.",
-   "details": "볼리비아 경찰이 산타크루스데라시에라의 한 병원에서 브라질 국적의 마약상 Engri Junior de Almeida Maia를 석방시키기 위해 무장 괴한 32명이 감행한 공격을 격퇴했다. 해당 마약상은 범죄인 인도 대기 상태로 경찰의 구금 하에 남아 있다.",
-   "originalText": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
+   "summary": "볼리비아 산타크루스데라시에라에서 경찰이 마약 사범 구출을 위한 괴한들의 병원 습격을 저지했습니다.",
+   "details": "볼리비아 경찰이 산타크루스주 산타크루스데라시에라의 한 병원에서 범죄인 인도 심사 대기 중인 브라질 마약 사범 Engri Junior de Almeida Maia를 구출하려던 32명의 무장 괴한들의 공격을 격퇴했습니다. 마이아는 계속 경찰 구금 상태에 있습니다.",
+   "originalText": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
    "impactScore": 72,
    "locationName": "산타크루스데라시에라",
    "lat": -17.8,
@@ -509,7 +777,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261207-dee9c614",
+     "id": "arc-wiki-20261207-e7494520",
      "startLat": -14.2619,
      "startLng": -54.3586,
      "endLat": -17.8,
@@ -518,8 +786,8 @@ window.LIVE_NEWS = {
      "targetName": "볼리비아",
      "sourceFlag": "🇧🇷",
      "targetFlag": "🇧🇴",
-     "label": "마약 범죄",
-     "relationType": "마약 범죄"
+     "label": "범죄인 인도",
+     "relationType": "범죄인 인도"
     }
    ],
    "sources": [
@@ -550,11 +818,11 @@ window.LIVE_NEWS = {
     "SO"
    ],
    "primaryCountry": "SO",
-   "title": "소말리아 바이다보 정부군-충성파 충돌 이틀째... 200명 임박 사망",
+   "title": "소말리아 바이다보서 정부군과 충돌로 200명 임박 사망",
    "brief": "바이다보 충돌",
    "place": "바이다보",
-   "summary": "소말리아 바이다보에서 정부군과 압디아지즈 라프타가렌 전 주지사 충성파 간 충돌이 이틀째 이어지며 약 200명이 사망했습니다.",
-   "details": "소말리아 남서부주 바이다보에서 정부군과 전임 주지사인 압디아지즈 라프타가렌의 충성파 간의 무력 충돌이 이틀 연속 이어지고 있으며, 총 200명에 육박하는 사망자가 확인되었습니다.",
+   "summary": "소말리아 바이다보에서 정부군과 압디아지즈 라프타가린 전 주지사 충성파 간 충돌이 이틀째 이어져 약 200명이 사망했다.",
+   "details": "소말리아 남서부주 바이다보에서 정부군과 전 국가 대통령 압디아지즈 라프타가린의 충성 세력 간 충돌이 2일 연속 이어졌으며, 총 200명에 육박하는 사망자가 확인되었다.",
    "originalText": "Clashes continues for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with a total of nearly 200 fatalities confirmed.",
    "impactScore": 72,
    "locationName": "바이다보",
@@ -666,7 +934,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261207-d23ad422",
+   "id": "wiki-20261207-16a99cd4",
    "date": "2026-12-07",
    "time": "",
    "category": "conflict",
@@ -678,12 +946,12 @@ window.LIVE_NEWS = {
     "MX"
    ],
    "primaryCountry": "MX",
-   "title": "멕시코 콘코르디아 총격전으로 8명 사망",
-   "brief": "로스 차피토 총격전",
+   "title": "멕시코 시날로아주서 총격전으로 8명 사망",
+   "brief": "총격전 8명 사망",
    "place": "콘코르디아",
-   "summary": "멕시코 시날로아주 콘코르디아에서 총격전이 발생해 8명이 사망하고 2명이 체포되었습니다.",
-   "details": "멕시코 시날로아주의 콘코르디아 자치구 시골 지역에서 총격전이 벌어진 후 로스 차피토 소속 무장 괴한 8명이 사망하고 다른 2명이 체포되었습니다.",
-   "originalText": "Eight gunmen for Los Chapito were killed and other two arrested after a gunfight in a rural area of the municipality of Concordia, Sinaloa, México.",
+   "summary": "멕시코 시날로아주 콘코르디아에서 보안군과 로스 차피토 갱단 간 총격전이 벌어져 갱단원 8명이 사망하고 2명이 체포되었습니다.",
+   "details": "멕시코 시날로아주 콘코르디아에서 보안군과 로스 차피토 갱단 간의 총격전이 벌어져 갱단원 8명이 사망하고 2명이 체포되었습니다.",
+   "originalText": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces in Concordia, Sinaloa, Mexico.",
    "impactScore": 72,
    "locationName": "콘코르디아",
    "lat": 23.2883,
@@ -863,6 +1131,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261207-9172d733",
+   "date": "2026-12-07",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 안티폴로 주택 화재로 6명 사망",
+   "brief": "필리핀 주택 화재",
+   "place": "안티폴로",
+   "summary": "필리핀 리살주 안티폴로의 한 주택에서 화재가 발생해 6명이 사망했습니다.",
+   "details": "필리핀 리살주 안티폴로의 주택 화재로 6명이 사망했습니다.",
+   "originalText": "Six people are killed in a residential fire in Antipolo, Rizal, Philippines.",
+   "impactScore": 68,
+   "locationName": "안티폴로",
+   "lat": 14.5842,
+   "lng": 121.1763,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 14.5842,
+     "lng": 121.1763
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_7"
+    },
+    {
+     "name": "Manila Bulletin",
+     "type": "Press",
+     "url": "https://mb.com.ph/2026/12/08/family-wiped-out-as-antipolo-house-goes-up-in-flames"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261207-c788f72e",
    "date": "2026-12-07",
    "time": "",
@@ -951,11 +1267,11 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "IN",
-   "title": "인도 무인기 방글라데시 영공 침범",
+   "title": "인도 무인기 9대 방글라데시 영공 침범 후 퇴각",
    "brief": "인도 무인기 영공 침범",
    "place": "방글라데시",
-   "summary": "인도 의심 무인 항공기 9대가 방글라데시 영공을 침범했다가 공군의 대응으로 철수했습니다.",
-   "details": "9대의 인도 의심 무인 항공기가 방글라데시 영공을 침범한 뒤 방글라데시 공군의 대응 조치에 따라 철수했습니다.",
+   "summary": "인도로 의심되는 무인 항공기 9대가 방글라데시 영공을 침범한 뒤 방글라데시 공군의 대응으로 퇴각했습니다.",
+   "details": "인도로 의심되는 무인 항공기 9대가 방글라데시 영공을 침범한 후 방글라데시 공군의 대응 조치에 따라 퇴각했습니다.",
    "originalText": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
    "impactScore": 62,
    "locationName": "방글라데시",
@@ -1212,7 +1528,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261207-046ae79f",
+   "id": "wiki-20261207-da33c37a",
    "date": "2026-12-07",
    "time": "",
    "category": "other",
@@ -1224,12 +1540,12 @@ window.LIVE_NEWS = {
     "PH"
    ],
    "primaryCountry": "PH",
-   "title": "필리핀 팜팡가주 방화로 어린이 4명 등 7명 사망",
+   "title": "필리핀 팜팡가주 방화로 어린이 포함 7명 사망",
    "brief": "팜팡가주 방화 참사",
    "place": "팜팡가주",
-   "summary": "필리핀 팜팡가주의 한 이주민 지역에서 발생한 방화 공격으로 어린이 4명을 포함해 7명이 숨지고 1명이 부상당했습니다.",
-   "details": "필리핀 팜팡가주의 한 이주민 지역에서 발생한 방화 공격으로 어린이 4명을 포함하여 7명이 사망하고 다른 1명이 부상당했습니다.",
-   "originalText": "Seven people are killed, including four children, and another is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
+   "summary": "필리핀 팜팡가주 마발라카트의 이주민 정착촌에서 방화 공격으로 어린이 4명을 포함해 7명이 숨지고 1명이 부상했습니다.",
+   "details": "필리핀 팜팡가주 마발라카트의 이주민 정착촌에서 발생한 방화 공격으로 어린이를 포함한 7명이 사망하고 다른 1명이 부상했습니다.",
+   "originalText": "Seven people, including four children, are killed, and another person is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
    "impactScore": 45,
    "locationName": "팜팡가주",
    "lat": 15.22,
@@ -4458,1093 +4774,6 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-227b5f1a",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "하르키우 버스 터미널 러시아 순항 미사일 피격",
-   "brief": "하르키우 미사일 공격",
-   "place": "하르키우",
-   "summary": "우크라이나 하르키우의 버스 터미널이 러시아의 순항 미사일 공격을 받아 6명이 사망하고 13명이 부상했습니다.",
-   "details": "러시아 연방군의 순항 미사일이 우크라이나 하르키우의 버스 터미널을 아침 러시아워 시간대에 타격하여 6명이 숨지고 13명이 다쳤습니다.",
-   "originalText": "A Russian cruise missile strikes a bus station during morning rush hour in Kharkiv, Ukraine, killing six people and wounding 13 others.",
-   "impactScore": 72,
-   "locationName": "하르키우",
-   "lat": 49.9925,
-   "lng": 36.2311,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 49.9925,
-     "lng": 36.2311
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "The Kyiv Independent",
-     "type": "Press",
-     "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-2f44f9d1",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "러시아 드론 공습으로 키이우서 10명 사망",
-   "brief": "키이우 드론 공습",
-   "place": "키이우",
-   "summary": "러시아군의 키이우 드론 공습으로 최소 10명이 사망하고 50명이 부상당했습니다.",
-   "details": "러시아군이 키이우를 드론으로 공격해 최소 10명이 사망하고 50명이 부상했으며, 독일 대사관과 키이우 오페라 하우스가 파손되었습니다.",
-   "originalText": "Russian forces launch a drone attack on Kyiv, killing at least ten people and wounding 50 others, and damaging the German embassy and Kyiv Opera House.",
-   "impactScore": 72,
-   "locationName": "키이우",
-   "lat": 50.45,
-   "lng": 30.5233,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 50.45,
-     "lng": 30.5233
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-c4d172fe",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇭🇹",
-    "🇸🇻"
-   ],
-   "countryCodes": [
-    "HT",
-    "SV"
-   ],
-   "primaryCountry": "HT",
-   "title": "아이티 경찰과 엘살바도르군, 카르푸르 발전소 장악",
-   "brief": "발전소 및 본부 장악",
-   "place": "카르푸르",
-   "summary": "아이티 경찰과 해안경비대가 엘살바도르군의 지원을 받아 갱단으로부터 카르푸르의 발전소와 해안경비대본부를 장악했습니다.",
-   "details": "아이티 경찰과 해안경비대가 엘살바도르군의 지원을 받아 포르토프랭스의 카르푸르에 있는 발전소와 해안경비대 본부를 갱단으로부터 통제하에 두었습니다.",
-   "originalText": "The Haitian police and coast guard, supported by Salvadoran troops, take control of a power plant and the coast guard headquarters in Carrefour, Port-au-Prince, from gangs.",
-   "impactScore": 72,
-   "locationName": "카르푸르",
-   "lat": 18.5942,
-   "lng": -72.3072,
-   "parties": [
-    {
-     "code": "HT",
-     "name": "아이티",
-     "flag": "🇭🇹",
-     "lat": 18.5942,
-     "lng": -72.3072
-    },
-    {
-     "code": "SV",
-     "name": "엘살바도르",
-     "flag": "🇸🇻",
-     "lat": 13.7866,
-     "lng": -88.9095
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261202-c4d172fe",
-     "startLat": 13.7866,
-     "startLng": -88.9095,
-     "endLat": 18.5942,
-     "endLng": -72.3072,
-     "sourceName": "엘살바도르",
-     "targetName": "아이티",
-     "sourceFlag": "🇸🇻",
-     "targetFlag": "🇭🇹",
-     "label": "군사 협력",
-     "relationType": "군사 협력"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "UPI",
-     "type": "Press",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/"
-    },
-    {
-     "name": "Miami Herald",
-     "type": "Press",
-     "url": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-b2175a4a",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇦🇪",
-    "🇸🇩"
-   ],
-   "countryCodes": [
-    "AE",
-    "SD"
-   ],
-   "primaryCountry": "AE",
-   "title": "아랍에미리트, 수단 내전 평화 노력 철수",
-   "brief": "UAE 평화 노력 철수",
-   "place": "수단",
-   "summary": "아랍에미리트가 수단 내전을 종식하기 위한 4개국 평화 노력에서 철수했습니다.",
-   "details": "아랍에미리트는 수단 내전을 종식하기 위한 4개국 평화 노력에서 철수합니다.",
-   "originalText": "The United Arab Emirates withdraws from a four-nation peace effort to end the civil war in Sudan.",
-   "impactScore": 72,
-   "locationName": "수단",
-   "lat": 24.2762,
-   "lng": 53.9882,
-   "parties": [
-    {
-     "code": "AE",
-     "name": "아랍에미리트",
-     "flag": "🇦🇪",
-     "lat": 24.2762,
-     "lng": 53.9882
-    },
-    {
-     "code": "SD",
-     "name": "수단",
-     "flag": "🇸🇩",
-     "lat": 15.1146,
-     "lng": 30.1734
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261202-b2175a4a",
-     "startLat": 15.1146,
-     "startLng": 30.1734,
-     "endLat": 24.2762,
-     "endLng": 53.9882,
-     "sourceName": "수단",
-     "targetName": "아랍에미리트",
-     "sourceFlag": "🇸🇩",
-     "targetFlag": "🇦🇪",
-     "label": "평화 중재",
-     "relationType": "평화 중재"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-2faa1ebe",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇴"
-   ],
-   "countryCodes": [
-    "CO"
-   ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 칼리 라디오 카라콜 본부 폭발",
-   "brief": "라디오 카라콜 폭발",
-   "place": "칼리",
-   "summary": "콜롬비아 바예델카우카주 칼리에 있는 라디오 카라콜 본부에서 폭탄이 터져 상당한 물질적 피해가 발생했다.",
-   "details": "콜롬비아 바예델카우카주 칼리에 위치한 라디오 카라콜 본부에서 폭탄이 폭발하여 상당한 물질적 피해를 야기했다.",
-   "originalText": "A bomb detonates in the headquarters of Radio Caracol, in Cali, Valle del Cauca Department, Colombia, causing significant material damage.",
-   "impactScore": 72,
-   "locationName": "칼리",
-   "lat": 4.5981,
-   "lng": -74.0758,
-   "parties": [
-    {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 4.5981,
-     "lng": -74.0758
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "Noticias Yahoo {{small|in Spanish}}",
-     "type": "Press",
-     "url": "https://es-us.noticias.yahoo.com/ataque-explosivo-edificio-caracol-radio-130000668.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-bf11792d",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "PK"
-   ],
-   "primaryCountry": "PK",
-   "title": "파키스탄 반누 폭탄 테러로 어린이 3명 사망",
-   "brief": "파키스탄 폭탄 테러",
-   "place": "반누",
-   "summary": "파키스탄 카이베르파크툰크와주 반누에서 폭탄이 터져 어린이 3명이 사망하고 17명이 부상했다.",
-   "details": "파키스탄 카이베르파크툰크와주 반누의 거리에서 폭탄이 폭발하여 릭샤에 타고 있던 어린이 3명이 사망하고 다른 17명이 부상당했습니다.",
-   "originalText": "A bomb explodes on a street in Bannu, Khyber Pakhtunkhwa, Pakistan, killing three children on a rickshaw and wounding 17 other people.",
-   "impactScore": 72,
-   "locationName": "반누",
-   "lat": 32.9864,
-   "lng": 70.6044,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 32.9864,
-     "lng": 70.6044
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/asia-pacific/three-children-killed-blast-pakistan-authorities-say-2026-12-02/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-2d77db8b",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇲🇽"
-   ],
-   "countryCodes": [
-    "MX"
-   ],
-   "primaryCountry": "MX",
-   "title": "멕시코 테픽서 카르텔 조직원 체포 및 도로 봉쇄",
-   "brief": "카르텔 조직원 체포",
-   "place": "테픽",
-   "summary": "멕시코 나야리트주 테픽에서 할리스코 신세대 카르텔 조직원 카를로스 알베르토 아후마다 리베라가 체포되었고 도로 봉쇄가 보고되었습니다.",
-   "details": "당국이 멕시코 나야리트주 테픽에서 할리스코 신세대 카르텔 암살단 조직의 우두머리인 카를로스 알베르토 아후마다 리베라를 체포했다. 연방 15호 및 15D호 고속도로에서는 카르텔의 도로 봉쇄가 보고되었다.",
-   "originalText": "Authorities arrest Carlos Alberto Ahumada Rivera, the leader of a Jalisco New Generation Cartel sicario cell, in Tepic, Nayarit, Mexico. Cartel blockades are reported on Federal Highways 15 and 15D.",
-   "impactScore": 72,
-   "locationName": "테픽",
-   "lat": 21.5083,
-   "lng": -104.8931,
-   "parties": [
-    {
-     "code": "MX",
-     "name": "멕시코",
-     "flag": "🇲🇽",
-     "lat": 21.5083,
-     "lng": -104.8931
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "La Jornada {{small|in Spanish}}",
-     "type": "Press",
-     "url": "https://www.jornada.com.mx/noticia/2026/12/02/politica/emite-eu-alerta-de-seguridad-por-bloqueos-y-quema-de-vehiculos-en-nayarit"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-89f6b181",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "ID"
-   ],
-   "primaryCountry": "ID",
-   "title": "인도네시아 파푸아 지역 충돌 및 방화로 17명 사망",
-   "brief": "파푸아 방화 및 충돌",
-   "place": "자야푸라",
-   "summary": "인도네시아 파푸아 지역의 자야푸라와 파니아이 리젠시에서 방화와 충돌이 발생해 어린이 6명과 경찰관을 포함해 최소 17명이 사망하고 수십 명이 부상당했습니다.",
-   "details": "인도네시아의 서뉴기니 파푸아 지역에 있는 자야푸라와 파니아이 리젠시 전역에서 발생한 방화 공격과 충돌로 경찰관 1명을 포함해 어린이기 6명을 비롯한 최소 17명이 숨지고 수십 명이 부상당했습니다.",
-   "originalText": "At least 17 people, including six children and a police officer, are killed and dozens are injured in arson attacks and clashes across Jayapura and Paniai Regency in Indonesia's Papua region.",
-   "impactScore": 72,
-   "locationName": "자야푸라",
-   "lat": -2.533,
-   "lng": 140.717,
-   "parties": [
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -2.533,
-     "lng": 140.717
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-44162683",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇸🇳",
-    "🇲🇷"
-   ],
-   "countryCodes": [
-    "SN",
-    "MR"
-   ],
-   "primaryCountry": "SN",
-   "title": "세네갈-모리타니 이주민 보트 사고로 100여 명 사망 실종",
-   "brief": "이주민 보트 사고",
-   "place": "모리타니",
-   "summary": "국제이주기구는 세네갈에서 모리타니로 가던 이주민 보트 사고로 100여 명이 사망한 것으로 추정된다고 밝혔습니다.",
-   "details": "국제이주기구에 따르면 세네갈에서 모리타니로 향하던 보트 여정 중 100명이 넘는 이주민들이 사망한 것으로 추정되며, 생존자들은 심각한 식량 및 물 부족을 겪었다고 설명했습니다.",
-   "originalText": "The International Organization for Migration reports that more than 100 migrants are presumed dead during a boat journey from Senegal to Mauritania, with survivors describing severe food and water shortages.",
-   "impactScore": 68,
-   "locationName": "모리타니",
-   "lat": 14.4652,
-   "lng": -14.5465,
-   "parties": [
-    {
-     "code": "SN",
-     "name": "세네갈",
-     "flag": "🇸🇳",
-     "lat": 14.4652,
-     "lng": -14.5465
-    },
-    {
-     "code": "MR",
-     "name": "모리타니",
-     "flag": "🇲🇷",
-     "lat": 21.0063,
-     "lng": -10.9934
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261202-44162683",
-     "startLat": 21.0063,
-     "startLng": -10.9934,
-     "endLat": 14.4652,
-     "endLng": -14.5465,
-     "sourceName": "모리타니",
-     "targetName": "세네갈",
-     "sourceFlag": "🇲🇷",
-     "targetFlag": "🇸🇳",
-     "label": "이주민 이동",
-     "relationType": "이주민 이동"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-bbaac792",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 자르칸드주 탱크로리 전복… 10명 사망",
-   "brief": "탱크로리 전복 사고",
-   "place": "자르칸드주",
-   "summary": "인도 자르칸드주에서 탱크로리가 오토릭샤를 덮쳐 학생 4명을 포함해 10명이 사망하고 2명이 부상했습니다.",
-   "details": "인도 자르칸드주에서 탱크로리가 오토릭샤를 덮쳐 어린학생 4명을 포함해 10명이 사망하고 다른 2명이 부상당했습니다.",
-   "originalText": "Ten people, including four schoolchildren, are killed and two others are injured after a tanker fell onto an auto-rickshaw in Jharkhand, India.",
-   "impactScore": 68,
-   "locationName": "자르칸드주",
-   "lat": 23.35,
-   "lng": 85.33,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.35,
-     "lng": 85.33
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261203/433cfd2f62d14740a1e7ad38c8a21df4/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-063396fe",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇪🇸"
-   ],
-   "countryCodes": [
-    "ES"
-   ],
-   "primaryCountry": "ES",
-   "title": "스페인 바르셀로나도 아파트 화재로 4명 사망",
-   "brief": "스페인 아파트 화재",
-   "place": "Sant Boi de Llobregat",
-   "summary": "스페인 카탈루냐 바르셀로나도의 한 아파트에서 화재가 발생해 4명이 숨지고 13명이 다쳤습니다.",
-   "details": "스페인 카탈루냐 바르셀로나도의 Sant Boi de Llobregat에 있는 한 아파트에서 발생한 화재로 4명이 사망하고 13명이 부상을 입었습니다.",
-   "originalText": "Four people are killed and 13 others are injured in a fire in an apartment in Sant Boi de Llobregat, Province of Barcelona, Catalonia, Spain.",
-   "impactScore": 68,
-   "locationName": "Sant Boi de Llobregat",
-   "lat": 41.336,
-   "lng": 2.043,
-   "parties": [
-    {
-     "code": "ES",
-     "name": "스페인",
-     "flag": "🇪🇸",
-     "lat": 41.336,
-     "lng": 2.043
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261202/0e5c1e240e3844e3913c6e09f3d69577/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-0004a987",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IR"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란 반다르에안잘리 항구서 산적화물선 침몰",
-   "brief": "산적화물선 침몰",
-   "place": "반다르에안잘리",
-   "summary": "이란 북부 반다르에안잘리 항구에서 산적화물선이 침몰해 1명이 숨지고 9명이 실종되었습니다.",
-   "details": "이란 북부의 반다르에안잘리 항구 정박지에서 산적화물선이 침몰하여 1명이 사망하고 9명이 실종되었습니다.",
-   "originalText": "One person is killed and nine others are missing after a bulk carrier sinks at an anchorage in the northern port of Anzali, Iran.",
-   "impactScore": 68,
-   "locationName": "반다르에안잘리",
-   "lat": 37.4708,
-   "lng": 49.47,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 37.4708,
-     "lng": 49.47
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261203/b26f6f59caba456c9fb8d789ba6aedbb/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-00982972",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "세계 최대 야생동물 통로 로스앤젤레스 개통",
-   "brief": "야생동물 통로 개통",
-   "place": "로스앤젤레스",
-   "summary": "미국 캘리포니아주 로스앤젤레스의 벤투라 고속도로에 세계 최대 규모의 야생동물 통로가 개통되었습니다.",
-   "details": "미국 캘리포니아주 로스앤젤레스의 벤투라 고속도로에 Wallis Annenberg Wildlife Crossing이 개통되어 세계에서 가장 큰 야생동물 통로가 되었습니다.",
-   "originalText": "The Wallis Annenberg Wildlife Crossing opens on the Ventura Freeway in Los Angeles, California, U.S., making it the world's largest wildlife crossing.",
-   "impactScore": 68,
-   "locationName": "로스앤젤레스",
-   "lat": 34.1381,
-   "lng": -118.7289,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 34.1381,
-     "lng": -118.7289
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "BBC Wildlife",
-     "type": "Press",
-     "url": "https://www.discoverwildlife.com/environment/wildlife-bridges"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-a9f21846",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇵🇬"
-   ],
-   "countryCodes": [
-    "PG"
-   ],
-   "primaryCountry": "PG",
-   "title": "파푸아뉴기니 의회, 부건빌 독립 투표 비준 거부",
-   "brief": "부건빌 독립 투표 거부",
-   "place": "파푸아뉴기니",
-   "summary": "파푸아뉴기니 의회가 부건빌 독립 국민투표 비준을 거부했습니다. 제임스 마라페 총리는 15년의 자치 기간을 제안했습니다.",
-   "details": "파푸아뉴기니 의회는 2019년 부건빌 독립 국민투표의 비준을 거부했습니다. 현직 총리인 제임스 마라페는 부건빌 측에 또 다른 의회 표결 전에 15년 동안의 자치 기간을 가질 것을 제안했습니다.",
-   "originalText": "The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville. Incumbent prime minister James Marape proposes to Bougainville a 15-year self-government period before another parliamentary vote.",
-   "impactScore": 62,
-   "locationName": "파푸아뉴기니",
-   "lat": -6,
-   "lng": 155,
-   "parties": [
-    {
-     "code": "PG",
-     "name": "파푸아뉴기니",
-     "flag": "🇵🇬",
-     "lat": -6,
-     "lng": 155
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "ABC News Australia",
-     "type": "Press",
-     "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-a6355a84",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇩🇪"
-   ],
-   "countryCodes": [
-    "DE"
-   ],
-   "primaryCountry": "DE",
-   "title": "독일 내각, 휘발유·경유 가격 상한제 승인",
-   "brief": "연료 가격 상한제 승인",
-   "place": "독일",
-   "summary": "독일 내각은 2027년 1월 1일부터 3개월간 휘발유와 경유 가격 상한제를 시행하기로 승인했다.",
-   "details": "독일 내각은 만료되는 연료세 인하를 대체하여 2027년 1월 1일에 시작될 예정인 휘발유 및 경유 가격에 대한 3개월 상한제를 승인했다.",
-   "originalText": "Germany's cabinet approves a three-month cap on petrol and diesel prices, scheduled to begin on January 1, 2027, replacing an expiring fuel tax reduction.",
-   "impactScore": 58,
-   "locationName": "독일",
-   "lat": 51.1428,
-   "lng": 10.5028,
-   "parties": [
-    {
-     "code": "DE",
-     "name": "독일",
-     "flag": "🇩🇪",
-     "lat": 51.1428,
-     "lng": 10.5028
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "The News International",
-     "type": "Press",
-     "url": "https://www.thenews.com.pk/latest/1426099-germany-finalises-fuel-price-cap-taking-effect-in-january-2027"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-20ef9a7e",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇰🇪"
-   ],
-   "countryCodes": [
-    "KE"
-   ],
-   "primaryCountry": "KE",
-   "title": "케냐, 투르카나현서 상업용 원유 생산 개시",
-   "brief": "케냐 원유 생산 시작",
-   "place": "투르카나현",
-   "summary": "윌리엄 루토 케냐 대통령이 투르카나현에서 상업용 원유 생산을 시작하며 케냐가 산유국이 되었습니다.",
-   "details": "윌리엄 루토 케냐 대통령이 투르카나현에서 상업용 원유 생산을 출범시키면서 케냐가 산유국이 되었습니다. 걸프 에너지가 운영하는 이 프로젝트는 초기 목표로 하루 2만 배럴을 설정했습니다.",
-   "originalText": "Kenya becomes an oil-producing country as President William Ruto launches commercial crude oil production in Turkana County, with the Gulf Energy-operated project initially targeting 20,000 barrels daily.",
-   "impactScore": 58,
-   "locationName": "투르카나현",
-   "lat": 0.4146,
-   "lng": 37.8743,
-   "parties": [
-    {
-     "code": "KE",
-     "name": "케냐",
-     "flag": "🇰🇪",
-     "lat": 0.4146,
-     "lng": 37.8743
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-07fc7616",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "tech",
-   "type": "tech",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 포드, 차량 70만 대 리콜",
-   "brief": "포드 차량 리콜",
-   "place": "미국",
-   "summary": "미국 포드 모터 컴퍼니가 배기가스 유출 결함으로 70만 대 이상의 차량을 리콜합니다.",
-   "details": "미국의 자동차 제조사 포드 모터 컴퍼니는 배기 가스가 객실로 유출될 수 있는 촉매장치 취약성으로 인해 2020~2022년형 이스케이프와 2021~2024년형 브롱코 스포츠를 포함하여 미국 내 70만 4천 대 이상의 차량에 대해 리콜을 실시합니다. 미국 고속도로교통안전국은 이 결함과 관련된 사망 사고가 최소 2건 보고되었다고 전했습니다.",
-   "originalText": "American automaker Ford issues a recall for over 704,000 vehicles in the United States, including 2020–2022 Escapes and 2021–2024 Bronco Sports, due to a vulnerability with the catalytic converter that could cause carbon monoxide exhaust to leak into the passenger cabin. The National Highway Traffic Safety Administration reports at least two deaths related to the defect.",
-   "impactScore": 55,
-   "locationName": "미국",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-2161b6c2",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 뉴저지주 총기 난사로 어린이 등 3명 사망",
-   "brief": "뉴저지주 총기 난사",
-   "place": "뉴저지주",
-   "summary": "미국 뉴저지주에서 연쇄 총격으로 어린이 2명과 경찰관 1명이 숨지고 여러 명이 다쳤다.",
-   "details": "미국 뉴저지주의 Stafford 및 Barnegat 타운십에서 일련의 총격으로 어린이 2명과 경찰관 1명이 사망하고 여러 명이 부상을 입었다. 용의자로 지목된 총격범은 이후 Lacey에서 경찰이 쏜 총에 맞아 사망했다.",
-   "originalText": "Two children and a police officer are killed, and several others are injured in a series of shootings in Stafford and Barnegat townships, New Jersey, United States. The suspected gunman is later shot and killed by police in Lacey.",
-   "impactScore": 45,
-   "locationName": "뉴저지주",
-   "lat": 39.7057,
-   "lng": -74.2643,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 39.7057,
-     "lng": -74.2643
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting"
-    },
-    {
-     "name": "UNN",
-     "type": "Press",
-     "url": "https://unn.ua/en/news/a-series-of-shootings-in-new-jersey-claimed-the-lives-of-a-police-officer-and-two-children"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-dddf3942",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇱",
-    "🇫🇷"
-   ],
-   "countryCodes": [
-    "CL",
-    "FR"
-   ],
-   "primaryCountry": "CL",
-   "title": "칠레 법원, 아타카마 사막 훼손 프랑스인 14명 석방",
-   "brief": "프랑스인 석방",
-   "place": "아타카마 사막",
-   "summary": "칠레 법원이 아타카마 사막을 훼손한 프랑스인 주자들이 50만 페소 지급 후 석방되었습니다.",
-   "details": "칠레 법원은 보호 구역인 아타카마 사막의 아타카마의 거인 고고학 유적지를 훼손한 혐의로 기소된 프랑스인 주자 14명을 석방하고, 5000만 페소(미국 달러 48560달러)를 지불하도록 명령했으며 3년 동안 입국을 금지했습니다.",
-   "originalText": "A Chilean court releases 14 French runners accused of damaging the protected Atacama Giant archaeological site in the Atacama Desert, ordering them to pay 50 million pesos (US$48,560) and prohibiting their return for three years.",
-   "impactScore": 45,
-   "locationName": "아타카마 사막",
-   "lat": -19.9489,
-   "lng": -69.6331,
-   "parties": [
-    {
-     "code": "CL",
-     "name": "칠레",
-     "flag": "🇨🇱",
-     "lat": -19.9489,
-     "lng": -69.6331
-    },
-    {
-     "code": "FR",
-     "name": "프랑스",
-     "flag": "🇫🇷",
-     "lat": 46.7459,
-     "lng": 1.7535
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261202-dddf3942",
-     "startLat": 46.7459,
-     "startLng": 1.7535,
-     "endLat": -19.9489,
-     "endLng": -69.6331,
-     "sourceName": "프랑스",
-     "targetName": "칠레",
-     "sourceFlag": "🇫🇷",
-     "targetFlag": "🇨🇱",
-     "label": "사건 연루",
-     "relationType": "사건 연루"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/lifestyle/chile-fines-french-runners-over-damage-ancient-hillside-site-2026-12-02/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261202-28e6e55a",
-   "date": "2026-12-02",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "메이저 리그 베이스볼, 선수노조 직장폐쇄 단행",
-   "brief": "메이저 리그 직장폐쇄",
-   "place": "미국",
-   "summary": "메이저 리그 베이스볼 구단주들이 샐러리 캡 분쟁으로 단체협약 체결에 실패한 뒤 선수노조를 상대로 직장폐쇄를 단행했다.",
-   "details": "메이저 리그 베이스볼 구단주들은 샐러리 캡 분쟁으로 전날 새로운 단체협약 체결에 실패한 후 선수노조를 상대로 직장폐쇄를 시작했다.",
-   "originalText": "The ownership of Major League Baseball begins a lockout of their players association after the parties fail to reach a new collective bargaining agreement the day prior over a salary cap dispute.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_2"
-    },
-    {
-     "name": "Major League Baseball",
-     "type": "Press",
-     "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-    },
-    {
-     "name": "CBS Sports",
-     "type": "Press",
-     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
     }
    ],
    "tags": [],
