@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-09T15:01:57+00:00",
+ "updatedAt": "2026-12-10T05:47:57+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,7 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261209-e6d554b6",
+   "id": "wiki-20261209-c646e2b6",
    "date": "2026-12-09",
    "time": "",
    "category": "conflict",
@@ -26,12 +26,12 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "SA",
-   "title": "예멘 후티, 사우디 리야드 킹덤 센터 미사일 공격",
-   "brief": "킹덤 센터 미사일 공격",
+   "title": "후티, 사우디 리야드 킹덤 센터 미사일 공격",
+   "brief": "후티, 리야드 타격",
    "place": "리야드",
-   "summary": "예멘 후티가 사우디아라비아 리야드의 킹덤 센터를 미사일로 공격해 마천루가 파손되고 13명이 부상당했습니다.",
-   "details": "예멘의 후티가 사우디아라비아 리야드에 있는 킹덤 센터를 미사일로 공격하여 마천루가 손상되고 13명이 부상당했습니다.",
-   "originalText": "Yemen's Houthis launch a missile attack on Kingdom Centre in Riyadh, Saudi Arabia, damaging the skyscraper and injuring 13 people.",
+   "summary": "후티가 사우디아라비아 리야드의 킹덤 센터를 미사일로 공격해 13명이 다쳤습니다.",
+   "details": "후티가 사우디아라비아 리야드의 킹덤 센터 마천루를 미사일로 공격하여 건물이 파손되고 13명이 부상을 입었다.",
+   "originalText": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
    "impactScore": 72,
    "locationName": "리야드",
    "lat": 24.7113,
@@ -54,7 +54,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261209-e6d554b6",
+     "id": "arc-wiki-20261209-c646e2b6",
      "startLat": 15.793,
      "startLng": 47.8567,
      "endLat": 24.7113,
@@ -63,8 +63,8 @@ window.LIVE_NEWS = {
      "targetName": "사우디아라비아",
      "sourceFlag": "🇾🇪",
      "targetFlag": "🇸🇦",
-     "label": "미사일 공격",
-     "relationType": "미사일 공격"
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
     }
    ],
    "sources": [
@@ -77,6 +77,150 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-09118254",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇩"
+   ],
+   "countryCodes": [
+    "ID"
+   ],
+   "primaryCountry": "ID",
+   "title": "인도네시아 파푸아주 폭력 사태 대응 지시",
+   "brief": "파푸아주 폭력 사태",
+   "place": "파푸아주",
+   "summary": "인도네시아 대통령이 파푸아주 추가 종족 폭력 방지를 지시했으며 군이 5,100명을 대피시켰다.",
+   "details": "인도네시아 대통령 프라보워 수비안토는 동남술라웨시주 큰다리에서의 파푸아 학생 피습으로 촉발된 폭동 이후 파푸아주에서의 추가적인 종족 간 폭력을 방지하도록 보안군에 지시했다. 군은 자야위자야군 와메나에서 5,100명 이상의 사람들을 대피시켰다.",
+   "originalText": "Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an attack on Papuan students in Kendari, Southeast Sulawesi. The military evacuates more than 5,100 people from Wamena, Jayawijaya Regency.",
+   "impactScore": 72,
+   "locationName": "파푸아주",
+   "lat": -2.5333,
+   "lng": 140.7167,
+   "parties": [
+    {
+     "code": "ID",
+     "name": "인도네시아",
+     "flag": "🇮🇩",
+     "lat": -2.5333,
+     "lng": 140.7167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261209-indonesia-orders-forces-to-prevent-wider-violence-in-papua"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-93f9c140",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아 대통령 드론 공격 시도, 1명 사망",
+   "brief": "대통령헬기 드론공격",
+   "place": "파스토",
+   "summary": "나리뇨주 파스토에서 아벨라르도 데 라 에스프리에야 콜롬비아 대통령의 헬기를 향한 드론 공격으로 1명이 사망하고 1명이 부상당했습니다. 대통령은 무사합니다.",
+   "details": "나리뇨주 파스토에서 아벨라르도 데 라 에스프리에야 콜롬비아 대통령의 헬기를 겨냥한 드론 공격 시도로 1명이 사망하고 다른 1명이 부상을 입었습니다. 대통령은 부상을 입지 않고 무사합니다.",
+   "originalText": "One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
+   "impactScore": 72,
+   "locationName": "파스토",
+   "lat": 1.2078,
+   "lng": -77.2772,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 1.2078,
+     "lng": -77.2772
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-a849bb68",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇾"
+   ],
+   "countryCodes": [
+    "PY"
+   ],
+   "primaryCountry": "PY",
+   "title": "파라과이 아순시온 폭풍으로 11명 사망 및 정전",
+   "brief": "아순시온 폭풍 피해",
+   "place": "아순시온",
+   "summary": "파라과이 아순시온에서 발생한 폭풍으로 최소 11명이 숨지고 광범위한 정전이 보고되었습니다.",
+   "details": "파라과이 아순시온에서 발생한 폭풍으로 인해 최소 11명이 사망하고 광범위한 정전이 발생했다고 보고되었습니다.",
+   "originalText": "At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay.",
+   "impactScore": 68,
+   "locationName": "아순시온",
+   "lat": -25.28,
+   "lng": -57.6344,
+   "parties": [
+    {
+     "code": "PY",
+     "name": "파라과이",
+     "flag": "🇵🇾",
+     "lat": -25.28,
+     "lng": -57.6344
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159"
     }
    ],
    "tags": [],
@@ -136,7 +280,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261209-4282b167",
+   "id": "wiki-20261209-47605e60",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇭"
+   ],
+   "countryCodes": [
+    "CH"
+   ],
+   "primaryCountry": "CH",
+   "title": "이냐치오 카시스 스위스 대통령 당선",
+   "brief": "카시스 대통령 당선",
+   "place": "스위스",
+   "summary": "파르멜랭의 뒤를 이어 이냐치오 카시스가 부통령에서 대통령으로 선출되었습니다.",
+   "details": "파르멜랭의 뒤를 이어 부통령 이냐치오 카시스가 대통령으로 선출되었습니다.",
+   "originalText": "Vice president Ignazio Cassis is elected president to succeed Parmelin.",
+   "impactScore": 62,
+   "locationName": "스위스",
+   "lat": 46.8039,
+   "lng": 8.2327,
+   "parties": [
+    {
+     "code": "CH",
+     "name": "스위스",
+     "flag": "🇨🇭",
+     "lat": 46.8039,
+     "lng": 8.2327
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Swissinfo",
+     "type": "Press",
+     "url": "https://www.swissinfo.ch/eng/swiss-politics/ignazio-cassis-elected-as-next-swiss-president/92512400"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-ebf2cf7d",
    "date": "2026-12-09",
    "time": "",
    "category": "trade",
@@ -152,8 +344,8 @@ window.LIVE_NEWS = {
    "brief": "삼성전자, 모덱서스 인수",
    "place": "미국",
    "summary": "삼성전자가 AI 인프라 사업 확장을 위해 미국의 모덱서스를 145억 달러에 인수하기로 합의했습니다.",
-   "details": "삼성전자는 AI 인프라 사업을 확장하기 위해 미국의 냉각 시스템 제조업체인 모덱서스를 145억 달러(191억 원)에 인수하기로 합의했습니다. 이는 한국 기업의 해외 인수 합병 중 최대 규모가 될 것입니다.",
-   "originalText": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 billion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
+   "details": "삼성전자는 AI 인프라 사업을 확장하기 위해 145억 미국 달러(19조 1천억 대한민국 원) 규모로 미국의 냉각 시스템 제조업체인 모덱서스 솔루션을 인수하기로 합의했으며, 이는 한국 기업의 해외 인수 합병 중 최대 규모가 될 것입니다.",
+   "originalText": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
    "impactScore": 58,
    "locationName": "미국",
    "lat": 37.2345,
@@ -184,7 +376,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261209-95d6d1b9",
+   "id": "wiki-20261209-124715b8",
    "date": "2026-12-09",
    "time": "",
    "category": "other",
@@ -196,12 +388,12 @@ window.LIVE_NEWS = {
     "PH"
    ],
    "primaryCountry": "PH",
-   "title": "필리핀 법원, 부정부패 혐의로 로렌 레가르다 상원의원 등 체포 명령",
-   "brief": "부정부패 체포 영장",
+   "title": "필리핀 법원, 부정부패 혐의로 레가르다 상원 의원 등 체포 영장",
+   "brief": "부정부패 체포 영장 발부",
    "place": "필리핀",
-   "summary": "필리핀 법원이 358억 페소 규모의 태양광 계약 비리 혐의로 로렌 레가르다 상원의원 등의 체포를 명령했다.",
-   "details": "필리핀의 Sandiganbayan은 정부가 수주한 358억 페소(5억 5700만 달러) 상당의 태양광 에너지 계약 관련 부정 혐의로 로렌 레가르다 상원의원, 아들 레안드로 레비스테 하원의원, 알폰소 쿠시 전 에너지부 장관에 대한 체포를 명령했다.",
-   "originalText": "The Philippines' Sandiganbayan orders the arrest of Senator Loren Legarda, her son Representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
+   "summary": "필리핀 상소법원은 358억 페소 규모의 태양광 계약 비리 혐의로 로렌 레가르다 상원의원 등의 체포를 명령했다.",
+   "details": "필리핀의 Sandiganbayan 상소법원은 정부가 수주한 358억 필리핀 페소(미국 5억 5,700만 달러) 상당의 태양광 에너지 계약과 관련된 부정 혐의로 로렌 레가르다 상원의원과 그의 아들이자 하원의원인 레안드로 레비스테, 그리고 알폰소 쿠시 전 에너지 장관에 대한 체포를 명령했다.",
+   "originalText": "The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
    "impactScore": 45,
    "locationName": "필리핀",
    "lat": 15.521,
@@ -226,6 +418,107 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-ce306a6a",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇷"
+   ],
+   "countryCodes": [
+    "AR"
+   ],
+   "primaryCountry": "AR",
+   "title": "아르헨티나 로사리오 정의당 본부 방화 공격",
+   "brief": "정의당 본부 방화",
+   "place": "로사리오",
+   "summary": "아르헨티나 로사리오의 정의당 본부가 소이탄 방화 공격을 받았으나 부상자는 없었습니다.",
+   "details": "아르헨티나 로사리오에 있는 정의당의 부서 본부가 간이 소이탄을 이용한 방화 공격의 표적이 되었습니다. 이 공격으로 출입문이 파손되었으나 부상자는 발생하지 않았습니다.",
+   "originalText": "The departmental headquarters of the Justicialist Party in Rosario, Argentina, is targeted in an arson attack involving an improvised incendiary device which damaged its entrance doors but resulted in no injuries.",
+   "impactScore": 45,
+   "locationName": "로사리오",
+   "lat": -34.6112,
+   "lng": -58.4001,
+   "parties": [
+    {
+     "code": "AR",
+     "name": "아르헨티나",
+     "flag": "🇦🇷",
+     "lat": -34.6112,
+     "lng": -58.4001
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Diario El Clarín {{small|in Spanish}}",
+     "type": "Press",
+     "url": "https://www.clarin.com/videos/ataque-incendiario-quemaron-puerta-pj-rosario_3_bIVgpwQa3o.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-4779ff22",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "앤드루 테이트, 성범죄 혐의로 기소",
+   "brief": "앤드루 테이트 기소",
+   "place": "영국",
+   "summary": "영국 검찰청이 인플루언서 앤드루 테이트를 2012년 미성년자 상대 성범죄 혐의로 기소했습니다.",
+   "details": "잉글랜드 웨일스 영국 검찰청은 인플루언서 앤드루 테이트가 2012년에 15세 소녀와 관련된 성적 행위 4건의 혐의로 기소되었다고 발표했습니다.",
+   "originalText": "The Crown Prosecution Service of England and Wales announces that influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
+   "impactScore": 45,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/c6jeqpj7zvwjo"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/12/09/uk/andrew-tate-further-charges-uk-intl"
     }
    ],
    "tags": [],
@@ -297,6 +590,54 @@ window.LIVE_NEWS = {
      "name": "AFP via RFI",
      "type": "Press",
      "url": "https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-e282d91e",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 교육부, ABA의 로스쿨 인증 기관 지위 철회",
+   "brief": "ABA 인증 지위 철회",
+   "place": "미국",
+   "summary": "미국 교육부가 미국 변호사 협회(ABA)의 로스쿨 연방 인정 인증 기관 지위를 철회했다.",
+   "details": "미국 교육부는 미국 변호사 협회(American Bar Association)가 국가 내 로스쿨들의 연방 인정 인증 기관으로 누려왔던 지위를 철회했다.",
+   "originalText": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 38.8865,
+   "lng": -77.0189,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8865,
+     "lng": -77.0189
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
     }
    ],
    "tags": [],
@@ -686,6 +1027,54 @@ window.LIVE_NEWS = {
      "name": "CNN",
      "type": "Press",
      "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-b8c60eda",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 최저임금 시위로 노동자 2,500여 명 해고",
+   "brief": "방글라데시 노동자 해고",
+   "place": "방글라데시",
+   "summary": "방글라데시에서 최저임금 시위 후 2,500여 명의 옷 노동자가 해고되거나 정직당하고 30여 명이 체포되었습니다.",
+   "details": "방글라데시에서 최저임금 항의 시위가 수주간 이어진 후, 최대 25개 공장의 옷 노동자 약 2,500명이 해고되거나 정직당했으며, 30명 이상의 노동자와 노동조합 지도자들이 체포되었습니다.",
+   "originalText": "Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and trade union leaders are arrested, following weeks of minumum wage protests.",
+   "impactScore": 58,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"
     }
    ],
    "tags": [],
@@ -4265,836 +4654,6 @@ window.LIVE_NEWS = {
      "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-3b7605de",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 실렛 쇼핑몰 화재로 3명 사망",
-   "brief": "실렛 쇼핑몰 화재",
-   "place": "실렛",
-   "summary": "방글라데시 실렛의 한 쇼핑몰에서 화재가 발생해 최소 3명이 숨지고 15명이 부상했습니다.",
-   "details": "방글라데시 실렛의 한 쇼핑몰에서 화재가 발생해 창문으로 뛰어내려 탈출한 사람들을 포함해 최소 3명이 사망하고 15명이 부상했습니다.",
-   "originalText": "At least 3 people are killed and 15 other are injured, including several who jumped from windows to escape, after a fire breaks out in a shopping mall in Sylhet, Bangladesh.",
-   "impactScore": 74,
-   "locationName": "실렛",
-   "lat": 24.9,
-   "lng": 91.8667,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.9,
-     "lng": 91.8667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed"
-    },
-    {
-     "name": "New Age",
-     "type": "Press",
-     "url": "https://www.newagebd.net/post/country/325782/another-victim-of-sylhet-shopping-mall-fire-dies-death-toll-reaches-three"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-64ff45b5",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇾",
-    "🇸🇦"
-   ],
-   "countryCodes": [
-    "SY",
-    "SA"
-   ],
-   "primaryCountry": "SY",
-   "title": "사우디 해군기지 후티 공격으로 시리아 고위 장성 4명 사망",
-   "brief": "후티 공격으로 시리아 장성 사망",
-   "place": "사우디아라비아",
-   "summary": "사우디아라비아 해군기지에서 후티의 공격으로 시리아군 고위 간부 4명이 사망하고 7명이 부상당했습니다.",
-   "details": "시리아 해군 사령관을 포함한 시리아군 고위 장교 4명이 사우디아라비아의 한 해군기지에서 후티의 공격으로 사망하고 다른 7명이 부상당했다. 시리아 국방부의 사망 사실 인정은 시리아 군인들이 사우디아라비아에 주둔하고 있었음을 보여주는 첫 번째 공식 확인이다.",
-   "originalText": "Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others are injured in a Houthi attack at a naval base in Saudi Arabia. The Syrian defense ministry's acknowledgement of the deaths is the first official confirmation that Syrian soldiers were stationed in Saudi Arabia.",
-   "impactScore": 72,
-   "locationName": "사우디아라비아",
-   "lat": 33.514,
-   "lng": 36.2785,
-   "parties": [
-    {
-     "code": "SY",
-     "name": "시리아",
-     "flag": "🇸🇾",
-     "lat": 33.514,
-     "lng": 36.2785
-    },
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.2544,
-     "lng": 45.1495
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261203-64ff45b5",
-     "startLat": 24.2544,
-     "startLng": 45.1495,
-     "endLat": 33.514,
-     "endLng": 36.2785,
-     "sourceName": "사우디아라비아",
-     "targetName": "시리아",
-     "sourceFlag": "🇸🇦",
-     "targetFlag": "🇸🇾",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-c9b412db",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "SA",
-   "title": "사우디, 리야드 향한 후티 미사일 요격",
-   "brief": "후티 미사일 요격",
-   "place": "리야드",
-   "summary": "사우디아라비아군이 리야드를 겨냥한 후티의 미사일을 요격했으나, 낙하물로 4명 이상이 부상당했다.",
-   "details": "사우디아라비아군은 다운타운 리야드를 겨냥한 후티의 미사일을 요격했으며, 떨어진 파편이 사무실 건물을 타격하여 최소 4명이 부상당했다.",
-   "originalText": "Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and injuring at least four people.",
-   "impactScore": 72,
-   "locationName": "리야드",
-   "lat": 24.6463,
-   "lng": 46.7152,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.6463,
-     "lng": 46.7152
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261203-c9b412db",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 24.6463,
-     "endLng": 46.7152,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-351b247a",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "러시아 미사일, 키이우 쇼핑센터 타격",
-   "brief": "키이우 쇼핑센터 피습",
-   "place": "키이우",
-   "summary": "우크라이나 키이우의 쇼핑센터에 러시아 탄도 미사일이 떨어져 4명이 숨지고 26명이 부상했습니다.",
-   "details": "러시아의 우크라이나 침공 중 러시아 연방군의 탄도 미사일이 우크라이나 키이우의 쇼핑센터를 타격하여 4명이 사망하고 26명이 부상했습니다.",
-   "originalText": "A Russian ballistic missile strikes a shopping center in Kyiv, Ukraine, killing four people and wounding 26 others.",
-   "impactScore": 72,
-   "locationName": "키이우",
-   "lat": 50.45,
-   "lng": 30.5233,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 50.45,
-     "lng": 30.5233
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-7606e48c",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇳🇵"
-   ],
-   "countryCodes": [
-    "NP"
-   ],
-   "primaryCountry": "NP",
-   "title": "네팔 정부, 8월 홍수 실종자 3,915명 사망 공식 선언",
-   "brief": "홍수 실종자 사망 선언",
-   "place": "네팔",
-   "summary": "네팔 정부는 8월 홍수 실종자 3,915명을 사망으로 공식 선언하여 유가족이 보상을 받을 수 있게 했습니다.",
-   "details": "네팔 정부는 8월 홍수 동안 실종된 3,915명(네팔인 3,292명, 외국인 623명 포함)을 공식적으로 사망자로 선언하여, 그들의 가족이 사망에 대한 보상을 청구할 수 있도록 허용했습니다.",
-   "originalText": "The government of Nepal officially declares 3,915 people who went missing during the floods in August (consisting of 3,292 Nepalis and 623 foreigners) as deceased, allowing their families to seek compensation for their deaths.",
-   "impactScore": 68,
-   "locationName": "네팔",
-   "lat": 28.4103,
-   "lng": 84.1316,
-   "parties": [
-    {
-     "code": "NP",
-     "name": "네팔",
-     "flag": "🇳🇵",
-     "lat": 28.4103,
-     "lng": 84.1316
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "ITV",
-     "type": "Press",
-     "url": "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-e0e1dba1",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇫🇷",
-    "🇭🇹"
-   ],
-   "countryCodes": [
-    "FR",
-    "HT"
-   ],
-   "primaryCountry": "FR",
-   "title": "프랑스 하원, 아이티 독립 배상금 공동 조사 법안 가결",
-   "brief": "아이티 배상금 조사 법안",
-   "place": "프랑스",
-   "summary": "프랑스 하원이 1825년 아이티 독립 배상금을 평가하고 배상을 검토할 공동위원회 설치 법안을 가결했습니다.",
-   "details": "프랑스 하원은 1825년 아이티의 독립을 위해 프랑스가 부과한 배상금을 평가하고 가능한 배상을 검토하기 위한 아이티와의 공동위원회 설립 법안을 찬성 134표, 반대 0표, 기권 49표로 승인했습니다. 이 법안은 상원에 제출될 것입니다.",
-   "originalText": "France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
-   "impactScore": 62,
-   "locationName": "프랑스",
-   "lat": 48.8619,
-   "lng": 2.3186,
-   "parties": [
-    {
-     "code": "FR",
-     "name": "프랑스",
-     "flag": "🇫🇷",
-     "lat": 48.8619,
-     "lng": 2.3186
-    },
-    {
-     "code": "HT",
-     "name": "아이티",
-     "flag": "🇭🇹",
-     "lat": 18.9733,
-     "lng": -73.0415
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261203-e0e1dba1",
-     "startLat": 18.9733,
-     "startLng": -73.0415,
-     "endLat": 48.8619,
-     "endLng": 2.3186,
-     "sourceName": "아이티",
-     "targetName": "프랑스",
-     "sourceFlag": "🇭🇹",
-     "targetFlag": "🇫🇷",
-     "label": "배상금 조사",
-     "relationType": "배상금 조사"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "The Haitian Times",
-     "type": "Press",
-     "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-4375a2ba",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇺🇦",
-    "🇷🇺"
-   ],
-   "countryCodes": [
-    "UA",
-    "RU"
-   ],
-   "primaryCountry": "UA",
-   "title": "독일, 러시아 대사 소환",
-   "brief": "러시아 대사 소환",
-   "place": "독일",
-   "summary": "독일 정부가 키이우의 독일 대사관을 파손한 러시아의 드론 공격에 대응해 세르게이 네차예프 러시아 대사를 소환했습니다.",
-   "details": "독일 연방내각은 하루 전 키이우에서 독일 대사관에 피해를 준 러시아의 드론 공격에 대응하여 세르게이 네차예프 러시아 대사를 소환했다. 보리스 피스토리우스 독일 국방장관은 이번 사건이 블라디미르 푸틴에 의해 유럽을 상대로 벌어지는 광범위한 하이브리드 전쟁 캠페인의 일부라고 밝혔다.",
-   "originalText": "The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which damaged the German embassy the day before. German defence minister Boris Pistorius says the incident is part of a wider hybrid warfare campaign being waged against Europe by Vladimir Putin.",
-   "impactScore": 62,
-   "locationName": "독일",
-   "lat": 50.45,
-   "lng": 30.5233,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 50.45,
-     "lng": 30.5233
-    },
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 59.4247,
-     "lng": 103.6441
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261203-4375a2ba",
-     "startLat": 59.4247,
-     "startLng": 103.6441,
-     "endLat": 50.45,
-     "endLng": 30.5233,
-     "sourceName": "러시아",
-     "targetName": "우크라이나",
-     "sourceFlag": "🇷🇺",
-     "targetFlag": "🇺🇦",
-     "label": "외교 갈등",
-     "relationType": "외교 갈등"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-d13288c5",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇩🇰",
-    "🇫🇷"
-   ],
-   "countryCodes": [
-    "DK",
-    "FR"
-   ],
-   "primaryCountry": "DK",
-   "title": "덴마크, 프랑스 핵억지력 참여 협정 체결",
-   "brief": "프랑스 핵억지력 참여",
-   "place": "프랑스",
-   "summary": "덴마크가 프랑스의 핵억지력 부대에 합류하는 협정에 서명했습니다.",
-   "details": "덴마크는 프랑스의 핵억지력 부대에 합류하는 협정에 서명했으며, 이는 프랑스 핵전력의 독립성을 유지하고 덴마크의 기존 핵무기 정책을 존중하는 조건입니다.",
-   "originalText": "Denmark signs an agreement to join France's nuclear deterrence force while maintaining the independence of France's nuclear forces and respecting Denmark's existing nuclear weapons policy.",
-   "impactScore": 62,
-   "locationName": "프랑스",
-   "lat": 56.2804,
-   "lng": 9.5011,
-   "parties": [
-    {
-     "code": "DK",
-     "name": "덴마크",
-     "flag": "🇩🇰",
-     "lat": 56.2804,
-     "lng": 9.5011
-    },
-    {
-     "code": "FR",
-     "name": "프랑스",
-     "flag": "🇫🇷",
-     "lat": 46.7459,
-     "lng": 1.7535
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261203-d13288c5",
-     "startLat": 46.7459,
-     "startLng": 1.7535,
-     "endLat": 56.2804,
-     "endLng": 9.5011,
-     "sourceName": "프랑스",
-     "targetName": "덴마크",
-     "sourceFlag": "🇫🇷",
-     "targetFlag": "🇩🇰",
-     "label": "군사 협력",
-     "relationType": "군사 협력"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-3b975887",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 의회 상원, 로크 사바 850석 확대 법안 통과",
-   "brief": "로크 사바 의석 확대",
-   "place": "인도",
-   "summary": "인도 의회 상원이 로크 사바 의석을 550석에서 850석으로 확대하는 법안을 통과시켰으며, 법안은 주 의회들의 비준을 위해 향한다.",
-   "details": "인도 의회 상원은 로크 사바를 550석에서 850석으로 확대하는 법안을 통과시켰다. 이 법안은 이제 비준을 위해 주 의회들로 향한다.",
-   "originalText": "The upper house of the Indian Parliament passes a bill to expand the Lok Sabha from 550 to 850 seats. The bill now heads to the state legislatures for ratification.",
-   "impactScore": 62,
-   "locationName": "인도",
-   "lat": 28.6167,
-   "lng": 77.2083,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 28.6167,
-     "lng": 77.2083
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-0a2fe6b8",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇪🇸"
-   ],
-   "countryCodes": [
-    "ES"
-   ],
-   "primaryCountry": "ES",
-   "title": "베네수엘라 야권 지도자 곤살레스, 스페인 망명 마치고 귀국 선언",
-   "brief": "곤살레스 귀국 선언",
-   "place": "스페인",
-   "summary": "베네수엘라의 야권 지도자이자 논란이 된 베네수엘라 대통령 에드문도 곤살레스가 스페인 망명 생활을 끝내고 베네수엘라로 돌아간다고 발표했다.",
-   "details": "베네수엘라의 야권 지도자이자 논란이 된 베네수엘라 대통령 에드문도 곤살레스가 스페인에서의 망명 생활을 마치고 베네수엘라로 귀국한다고 발표했다.",
-   "originalText": "Venezuelan opposition leader and disputed president of Venezuela Edmundo González announces he is returning to Venezuela from exile in Spain.",
-   "impactScore": 62,
-   "locationName": "스페인",
-   "lat": 39.8476,
-   "lng": -3.1767,
-   "parties": [
-    {
-     "code": "ES",
-     "name": "스페인",
-     "flag": "🇪🇸",
-     "lat": 39.8476,
-     "lng": -3.1767
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "The Straits Times",
-     "type": "Press",
-     "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-5fdaae84",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇪🇹"
-   ],
-   "countryCodes": [
-    "ET"
-   ],
-   "primaryCountry": "ET",
-   "title": "에티오피아, 의원내각제에서 대통령제로 개헌",
-   "brief": "에티오피아 개헌",
-   "place": "에티오피아",
-   "summary": "에티오피아 의회가 의원내각제에서 대통령제로 전환하는 개헌안을 승인했습니다.",
-   "details": "에티오피아 의회가 국가 제도를 의원내각제에서 대통령제로 전환하기 위한 개헌을 승인했다. 현직 아비 아머드 총리는 2027년 4월에 대통령이 될 계획이다.",
-   "originalText": "The Ethiopian parliament approves constitutional amendments to shift the country from a parliamentary system to a presidential system. Incumbent prime minister Abiy Ahmed plans to become president in April 2027.",
-   "impactScore": 62,
-   "locationName": "에티오피아",
-   "lat": 9.1907,
-   "lng": 40.3718,
-   "parties": [
-    {
-     "code": "ET",
-     "name": "에티오피아",
-     "flag": "🇪🇹",
-     "lat": 9.1907,
-     "lng": 40.3718
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-a2da55e8",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇲🇽"
-   ],
-   "countryCodes": [
-    "MX"
-   ],
-   "primaryCountry": "MX",
-   "title": "멕시코주 자치단체장 4명 체포",
-   "brief": "자치단체장 4명 체포",
-   "place": "멕시코주",
-   "summary": "멕시코 당국이 부정부패 근절 수사의 일환으로 멕시코주의 자치단체장 4명을 체포했습니다.",
-   "details": "멕시코 당국은 전국적인 부정부패 척결 수사의 일환으로 Valle de Bravo, Villa Guerrero, Jilotzingo, Texcaltitlán의 시장들을 포함하여 멕시코주의 자치단체장 4명을 체포했습니다.",
-   "originalText": "Mexican authorities arrest four municipal presidents from the State of Mexico, including those of Valle de Bravo, Villa Guerrero, Jilotzingo, and Texcaltitlán, as part of a nationwide investigation campaign to crack down corruption.",
-   "impactScore": 45,
-   "locationName": "멕시코주",
-   "lat": 19.35,
-   "lng": -99.6333,
-   "parties": [
-    {
-     "code": "MX",
-     "name": "멕시코",
-     "flag": "🇲🇽",
-     "lat": 19.35,
-     "lng": -99.6333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "Bloomberg News",
-     "type": "Press",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption"
-    },
-    {
-     "name": "SonoraPresente",
-     "type": "Press",
-     "url": "https://sonorapresente.com/en/2026/12/operation-swarm-shakes-up-state-of-mexico-four-mayors-and-nine-officials-and-former-officials-arrested/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-822dc1ca",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇰🇷"
-   ],
-   "countryCodes": [
-    "KR"
-   ],
-   "primaryCountry": "KR",
-   "title": "대법원, 김건희 전 영부인 징역 5년 확정",
-   "brief": "김건희 징역 5년 확정",
-   "place": "한국",
-   "summary": "대한민국 대법원은 정치적 특혜 대가로 뇌물을 수수한 혐의로 기소된 김건희 전 영부인의 징역 5년형을 확정했습니다.",
-   "details": "대한민국 대법원은 축출된 윤석열 전 대통령의 아내이자 정치적 특혜를 대가로 뇌물을 수수한 혐의를 받는 김건희 전 영부인에게 선고된 5년의 징역형을 확정했습니다.",
-   "originalText": "The Supreme Court of South Korea upholds a five-year prison sentence for former first lady Kim Keon Hee, the wife of ousted president Yoon Suk Yeol, on charges of accepting bribery in exchange for political favors.",
-   "impactScore": 45,
-   "locationName": "한국",
-   "lat": 37.4922,
-   "lng": 127.0052,
-   "parties": [
-    {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 37.4922,
-     "lng": 127.0052
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261203-c43a5967",
-   "date": "2026-12-03",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸",
-    "🇷🇸"
-   ],
-   "countryCodes": [
-    "US",
-    "RS"
-   ],
-   "primaryCountry": "US",
-   "title": "세르비아 경찰, 암호화폐 돈세탁 혐의 러시아인 2명 체포",
-   "brief": "러시아인 돈세탁 체포",
-   "place": "세르비아",
-   "summary": "세르비아 경찰이 독일, 체코, 미국과 공조하여 불법 암호화폐 돈세탁을 운영한 러시아인 2명을 체포하고 장비와 자금을 압수했다.",
-   "details": "독일의 법집행, 체코, 연방수사국과 공동 작전으로, 세르비아 경찰은 불법 암호화폐 돈세탁 작전을 운영한 혐의를 받는 러시아인 2명을 체포하고, 전자 장비와 약 21,900 미국 달러 상당의 암호화폐 및 유로, 러시아 루블, 세르비아 디나르 현금 22,000달러를 압수했다.",
-   "originalText": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around US$21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
-   "impactScore": 45,
-   "locationName": "세르비아",
-   "lat": 38.8953,
-   "lng": -77.025,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8953,
-     "lng": -77.025
-    },
-    {
-     "code": "RS",
-     "name": "세르비아",
-     "flag": "🇷🇸",
-     "lat": 44.2085,
-     "lng": 20.9079
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261203-c43a5967",
-     "startLat": 44.2085,
-     "startLng": 20.9079,
-     "endLat": 38.8953,
-     "endLng": -77.025,
-     "sourceName": "세르비아",
-     "targetName": "미국",
-     "sourceFlag": "🇷🇸",
-     "targetFlag": "🇺🇸",
-     "label": "국제 공조",
-     "relationType": "국제 공조"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_3"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c"
     }
    ],
    "tags": [],
