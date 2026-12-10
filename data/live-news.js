@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-10T05:47:57+00:00",
+ "updatedAt": "2026-12-10T23:00:45+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,71 +12,367 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261209-c646e2b6",
-   "date": "2026-12-09",
+   "id": "wiki-20261210-215411dd",
+   "date": "2026-12-10",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇸🇦",
-    "🇾🇪"
+    "🇧🇩"
    ],
    "countryCodes": [
-    "SA",
-    "YE"
+    "BD"
    ],
-   "primaryCountry": "SA",
-   "title": "후티, 사우디 리야드 킹덤 센터 미사일 공격",
-   "brief": "후티, 리야드 타격",
-   "place": "리야드",
-   "summary": "후티가 사우디아라비아 리야드의 킹덤 센터를 미사일로 공격해 13명이 다쳤습니다.",
-   "details": "후티가 사우디아라비아 리야드의 킹덤 센터 마천루를 미사일로 공격하여 건물이 파손되고 13명이 부상을 입었다.",
-   "originalText": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
+   "primaryCountry": "BD",
+   "title": "방글라데시 파브나구에서 정치 폭력으로 1명 사망",
+   "brief": "방글라데시 충돌 사망",
+   "place": "파브나구",
+   "summary": "방글라데시 파브나구에서 모래 사업을 둘러싼 총격전으로 1명이 사망하고 차량과 주택이 약탈 및 방화되었습니다.",
+   "details": "방글라데시 파브나구의 이시와르디 업파질라에서 방글라데시 민족주의당, 자마아트에이슬람, 아와미 연맹 지원 세력 간의 지역 모래 사업을 둘러싼 총격전 끝에 주보 달 지도자가 총에 맞아 숨졌습니다. 또한 방글라데시 자마아트에이슬람 지도자들의 차량 여러 대와 주택 4채가 약탈되고 불에 타버렸습니다.",
+   "originalText": "A Jubo Dal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
    "impactScore": 72,
-   "locationName": "리야드",
-   "lat": 24.7113,
-   "lng": 46.6744,
+   "locationName": "파브나구",
+   "lat": 24.15,
+   "lng": 89.0667,
    "parties": [
     {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.7113,
-     "lng": 46.6744
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 24.15,
+     "lng": 89.0667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
     },
     {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
+     "name": "The Daily Observer",
+     "type": "Press",
+     "url": "https://observerbd.com/news/612590"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-9138a831",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "가자지구 폭우 속 건물 붕괴로 어린이 포함 3명 사망",
+   "brief": "가자지구 건물 붕괴",
+   "place": "가자",
+   "summary": "가자시티에서 폭우 중 건물 두 채가 붕괴해 어린이를 포함한 팔레스타인인 3명이 숨지고 40여 명이 구조되었습니다.",
+   "details": "폭우 속에서 가자시티의 건물 두 채가 붕괴되면서 어린이를 포함해 팔레스타인인 3명이 사망하고 40여 명이 구조되었습니다.",
+   "originalText": "Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.",
+   "impactScore": 68,
+   "locationName": "가자",
+   "lat": 31.5075,
+   "lng": 34.4597,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.5075,
+     "lng": 34.4597
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/kmds9h?update=5230940"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-49e5c0c4",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇬🇧",
+    "🇪🇷"
+   ],
+   "countryCodes": [
+    "GB",
+    "ER"
+   ],
+   "primaryCountry": "GB",
+   "title": "영국, 에리트리아 국적자 입국 금지",
+   "brief": "에리트리아인 입국 금지",
+   "place": "영국",
+   "summary": "영국 내무장관 샤바나 마흐무드가 에리트리아 국적자의 입국을 금지했다. 에리트리아 정부가 실패한 망명 신청자들의 송환을 거부했기 때문이다.",
+   "details": "영국의 내무장관 Shabana Mahmood는 에리트리아 정부가 실패한 망명 신청자들을 다시 받아들이는 것을 거부한 후 에리트리아 국적자들의 영국 입국을 금지했습니다.",
+   "originalText": "British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
+   "impactScore": 62,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    },
+    {
+     "code": "ER",
+     "name": "에리트리아",
+     "flag": "🇪🇷",
+     "lat": 15.2269,
+     "lng": 39.7022
     }
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261209-c646e2b6",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 24.7113,
-     "endLng": 46.6744,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
+     "id": "arc-wiki-20261210-49e5c0c4",
+     "startLat": 15.2269,
+     "startLng": 39.7022,
+     "endLat": 54.2975,
+     "endLng": -2.2342,
+     "sourceName": "에리트리아",
+     "targetName": "영국",
+     "sourceFlag": "🇪🇷",
+     "targetFlag": "🇬🇧",
+     "label": "외교 갈등",
+     "relationType": "외교 갈등"
     }
    ],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
     },
     {
-     "name": "Reuters",
+     "name": "BBC News",
      "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+     "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-484f9713",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "가디 아이젠코트, 이스라엘 총리 당선",
+   "brief": "총리 교체",
+   "place": "이스라엘",
+   "summary": "가디 아이젠코트가 크네세트의 근소한 표차 투표로 베냐민 네타냐후를 밀어내고 이스라엘의 총리가 되었습니다.",
+   "details": "가디 아이젠코트가 크네세트에서의 근소한 표차 투표로 베냐민 네타냐후를 축출하고 이스라엘의 총리가 되었습니다.",
+   "originalText": "Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset.",
+   "impactScore": 62,
+   "locationName": "이스라엘",
+   "lat": 31.7767,
+   "lng": 35.2053,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.7767,
+     "lng": 35.2053
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261210-484f9713",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.7767,
+     "endLng": 35.2053,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "정권 교체",
+     "relationType": "정권 교체"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-418b0beb",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇦",
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "CA",
+    "US"
+   ],
+   "primaryCountry": "CA",
+   "title": "캐나다, 첫 해외 정보기관 설립 발표",
+   "brief": "해외 정보기관 설립",
+   "place": "캐나다",
+   "summary": "캐나다는 미국의 중앙정보국에 대한 의존도를 줄이기 위해 첫 해외 정보기관을 설립한다고 발표했습니다.",
+   "details": "캐나다 총리 마크 카니는 캐나다의 첫 해외 정보기관 설립을 발표하며, 지정학 및 경제 문제에 대한 해외 정보 수집을 위해 캐나다 안보정보청의 임무를 확대하고 미국의 중앙정보국에 대한 의존도를 줄이겠다고 밝혔습니다.",
+   "originalText": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
+   "impactScore": 62,
+   "locationName": "캐나다",
+   "lat": 45.4374,
+   "lng": -75.6139,
+   "parties": [
+    {
+     "code": "CA",
+     "name": "캐나다",
+     "flag": "🇨🇦",
+     "lat": 45.4374,
+     "lng": -75.6139
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261210-418b0beb",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 45.4374,
+     "endLng": -75.6139,
+     "sourceName": "미국",
+     "targetName": "캐나다",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇨🇦",
+     "label": "정보 협력",
+     "relationType": "정보 협력"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-bae9965e",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇰🇷"
+   ],
+   "countryCodes": [
+    "KR"
+   ],
+   "primaryCountry": "KR",
+   "title": "대한민국 국회, 조희대 대법원장 탄핵소추안 가결",
+   "brief": "조희대 대법원장 탄핵",
+   "place": "대한민국",
+   "summary": "대한민국 국회가 12.3 내란 당시 사법권 독립 미보호 등의 이유로 조희대 대법원장 탄핵소추안을 가결했습니다.",
+   "details": "대한민국 국회는 2024년 계엄 사태 당시 사법권의 독립을 지키지 못한 점과 당시 대선 후보이자 현직 대통령인 이재명에 대한 선거법 사건 처리 관련 의혹 등 다양한 혐의를 이유로 대한민국 대법원장 조희대에 대한 탄핵소추안을 169대 4로 가결했습니다.",
+   "originalText": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate and incumbent president Lee Jae Myung.",
+   "impactScore": 62,
+   "locationName": "대한민국",
+   "lat": 37.4922,
+   "lng": 127.0052,
+   "parties": [
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 37.4922,
+     "lng": 127.0052
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/international-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first"
+    },
+    {
+     "name": "The Korea Herald",
+     "type": "Press",
+     "url": "https://www.koreaherald.com/article/10966022"
     }
    ],
    "tags": [],
@@ -173,6 +469,77 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-c646e2b6",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "후티, 사우디 리야드 킹덤 센터 미사일 공격",
+   "brief": "후티, 리야드 타격",
+   "place": "리야드",
+   "summary": "후티가 사우디아라비아 리야드의 킹덤 센터를 미사일로 공격해 13명이 다쳤습니다.",
+   "details": "후티가 사우디아라비아 리야드의 킹덤 센터 마천루를 미사일로 공격하여 건물이 파손되고 13명이 부상을 입었다.",
+   "originalText": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
+   "impactScore": 72,
+   "locationName": "리야드",
+   "lat": 24.7113,
+   "lng": 46.6744,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.7113,
+     "lng": 46.6744
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261209-c646e2b6",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 24.7113,
+     "endLng": 46.6744,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
     }
    ],
    "tags": [],
@@ -376,6 +743,134 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261209-0898c67f",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺"
+   ],
+   "countryCodes": [
+    "AU"
+   ],
+   "primaryCountry": "AU",
+   "title": "내셔널 오스트레일리아 은행 5시간 중단",
+   "brief": "NAB 사이버 공격",
+   "place": "오스트레일리아",
+   "summary": "내셔널 오스트레일리아 은행이 공격으로 5시간 동안 마비되었습니다.",
+   "details": "공격이 지속되면서 내셔널 오스트레일리아 은행이 5시간 동안 오프라인 상태가 되었습니다.",
+   "originalText": "Attacks continue with the National Australia Bank brought offline for five hours.",
+   "impactScore": 45,
+   "locationName": "오스트레일리아",
+   "lat": -24.852,
+   "lng": 133.4542,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "The Sydney Morning Herald",
+     "type": "Press",
+     "url": "https://www.smh.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-b9719d9e",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺",
+    "🇺🇸",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "AU",
+    "US",
+    "CN"
+   ],
+   "primaryCountry": "AU",
+   "title": "호주 법원, 대니얼 더건 미국 송환 금지명령 해제",
+   "brief": "더건 송환 금지명령 해제",
+   "place": "오스트레일리아",
+   "summary": "호주 연방법원이 전직 미 해병대 조종사 대니얼 더건의 미국 송환을 막는 금지명령을 해제했습니다.",
+   "details": "호주 연방법원이 호주 시민권자이자 전직 미국 해병대 조종사인 대니얼 더건을 중국 군사 조종사들에게 무단 훈련을 제공한 혐의로 미국에 인도하는 것을 막는 금지명령을 해제했습니다.",
+   "originalText": "The Federal Court of Australia lifts an injunction blocking the extradition of Australian citizen and former United States Marine Corps pilot Daniel Duggan to the United States over allegations of providing unauthorized training to Chinese military pilots.",
+   "impactScore": 45,
+   "locationName": "오스트레일리아",
+   "lat": -33.8689,
+   "lng": 151.2117,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -33.8689,
+     "lng": 151.2117
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261209-b9719d9e",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": -33.8689,
+     "endLng": 151.2117,
+     "sourceName": "미국",
+     "targetName": "호주",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇦🇺",
+     "label": "범죄인 인도",
+     "relationType": "범죄인 인도"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/australian-court-clears-way-extradition-ex-us-marines-pilot"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261209-124715b8",
    "date": "2026-12-09",
    "time": "",
@@ -472,7 +967,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261209-4779ff22",
+   "id": "wiki-20261209-6a15a0f8",
    "date": "2026-12-09",
    "time": "",
    "category": "other",
@@ -484,14 +979,14 @@ window.LIVE_NEWS = {
     "GB"
    ],
    "primaryCountry": "GB",
-   "title": "앤드루 테이트, 성범죄 혐의로 기소",
+   "title": "앤드루 테이트, 성범죄 혐의로 영국 검찰 기소",
    "brief": "앤드루 테이트 기소",
-   "place": "영국",
-   "summary": "영국 검찰청이 인플루언서 앤드루 테이트를 2012년 미성년자 상대 성범죄 혐의로 기소했습니다.",
-   "details": "잉글랜드 웨일스 영국 검찰청은 인플루언서 앤드루 테이트가 2012년에 15세 소녀와 관련된 성적 행위 4건의 혐의로 기소되었다고 발표했습니다.",
-   "originalText": "The Crown Prosecution Service of England and Wales announces that influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
+   "place": "잉글랜드 웨일스",
+   "summary": "영국 검찰청은 남성계 인플루언서 앤드루 테이트를 2012년 15세 소녀와의 성적 행위 4개 혐의로 기소했다고 발표했습니다.",
+   "details": "잉글랜드 웨일스의 영국 검찰청은 남성계 인플루언서 Andrew Tate가 2012년에 15세 소녀와 관련된 네 건의 성적 행위 혐의로 기소되었다고 발표했습니다.",
+   "originalText": "The Crown Prosecution Service of England and Wales announces that manosphere influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
    "impactScore": 45,
-   "locationName": "영국",
+   "locationName": "잉글랜드 웨일스",
    "lat": 54.2975,
    "lng": -2.2342,
    "parties": [
