@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-10T23:00:45+00:00",
+ "updatedAt": "2026-12-11T12:07:06+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261211-fbdee8b0",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺"
+   ],
+   "countryCodes": [
+    "AU"
+   ],
+   "primaryCountry": "AU",
+   "title": "버닝스, 고객 7만 명 개인정보 해킹 피해 발표",
+   "brief": "버닝스 해킹 피해",
+   "place": "오스트레일리아",
+   "summary": "버닝스는 7만 명의 고객 기록이 해킹되었다고 발표했습니다.",
+   "details": "Bunnings는 70,000명의 고객 기록이 해킹당했다고 발표했습니다.",
+   "originalText": "Bunnings announces 70,000 customers' records have been hacked.",
+   "impactScore": 45,
+   "locationName": "오스트레일리아",
+   "lat": -24.852,
+   "lng": 133.4542,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261210-215411dd",
    "date": "2026-12-10",
@@ -379,6 +427,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261210-ad1ddeba",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "더 게임 어워즈 2026: 그랜드 테프트 오토 VI 8관왕",
+   "brief": "GTA VI 8관왕",
+   "place": "로스앤젤레스",
+   "summary": "미국 로스앤젤레스에서 열린 더 게임 어워드 2026에서 록스타 게임스의 그랜드 테프트 오토 VI가 올해의 게임을 포함해 8개 상을 받았습니다.",
+   "details": "더 게임 어워드는 미국 캘리포니아주 로스앤젤레스의 피콕 시어터에서 개최되었으며, 록스타 게임스의 그랜드 테프트 오토 VI가 9개 부문 후보에 올라 올해의 게임을 포함해 8개의 상을 수상했습니다.",
+   "originalText": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+   "impactScore": 45,
+   "locationName": "로스앤젤레스",
+   "lat": 34.0444,
+   "lng": -118.2675,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 34.0444,
+     "lng": -118.2675
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
+    },
+    {
+     "name": "Variety",
+     "type": "Press",
+     "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261209-09118254",
    "date": "2026-12-09",
    "time": "",
@@ -540,6 +636,77 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261209-a1a1cac9",
+   "date": "2026-12-09",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇳",
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "IN",
+    "BD"
+   ],
+   "primaryCountry": "IN",
+   "title": "방글라데시 실렛구서 경찰 습격 부상",
+   "brief": "경찰 습격 부상",
+   "place": "방글라데시",
+   "summary": "방글라데시 실렛구 카나이갓 우파질라에서 체포 작전 중 경찰 3명이 아와미 연맹 지지자들의 공격으로 부상당했다.",
+   "details": "방글라데시 실렛구 카나이갓 우파질라에서 체포 작전 중 Chhatra League와 아와미 연맹 지지자들의 벽돌 및 돌팔매 공격으로 경찰관 3명이 부상당했다.",
+   "originalText": "Three police officers are injured in a brick and stone throwing attack by Chhatra League and Awami League supporters during an arrest raid in Kanaighat Upazila, Sylhet District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 25.0167,
+   "lng": 92.2467,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 25.0167,
+     "lng": 92.2467
+    },
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261209-a1a1cac9",
+     "startLat": 23.5587,
+     "startLng": 90.3786,
+     "endLat": 25.0167,
+     "endLng": 92.2467,
+     "sourceName": "방글라데시",
+     "targetName": "인도",
+     "sourceFlag": "🇧🇩",
+     "targetFlag": "🇮🇳",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866"
     }
    ],
    "tags": [],
@@ -1576,54 +1743,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261208-d2c0ae3a",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "오스트레일리아 우정공사, 500만 명 정보 유출",
-   "brief": "사이버 공격으로 정보 유출",
-   "place": "오스트레일리아",
-   "summary": "오스트레일리아 우정공사는 사이버 공격으로 고객 500만 명과 직원 335,000명의 정보가 유출되었다고 발표했습니다.",
-   "details": "오스트레일리아 우정공사는 사이버 공격으로 500만 명의 고객과 335,000명의 직원 세부 정보가 유출되었다고 발표했습니다.",
-   "originalText": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
-   "impactScore": 45,
-   "locationName": "오스트레일리아",
-   "lat": -24.852,
-   "lng": 133.4542,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261208-973d3d66",
    "date": "2026-12-08",
    "time": "",
@@ -1636,11 +1755,11 @@ window.LIVE_NEWS = {
     "AU"
    ],
    "primaryCountry": "AU",
-   "title": "호주 울워스, 일주일간 두 번째 사이버공격",
-   "brief": "울워스 사이버공격",
+   "title": "호주 울워스 일주일 새 두 번째 사이버 공격",
+   "brief": "울워스 사이버 공격",
    "place": "호주",
-   "summary": "호주 대형 슈퍼마켓 체인 울워스가 일주일 만에 두 번째 사이버공격을 받아 웹사이트와 앱이 다운되었습니다.",
-   "details": "호주의 슈퍼마켓 체인인 울워스가 일주일 사이에 두 번째 사이버공격을 받아 웹사이트와 앱이 작동 중지되었습니다.",
+   "summary": "호주 슈퍼마켓 체인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 앱이 다운되었습니다.",
+   "details": "호주의 슈퍼마켓 체인인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 앱이 중단되었습니다.",
    "originalText": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
    "impactScore": 45,
    "locationName": "호주",
@@ -4302,853 +4421,6 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-3b6f8e4d",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "ID"
-   ],
-   "primaryCountry": "ID",
-   "title": "인도네시아 파푸아 폭동 사상자 증가",
-   "brief": "파푸아 폭동 사상자 증가",
-   "place": "자야푸라",
-   "summary": "인도네시아 파푸아 지역의 폭동으로 인한 사상자가 사망 62명, 부상 69명으로 늘어났습니다.",
-   "details": "인도네시아의 서뉴기니 지역에 있는 자야푸라와 파니아이 리젠시의 폭동으로 인한 사상자 수가 사망 62명, 부상 69명으로 증가했습니다.",
-   "originalText": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
-   "impactScore": 86,
-   "locationName": "자야푸라",
-   "lat": -2.533,
-   "lng": 140.717,
-   "parties": [
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -2.533,
-     "lng": 140.717
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-b9ecac04",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇴🇲"
-   ],
-   "countryCodes": [
-    "OM"
-   ],
-   "primaryCountry": "OM",
-   "title": "호르무즈 해협 인근서 미 F-16 추락",
-   "brief": "F-16 추락 및 구조",
-   "place": "호르무즈 해협",
-   "summary": "호르무즈 해협 인근에서 미국 공군의 F-16 파이팅 팰컨이 추락했으나 파일럿은 무인정에 의해 구조되었다.",
-   "details": "미국 공군의 제너럴 다이내믹스 F-16 파이팅 팰컨이 호르무즈 해협 인근에서 추락했다. 파일럿은 무인정에 의해 구조되었다.",
-   "originalText": "A United States F-16 Fighting Falcon crashes near the Strait of Hormuz. The pilot is rescued by a drone boat.",
-   "impactScore": 72,
-   "locationName": "호르무즈 해협",
-   "lat": 26.6,
-   "lng": 56.5,
-   "parties": [
-    {
-     "code": "OM",
-     "name": "오만",
-     "flag": "🇴🇲",
-     "lat": 26.6,
-     "lng": 56.5
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
-    },
-    {
-     "name": "CBS News",
-     "type": "Press",
-     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-85043221",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇱",
-    "🇸🇾"
-   ],
-   "countryCodes": [
-    "IL",
-    "SY"
-   ],
-   "primaryCountry": "IL",
-   "title": "시리아 남부서 이스라엘군, 무장대원 6명 사살",
-   "brief": "이스라엘군, 시리아서 6명 사살",
-   "place": "시리아",
-   "summary": "시리아 남부에서 이스라엘 드론에 발포한 무장대원 6명이 이스라엘군에 의해 사살되었습니다.",
-   "details": "시리아 남부에서 이스라엘 드론을 향해 발포한 무장대원 6명이 이스라엘군에 의해 사망했다. 헬리콥터 한 대도 소총 사격에 피격되었다.",
-   "originalText": "Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone. A helicopter is also hit by small-arms fire.",
-   "impactScore": 72,
-   "locationName": "시리아",
-   "lat": 31.3894,
-   "lng": 35.0509,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    },
-    {
-     "code": "SY",
-     "name": "시리아",
-     "flag": "🇸🇾",
-     "lat": 34.7714,
-     "lng": 39.0252
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261204-85043221",
-     "startLat": 34.7714,
-     "startLng": 39.0252,
-     "endLat": 31.3894,
-     "endLng": 35.0509,
-     "sourceName": "시리아",
-     "targetName": "이스라엘",
-     "sourceFlag": "🇸🇾",
-     "targetFlag": "🇮🇱",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-a288c4cd",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇺"
-   ],
-   "countryCodes": [
-    "CU"
-   ],
-   "primaryCountry": "CU",
-   "title": "쿠바 아바나 상공에 반정부 전단 살포",
-   "brief": "반정부 전단 살포",
-   "place": "아바나",
-   "summary": "출처가 불분명한 소형 비행기가 아바나 상공에 반정부 전단을 살포하자 쿠바 당국이 전투기를 출격시켰습니다.",
-   "details": "출처가 불분명한 소형 비행기가 쿠바의 아바나 상공에 대량의 반정부 전단을 살포했습니다. 쿠바의 정치는 이 사건을 국가 영공 침간으로 규정하고 대응하기 위해 전투기를 출격시켰습니다.",
-   "originalText": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
-   "impactScore": 72,
-   "locationName": "아바나",
-   "lat": 23.1367,
-   "lng": -82.3589,
-   "parties": [
-    {
-     "code": "CU",
-     "name": "쿠바",
-     "flag": "🇨🇺",
-     "lat": 23.1367,
-     "lng": -82.3589
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-ef23e5c7",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 반다르반구에서 매복 공격 발생",
-   "brief": "매복 공격으로 4명 사망",
-   "place": "반다르반구",
-   "summary": "방글라데시 반다르반구에서 Kuki-Chin National Front의 매복으로 군경 4명이 사망하고 3명이 인질로 잡혔습니다.",
-   "details": "방글라데시 반다르반구에서 Kuki-Chin National Front의 매복 공격으로 방글라데시 국경경비대(BGB) 인원 3명과 방글라데시 육군 인원 1명이 사망했으며, BGB 인원 1명과 민간인 2명이 인질로 잡혔습니다.",
-   "originalText": "Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage.",
-   "impactScore": 72,
-   "locationName": "반다르반구",
-   "lat": 21.8,
-   "lng": 92.4,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 21.8,
-     "lng": 92.4
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "Prothom Alo",
-     "type": "Press",
-     "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-956fa874",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "중국 푸젠성 터널 트럭 화재로 26명 사망",
-   "brief": "푸젠성 터널 화재",
-   "place": "푸젠성",
-   "summary": "중국 푸젠성의 한 고속도로 터널 안에서 세미 트레일러 트럭 화재로 26명이 숨지고 10명이 입원했습니다.",
-   "details": "중국 푸젠성의 G15 Shenyang–Haikou Expressway 터널 안에서 세미 트레일러 트럭에 불이 붙어 26명이 사망하고 다른 10명이 병원에 입원했습니다. 경찰은 트럭 운전사를 포함하여 5명을 구금했습니다.",
-   "originalText": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China. Police detain five people, including the truck driver.",
-   "impactScore": 68,
-   "locationName": "푸젠성",
-   "lat": 25.9,
-   "lng": 118.3,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 25.9,
-     "lng": 118.3
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-d64b707b",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇷🇺"
-   ],
-   "countryCodes": [
-    "RU"
-   ],
-   "primaryCountry": "RU",
-   "title": "러시아 핵 시설 사고로 5명 사망",
-   "brief": "핵 시설 사고",
-   "place": "사로프",
-   "summary": "러시아 사로프의 핵 연구 시설에서 사고가 발생해 5명이 사망했습니다.",
-   "details": "러시아 니즈니노브고로드주 사로프에 위치한 전러시아 실험물리학 과학연구소 핵 시설에서 발생한 사고로 5명이 사망했습니다.",
-   "originalText": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
-   "impactScore": 68,
-   "locationName": "사로프",
-   "lat": 54.92,
-   "lng": 43.32,
-   "parties": [
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 54.92,
-     "lng": 43.32
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "NBC News",
-     "type": "Press",
-     "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-f788e5c0",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇷🇺"
-   ],
-   "countryCodes": [
-    "RU"
-   ],
-   "primaryCountry": "RU",
-   "title": "러시아 캄차카 변경주 시벨루치산 분화",
-   "brief": "시벨루치산 분화",
-   "place": "캄차카 변경주",
-   "summary": "러시아 캄차카 변경주의 시벨루치산이 분화하여 해발 10km 상공까지 화산재 기둥이 치솟았습니다.",
-   "details": "러시아의 캄차카 변경주에 위치한 시벨루치산 성층 화산이 수개월간의 지진 활동 끝에 분화하여, 해발 10킬로미터 상공까지 화산재 기둥을 뿜어냈습니다.",
-   "originalText": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
-   "impactScore": 68,
-   "locationName": "캄차카 변경주",
-   "lat": 56.6533,
-   "lng": 161.3617,
-   "parties": [
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 56.6533,
-     "lng": 161.3617
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "Times Now",
-     "type": "Press",
-     "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-200d7d04",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇺🇿"
-   ],
-   "countryCodes": [
-    "UZ"
-   ],
-   "primaryCountry": "UZ",
-   "title": "우즈베키스탄 여당, 사이다 미르지요예바 선출",
-   "brief": "여당 지도부 개편",
-   "place": "우즈베키스탄",
-   "summary": "우즈베키스탄 집권당이 사이다 미르지요예바를 당대표로 선출하고 당명을 변경했습니다.",
-   "details": "우즈베키스탄의 집권 자유민주당은 샤브카트 미르지요예프 대통령의 장녀이자 비서실장인 사이다 미르지요예바를 당대표로 만장일치로 선출하고, 당명을 우즈베키스탄 자유민주당으로 개칭했습니다.",
-   "originalText": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
-   "impactScore": 62,
-   "locationName": "우즈베키스탄",
-   "lat": 41.3659,
-   "lng": 64.4922,
-   "parties": [
-    {
-     "code": "UZ",
-     "name": "우즈베키스탄",
-     "flag": "🇺🇿",
-     "lat": 41.3659,
-     "lng": 64.4922
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AFP via RFI",
-     "type": "Press",
-     "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-31fe30e1",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇰🇷",
-    "🇰🇵"
-   ],
-   "countryCodes": [
-    "KR",
-    "KP"
-   ],
-   "primaryCountry": "KR",
-   "title": "서울고법, 윤석열 전 대통령 징역 23년으로 감형",
-   "brief": "윤석열 징역 23년 선고",
-   "place": "서울특별시",
-   "summary": "서울고등법원은 무인기 침투 등 혐의로 기소된 윤석열 전 대통령의 형량을 징역 30년에서 23년으로 감형했습니다.",
-   "details": "서울고등법원은 긴장을 유발하고 2024년 12월 계엄 선포를 정당화하기 위해 북한에 무인기를 침투하도록 지시한 윤석열 전 대통령의 형량을 징역 30년에서 23년으로 감형했습니다.",
-   "originalText": "The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for ordering drone incursions into North Korea to provoke tensions and justify his December 2024 declaration of martial law.",
-   "impactScore": 45,
-   "locationName": "서울특별시",
-   "lat": 37.56,
-   "lng": 126.99,
-   "parties": [
-    {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 37.56,
-     "lng": 126.99
-    },
-    {
-     "code": "KP",
-     "name": "북한",
-     "flag": "🇰🇵",
-     "lat": 40.3272,
-     "lng": 127.5228
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261204-31fe30e1",
-     "startLat": 40.3272,
-     "startLng": 127.5228,
-     "endLat": 37.56,
-     "endLng": 126.99,
-     "sourceName": "북한",
-     "targetName": "한국",
-     "sourceFlag": "🇰🇵",
-     "targetFlag": "🇰🇷",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-0ed65f39",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "홍콩 고등법원, 애비 초이 살해범 3명에 종신형 선고",
-   "brief": "애비 초이 살해 사건",
-   "place": "홍콩",
-   "summary": "홍콩 고등법원은 2023년 모델 애비 초이를 살해하고 시신을 훼손한 전 남편 일가족 3명에게 종신형을 선고했다.",
-   "details": "홍콩 고등법원은 모델 Abby Choi를 살해하고 2023년 2월 금전적 분쟁 끝에 시신을 훼손한 Abby Choi의 전 남편, 그의 아버지, 그의 형에게 종신형을 선고했다.",
-   "originalText": "The Hong Kong High Court sentences model Abby Choi's ex-husband, his father, and his brother to life imprisonment for murdering Choi and dismembering her body in February 2023 following a financial dispute.",
-   "impactScore": 45,
-   "locationName": "홍콩",
-   "lat": 22.3,
-   "lng": 114.2,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 22.3,
-     "lng": 114.2
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-971e2a66",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇹"
-   ],
-   "countryCodes": [
-    "AT"
-   ],
-   "primaryCountry": "AT",
-   "title": "오스트리아, 2027년부터 남성 의무 복무 9개월로 확대",
-   "brief": "병역 의무 확대",
-   "place": "오스트리아",
-   "summary": "오스트리아는 러시아 연방군의 위협을 이유로 2027년 1월부터 남성 의무 복무 기간을 6개월에서 9개월로 확대합니다.",
-   "details": "오스트리아는 러시아 연방군의 군사적 위협이 커지는 것을 이유로 2027년 1월부터 자국 남성 시민을 위한 의무 군 복무 기간을 6개월에서 9개월로 확대한다고 발표했습니다.",
-   "originalText": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
-   "impactScore": 45,
-   "locationName": "오스트리아",
-   "lat": 47.7354,
-   "lng": 13.2298,
-   "parties": [
-    {
-     "code": "AT",
-     "name": "오스트리아",
-     "flag": "🇦🇹",
-     "lat": 47.7354,
-     "lng": 13.2298
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-e951822e",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇧🇷"
-   ],
-   "countryCodes": [
-    "BR"
-   ],
-   "primaryCountry": "BR",
-   "title": "브라질 법원, 성인 인증 사용자 대상 디스코드 라이브스트리밍 허용",
-   "brief": "디스코드 라이브스트리밍 허용",
-   "place": "브라질",
-   "summary": "브라질 연방 법원이 성인 인증된 사용자에 한해 소셜 미디어 디스코드의 라이브스트리밍 서비스 재개를 잠정 허용했습니다.",
-   "details": "브라질 연방 법원은 13세 소녀의 자살 사건 이후 2026년 8월 내려졌던 전국적 서비스 중단 조치 이후, 성인으로 인증된 사용자들에 한해서만 소셜 미디어 디스코드의 라이브스트리밍 서비스 재개를 잠정적으로 허용했습니다.",
-   "originalText": "A Brazilian federal court provisionally authorizes social platform Discord to resume live streaming services exclusively for users verified as adults, following a nationwide suspension imposed in August 2026 after a 13-year-old girl died by suicide.",
-   "impactScore": 45,
-   "locationName": "브라질",
-   "lat": -14.2619,
-   "lng": -54.3586,
-   "parties": [
-    {
-     "code": "BR",
-     "name": "브라질",
-     "flag": "🇧🇷",
-     "lat": -14.2619,
-     "lng": -54.3586
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AFP via The Manila Times",
-     "type": "Press",
-     "url": "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-12927b0a",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇲🇲",
-    "🇳🇱"
-   ],
-   "countryCodes": [
-    "MM",
-    "NL"
-   ],
-   "primaryCountry": "MM",
-   "title": "미얀마서 로힝야 관련 ICJ 판결 항의 시위",
-   "brief": "미얀마 항의 시위",
-   "place": "미얀마",
-   "summary": "미얀마 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 판결에 항의하는 수백 명의 시위가 벌어졌다.",
-   "details": "수백 명의 시위대가 미얀마의 양곤과 만달레에서 국제사법재판소의 로힝야 제노사이드 사건 판결에 항의하며 행진했다. 이 행진은 Patriotic Myanmar Monks Union과 Nationalist Brothers and Sisters 그룹에 의해 조직되었다.",
-   "originalText": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
-   "impactScore": 45,
-   "locationName": "미얀마",
-   "lat": 16.795,
-   "lng": 96.16,
-   "parties": [
-    {
-     "code": "MM",
-     "name": "미얀마",
-     "flag": "🇲🇲",
-     "lat": 16.795,
-     "lng": 96.16
-    },
-    {
-     "code": "NL",
-     "name": "네덜란드",
-     "flag": "🇳🇱",
-     "lat": 52.1571,
-     "lng": 5.2035
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261204-12927b0a",
-     "startLat": 52.1571,
-     "startLng": 5.2035,
-     "endLat": 16.795,
-     "endLng": 96.16,
-     "sourceName": "네덜란드",
-     "targetName": "미얀마",
-     "sourceFlag": "🇳🇱",
-     "targetFlag": "🇲🇲",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-1a6c3966",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "존 볼턴 전 보좌관, 기밀 유출로 징역 6개월 선고",
-   "brief": "존 볼턴 징역 6개월",
-   "place": "미국",
-   "summary": "도널드 트럼프 미국 대통령의 전 국가안보보좌관 존 볼턴이 기밀정보 유출 혐의로 징역 6개월을 선고받았다.",
-   "details": "도널드 트럼프 미국 대통령의 전 국가안보보좌관인 존 볼턴이 기밀정보를 유출한 혐의로 징역 6개월을 선고받았다.",
-   "originalText": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison"
-    },
-    {
-     "name": "Politico",
-     "type": "Press",
-     "url": "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261204-68239ea4",
-   "date": "2026-12-04",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "루안드레 프레토리스, 최연소 국제 3개 부문 세추리 달성",
-   "brief": "최연소 세추리 달성",
-   "place": "방글라데시",
-   "summary": "남아프리카공화국 타자 루안드레 프레토리스가 방글라데시와의 경기에서 최연소로 국제 크리켓 세개 부문 세추리를 기록했다.",
-   "details": "크리켓에서 남아프리카공화국의 타자 Lhuan-dre Pretorius는 방글라데시를 상대로 한 원 데이 인터내셔널에서 124득점을 기록하며, 20세 252일의 나이로 모든 국제 세개 부문에서 세추리를 기록한 최연소 남성 크리켓 선수가 되었다.",
-   "originalText": "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
-   "impactScore": 45,
-   "locationName": "방글라데시",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_4"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
     }
    ],
    "tags": [],
