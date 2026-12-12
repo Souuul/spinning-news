@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-11T12:07:06+00:00",
+ "updatedAt": "2026-12-12T05:57:17+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,341 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261211-fbdee8b0",
+   "id": "wiki-20261212-dab2baa7",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아 베오그라드 화학공장 인근 폭발 및 화재",
+   "brief": "베오그라드 공장 화재",
+   "place": "베오그라드",
+   "summary": "세르비아 베오그라드의 바리치 정착촌에 위치한 화학 및 군수품 공장 인근에서 여러 차례 폭발과 화재가 보고되었습니다.",
+   "details": "세르비아 베오그라드의 바리치 정착촌에 있는 Prva Iskra 화학 및 군수품 공장 인근에서 여러 차례의 폭발과 화재가 보고되었습니다.",
+   "originalText": "Several explosions and a fire are reported near the Prva Iskra chemical and ordanance factory in the Barič settlement of Belgrade, Serbia.",
+   "impactScore": 68,
+   "locationName": "베오그라드",
+   "lat": 44.6522,
+   "lng": 20.2594,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.6522,
+     "lng": 20.2594
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "Fatki",
+     "type": "Press",
+     "url": "https://fakti.bg/en/world/1110363-explosions-near-belgrade-defence-factory-affected"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-4355fe8e",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇸🇴"
+   ],
+   "countryCodes": [
+    "SO"
+   ],
+   "primaryCountry": "SO",
+   "title": "소말리아군 헬기 추락으로 13명 사망",
+   "brief": "소말리아 헬기 추락",
+   "place": "바이다보",
+   "summary": "소말리아 남서부주 바이다보 인근에서 소말리아군 헬기가 추락하여 13명이 사망했습니다.",
+   "details": "소말리아 남서부주 바이다보 인근에서 소말리아군 헬기가 추락하여 13명이 사망했습니다.",
+   "originalText": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people.",
+   "impactScore": 68,
+   "locationName": "바이다보",
+   "lat": 3.1167,
+   "lng": 43.65,
+   "parties": [
+    {
+     "code": "SO",
+     "name": "소말리아",
+     "flag": "🇸🇴",
+     "lat": 3.1167,
+     "lng": 43.65
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-461b3b59",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇮🇩"
+   ],
+   "countryCodes": [
+    "ID"
+   ],
+   "primaryCountry": "ID",
+   "title": "인도네시아 농업장관, 부통령에 선출",
+   "brief": "인도네시아 부통령 선출",
+   "place": "인도네시아",
+   "summary": "인도네시아의 농업장관 안디 암란 술라이만이 국민협의회에 의해 부통령으로 선출되었습니다.",
+   "details": "인도네시아의 농업장관 Andi Amran Sulaiman이 국민협의회에 의해 부통령으로 선출되었습니다.",
+   "originalText": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
+   "impactScore": 62,
+   "locationName": "인도네시아",
+   "lat": -6.2103,
+   "lng": 106.8,
+   "parties": [
+    {
+     "code": "ID",
+     "name": "인도네시아",
+     "flag": "🇮🇩",
+     "lat": -6.2103,
+     "lng": 106.8
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-b61147e1",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇱",
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "IL",
+    "PS"
+   ],
+   "primaryCountry": "IL",
+   "title": "가자지구 이스라엘 공격으로 8명 사망",
+   "brief": "이스라엘 가자 공격",
+   "place": "가자지구",
+   "summary": "가자지구에서 이스라엘의 공격으로 8명이 사망하고 18명이 부상을 입었습니다.",
+   "details": "이스라엘의 공격으로 가자에서 8명이 사망하고 18명이 부상을 입었습니다.",
+   "originalText": "Israeli attacks kill eight people and injure 18 others in Gaza.",
+   "impactScore": 45,
+   "locationName": "가자지구",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261211-b61147e1",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/vryjwf?update=5235178"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-0387f90a",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "우크라이나 키이우 차량 폭탄 폭발로 4명 사망",
+   "brief": "키이우 차량 폭탄",
+   "place": "키이우",
+   "summary": "우크라이나 키이우에서 차량 폭탄이 폭발해 우크라이나 지상군 고위 장교 3명을 포함해 4명이 사망했습니다.",
+   "details": "우크라이나 키이우에서 차량 폭탄이 폭발하여 우크라이나 지상군 고위 장교 3명을 포함한 4명이 사망했습니다.",
+   "originalText": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian army.",
+   "impactScore": 45,
+   "locationName": "키이우",
+   "lat": 50.45,
+   "lng": 30.5233,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 50.45,
+     "lng": 30.5233
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "BBC",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-11a3209e",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇦",
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "UA",
+    "RU"
+   ],
+   "primaryCountry": "UA",
+   "title": "우크라이나 자포리자서 버스 공습으로 25명 사망",
+   "brief": "자포리자 버스 공습",
+   "place": "자포리자",
+   "summary": "우크라이나 자포리자에서 러시아의 버스 공습으로 25명이 사망했습니다.",
+   "details": "러시아의 버스 공습이 우크라이나 자포리자에서 발생하여 25명이 사망했습니다.",
+   "originalText": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+   "impactScore": 45,
+   "locationName": "자포리자",
+   "lat": 47.85,
+   "lng": 35.1175,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 47.85,
+     "lng": 35.1175
+    },
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 59.4247,
+     "lng": 103.6441
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261211-11a3209e",
+     "startLat": 59.4247,
+     "startLng": 103.6441,
+     "endLat": 47.85,
+     "endLng": 35.1175,
+     "sourceName": "러시아",
+     "targetName": "우크라이나",
+     "sourceFlag": "🇷🇺",
+     "targetFlag": "🇺🇦",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "BBC",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-a2fde63c",
    "date": "2026-12-11",
    "time": "",
    "category": "other",
@@ -24,14 +358,14 @@ window.LIVE_NEWS = {
     "AU"
    ],
    "primaryCountry": "AU",
-   "title": "버닝스, 고객 7만 명 개인정보 해킹 피해 발표",
+   "title": "호주 버닝스, 고객 7만 명 해킹 피해 발생",
    "brief": "버닝스 해킹 피해",
-   "place": "오스트레일리아",
-   "summary": "버닝스는 7만 명의 고객 기록이 해킹되었다고 발표했습니다.",
-   "details": "Bunnings는 70,000명의 고객 기록이 해킹당했다고 발표했습니다.",
-   "originalText": "Bunnings announces 70,000 customers' records have been hacked.",
+   "place": "호주",
+   "summary": "호주 하드웨어 체인 버닝스가 7만 명의 고객 기록이 해킹당했다고 발표했다.",
+   "details": "호주의 하드웨어 체인 버닝스가 7만 명의 고객 기록이 해킹되었다고 발표했다.",
+   "originalText": "Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
    "impactScore": 45,
-   "locationName": "오스트레일리아",
+   "locationName": "호주",
    "lat": -24.852,
    "lng": 133.4542,
    "parties": [
@@ -60,7 +394,151 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261210-215411dd",
+   "id": "wiki-20261211-c0045948",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 위스콘신주 밀워키 모스크 총기 난사",
+   "brief": "밀워키 모스크 총기 사건",
+   "place": "밀워키",
+   "summary": "미국 위스콘신주 밀워키의 한 모스크에서 총기 난사 사건이 발생해 범인을 포함해 2명이 숨지고 1명이 다쳤다.",
+   "details": "미국 위스콘신주 밀워키의 이슬람 센터에서 발생한 총기 난사 사건으로 범인을 포함해 2명이 사망하고 다른 1명이 부상을 입었다.",
+   "originalText": "Two people, including the perpetrator, are killed and another person is injured after a shooting at an Islamic center in Milwaukee, Wisconsin, United States.",
+   "impactScore": 45,
+   "locationName": "밀워키",
+   "lat": 43.05,
+   "lng": -87.95,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 43.05,
+     "lng": -87.95
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "ABC News",
+     "type": "Press",
+     "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-150a2f87",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 레슬링 연맹, 비네시 포가트 6개월 자격 정지",
+   "brief": "비네시 포가트 징계",
+   "place": "인도",
+   "summary": "인도 레슬링 연맹이 2023년 시위를 주도한 비네시 포가트를 징계했다.",
+   "details": "인도 레슬링 연맹은 2023년 지도부에 대한 항의 시위를 주도했던 레슬링 선수 비네시 포가트를 2024년 하계 올림픽 체중 미달 문제를 포함한 징계 사유로 6개월 동안 자격 정지 처분을 내렸다.",
+   "originalText": "The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the 2024 Summer Olympics.",
+   "impactScore": 45,
+   "locationName": "인도",
+   "lat": 21.7298,
+   "lng": 82.7896,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-aada375a",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "일리아 말리닌, 그랑프리 파이널 4연패 달성",
+   "brief": "말리닌, 그랑프리 파이널 우승",
+   "place": "충칭시",
+   "summary": "미국의 일리아 말리닌이 중국 충칭시에서 열린 피겨스케이팅 그랑프리 파이널 남자 싱글에서 우승하며 4연패를 달성했습니다.",
+   "details": "피겨스케이팅에서 미국의 일리아 말리닌은 중국 충칭시에서 298.23점을 기록하며 통산 네 번째 연속 ISU 피겨스케이팅 그랑프리 파이널 남자 싱글 타이틀을 획득했고, 동포 네이선 첸의 기록인 10연속 ISU 피겨스케이팅 그랑프리 승리와 동률을 이뤘다.",
+   "originalText": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
+   "impactScore": 45,
+   "locationName": "충칭시",
+   "lat": 29.5637,
+   "lng": 106.5504,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 29.5637,
+     "lng": 106.5504
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-a81627dc",
    "date": "2026-12-10",
    "time": "",
    "category": "conflict",
@@ -72,12 +550,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 파브나구에서 정치 폭력으로 1명 사망",
+   "title": "방글라데시 파브나구 충돌로 1명 사망",
    "brief": "방글라데시 충돌 사망",
    "place": "파브나구",
-   "summary": "방글라데시 파브나구에서 모래 사업을 둘러싼 총격전으로 1명이 사망하고 차량과 주택이 약탈 및 방화되었습니다.",
-   "details": "방글라데시 파브나구의 이시와르디 업파질라에서 방글라데시 민족주의당, 자마아트에이슬람, 아와미 연맹 지원 세력 간의 지역 모래 사업을 둘러싼 총격전 끝에 주보 달 지도자가 총에 맞아 숨졌습니다. 또한 방글라데시 자마아트에이슬람 지도자들의 차량 여러 대와 주택 4채가 약탈되고 불에 타버렸습니다.",
-   "originalText": "A Jubo Dal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
+   "summary": "방글라데시 파브나구에서 이권 다툼으로 총격전이 벌어져 1명이 사망하고 차량과 주택이 방화 및 약탈당했습니다.",
+   "details": "방글라데시 파브나구 이시와르디우파질라에서 지역 모래 사업을 둘러싼 방글라데시 민족주의당, 자마트에이슬람, 아와미 연맹 지지 세력 간의 총격전 이후 Jubodal 지도자가 총에 맞아 숨졌습니다. 또한 자마트에이슬람 지도자들의 차량 여러 대와 주택 4채가 약탈당하고 불에 탔습니다.",
+   "originalText": "A Jubodal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
    "impactScore": 72,
    "locationName": "파브나구",
    "lat": 24.15,
@@ -150,6 +628,82 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://aje.news/kmds9h?update=5230940"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-995edcea",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇧🇷",
+    "🇧🇴"
+   ],
+   "countryCodes": [
+    "BR",
+    "BO"
+   ],
+   "primaryCountry": "BR",
+   "title": "마투그로수주, 판타나우에 재규어 자연보전지역 조성",
+   "brief": "재규어 자연보전지역 조성",
+   "place": "마투그로수주",
+   "summary": "브라질 마투그로수주가 판타나우 습지에 재규어 자연보전지역을 세워 볼리비아와 브라질을 잇는 생태통로를 형성했다.",
+   "details": "브라질의 주 마투그로수주는 판타나우 습지에 재규어 자연보전지역을 설립하여 기존 보호구역들을 연결함으로써 볼리비아와 브라질 사이에 350만 헥타르 규모의 생태통로를 형성했다.",
+   "originalText": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+   "impactScore": 68,
+   "locationName": "마투그로수주",
+   "lat": -15.5667,
+   "lng": -56.075,
+   "parties": [
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -15.5667,
+     "lng": -56.075
+    },
+    {
+     "code": "BO",
+     "name": "볼리비아",
+     "flag": "🇧🇴",
+     "lat": -16.3175,
+     "lng": -63.5444
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261210-995edcea",
+     "startLat": -16.3175,
+     "startLng": -63.5444,
+     "endLat": -15.5667,
+     "endLng": -56.075,
+     "sourceName": "볼리비아",
+     "targetName": "브라질",
+     "sourceFlag": "🇧🇴",
+     "targetFlag": "🇧🇷",
+     "label": "국경 생태 협력",
+     "relationType": "국경 생태 협력"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/new-brazil-jaguar-reserve-secures-key-wildlife-corridor-bolivia"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/new-giant-reserve-unveiled-protect-jaguar-habitat-brazil-2026-12-10/"
     }
    ],
    "tags": [],
@@ -232,7 +786,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261210-484f9713",
+   "id": "wiki-20261210-f537edc3",
    "date": "2026-12-10",
    "time": "",
    "category": "treaty",
@@ -247,11 +801,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "PS",
    "title": "가디 아이젠코트, 이스라엘 총리 당선",
-   "brief": "총리 교체",
+   "brief": "가디 아이젠코트 총리 선출",
    "place": "이스라엘",
-   "summary": "가디 아이젠코트가 크네세트의 근소한 표차 투표로 베냐민 네타냐후를 밀어내고 이스라엘의 총리가 되었습니다.",
-   "details": "가디 아이젠코트가 크네세트에서의 근소한 표차 투표로 베냐민 네타냐후를 축출하고 이스라엘의 총리가 되었습니다.",
-   "originalText": "Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset.",
+   "summary": "크네세트가 가디 아이젠코트를 총리로 인준하며 베냐민 네타냐후를 축출했다.",
+   "details": "크네세트는 찬성 58표, 반대 50표, 기권 11표로 가디 아이젠코트를 이스라엘 총리로 인준하며 베냐민 네타냐후를 축출했다.",
+   "originalText": "The Knesset votes 58–50 with 11 abstentions to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
    "impactScore": 62,
    "locationName": "이스라엘",
    "lat": 31.7767,
@@ -274,7 +828,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261210-484f9713",
+     "id": "arc-wiki-20261210-f537edc3",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.7767,
@@ -466,9 +1020,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
     },
     {
-     "name": "Variety",
+     "name": "BBC News",
      "type": "Press",
-     "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+     "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o"
     }
    ],
    "tags": [],
@@ -1737,6 +2291,54 @@ window.LIVE_NEWS = {
      "name": "The Business Standard",
      "type": "Press",
      "url": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261208-d2c0ae3a",
+   "date": "2026-12-08",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺"
+   ],
+   "countryCodes": [
+    "AU"
+   ],
+   "primaryCountry": "AU",
+   "title": "오스트레일리아 우정공사, 사이버 공격으로 개인정보 유출",
+   "brief": "우정공사 정보 유출",
+   "place": "오스트레일리아",
+   "summary": "오스트레일리아 우정공사는 사이버 공격으로 고객 500만 명과 직원 335,000명의 정보가 유출되었다고 발표했습니다.",
+   "details": "오스트레일리아 우정공사는 사이버 공격으로 500만 명의 고객과 335,000명의 직원 세부 정보가 유출되었다고 발표했습니다.",
+   "originalText": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
+   "impactScore": 45,
+   "locationName": "오스트레일리아",
+   "lat": -24.852,
+   "lng": 133.4542,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
     }
    ],
    "tags": [],
@@ -4037,390 +4639,6 @@ window.LIVE_NEWS = {
      "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-80a078ce",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 오디샤주 불법 주류로 37명 사망",
-   "brief": "인도 주류 사망 사고",
-   "place": "발라소어",
-   "summary": "인도 오디샤주에서 불법 주류를 마신 후 최소 37명이 사망하고 95명이 입원했습니다.",
-   "details": "인도 오디샤주 발라소어 지구에서 메탄올이 오염된 것으로 의심되는 불법 주류를 마신 후 최소 37명이 사망하고 95명이 병원에 입원했습니다.",
-   "originalText": "At least 37 people are killed and 95 others are hospitalized after consuming suspected methanol-contaminated illicit liquor in Balasore district, Odisha, India.",
-   "impactScore": 82,
-   "locationName": "발라소어",
-   "lat": 21.5,
-   "lng": 86.9,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.5,
-     "lng": 86.9
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/world/south-asia/37-die-95-hospitalised-after-suspected-illicit-liquor-consumption-india-1624016"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-4e7160e4",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "PK"
-   ],
-   "primaryCountry": "PK",
-   "title": "파키스탄 광산 인질극 및 총격전으로 16명 사망",
-   "brief": "광산 인질극 발생",
-   "place": "발루치스탄주",
-   "summary": "발루치스탄 해방전선 무장대원의 리코디크 광산 인질극과 총격전으로 외국인 3명을 포함해 16명이 사망했다.",
-   "details": "Balochistan Liberation Front 무장대원들이 파키스탄 발루치스탄주의 Rikodiq Mine에서 총격을 가하고 볼모로 잡으며 외국인 3명을 포함해 8명이 사망하고 14명이 부상당했다. 이어진 총격전에서 7명의 공격수와 군인 1명도 사망했다.",
-   "originalText": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
-   "impactScore": 72,
-   "locationName": "발루치스탄주",
-   "lat": 29,
-   "lng": 62.405,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 29,
-     "lng": 62.405
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-9f900b99",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "Nidal Hasan 사형 집행",
-   "brief": "사형 집행",
-   "place": "텍사스주",
-   "summary": "13명을 살해한 Nidal Hasan이 미국 육군에 의해 사형되었습니다.",
-   "details": "Nidal Hasan은 미국 텍사스주 킬린 인근의 포트 카바조스에서 13명을 살해하고 32명을 부상 입힌 총기 난사 사건의 범행으로 미국 육군 총살대에 의해 처형되었습니다.",
-   "originalText": "Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.",
-   "impactScore": 72,
-   "locationName": "텍사스주",
-   "lat": 31.1397,
-   "lng": -97.7658,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 31.1397,
-     "lng": -97.7658
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-be841f06",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇺🇬"
-   ],
-   "countryCodes": [
-    "UG"
-   ],
-   "primaryCountry": "UG",
-   "title": "우간다 카산다 지역 버스-택시 충돌로 10명 사망",
-   "brief": "우간다 교통사고",
-   "place": "카산다 District",
-   "summary": "우간다 카산다 District에서 버스와 택시가 충돌하여 10명이 사망하고 6명이 중상을 입었습니다.",
-   "details": "우간다 Kassanda District에서 버스와 택시가 충돌한 후 10명이 사망하고 다른 6명이 심각한 부상을 입었습니다.",
-   "originalText": "Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in Kassanda District, Uganda.",
-   "impactScore": 68,
-   "locationName": "카산다 District",
-   "lat": 0.5333,
-   "lng": 31.75,
-   "parties": [
-    {
-     "code": "UG",
-     "name": "우간다",
-     "flag": "🇺🇬",
-     "lat": 0.5333,
-     "lng": 31.75
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-ac823e30",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇦🇫"
-   ],
-   "countryCodes": [
-    "AF"
-   ],
-   "primaryCountry": "AF",
-   "title": "아프가니스탄 쿠나르주 산사태로 3명 사망",
-   "brief": "쿠나르주 산사태 발생",
-   "place": "쿠나르주",
-   "summary": "아프가니스탄 쿠나르주에서 산사태가 주택을 덮쳐 3명이 사망하고 2명이 부상했습니다.",
-   "details": "아프가니스탄 쿠나르주에서 산사태가 한 주택을 강타하여 3명이 숨지고 다른 2명이 부상을 입었습니다.",
-   "originalText": "Three people are killed and two others are injured after a landslide struck a house in Kunar Province, Afghanistan.",
-   "impactScore": 68,
-   "locationName": "쿠나르주",
-   "lat": 35,
-   "lng": 71.2,
-   "parties": [
-    {
-     "code": "AF",
-     "name": "아프가니스탄",
-     "flag": "🇦🇫",
-     "lat": 35,
-     "lng": 71.2
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-5f27918d",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇫🇯"
-   ],
-   "countryCodes": [
-    "FJ"
-   ],
-   "primaryCountry": "FJ",
-   "title": "나오에로, 피지 여행객 대상 의무 HIV 검사 도입",
-   "brief": "HIV 검사 의무화",
-   "place": "나오에로",
-   "summary": "나오에로는 피지의 HIV 감염 증가에 따른 보건 비상사태 선포 이후 피지 여행객에게 의무 HIV 검사를 도입했습니다.",
-   "details": "피지의 증가하는 HIV 감염으로 인한 공중보건 비상사태 선포에 따라, 나오에로는 피지에서 오는 여행객에게 의무 HIV/AIDS의 진단을 도입했습니다. 여행객들은 3개월 이내의 검사 결과를 제출하거나 도착 후 48시간 이내에 검사를 받아야 합니다.",
-   "originalText": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
-   "impactScore": 68,
-   "locationName": "나오에로",
-   "lat": -17.814,
-   "lng": 178.0016,
-   "parties": [
-    {
-     "code": "FJ",
-     "name": "피지",
-     "flag": "🇫🇯",
-     "lat": -17.814,
-     "lng": 178.0016
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-7bda26d2",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇬🇲"
-   ],
-   "countryCodes": [
-    "GM"
-   ],
-   "primaryCountry": "GM",
-   "title": "감비아 대선 투표 실시",
-   "brief": "감비아 대선 투표",
-   "place": "감비아",
-   "summary": "감비아에서 실업과 생활비 위기 속 대통령 선거 투표가 시작되었습니다.",
-   "details": "감비아 유권자들이 높은 실업률과 생활비 위기 속에 대통령을 선출하기 위해 투표를 진행합니다. 현직 대통령이자 국가인민당 대표인 아다마 바로는 통일민주당 대표 우사이누 다르보와 UNITE 대표 탈리프 아메드 벤수다의 도전을 받고 있습니다.",
-   "originalText": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
-   "impactScore": 62,
-   "locationName": "감비아",
-   "lat": 13.5034,
-   "lng": -15.3432,
-   "parties": [
-    {
-     "code": "GM",
-     "name": "감비아",
-     "flag": "🇬🇲",
-     "lat": 13.5034,
-     "lng": -15.3432
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261205-e349fc82",
-   "date": "2026-12-05",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇫🇷"
-   ],
-   "countryCodes": [
-    "FR"
-   ],
-   "primaryCountry": "FR",
-   "title": "파리 인간 동물원 희생자 유해, 프랑스령 기아나로 송환",
-   "brief": "유해 송환 및 매장",
-   "place": "이라쿠보",
-   "summary": "1892년 파리 인간 동물원에서 사망한 칼리나족과 로코노족 아메리카 원주민 6명의 유해가 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
-   "details": "1892년 파리 프랑스의 인간 동물원에서 전시되다 사망한 칼리나족과 로코노족 아메리카 원주민 6명의 유해가 인류 박물관에서 송환되어 프랑스령 기아나의 이라쿠보에 매장되었습니다.",
-   "originalText": "The remains of six Amerindians of the Kalina and Lokono peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
-   "impactScore": 45,
-   "locationName": "이라쿠보",
-   "lat": 48.8567,
-   "lng": 2.3522,
-   "parties": [
-    {
-     "code": "FR",
-     "name": "프랑스",
-     "flag": "🇫🇷",
-     "lat": 48.8567,
-     "lng": 2.3522
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_5"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14"
     }
    ],
    "tags": [],
