@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-12T05:57:17+00:00",
+ "updatedAt": "2026-12-12T22:25:40+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,126 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261212-dab2baa7",
+   "id": "wiki-20261212-8b82069f",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘 가자지구 공습으로 임신부 등 6명 사망",
+   "brief": "가자지구 공습",
+   "place": "가자지구",
+   "summary": "이스라엘의 가자지구 공습으로 임신부 부부를 포함해 최소 6명의 팔레스타인인이 사망했습니다.",
+   "details": "이스라엘의 가자지구 전역에 걸친 공격으로 칸유니스의 알마와시에서 임신부와 그녀의 남편을 포함해 최소 6명의 팔레스타인인이 사망했고, 자발리아에서도 여러 명이 사망했다.",
+   "originalText": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
+   "impactScore": 72,
+   "locationName": "가자지구",
+   "lat": 31.3444,
+   "lng": 34.3031,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.3444,
+     "lng": 34.3031
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261212-8b82069f",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.3444,
+     "endLng": 34.3031,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261212-2b97ad5d",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 공군, 영공 내 미확인 비행물체 격추",
+   "brief": "미확인 비행물체 격추",
+   "place": "방글라데시",
+   "summary": "방글라데시 공군이 자국 영공 내 22,000피트 상공에서 미확인 비행물체를 격추했습니다.",
+   "details": "방글라데시 공군이 방글라데시 영공 내부 22,000피트 고도에서 미확인 비행물체를 격추했다.",
+   "originalText": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "Daily Sun",
+     "type": "Press",
+     "url": "https://www.daily-sun.com/bangladesh/914449/air-force-downs-unidentified-flying-object-ispr"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261212-78f60f84",
    "date": "2026-12-12",
    "time": "",
    "category": "crisis",
@@ -24,12 +143,12 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세르비아 베오그라드 화학공장 인근 폭발 및 화재",
-   "brief": "베오그라드 공장 화재",
+   "title": "세르비아 베오그라드 탄약공장 폭발",
+   "brief": "탄약공장 폭발",
    "place": "베오그라드",
-   "summary": "세르비아 베오그라드의 바리치 정착촌에 위치한 화학 및 군수품 공장 인근에서 여러 차례 폭발과 화재가 보고되었습니다.",
-   "details": "세르비아 베오그라드의 바리치 정착촌에 있는 Prva Iskra 화학 및 군수품 공장 인근에서 여러 차례의 폭발과 화재가 보고되었습니다.",
-   "originalText": "Several explosions and a fire are reported near the Prva Iskra chemical and ordanance factory in the Barič settlement of Belgrade, Serbia.",
+   "summary": "세르비아 베오그라드의 탄약공장에서 연쇄 폭발이 발생하여 최소 11명이 사망하고 1600명 이상이 부상당했습니다.",
+   "details": "세르비아 베오그라드의 Barič 정착지에 있는 Prva Iskra 탄약공장에서 일련의 폭발이 일어나 최소 11명이 사망하고 1600명 이상이 부상했으며 여러 채의 건물이 손상되었습니다.",
+   "originalText": "A series of explosions at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia, kills at least 11 people, wounds over 1600, and causes damage to several buildings.",
    "impactScore": 68,
    "locationName": "베오그라드",
    "lat": 44.6522,
@@ -51,9 +170,176 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
     },
     {
-     "name": "Fatki",
+     "name": "AP",
      "type": "Press",
-     "url": "https://fakti.bg/en/world/1110363-explosions-near-belgrade-defence-factory-affected"
+     "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261212-6efb5a14",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 파리드푸르구 폭발물 사고로 어린이 1명 사망",
+   "brief": "파리드푸르구 폭발 사고",
+   "place": "파리드푸르구",
+   "summary": "방글라데시 파리드푸르구 5개 지역에서 폭발물이 터져 어린이 1명이 숨지고 민간인 2명이 부상했습니다.",
+   "details": "방글라데시 파리드푸르구의 5개 장소에서 폭탄과 유사한 물체가 폭발하여 어린이 1명이 사망하고 2명의 민간인이 부상했습니다. 현지 주민들은 저고도로 비행하던 헬리콥터가 정체불명의 물체를 떨어뜨렸고 그것이 연이어 폭발했다고 주장하고 있습니다.",
+   "originalText": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects that subsequently blasted.",
+   "impactScore": 68,
+   "locationName": "파리드푸르구",
+   "lat": 23.5,
+   "lng": 89.83,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5,
+     "lng": 89.83
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "Dhaka Tribune",
+     "type": "Press",
+     "url": "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions?hl=en-US"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261212-f477a8be",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇧🇪"
+   ],
+   "countryCodes": [
+    "BE"
+   ],
+   "primaryCountry": "BE",
+   "title": "벨기에 총리 바르트 더 베버르 사직",
+   "brief": "벨기에 총리 사직",
+   "place": "벨기에",
+   "summary": "예산 협상 결렬로 바르트 더 베버르 벨기에 총리가 사직했으며 필리프 국왕이 이를 수리했다.",
+   "details": "예산 협상 결렬에 따른 바르트 더 베버르 벨기에 총리의 사직이 필리프 국왕에 의해 받아들여졌다. 더 베버르는 새 총리가 임명될 때까지 임시 관리직을 맡는다.",
+   "originalText": "The resignation of Belgian prime minister Bart De Wever, following the failure of budget negotiations, is accepted by King Philippe. De Wever assumes a caretaker position until a new prime minister is appointed.",
+   "impactScore": 62,
+   "locationName": "벨기에",
+   "lat": 50.5023,
+   "lng": 4.3351,
+   "parties": [
+    {
+     "code": "BE",
+     "name": "벨기에",
+     "flag": "🇧🇪",
+     "lat": 50.5023,
+     "lng": 4.3351
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261212-3fd3becd",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇳",
+    "🇯🇵"
+   ],
+   "countryCodes": [
+    "CN",
+    "JP"
+   ],
+   "primaryCountry": "CN",
+   "title": "시마다가 시니어 그랑프리 파이널 우승",
+   "brief": "시마마 오 우승",
+   "place": "충칭시",
+   "summary": "일본의 시마단 마오가 충칭에서 열린 피겨 그랑프리 파이널 여자 싱글에서 우승했다.",
+   "details": "피겨스케이팅에서 일본의 스케이터 시마마 오가 중국 충칭시에서 개인 최고점인 247.42점으로 첫 시니어 ISU 피겨스케이팅 그랑프리 파이널 여자 싱글 타이틀을 차지했으며, 동포인 나카이 아미와 지바 모네가 그 뒤를 이었다.",
+   "originalText": "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba.",
+   "impactScore": 45,
+   "locationName": "충칭시",
+   "lat": 29.5637,
+   "lng": 106.5504,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 29.5637,
+     "lng": 106.5504
+    },
+    {
+     "code": "JP",
+     "name": "일본",
+     "flag": "🇯🇵",
+     "lat": 36.2041,
+     "lng": 135.6614
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261212-3fd3becd",
+     "startLat": 36.2041,
+     "startLng": 135.6614,
+     "endLat": 29.5637,
+     "endLng": 106.5504,
+     "sourceName": "일본",
+     "targetName": "중국",
+     "sourceFlag": "🇯🇵",
+     "targetFlag": "🇨🇳",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/teenager-shimada-shines-win-isu-grand-prix-final-gold"
     }
    ],
    "tags": [],
@@ -108,6 +394,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261211-4bca940d",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇪"
+   ],
+   "countryCodes": [
+    "PE"
+   ],
+   "primaryCountry": "PE",
+   "title": "페루 뎅기열 환자 급증, 보건 비상사태 선포 계획",
+   "brief": "페루 뎅기열 확산",
+   "place": "페루",
+   "summary": "2026년 페루의 뎅기열 환자가 15만 명을 넘으며 정부가 보건 비상사태를 선포할 계획입니다.",
+   "details": "페루 보건부는 2026년에 뎅기열 환자 154,415명과 사망자 193명이 발생했다고 보고했으며, 이는 2025년 수치의 3배 이상입니다. 정부는 공중보건 비상사태를 선포할 계획입니다.",
+   "originalText": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures. The government plans to declare a public health emergency.",
+   "impactScore": 68,
+   "locationName": "페루",
+   "lat": -9.2026,
+   "lng": -75.038,
+   "parties": [
+    {
+     "code": "PE",
+     "name": "페루",
+     "flag": "🇵🇪",
+     "lat": -9.2026,
+     "lng": -75.038
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261211-461b3b59",
    "date": "2026-12-11",
    "time": "",
@@ -150,125 +484,6 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-b61147e1",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇱",
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "IL",
-    "PS"
-   ],
-   "primaryCountry": "IL",
-   "title": "가자지구 이스라엘 공격으로 8명 사망",
-   "brief": "이스라엘 가자 공격",
-   "place": "가자지구",
-   "summary": "가자지구에서 이스라엘의 공격으로 8명이 사망하고 18명이 부상을 입었습니다.",
-   "details": "이스라엘의 공격으로 가자에서 8명이 사망하고 18명이 부상을 입었습니다.",
-   "originalText": "Israeli attacks kill eight people and injure 18 others in Gaza.",
-   "impactScore": 45,
-   "locationName": "가자지구",
-   "lat": 31.3894,
-   "lng": 35.0509,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    },
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261211-b61147e1",
-     "startLat": 31.943,
-     "startLng": 35.2365,
-     "endLat": 31.3894,
-     "endLng": 35.0509,
-     "sourceName": "팔레스타인",
-     "targetName": "이스라엘",
-     "sourceFlag": "🇵🇸",
-     "targetFlag": "🇮🇱",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://aje.news/vryjwf?update=5235178"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-0387f90a",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "우크라이나 키이우 차량 폭탄 폭발로 4명 사망",
-   "brief": "키이우 차량 폭탄",
-   "place": "키이우",
-   "summary": "우크라이나 키이우에서 차량 폭탄이 폭발해 우크라이나 지상군 고위 장교 3명을 포함해 4명이 사망했습니다.",
-   "details": "우크라이나 키이우에서 차량 폭탄이 폭발하여 우크라이나 지상군 고위 장교 3명을 포함한 4명이 사망했습니다.",
-   "originalText": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian army.",
-   "impactScore": 45,
-   "locationName": "키이우",
-   "lat": 50.45,
-   "lng": 30.5233,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 50.45,
-     "lng": 30.5233
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "BBC",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
     }
    ],
    "tags": [],
@@ -337,9 +552,224 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
     },
     {
-     "name": "BBC",
+     "name": "BBC News",
      "type": "Press",
      "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-e89e49ef",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "키이우 차량 폭탄 폭발로 4명 사망",
+   "brief": "키이우 차량 폭탄 테러",
+   "place": "키이우",
+   "summary": "우크라이나 키이우에서 차량 폭탄이 폭발해 우크라이나 육군 고위 장교 3명을 포함해 4명이 사망했습니다.",
+   "details": "우크라이나 키이우에서 차량 폭탄이 폭발하여 우크라이나 지상군의 고위 장교 3명을 포함한 네 명이 사망했습니다.",
+   "originalText": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
+   "impactScore": 45,
+   "locationName": "키이우",
+   "lat": 50.45,
+   "lng": 30.5233,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 50.45,
+     "lng": 30.5233
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-9d6e4429",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미군, 태평양서 마약 밀매 연루 소형 선박 공습",
+   "brief": "미군 선박 공습",
+   "place": "태평양",
+   "summary": "미국 군경이 태평양에서 마약 밀매 연루 의혹 소형 선박을 공습해 탑승자 2명이 사망했습니다.",
+   "details": "미국 군대가 태평양에서 마약 밀매와 연관된 것으로 알려진 소형 선박을 상대로 공습을 감행하여 승선 중이던 두 사람이 사망했습니다.",
+   "originalText": "The United States military launches an airstrike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
+   "impactScore": 45,
+   "locationName": "태평양",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-c778be36",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 밀워키 이슬람센터 총기 난사로 2명 사상",
+   "brief": "밀워키 총기 난사",
+   "place": "밀워키",
+   "summary": "미국 위스콘신주 밀워키의 이슬람센터에서 신나치주의자의 총기 난사로 21세 남성이 숨지고 1명이 부상당했습니다.",
+   "details": "미국 위스콘신주 밀워키의 이슬람센터에서 한 신나치주의자가 총기를 난사해 21세 남성이 사망하고 다른 1명이 부상했습니다. 범인인 19세 남성은 무장한 민간인에 의해 사살되었습니다.",
+   "originalText": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
+   "impactScore": 45,
+   "locationName": "밀워키",
+   "lat": 43.05,
+   "lng": -87.95,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 43.05,
+     "lng": -87.95
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261211-b61147e1",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇱",
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "IL",
+    "PS"
+   ],
+   "primaryCountry": "IL",
+   "title": "가자지구 이스라엘 공습으로 8명 사망",
+   "brief": "가자지구 공습",
+   "place": "가자지구",
+   "summary": "이스라엘의 가자지구 공격으로 8명이 사망하고 18명이 부상당했습니다.",
+   "details": "이스라엘의 공격으로 가자지구에서 8명이 사망하고 18명이 부상했습니다.",
+   "originalText": "Israeli attacks kill eight people and injure 18 others in Gaza.",
+   "impactScore": 45,
+   "locationName": "가자지구",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261211-b61147e1",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/vryjwf?update=5235178"
     }
    ],
    "tags": [],
@@ -394,35 +824,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261211-c0045948",
+   "id": "wiki-20261211-aada375a",
    "date": "2026-12-11",
    "time": "",
    "category": "other",
    "type": "other",
    "flags": [
-    "🇺🇸"
+    "🇨🇳"
    ],
    "countryCodes": [
-    "US"
+    "CN"
    ],
-   "primaryCountry": "US",
-   "title": "미국 위스콘신주 밀워키 모스크 총기 난사",
-   "brief": "밀워키 모스크 총기 사건",
-   "place": "밀워키",
-   "summary": "미국 위스콘신주 밀워키의 한 모스크에서 총기 난사 사건이 발생해 범인을 포함해 2명이 숨지고 1명이 다쳤다.",
-   "details": "미국 위스콘신주 밀워키의 이슬람 센터에서 발생한 총기 난사 사건으로 범인을 포함해 2명이 사망하고 다른 1명이 부상을 입었다.",
-   "originalText": "Two people, including the perpetrator, are killed and another person is injured after a shooting at an Islamic center in Milwaukee, Wisconsin, United States.",
+   "primaryCountry": "CN",
+   "title": "일리아 말리닌, 그랑프리 파이널 4연속 우승",
+   "brief": "말리닌 우승",
+   "place": "충칭시",
+   "summary": "미국의 일리아 말리닌이 중국 충칭시에서 열린 피겨스케이팅 그랑프리 파이널 남자 싱글에서 4연속 우승을 차지했다.",
+   "details": "피겨스케이팅에서 미국의 스케이터 일리아 말리닌이 중국 충칭시에서 열린 ISU 피겨스케이팅 그랑프리 파이널 남자 싱글에서 298.23점을 기록하며 4연속 우승을 차지했고, 동포인 네이선 첸의 10연속 그랑프리 우승 기록과 동률을 이뤘다.",
+   "originalText": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
    "impactScore": 45,
-   "locationName": "밀워키",
-   "lat": 43.05,
-   "lng": -87.95,
+   "locationName": "충칭시",
+   "lat": 29.5637,
+   "lng": 106.5504,
    "parties": [
     {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 43.05,
-     "lng": -87.95
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 29.5637,
+     "lng": 106.5504
     }
    ],
    "arcs": [],
@@ -433,9 +863,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
     },
     {
-     "name": "ABC News",
+     "name": "AFP",
      "type": "Press",
-     "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+     "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
     }
    ],
    "tags": [],
@@ -484,54 +914,6 @@ window.LIVE_NEWS = {
      "name": "AFP via France 24",
      "type": "Press",
      "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-aada375a",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "일리아 말리닌, 그랑프리 파이널 4연패 달성",
-   "brief": "말리닌, 그랑프리 파이널 우승",
-   "place": "충칭시",
-   "summary": "미국의 일리아 말리닌이 중국 충칭시에서 열린 피겨스케이팅 그랑프리 파이널 남자 싱글에서 우승하며 4연패를 달성했습니다.",
-   "details": "피겨스케이팅에서 미국의 일리아 말리닌은 중국 충칭시에서 298.23점을 기록하며 통산 네 번째 연속 ISU 피겨스케이팅 그랑프리 파이널 남자 싱글 타이틀을 획득했고, 동포 네이선 첸의 기록인 10연속 ISU 피겨스케이팅 그랑프리 승리와 동률을 이뤘다.",
-   "originalText": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
-   "impactScore": 45,
-   "locationName": "충칭시",
-   "lat": 29.5637,
-   "lng": 106.5504,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 29.5637,
-     "lng": 106.5504
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
     }
    ],
    "tags": [],
@@ -1023,6 +1405,59 @@ window.LIVE_NEWS = {
      "name": "BBC News",
      "type": "Press",
      "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261210-385f0dcc",
+   "date": "2026-12-10",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "세계 최고령자 에델 카터럼 별세",
+   "brief": "최고령자 변경",
+   "place": "영국",
+   "summary": "영국의 에델 카터럼이 117세의 나이로 별세하며 미국의 나오미 화이트헤드가 세계 최고령자가 되었습니다.",
+   "details": "영국의 여성 에델 카터럼이 117세의 나이로 사망하면서 미국의 여성 나오미 화이트헤드가 가장 나이가 많은 생존 인물이 되었습니다.",
+   "originalText": "English woman Ethel Caterham dies at age 117, making American woman Naomi Whitehead the oldest living person.",
+   "impactScore": 45,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
+    },
+    {
+     "name": "AFP via Al Arabiya",
+     "type": "Press",
+     "url": "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117"
+    },
+    {
+     "name": "CBS News",
+     "type": "Press",
+     "url": "https://www.cbsnews.com/pittsburgh/news/mercer-county-woman-named-oldest-living-person-on-earth/"
     }
    ],
    "tags": [],
