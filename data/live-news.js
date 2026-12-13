@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-12T22:25:40+00:00",
+ "updatedAt": "2026-12-13T10:03:13+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,130 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261213-e1b46c58",
+   "date": "2026-12-13",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아, 군수공장 폭발 참사로 3일간 애도",
+   "brief": "세르비아 국가 애도",
+   "place": "바리치",
+   "summary": "세르비아는 프르바 이스크라 탄약 공장 폭발 사고 희생자를 기리기 위해 사흘간의 국가 애도의 날을 시작했습니다.",
+   "details": "세르비아는 프르바 이스크라 탄약 공장 폭발 사고의 희생자들을 위해 사흘간의 국가 애도의 날을 시작합니다.",
+   "originalText": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory.",
+   "impactScore": 68,
+   "locationName": "바리치",
+   "lat": 44.2085,
+   "lng": 20.9079,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.2085,
+     "lng": 20.9079
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
+    },
+    {
+     "name": "Channels TV/AFP",
+     "type": "Press",
+     "url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261212-a425707c",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇴🇲",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "OM",
+    "IR"
+   ],
+   "primaryCountry": "OM",
+   "title": "호르무즈 해협서 유조선 기뢰 피격 화재",
+   "brief": "유조선 기뢰 피격",
+   "place": "호르무즈 해협",
+   "summary": "이란 군은 200만 배럴 이상의 원유를 실은 유조선이 호르무즈 해협 남부에서 기뢰에 부딪혀 화재가 발생했다고 밝혔습니다.",
+   "details": "이란 군은 200만 배럴이 넘는 원유를 실은 유조선이 허가받지 않은 항로로 이동하다가 호르무즈 해협 남부에서 해군 기뢰에 부딪혀 화재가 발생했으며, 이로 인해 선박이 기관실에 심각한 피해를 입고 유기되었다고 밝혔다.",
+   "originalText": "The Iranian military says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+   "impactScore": 72,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
+   "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261212-a425707c",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 26.6,
+     "endLng": 56.5,
+     "sourceName": "이란",
+     "targetName": "오만",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇴🇲",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "Dawn",
+     "type": "Press",
+     "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
+    },
+    {
+     "name": "Middle East Monitor",
+     "type": "Press",
+     "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261212-8b82069f",
    "date": "2026-12-12",
@@ -34,15 +158,15 @@ window.LIVE_NEWS = {
    "originalText": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
    "impactScore": 72,
    "locationName": "가자지구",
-   "lat": 31.3444,
-   "lng": 34.3031,
+   "lat": 31.3289,
+   "lng": 34.23,
    "parties": [
     {
      "code": "PS",
      "name": "팔레스타인",
      "flag": "🇵🇸",
-     "lat": 31.3444,
-     "lng": 34.3031
+     "lat": 31.3289,
+     "lng": 34.23
     },
     {
      "code": "IL",
@@ -57,8 +181,8 @@ window.LIVE_NEWS = {
      "id": "arc-wiki-20261212-8b82069f",
      "startLat": 31.3894,
      "startLng": 35.0509,
-     "endLat": 31.3444,
-     "endLng": 34.3031,
+     "endLat": 31.3289,
+     "endLng": 34.23,
      "sourceName": "이스라엘",
      "targetName": "팔레스타인",
      "sourceFlag": "🇮🇱",
@@ -95,11 +219,11 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 공군, 영공 내 미확인 비행물체 격추",
-   "brief": "미확인 비행물체 격추",
+   "title": "방글라데시 공군, 영공서 미확인 비행물체 격추",
+   "brief": "방글라데시 비행물체 격추",
    "place": "방글라데시",
-   "summary": "방글라데시 공군이 자국 영공 내 22,000피트 상공에서 미확인 비행물체를 격추했습니다.",
-   "details": "방글라데시 공군이 방글라데시 영공 내부 22,000피트 고도에서 미확인 비행물체를 격추했다.",
+   "summary": "방글라데시 공군이 방글라데시 영공 내 22,000피트 상공에서 미확인 비행물체를 격추했다.",
+   "details": "방글라데시 공군은 방글라데시 영공 내 22,000피트 상공에서 미확인 비행물체를 격추했다.",
    "originalText": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
    "impactScore": 72,
    "locationName": "방글라데시",
@@ -131,7 +255,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261212-78f60f84",
+   "id": "wiki-20261212-413fddd2",
    "date": "2026-12-12",
    "time": "",
    "category": "crisis",
@@ -143,12 +267,12 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세르비아 베오그라드 탄약공장 폭발",
-   "brief": "탄약공장 폭발",
+   "title": "세르비아 베오그라드 공장 폭발로 11명 사망",
+   "brief": "세르비아 공장 폭발",
    "place": "베오그라드",
-   "summary": "세르비아 베오그라드의 탄약공장에서 연쇄 폭발이 발생하여 최소 11명이 사망하고 1600명 이상이 부상당했습니다.",
-   "details": "세르비아 베오그라드의 Barič 정착지에 있는 Prva Iskra 탄약공장에서 일련의 폭발이 일어나 최소 11명이 사망하고 1600명 이상이 부상했으며 여러 채의 건물이 손상되었습니다.",
-   "originalText": "A series of explosions at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia, kills at least 11 people, wounds over 1600, and causes damage to several buildings.",
+   "summary": "세르비아 베오그라드의 군수공장에서 연쇄 폭발이 일어나 최소 11명이 사망하고 1600명 이상이 부상당했다.",
+   "details": "세르비아 베오그라드 바리치의 프르바 이스크라 군수공장에서 일련의 폭발이 발생해 최소 11명이 사망하고 1600명 이상이 부상했으며, 인근 건물 여러 채가 파손되었습니다.",
+   "originalText": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
    "impactScore": 68,
    "locationName": "베오그라드",
    "lat": 44.6522,
@@ -179,7 +303,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261212-6efb5a14",
+   "id": "wiki-20261212-ae327902",
    "date": "2026-12-12",
    "time": "",
    "category": "crisis",
@@ -191,12 +315,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 파리드푸르구 폭발물 사고로 어린이 1명 사망",
+   "title": "방글라데시 파리드푸르구 폭발물 사고로 어린이 사망",
    "brief": "파리드푸르구 폭발 사고",
    "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구 5개 지역에서 폭발물이 터져 어린이 1명이 숨지고 민간인 2명이 부상했습니다.",
-   "details": "방글라데시 파리드푸르구의 5개 장소에서 폭탄과 유사한 물체가 폭발하여 어린이 1명이 사망하고 2명의 민간인이 부상했습니다. 현지 주민들은 저고도로 비행하던 헬리콥터가 정체불명의 물체를 떨어뜨렸고 그것이 연이어 폭발했다고 주장하고 있습니다.",
-   "originalText": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects that subsequently blasted.",
+   "summary": "방글라데시 파리드푸르구 5개 지역에서 폭발물이 터져 어린이 1명이 숨지고 민간인 2명이 다쳤습니다.",
+   "details": "방글라데시 파리드푸르구의 5개 장소에서 폭탄 유사 물체가 폭발하여 어린이 1명이 사망하고 2명의 민간인이 부상을 입었습니다. 현지 주민들은 저공 비행하는 헬리콥터가 해당 지역에 신원 미상의 물체를 떨어뜨렸다고 주장하고 있습니다.",
+   "originalText": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects in the area.",
    "impactScore": 68,
    "locationName": "파리드푸르구",
    "lat": 23.5,
@@ -227,35 +351,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261212-f477a8be",
+   "id": "wiki-20261212-70fd5ef3",
    "date": "2026-12-12",
    "time": "",
-   "category": "treaty",
-   "type": "treaty",
+   "category": "crisis",
+   "type": "crisis",
    "flags": [
-    "🇧🇪"
+    "🇺🇸"
    ],
    "countryCodes": [
-    "BE"
+    "US"
    ],
-   "primaryCountry": "BE",
-   "title": "벨기에 총리 바르트 더 베버르 사직",
-   "brief": "벨기에 총리 사직",
-   "place": "벨기에",
-   "summary": "예산 협상 결렬로 바르트 더 베버르 벨기에 총리가 사직했으며 필리프 국왕이 이를 수리했다.",
-   "details": "예산 협상 결렬에 따른 바르트 더 베버르 벨기에 총리의 사직이 필리프 국왕에 의해 받아들여졌다. 더 베버르는 새 총리가 임명될 때까지 임시 관리직을 맡는다.",
-   "originalText": "The resignation of Belgian prime minister Bart De Wever, following the failure of budget negotiations, is accepted by King Philippe. De Wever assumes a caretaker position until a new prime minister is appointed.",
-   "impactScore": 62,
-   "locationName": "벨기에",
-   "lat": 50.5023,
-   "lng": 4.3351,
+   "primaryCountry": "US",
+   "title": "네바다주 칼린 터널 14중 추돌 및 화재 발생",
+   "brief": "칼린 터널 추돌 화재",
+   "place": "엘코군",
+   "summary": "미국 네바다주 엘코군의 칼린 터널에서 14중 추돌 사고와 화재로 9명 이상이 다쳤습니다.",
+   "details": "미국 네바다주 엘코군의 Carlin Tunnel에서 14대의 차량이 충돌하는 사고와 함께 화재가 발생하여 최소 9명이 부상당했습니다. 이에 따라 조 롬바르도 주지사는 I-80 및 US 93 고속도로의 통행 차단으로 비상사태를 선포했습니다.",
+   "originalText": "At least nine people are injured when a 14-vehicle collision causes a fire in the Carlin Tunnel in Elko County, Nevada, United States. State governor Joe Lombardo subsequently declares a state of emergency due to the blockage of the I-80 and US 93 highways.",
+   "impactScore": 68,
+   "locationName": "엘코군",
+   "lat": 40.7217,
+   "lng": -116.0141,
    "parties": [
     {
-     "code": "BE",
-     "name": "벨기에",
-     "flag": "🇧🇪",
-     "lat": 50.5023,
-     "lng": 4.3351
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 40.7217,
+     "lng": -116.0141
     }
    ],
    "arcs": [],
@@ -266,9 +390,14 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
     },
     {
-     "name": "AP",
+     "name": "KVTN",
      "type": "Press",
-     "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+     "url": "https://www.2news.com/news/local/gov-lombardo-declares-state-of-emergency-after-carlin-tunnel-crash-westbound-80-reopens/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html"
+    },
+    {
+     "name": "Elko Daily Free Press",
+     "type": "Press",
+     "url": "https://elkodaily.com/news/local/article_e5a3f018-3f85-401e-a1d2-10425bffbcb1.html"
     }
    ],
    "tags": [],
@@ -1168,7 +1297,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261210-f537edc3",
+   "id": "wiki-20261210-9aa80a0a",
    "date": "2026-12-10",
    "time": "",
    "category": "treaty",
@@ -1183,11 +1312,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "PS",
    "title": "가디 아이젠코트, 이스라엘 총리 당선",
-   "brief": "가디 아이젠코트 총리 선출",
+   "brief": "이스라엘 총리 선출",
    "place": "이스라엘",
-   "summary": "크네세트가 가디 아이젠코트를 총리로 인준하며 베냐민 네타냐후를 축출했다.",
-   "details": "크네세트는 찬성 58표, 반대 50표, 기권 11표로 가디 아이젠코트를 이스라엘 총리로 인준하며 베냐민 네타냐후를 축출했다.",
-   "originalText": "The Knesset votes 58–50 with 11 abstentions to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+   "summary": "크네세트가 가디 아이젠코트를 이스라엘 총리로 인준하여 베냐민 네타냐후를 축출했다.",
+   "details": "크네세트가 찬성 58표, 반대 50표, 기권 11표, 출석 1표로 가디 아이젠코트를 이스라엘의 총리로 인준하여 베냐민 네타냐후를 축출했다.",
+   "originalText": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
    "impactScore": 62,
    "locationName": "이스라엘",
    "lat": 31.7767,
@@ -1210,7 +1339,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261210-f537edc3",
+     "id": "arc-wiki-20261210-9aa80a0a",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.7767,
@@ -3931,1149 +4060,6 @@ window.LIVE_NEWS = {
      "name": "Philippine Daily Inquirer",
      "type": "Press",
      "url": "https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-fc29d385",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "가자 공습으로 알카삼 여단 지휘관 등 6명 사망",
-   "brief": "가자 공습 사망",
-   "place": "가자",
-   "summary": "이스라엘의 가자 공습으로 알카삼 여단 지휘관과 어린이 등 6명이 사망하고 9명이 부상당했습니다.",
-   "details": "이스라엘의 가자 공습으로 이즈 앗딘 알카삼 여단 지휘관인 Nafez Sabih와 어린이 2명을 포함해 6명의 팔레스타인인이 사망하고 9명이 부상당했습니다. Sabih는 전쟁 시작 이후 암살당한 다섯 번째 이즈 앗딘 알카삼 여단 지휘관입니다.",
-   "originalText": "Six Palestinians are killed, including Nafez Sabih, commander of Al-Qassam Brigades, and two children, and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
-   "impactScore": 72,
-   "locationName": "가자",
-   "lat": 31.5075,
-   "lng": 34.4597,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.5075,
-     "lng": 34.4597
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-fc29d385",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.5075,
-     "endLng": 34.4597,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "교전",
-     "relationType": "교전"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-e30fc18c",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇯🇲",
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "JM",
-    "US"
-   ],
-   "primaryCountry": "JM",
-   "title": "미군, 카리브해 마약 밀매 연루 의혹 선박 공습",
-   "brief": "미군 선박 공습",
-   "place": "카리브 제도",
-   "summary": "미 군경이 카리브 제도에서 마약 밀매 연루 의혹 선박을 공습해 2명이 사망했습니다.",
-   "details": "미국 군대는 카리브 제도에서 마약 밀매와 연관된 것으로 추정되는 선박을 상대로 공습을 감수하여 승선 중이던 2명을 살해했습니다.",
-   "originalText": "The United States military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
-   "impactScore": 72,
-   "locationName": "카리브 제도",
-   "lat": 14.5256,
-   "lng": -75.8183,
-   "parties": [
-    {
-     "code": "JM",
-     "name": "자메이카",
-     "flag": "🇯🇲",
-     "lat": 14.5256,
-     "lng": -75.8183
-    },
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-e30fc18c",
-     "startLat": 37.2345,
-     "startLng": -95.8259,
-     "endLat": 14.5256,
-     "endLng": -75.8183,
-     "sourceName": "미국",
-     "targetName": "자메이카",
-     "sourceFlag": "🇺🇸",
-     "targetFlag": "🇯🇲",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "DW",
-     "type": "Press",
-     "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-d4ddb1db",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 파리드푸르구 정치 폭력으로 1명 사망",
-   "brief": "방글라데시 충돌 사망",
-   "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구에서 방글라데시 민족주의당과 아와미 연맹 지지자들의 충돌로 1명이 사망하고 20명이 부상당했습니다.",
-   "details": "방글라데시 파리드푸르구 살타우파질라에서 양파 경작 농경지와 지역 우위를 차지하기 위한 권력 다툼으로 방글라데시 민족주의당과 아와미 연맹 지지자들이 사제 무기를 동원해 충돌하여 1명이 사망하고 20명이 부상당했으며 여러 채의 주택이 파손되었습니다.",
-   "originalText": "One person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "파리드푸르구",
-   "lat": 23.5583,
-   "lng": 90.0833,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5583,
-     "lng": 90.0833
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-0f5d57a1",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 대학가 충돌로 20여 명 부상",
-   "brief": "대학가 충돌로 부상",
-   "place": "다카",
-   "summary": "방글라데시 다카의 농업대학교에서 정부의 청사 이전 계획에 반대하는 시위 중 경찰과 충돌이 발생해 학생과 교사 20여 명이 부상당했습니다.",
-   "details": "방글라데시 다카의 Sher-e-Bangla Nagar에 위치한 Sher-e-Bangla Agricultural University에서 방글라데시 사무처를 대학 할당 부지로 이전하려는 정부 계획에 반대하는 시위가 일어났습니다. 이 과정에서 경찰이 섬광탄과 최루제를 발사하며 충돌이 발생해 최소 20명의 학생과 교사 부상당하고 여러 명이 구금되었습니다.",
-   "originalText": "At least 20 students and teachers are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
-   "impactScore": 72,
-   "locationName": "다카",
-   "lat": 23.7714,
-   "lng": 90.3754,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.7714,
-     "lng": 90.3754
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816"
-    },
-    {
-     "name": "New Age",
-     "type": "Press",
-     "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-0cdc4d8a",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇳🇬"
-   ],
-   "countryCodes": [
-    "NG"
-   ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 플래토주 무장 괴한 습격으로 최소 72명 사망",
-   "brief": "나이지리아 습격",
-   "place": "플래토주",
-   "summary": "나이지리아 플래토주에서 무장 괴한들의 동시 습격으로 최소 72명이 사망하고 1천 채 이상의 주택이 파괴되었습니다.",
-   "details": "나이지리아 플래토주 전역에서 마스크를 쓴 무장 괴한들이 동시 습격하여 최소 72명이 사망하고 1,000채가 넘는 주택이 파괴되었으며, 배후를 자처한 단체는 아직 없습니다.",
-   "originalText": "Masked gunmen kill at least 72 people and destroy over 1,000 homes in simultaneous attacks across Plateau State, Nigeria, with no group claiming responsibility.",
-   "impactScore": 72,
-   "locationName": "플래토주",
-   "lat": 9.1667,
-   "lng": 9.75,
-   "parties": [
-    {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 9.1667,
-     "lng": 9.75
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-85364e2f",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇴"
-   ],
-   "countryCodes": [
-    "SO"
-   ],
-   "primaryCountry": "SO",
-   "title": "소말리아 바이다보 교전으로 1명 사망",
-   "brief": "바이다보 교전 발생",
-   "place": "바이다보",
-   "summary": "소말리아 바이다보에서 정부군과 전 대통령 지지 세력 간 교전으로 1명이 사망하고 28명이 부상당했습니다.",
-   "details": "소말리아 남서부주 바이다보에서 정부군과 압디아지즈 라프타가린 전 주 대통령의 충성파 간의 전투로 1명이 사망하고 다른 28명이 부상을 입었습니다.",
-   "originalText": "One person is killed and 28 others are wounded in fighting between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia.",
-   "impactScore": 72,
-   "locationName": "바이다보",
-   "lat": 3.1167,
-   "lng": 43.65,
-   "parties": [
-    {
-     "code": "SO",
-     "name": "소말리아",
-     "flag": "🇸🇴",
-     "lat": 3.1167,
-     "lng": 43.65
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-9b387339",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇩"
-   ],
-   "countryCodes": [
-    "SD"
-   ],
-   "primaryCountry": "SD",
-   "title": "니아라 공항서 신속지원군 소속 화물기 파괴",
-   "brief": "화물기 파괴",
-   "place": "니아라",
-   "summary": "신속지원군 소속으로 알려진 일류신 Il-76TD 화물기가 니아라 공항에 착륙한 뒤 파괴되었습니다.",
-   "details": "신속지원군 소속으로 전해진 일류신 Il-76TD 화물기 한 대가 니아라 공항에 착륙한 이후 파괴되었습니다.",
-   "originalText": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
-   "impactScore": 72,
-   "locationName": "니아라",
-   "lat": 12.0536,
-   "lng": 24.9561,
-   "parties": [
-    {
-     "code": "SD",
-     "name": "수단",
-     "flag": "🇸🇩",
-     "lat": 12.0536,
-     "lng": 24.9561
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "Defense Blog",
-     "type": "Press",
-     "url": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-47ea27d9",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇪🇨"
-   ],
-   "countryCodes": [
-    "EC"
-   ],
-   "primaryCountry": "EC",
-   "title": "에콰도르 산토도밍고데로스차칠라스주 산사태로 어린이 5명 사망",
-   "brief": "에콰도르 산사태 사망",
-   "place": "에콰도르",
-   "summary": "에콰도르 산토도밍고데로스차칠라스주의 누에보 이스라엘에서 폭우로 인한 산사태가 발생해 어린이 최소 5명이 숨졌습니다.",
-   "details": "에콰도르 산토도밍고데로스차칠라스주의 누에보 이스라엘에서 슈퍼 엘니뇨로 인한 전국의 위험한 기상 경보 속 폭우로 산사태가 발생해 적어도 5명의 어린이가 숨졌습니다.",
-   "originalText": "At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas Province, Ecuador, amid a national alert of dangerous weather due to the super El Niño.",
-   "impactScore": 68,
-   "locationName": "에콰도르",
-   "lat": -0.3333,
-   "lng": -79.25,
-   "parties": [
-    {
-     "code": "EC",
-     "name": "에콰도르",
-     "flag": "🇪🇨",
-     "lat": -0.3333,
-     "lng": -79.25
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-e91d990d",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 아칸소주 실로엄스프링스 토네이도 발생",
-   "brief": "토네이도 피해",
-   "place": "실로엄스프링스",
-   "summary": "미국 아칸소주 실로엄스프링스에 토네이도가 강타하여 최소 25명이 부상당하고 여러 채의 건물이 파괴되었습니다.",
-   "details": "미국 아칸소주 실로엄스프링스에 토네이도가 강타하면서 최소 25명이 부상당하고 여러 채의 건물이 파괴되었습니다.",
-   "originalText": "At least 25 people are injured and several buildings are destroyed when a tornado makes impact in Siloam Springs, Arkansas, United States.",
-   "impactScore": 68,
-   "locationName": "실로엄스프링스",
-   "lat": 36.1869,
-   "lng": -94.5414,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 36.1869,
-     "lng": -94.5414
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "Macomb Daily",
-     "type": "Press",
-     "url": "https://www.macombdaily.com/2026/12/07/arkansas-tornado-injures-25/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-9ebfe620",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇲🇦"
-   ],
-   "countryCodes": [
-    "MA"
-   ],
-   "primaryCountry": "MA",
-   "title": "모로코 버스 전복 사고로 10명 사망",
-   "brief": "모로코 버스 전복 사고",
-   "place": "모로코",
-   "summary": "모로코에서 겔밈과 티즈니트 사이 도로에서 버스가 전복되어 10명이 사망하고 40명이 부상당했습니다.",
-   "details": "모로코에서 겔밈과 티즈니트 사이의 도로에서 버스가 전복되어 10명이 사망하고 40명의 부상자가 발생했습니다.",
-   "originalText": "In Morocco, ten people are killed and 40 others are injured as a bus overturns on a road between Guelmim and Tiznit.",
-   "impactScore": 68,
-   "locationName": "모로코",
-   "lat": 28.9833,
-   "lng": -10.0667,
-   "parties": [
-    {
-     "code": "MA",
-     "name": "모로코",
-     "flag": "🇲🇦",
-     "lat": 28.9833,
-     "lng": -10.0667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261207/2ab2652017004a75b8c98d1e49072238/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-5bbe5b51",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "ID"
-   ],
-   "primaryCountry": "ID",
-   "title": "인도네시아 동자와주 시장 건물 붕괴로 2명 사망",
-   "brief": "시장 건물 붕괴",
-   "place": "싱고사리",
-   "summary": "인도네시아 동자와주 말랑군 싱고사리에서 시장 건물 일부가 붕괴되어 2명이 사망했습니다.",
-   "details": "인도네시아 동자와주 말랑군 싱고사리에서 시장 건물의 한 부분이 붕괴되면서 2명이 사망했습니다.",
-   "originalText": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
-   "impactScore": 68,
-   "locationName": "싱고사리",
-   "lat": -7.8925,
-   "lng": 112.6658,
-   "parties": [
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -7.8925,
-     "lng": 112.6658
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-912e199f",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇺",
-    "🇨🇦",
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "CU",
-    "CA",
-    "US"
-   ],
-   "primaryCountry": "CU",
-   "title": "캐나다 조종사, 플로리다 추락 후 실종",
-   "brief": "조종사 추락 실종",
-   "place": "플로리다주",
-   "summary": "쿠바 상공에서 전단지를 배포한 캐나다 조종사가 플로리다주 에버글레이즈 국립공원에서 항공기 추락 후 실종되었습니다.",
-   "details": "미국 언론 보도에 따르면, 12월 4일 쿠바 아바나 상공에서 정치적 변화를 촉구하는 전단지를 배포했던 캐나다 조종사가 플로리다주 에버글레이즈 국립공원에서 항공기가 추락한 뒤 실종되었습니다.",
-   "originalText": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida.",
-   "impactScore": 68,
-   "locationName": "플로리다주",
-   "lat": 23.1367,
-   "lng": -82.3589,
-   "parties": [
-    {
-     "code": "CU",
-     "name": "쿠바",
-     "flag": "🇨🇺",
-     "lat": 23.1367,
-     "lng": -82.3589
-    },
-    {
-     "code": "CA",
-     "name": "캐나다",
-     "flag": "🇨🇦",
-     "lat": 56.7978,
-     "lng": -98.3406
-    },
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-912e199f",
-     "startLat": 56.7978,
-     "startLng": -98.3406,
-     "endLat": 23.1367,
-     "endLng": -82.3589,
-     "sourceName": "캐나다",
-     "targetName": "쿠바",
-     "sourceFlag": "🇨🇦",
-     "targetFlag": "🇨🇺",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/pilot-who-dropped-leaflets-over-cuba-missing-after-crash-us-media"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-64976863",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇬🇲"
-   ],
-   "countryCodes": [
-    "GM"
-   ],
-   "primaryCountry": "GM",
-   "title": "감비아 대선, 아다마 바로 대통령 3선 확정",
-   "brief": "감비아 대선 바로 승리",
-   "place": "감비아",
-   "summary": "감비아 선거관리위원회가 아다마 바로 대통령의 3선 승리를 선언했습니다.",
-   "details": "감비아 선거관리위원회는 현직 대통령이자 국가인민당(National People's Party) 대표인 아다마 바로가 통일민주당(United Democratic Party) 대표 우사이누 다르보를 꺾고 임기 3선을 차지했다고 선언했습니다.",
-   "originalText": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
-   "impactScore": 62,
-   "locationName": "감비아",
-   "lat": 13.5034,
-   "lng": -15.3432,
-   "parties": [
-    {
-     "code": "GM",
-     "name": "감비아",
-     "flag": "🇬🇲",
-     "lat": 13.5034,
-     "lng": -15.3432
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
-    },
-    {
-     "name": "APA",
-     "type": "Press",
-     "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-3b805b9a",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "가디 아이젠코트, 정부 구성 의사 표명",
-   "brief": "정부 구성 의사 표명",
-   "place": "이스라엘",
-   "summary": "가디 아이젠코트 정치인이 이츠하크 헤르초그 이스라엘 대통령에게 정부를 구성할 수 있다고 알렸습니다.",
-   "details": "야샤르의 가디 아이젠코트 정치인은 이츠하크 헤르초그 이스라엘 대통령에게 자신이 크네세트에서 정부를 구성하고 총리가 될 수 있는 위치에 있다고 알렸다.",
-   "originalText": "Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in the Knesset and become prime minister.",
-   "impactScore": 62,
-   "locationName": "이스라엘",
-   "lat": 31.7767,
-   "lng": 35.2053,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.7767,
-     "lng": 35.2053
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-3b805b9a",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.7767,
-     "endLng": 35.2053,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "Times Now",
-     "type": "Press",
-     "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-2a05287b",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇾"
-   ],
-   "countryCodes": [
-    "CY"
-   ],
-   "primaryCountry": "CY",
-   "title": "북키프로스, 연정 불안으로 조기 총선 실시",
-   "brief": "북키프로스 조기 총선",
-   "place": "키프로스",
-   "summary": "연정 불안으로 8월 30일 필로 제트호 침몰 이후 조기 총선이 실시되어 튀르키예계 키프로스인들이 의회 50석을 두고 투표합니다.",
-   "details": "북키프로스의 튀르키예계 키프로스인들이 지역 의회 50석을 위한 조기 선거에 투표합니다. 이번 선거는 8월 30일 필로 제트호의 침몰 이후 연립정부 내의 불안정성으로 인해 앞당겨졌습니다.",
-   "originalText": "Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
-   "impactScore": 62,
-   "locationName": "키프로스",
-   "lat": 35.1908,
-   "lng": 33.3319,
-   "parties": [
-    {
-     "code": "CY",
-     "name": "키프로스",
-     "flag": "🇨🇾",
-     "lat": 35.1908,
-     "lng": 33.3319
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "Ilkha",
-     "type": "Press",
-     "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337"
-    },
-    {
-     "name": "Policypress",
-     "type": "Press",
-     "url": "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-d46e05b4",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇱🇰",
-    "🇨🇳",
-    "🇻🇳"
-   ],
-   "countryCodes": [
-    "LK",
-    "CN",
-    "VN"
-   ],
-   "primaryCountry": "LK",
-   "title": "스리랑카 콜롬보서 스캠 센터 급습... 외국인 120명 체포",
-   "brief": "스리랑카 스캠 센터 단속",
-   "place": "콜롬보",
-   "summary": "스리랑카 경찰이 콜롬보의 한 스캠 센터를 급습해 중국인, 베트남인 등 외국인 120명을 체포했습니다.",
-   "details": "스리랑카 경찰은 콜롬보에 위치한 의심스러운 스캠 센터를 급습하여 중국인 39명, 베트남인 79명, 캄보디아인 2명을 포함한 120명의 외국 국적자를 체포했습니다.",
-   "originalText": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
-   "impactScore": 45,
-   "locationName": "콜롬보",
-   "lat": 6.9344,
-   "lng": 79.8428,
-   "parties": [
-    {
-     "code": "LK",
-     "name": "스리랑카",
-     "flag": "🇱🇰",
-     "lat": 6.9344,
-     "lng": 79.8428
-    },
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 36.8706,
-     "lng": 104.3508
-    },
-    {
-     "code": "VN",
-     "name": "베트남",
-     "flag": "🇻🇳",
-     "lat": 15.9759,
-     "lng": 105.7529
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-d46e05b4",
-     "startLat": 36.8706,
-     "startLng": 104.3508,
-     "endLat": 6.9344,
-     "endLng": 79.8428,
-     "sourceName": "중국",
-     "targetName": "스리랑카",
-     "sourceFlag": "🇨🇳",
-     "targetFlag": "🇱🇰",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AFP via Arab News",
-     "type": "Press",
-     "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-e4ac325c",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇬🇧",
-    "🇦🇪"
-   ],
-   "countryCodes": [
-    "GB",
-    "AE"
-   ],
-   "primaryCountry": "GB",
-   "title": "막스 페르스타펀, 2026 아부다비 그랑프리 우승",
-   "brief": "아부다비 그랑프리 우승",
-   "place": "아부다비",
-   "summary": "오라클 레드불 레이싱 소속 막스 페르스타펀이 2026 아부다비 그랑프리에서 우승하며 야스 마리나 서킷 최다승 신기록을 세웠다.",
-   "details": "포뮬러 원 레이싱에서 오라클 레드불 레이싱 드라이버 막스 페르스타펀이 2026 아부다비 그랑프리에서 통산 6번째 우승을 차지하며, 아랍에미리트 아부다비 야스섬의 야스 마리나 서킷에서 루이스 해밀턴이 세웠던 5회 우승의 세계 기록을 경신했다.",
-   "originalText": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi, United Arab Emirates.",
-   "impactScore": 45,
-   "locationName": "아부다비",
-   "lat": 52.0081,
-   "lng": -0.6925,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 52.0081,
-     "lng": -0.6925
-    },
-    {
-     "code": "AE",
-     "name": "아랍에미리트",
-     "flag": "🇦🇪",
-     "lat": 24.2762,
-     "lng": 53.9882
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-e4ac325c",
-     "startLat": 24.2762,
-     "startLng": 53.9882,
-     "endLat": 52.0081,
-     "endLng": -0.6925,
-     "sourceName": "아랍에미리트",
-     "targetName": "영국",
-     "sourceFlag": "🇦🇪",
-     "targetFlag": "🇬🇧",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "ESPN",
-     "type": "Press",
-     "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-5d45e704",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸",
-    "🇨🇭",
-    "🇧🇷"
-   ],
-   "countryCodes": [
-    "US",
-    "CH",
-    "BR"
-   ],
-   "primaryCountry": "US",
-   "title": "오더마트, 미국 비버크릭 대회서 우승",
-   "brief": "알파인 스키 우승",
-   "place": "비버크릭",
-   "summary": "알파인 스키 선수 마르코 오더마트가 미국 비버크릭에서 열린 대회 남자 대회전에서 우승하며 통산 56번째 월드컵 승리를 거뒀다.",
-   "details": "알파인 스키에서 스위스의 마르코 오더마트가 미국 콜로라도주 비버크릭에서 열린 남자 대회전에서 브라질의 루카스 피녜이루 브라텡을 꺾고 우승을 차지하며, 통산 56번째 월드컵 승리로 스위스 신기록을 세웠다.",
-   "originalText": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
-   "impactScore": 45,
-   "locationName": "비버크릭",
-   "lat": 39.605,
-   "lng": -106.5153,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 39.605,
-     "lng": -106.5153
-    },
-    {
-     "code": "CH",
-     "name": "스위스",
-     "flag": "🇨🇭",
-     "lat": 46.8039,
-     "lng": 8.2327
-    },
-    {
-     "code": "BR",
-     "name": "브라질",
-     "flag": "🇧🇷",
-     "lat": -14.2619,
-     "lng": -54.3586
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-5d45e704",
-     "startLat": 46.8039,
-     "startLng": 8.2327,
-     "endLat": 39.605,
-     "endLng": -106.5153,
-     "sourceName": "스위스",
-     "targetName": "미국",
-     "sourceFlag": "🇨🇭",
-     "targetFlag": "🇺🇸",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/odermatt-takes-giant-slalom-title-beaver-creek"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/sports/odermatt-beats-pinheiro-braathen-beaver-creek-giant-slalom-win-sets-swiss-record-2026-12-06/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261206-aa58ba6b",
-   "date": "2026-12-06",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇳",
-    "🇭🇺"
-   ],
-   "countryCodes": [
-    "CN",
-    "HU"
-   ],
-   "primaryCountry": "CN",
-   "title": "세계 수영 선수권 베이징 대회에서 5개 신기록",
-   "brief": "세계 수영 신기록",
-   "place": "베이징시",
-   "summary": "중국 베이징에서 열린 세계 수영 선수권 대회에서 미국과 헝가리 선수들이 5개의 세계 기록을 경신했습니다.",
-   "details": "중국 베이징시에서 열린 세계 쇼트 코스 수영 선수권 대회에서 미국과 헝가리 수영 선수들이 여자 50m 자유형, 남녀 배영 200m, 남녀 4×100m 혼계영 종목에서 5개의 세계 기록을 경신했습니다.",
-   "originalText": "In competitive swimming, American and Hungarian swimmers break five world records in women's 50-metre freestyle, men's and women's 200-metre backstroke, and men's and women's 4×100-metre medley relays at the World Aquatics Swimming Championships (25m) in Beijing, China.",
-   "impactScore": 45,
-   "locationName": "베이징시",
-   "lat": 39.9067,
-   "lng": 116.3975,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 39.9067,
-     "lng": 116.3975
-    },
-    {
-     "code": "HU",
-     "name": "헝가리",
-     "flag": "🇭🇺",
-     "lat": 47.1917,
-     "lng": 19.4564
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261206-aa58ba6b",
-     "startLat": 47.1917,
-     "startLng": 19.4564,
-     "endLat": 39.9067,
-     "endLng": 116.3975,
-     "sourceName": "헝가리",
-     "targetName": "중국",
-     "sourceFlag": "🇭🇺",
-     "targetFlag": "🇨🇳",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_6"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing"
     }
    ],
    "tags": [],
