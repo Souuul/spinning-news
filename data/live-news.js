@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-14T01:59:43+00:00",
+ "updatedAt": "2026-12-14T17:38:46+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,198 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261214-d67a54e1",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇪"
+   ],
+   "countryCodes": [
+    "PE"
+   ],
+   "primaryCountry": "PE",
+   "title": "페루, 뎅기열 확산으로 90일간 국가 비상사태 선포",
+   "brief": "페루 뎅기열 비상사태",
+   "place": "페루",
+   "summary": "페루 보건부는 엘니뇨로 인한 뎅기열 감염 증가로 90일간 전국적인 공중보건 비상사태를 선포했습니다.",
+   "details": "페루 보건부는 엘니뇨와 연관된 뎅기열 감염 증가에 따라 90일간의 전국적인 공중보건 비상사태를 선포했으며, 2026년 12월 10일 기준 154,415건의 감염과 193건의 사망이 기록되었습니다.",
+   "originalText": "The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated with El Niño, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
+   "impactScore": 68,
+   "locationName": "페루",
+   "lat": -9.2026,
+   "lng": -75.038,
+   "parties": [
+    {
+     "code": "PE",
+     "name": "페루",
+     "flag": "🇵🇪",
+     "lat": -9.2026,
+     "lng": -75.038
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261214-f15f6cda",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇩"
+   ],
+   "countryCodes": [
+    "MD"
+   ],
+   "primaryCountry": "MD",
+   "title": "트란스니스트리아 대선 예비 결과, 비탈리 네아구 당선",
+   "brief": "트란스니스트리아 대선",
+   "place": "트란스니스트리아",
+   "summary": "몰도바의 분리주의 지역 트란스니스트리아 대선 예비 결과 비탈리 네아구 부총리가 대통령으로 당선되었습니다.",
+   "details": "몰도바의 승인되지 않은 분리주의 지역 트란스니스트리아에서 열린 어제 선거의 예비 결과, 비탈리 네아구 부총리가 대통령으로 당선되었습니다.",
+   "originalText": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
+   "impactScore": 62,
+   "locationName": "트란스니스트리아",
+   "lat": 47.3,
+   "lng": 29.25,
+   "parties": [
+    {
+     "code": "MD",
+     "name": "몰도바",
+     "flag": "🇲🇩",
+     "lat": 47.3,
+     "lng": 29.25
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261213-0d20bea0",
+   "date": "2026-12-13",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "중국 닝샤 시지현 지진 발생",
+   "brief": "시지현 지진",
+   "place": "시지현",
+   "summary": "중국 닝샤 후이족 자치구 시지현에서 지진이 발생해 최소 61명이 숨지고 121명이 부상당했습니다.",
+   "details": "중국 닝샤 후이족 자치구 시지현에서 지진이 발생한 후 최소 61명이 사망하고 121명이 부상했으며 44명이 갇힌 것으로 전해졌습니다.",
+   "originalText": "At least 61 people are killed, 121 others are injured, and 44 are reportedly trapped after a earthquake strikes Xiji County, Ningxia, China.",
+   "impactScore": 82,
+   "locationName": "시지현",
+   "lat": 35.9683,
+   "lng": 105.7173,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 35.9683,
+     "lng": 105.7173
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261213-8ffa82d5",
+   "date": "2026-12-13",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 충돌로 12명 이상 부상",
+   "brief": "방글라데시 정치 충돌",
+   "place": "방글라데시",
+   "summary": "방글라데시에서 정당 지지자 간 충돌로 사제폭탄이 폭발해 12명 이상이 부상당했다.",
+   "details": "방글라데시의 마다리푸르구와 샤리아트푸르구에서 방글라데시 민족주의당과 아와미 연맹 지지자들 간의 충돌 과정에서 200개가 넘는 사제폭탄이 폭발해 앙사르 대원을 포함해 최소 12명이 부상당했다.",
+   "originalText": "At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between Bangladesh Nationalist Party and Awami League supporters in Madaripur and Shariatpur District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.17,
+   "lng": 90.1,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.17,
+     "lng": 90.1
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
+    },
+    {
+     "name": "Prothom Alo",
+     "type": "Press",
+     "url": "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261213-d7e5488c",
    "date": "2026-12-13",
@@ -60,7 +252,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261213-e1b46c58",
+   "id": "wiki-20261213-83fd0463",
    "date": "2026-12-13",
    "time": "",
    "category": "crisis",
@@ -72,23 +264,23 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세르비아, 군수공장 폭발 참사로 3일간 애도",
-   "brief": "세르비아 국가 애도",
-   "place": "바리치",
-   "summary": "세르비아는 프르바 이스크라 탄약 공장 폭발 사고 희생자를 기리기 위해 사흘간의 국가 애도의 날을 시작했습니다.",
-   "details": "세르비아는 프르바 이스크라 탄약 공장 폭발 사고의 희생자들을 위해 사흘간의 국가 애도의 날을 시작합니다.",
-   "originalText": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory.",
+   "title": "세르비아, 바리치 공장 폭발 희생자 애도",
+   "brief": "세르비아 국가 애도의 날",
+   "place": "베오그라드",
+   "summary": "세르비아가 베오그라드 바리치의 프르바 이스크라 탄약 공장 폭발 사고 희생자를 위해 3일간의 국가 애도의 날을 시작했습니다.",
+   "details": "세르비아는 베오그라드 바리치의 Prva Iskra 탄약 공장에서 발생한 폭발 사고의 희생자들을 기리기 위해 3일간의 국가 애도의 날을 시작했습니다.",
+   "originalText": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory in Barič, Belgrade.",
    "impactScore": 68,
-   "locationName": "바리치",
-   "lat": 44.2085,
-   "lng": 20.9079,
+   "locationName": "베오그라드",
+   "lat": 44.6522,
+   "lng": 20.2594,
    "parties": [
     {
      "code": "RS",
      "name": "세르비아",
      "flag": "🇷🇸",
-     "lat": 44.2085,
-     "lng": 20.9079
+     "lat": 44.6522,
+     "lng": 20.2594
     }
    ],
    "arcs": [],
@@ -204,7 +396,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261213-e96c814a",
+   "id": "wiki-20261213-4491cfdb",
    "date": "2026-12-13",
    "time": "",
    "category": "treaty",
@@ -216,12 +408,12 @@ window.LIVE_NEWS = {
     "MD"
    ],
    "primaryCountry": "MD",
-   "title": "트란스니스트리아 대선 실시",
-   "brief": "트란스니스트리아 대선",
+   "title": "트란스니스트리아, 대통령 선거 개최",
+   "brief": "대통령 선거 개최",
    "place": "트란스니스트리아",
-   "summary": "몰도바의 분리주의 지역인 트란스니스트리아에서 대통령 선거가 치러집니다. 셰리프가 관리하며 후보는 2명뿐입니다.",
-   "details": "몰도바의 승인받지 않은 분리주의 지역인 트란스니스트리아가 셰리프가 관리하는 대통령 선거를 치른다. 승인된 유일한 두 후보는 부총리 비탈리 네아구와 의회 의원 바딤 크랍추크이다.",
-   "originalText": "Moldova's unrecognized separatist region of Transnistria holds presidential elections that are managed by Sheriff. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
+   "summary": "몰도바의 분리주의 지역인 트란스니스트리아에서 대통령 선거가 치러진다.",
+   "details": "몰도바의 승인되지 않은 분리주의 지역 트란스니스트리아가 대통령 선거를 개최한다. 승인된 유일한 두 후보는 부총리 Vitali Neagu와 국회의원 Vadim Kravchuk이다.",
+   "originalText": "Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
    "impactScore": 62,
    "locationName": "트란스니스트리아",
    "lat": 47.3,
@@ -539,14 +731,14 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세르비아 베오그라드 공장 폭발로 11명 사망",
-   "brief": "세르비아 공장 폭발",
-   "place": "베오그라드",
-   "summary": "세르비아 베오그라드의 군수공장에서 연쇄 폭발이 일어나 최소 11명이 사망하고 1600명 이상이 부상당했다.",
-   "details": "세르비아 베오그라드 바리치의 프르바 이스크라 군수공장에서 일련의 폭발이 발생해 최소 11명이 사망하고 1600명 이상이 부상했으며, 인근 건물 여러 채가 파손되었습니다.",
+   "title": "세르비아 베오그라드 바리치 공장 폭발",
+   "brief": "바리치 공장 폭발",
+   "place": "바리치",
+   "summary": "세르비아 베오그라드 바리치의 프르바 이스크라 탄약 공장에서 연쇄 폭발이 일어나 최소 11명이 숨지고 1,600명 이상이 다쳤습니다.",
+   "details": "세르비아 베오그라드 바리치에 위치한 프르바 이스크라 탄약 공장에서 연쇄 폭발이 발생하여 적어도 11명이 사망하고 1,600명이 넘는 부상자가 발생했으며, 인근의 여러 건물들도 피해를 입었다.",
    "originalText": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
    "impactScore": 68,
-   "locationName": "베오그라드",
+   "locationName": "바리치",
    "lat": 44.6522,
    "lng": 20.2594,
    "parties": [
