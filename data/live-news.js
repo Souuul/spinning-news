@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-14T17:38:46+00:00",
+ "updatedAt": "2026-12-15T14:06:54+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261214-cb9276ee",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 산타로사 주택지 화재로 6명 사망",
+   "brief": "산타로사 주택지 화재",
+   "place": "산타로사",
+   "summary": "필리핀 누에바에시하주 산타로사의 주택지에서 화재가 발생해 6명이 숨지고 2명이 부상당했습니다.",
+   "details": "필리핀 누에바에시하주 산타로사의 주택지에서 화재가 발생해 6명이 사망하고 다른 2명이 부상을 입었습니다.",
+   "originalText": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
+   "impactScore": 68,
+   "locationName": "산타로사",
+   "lat": 15.4239,
+   "lng": 120.9389,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.4239,
+     "lng": 120.9389
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "Philippine Daily Inquirer",
+     "type": "Press",
+     "url": "https://newsinfo.inquirer.net/2357632/6-including-7-year-old-boy-dead-in-nueva-ecija-fire/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261214-d67a54e1",
    "date": "2026-12-14",
@@ -60,6 +108,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261214-413949e0",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 롬블론주서 바다거북 85마리 폐사 발견",
+   "brief": "바다거북 대량 폐사",
+   "place": "롬블론주",
+   "summary": "필리핀 롬블론주 해안에서 11월 27일부터 12월 13일 사이 바다거북 최소 85마리가 폐사한 채 발견되었습니다.",
+   "details": "필리핀에서 롬블론주 주지사 트리나 피르말로파빅은 11월 27일부터 12월 13일 사이에 이 주의 해안을 따라 최소 85마리의 바다거북상과가 죽은 채 발견되었다고 보고했으며, 이는 이 국가에서 기록된 바다거북의 가장 큰 대량 폐사 사례입니다.",
+   "originalText": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's coastline between November 27 and December 13, marking the country's largest recorded mass mortality of sea turtles.",
+   "impactScore": 68,
+   "locationName": "롬블론주",
+   "lat": 12.55,
+   "lng": 122.28,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 12.55,
+     "lng": 122.28
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261214-f15f6cda",
    "date": "2026-12-14",
    "time": "",
@@ -102,6 +198,77 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261214-0ff429ca",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇺🇸",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "US",
+    "IN"
+   ],
+   "primaryCountry": "US",
+   "title": "미-인도, 5억 달러 무역협정 체결",
+   "brief": "미-인도 무역협정 체결",
+   "place": "도랄",
+   "summary": "인도 총리와 미국 대통령이 플로리다주 도랄에서 열린 G20 정상회의 중 5억 달러 규모의 무역협정 체결을 발표했다.",
+   "details": "인도 총리 나렌드라 모디와 미국 대통령 도널드 트럼프가 플로리다주 도랄에서 열린 G20 정상회의 중 인도와 미국 간의 5억 미국 달러 규모 무역협정 체결을 발표했다.",
+   "originalText": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 million trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
+   "impactScore": 58,
+   "locationName": "도랄",
+   "lat": 25.8239,
+   "lng": -80.3717,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 25.8239,
+     "lng": -80.3717
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261214-0ff429ca",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 25.8239,
+     "endLng": -80.3717,
+     "sourceName": "인도",
+     "targetName": "미국",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇺🇸",
+     "label": "무역 협정",
+     "relationType": "무역 협정"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/"
     }
    ],
    "tags": [],
@@ -438,6 +605,54 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261213-bf8d1f97",
+   "date": "2026-12-13",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아 카우카주 주택가 총기 난사로 14명 사망",
+   "brief": "콜롬비아 총기 난사",
+   "place": "파디야",
+   "summary": "콜롬비아 카우카주의 한 주택에서 괴한들의 총기 공격으로 14명이 사망하고 11명이 부상했습니다.",
+   "details": "콜롬비아 카우카주 파디야의 한 주택에서 괴한들의 공격으로 14명이 사망하고 11명이 부상했습니다. 이 대학살의 배후를 주장한 단체는 아직 없습니다.",
+   "originalText": "Fourteen people are killed and eleven others are injured in an attack by gunmen at a residence in Padilla, Cauca Department, Colombia. No group has claimed responsibility for the massacre.",
+   "impactScore": 45,
+   "locationName": "파디야",
+   "lat": 3.2333,
+   "lng": -76.3167,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 3.2333,
+     "lng": -76.3167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/surging-guerrilla-violence-leaves-20-dead-colombia"
     }
    ],
    "tags": [],
@@ -1035,6 +1250,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261212-d88e0abe",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "RU"
+   ],
+   "primaryCountry": "RU",
+   "title": "러시아의 알다르 츠비크자포프, 싱가포르 궁술 대회 금메달",
+   "brief": "러시아 궁술 금메달",
+   "place": "싱가포르",
+   "summary": "궁술 종목에서 러시아의 알다르 츠비크자포프가 2027 현대 실내 양궁 월드 시리즈 싱가포르 스테이지에서 금메달을 획득했다.",
+   "details": "궁술에서 러시아의 알다르 츠비크자포프가 2027 현대 실내 양궁 월드 시리즈의 I 아처리 싱가포르 스테이지에서 금메달을 차지했다.",
+   "originalText": "In archery, Russia's Aldar Tsybikzhapov wins gold at the I Archery Singapore Stage of the 2027 Hyundai Indoor Archery World Series",
+   "impactScore": 45,
+   "locationName": "싱가포르",
+   "lat": 59.4247,
+   "lng": 103.6441,
+   "parties": [
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 59.4247,
+     "lng": 103.6441
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "World Archery",
+     "type": "Press",
+     "url": "https://www.worldarchery.sport/news/202747/tsybikzhapov-secures-maiden-title-holds-korean-challenge-singapore-indoor-world-series"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261211-4355fe8e",
    "date": "2026-12-11",
    "time": "",
@@ -1340,54 +1603,6 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-c778be36",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 밀워키 이슬람센터 총기 난사로 2명 사상",
-   "brief": "밀워키 총기 난사",
-   "place": "밀워키",
-   "summary": "미국 위스콘신주 밀워키의 이슬람센터에서 신나치주의자의 총기 난사로 21세 남성이 숨지고 1명이 부상당했습니다.",
-   "details": "미국 위스콘신주 밀워키의 이슬람센터에서 한 신나치주의자가 총기를 난사해 21세 남성이 사망하고 다른 1명이 부상했습니다. 범인인 19세 남성은 무장한 민간인에 의해 사살되었습니다.",
-   "originalText": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
-   "impactScore": 45,
-   "locationName": "밀워키",
-   "lat": 43.05,
-   "lng": -87.95,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 43.05,
-     "lng": -87.95
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
     }
    ],
    "tags": [],
@@ -2978,688 +3193,6 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-1666ce79",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 자말푸르에서 충돌 발생",
-   "brief": "자말푸르 충돌 발생",
-   "place": "자말푸르",
-   "summary": "방글라데시 자말푸르에서 아와미 연맹의 선동으로 충돌이 발생해 경찰 등이 진압에 나섰다.",
-   "details": "방글라데시 자말푸르에서 아와미 연맹 회원들이 스피커로 강도 경보를 방송해 군중을 선동한 뒤 충돌이 발생했다. 이에 경찰이 방글라데시 민족주의당 지지들과 손을 잡고 시위대를 향해 최루제, 고무탄, 섬광탄을 발사했다.",
-   "originalText": "Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
-   "impactScore": 72,
-   "locationName": "자말푸르",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-597b5078",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 비하르주 강에서 보트 전복... 9명 사망",
-   "brief": "보트 전복 사고",
-   "place": "비하르주",
-   "summary": "인도 비하르주의 한 강에서 보트가 전복되어 어린이 5명을 포함해 9명이 사망했습니다.",
-   "details": "인도 비하르주의 한 강에서 보트가 뒤집히면서 어린이 5명을 포함해 9명이 숨졌습니다.",
-   "originalText": "Nine people, including five children, are killed as a boat overturns in a river in Bihar, India.",
-   "impactScore": 68,
-   "locationName": "비하르주",
-   "lat": 25.4,
-   "lng": 85.1,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 25.4,
-     "lng": 85.1
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261209/82487595da214ae1a2b0b27e82f72ccc/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-485ca7bd",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "PK"
-   ],
-   "primaryCountry": "PK",
-   "title": "파키스탄 버스 추락 사고로 9명 사망",
-   "brief": "버스 추락 사고",
-   "place": "카이베르파크툰크와주",
-   "summary": "파키스탄 카이베르파크툰크와주에서 버스가 협곡으로 추락해 9명이 사망하고 3명이 부상당했습니다.",
-   "details": "파키스탄 카이베르파크툰크와주의 Lower Kohistan District에서 승객을 태운 버스가 협곡으로 추락하여 9명이 숨지고 3명이 다쳤습니다. 이 차량은 Kohat District의 결혼식장으로 향하던 하객들을 태우고 있었습니다.",
-   "originalText": "A passenger bus plunges into a ravine in Lower Kohistan District, Khyber Pakhtunkhwa, Pakistan, killing nine people and injuring three others. The vehicle was carrying a wedding party on their way to a wedding ceremony in Kohat District.",
-   "impactScore": 68,
-   "locationName": "카이베르파크툰크와주",
-   "lat": 34,
-   "lng": 71.32,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 34,
-     "lng": 71.32
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261208/f16909463f9c40359b0460b3dfa07e30/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-8d4f312f",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇯🇵"
-   ],
-   "countryCodes": [
-    "JP"
-   ],
-   "primaryCountry": "JP",
-   "title": "도쿄도, 1875년 이후 연간 강수량 최고치 기록",
-   "brief": "도쿄도 연간 강수량 최고",
-   "place": "도쿄도",
-   "summary": "일본 기상청에 따르면 2026년 도쿄도의 연간 강수량이 1875년 관측 이래 최고치를 기록했다.",
-   "details": "일본 기상청은 2026년 도쿄도의 연간 강수량이 1875년 관측을 시작한 이후 가장 높았으며, 1938년에 세워진 이전 기록을 경신했다고 발표했다.",
-   "originalText": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching in 2026 and exceeding the previous record set in 1938.",
-   "impactScore": 68,
-   "locationName": "도쿄도",
-   "lat": 35.6658,
-   "lng": 139.7458,
-   "parties": [
-    {
-     "code": "JP",
-     "name": "일본",
-     "flag": "🇯🇵",
-     "lat": 35.6658,
-     "lng": 139.7458
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/central-tokyo-logs-record-annual-rainfall-japan-weather-agency"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-25fb4125",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IR"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란 아미르카비르 대학교 반정부 시위",
-   "brief": "반정부 시위",
-   "place": "테헤란",
-   "summary": "이란 테헤란의 아미르카비르 대학교에서 정부 대변인 방문 중 반정부 시위가 벌어졌습니다.",
-   "details": "이란 테헤란의 아미르카비르 대학교 학생들이 정부 대변인 Fatemeh Mohajerani의 방문 기간 동안 반정부 시위를 벌였다.",
-   "originalText": "Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
-   "impactScore": 62,
-   "locationName": "테헤란",
-   "lat": 35.7044,
-   "lng": 51.409,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 35.7044,
-     "lng": 51.409
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-fbfdf602",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇹🇷"
-   ],
-   "countryCodes": [
-    "TR"
-   ],
-   "primaryCountry": "TR",
-   "title": "튀르키예 앙카라의 네팔 노동자들 임금 체불 항의 시위",
-   "brief": "네팔 노동자 시위",
-   "place": "앙카라",
-   "summary": "튀르키예 앙카라의 한 공장에서 350명이 넘는 네팔 노동자들이 임금 저하와 초과근무 수당 미지급 등에 항의하며 시위를 벌였습니다.",
-   "details": "튀르키예 앙카라의 한 가전제품 공장에서 350명이 넘는 네팔 노동자들이 공장 주인이 임금을 적게 주고, 초과근무 수당을 거부하며, 계약상 혜택을 제공하지 않는다고 비난하며 항의 시위를 벌였다.",
-   "originalText": "Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of underpaying them, denying overtime wages, and failing to provide benefits in their contracts.",
-   "impactScore": 62,
-   "locationName": "앙카라",
-   "lat": 39.9289,
-   "lng": 32.8547,
-   "parties": [
-    {
-     "code": "TR",
-     "name": "튀르키예",
-     "flag": "🇹🇷",
-     "lat": 39.9289,
-     "lng": 32.8547
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "Kathmandu Post",
-     "type": "Press",
-     "url": "https://kathmandupost.com/national/2026/12/08/350-nepali-workers-protest-alleged-exploitation-at-turkish-factory"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-f800f6a6",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇦"
-   ],
-   "countryCodes": [
-    "CA"
-   ],
-   "primaryCountry": "CA",
-   "title": "캐나다 오타와서 마크 카니 법안 반대 시위",
-   "brief": "인프라법 반대 시위",
-   "place": "오타와",
-   "summary": "캐나다 원주민이 주도하는 수천 명의 시위대가 오타와에서 마크 카니 총리의 인프라 법안 반대 시위를 벌였다.",
-   "details": "캐나다 원주민 그룹이 주도한 수천 명의 사람들이 캐나다 오타와에서 마크 카니 총리의 주요 인프라 프로젝트 승인 가속화 법안에 반대하는 시위를 벌였다. 이들은 환경 평가 및 원주민 협의 권리에 대한 우려를 제기했다.",
-   "originalText": "Thousands of people, led by Indigenous groups, demonstrate in Ottawa, Canada, against Prime Minister Mark Carney's bill that would accelerate major infrastructure project approvals, citing concerns over environmental assessments and Indigenous consultation rights.",
-   "impactScore": 62,
-   "locationName": "오타와",
-   "lat": 45.4247,
-   "lng": -75.695,
-   "parties": [
-    {
-     "code": "CA",
-     "name": "캐나다",
-     "flag": "🇨🇦",
-     "lat": 45.4247,
-     "lng": -75.695
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/thousands-protest-canada-pms-controversial-major-projects-bill"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-81adb81b",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇩🇪"
-   ],
-   "countryCodes": [
-    "DE"
-   ],
-   "primaryCountry": "DE",
-   "title": "독일을 위한 대안, 작센안할트주 총리 배출",
-   "brief": "작센안할트주 총리 선출",
-   "place": "작센안할트주",
-   "summary": "독일을 위한 대안의 울리히 지크문트가 작센안할트주 총리로 선출되었습니다.",
-   "details": "독일을 위한 대안 정의 울리히 지크문트가 작센안할트주의 총리로 선출되어, 제2차 세계 대전 이후 독일의 주를 이끄는 최초의 극우 정치인이 되었습니다.",
-   "originalText": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first far-right politician to lead a German state since World War II.",
-   "impactScore": 62,
-   "locationName": "작센안할트주",
-   "lat": 52,
-   "lng": 11.7,
-   "parties": [
-    {
-     "code": "DE",
-     "name": "독일",
-     "flag": "🇩🇪",
-     "lat": 52,
-     "lng": 11.7
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-b8c60eda",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 최저임금 시위로 노동자 2,500여 명 해고",
-   "brief": "방글라데시 노동자 해고",
-   "place": "방글라데시",
-   "summary": "방글라데시에서 최저임금 시위 후 2,500여 명의 옷 노동자가 해고되거나 정직당하고 30여 명이 체포되었습니다.",
-   "details": "방글라데시에서 최저임금 항의 시위가 수주간 이어진 후, 최대 25개 공장의 옷 노동자 약 2,500명이 해고되거나 정직당했으며, 30명 이상의 노동자와 노동조합 지도자들이 체포되었습니다.",
-   "originalText": "Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and trade union leaders are arrested, following weeks of minumum wage protests.",
-   "impactScore": 58,
-   "locationName": "방글라데시",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-d2c0ae3a",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "오스트레일리아 우정공사, 사이버 공격으로 개인정보 유출",
-   "brief": "우정공사 정보 유출",
-   "place": "오스트레일리아",
-   "summary": "오스트레일리아 우정공사는 사이버 공격으로 고객 500만 명과 직원 335,000명의 정보가 유출되었다고 발표했습니다.",
-   "details": "오스트레일리아 우정공사는 사이버 공격으로 500만 명의 고객과 335,000명의 직원 세부 정보가 유출되었다고 발표했습니다.",
-   "originalText": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
-   "impactScore": 45,
-   "locationName": "오스트레일리아",
-   "lat": -24.852,
-   "lng": 133.4542,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-973d3d66",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "호주 울워스 일주일 새 두 번째 사이버 공격",
-   "brief": "울워스 사이버 공격",
-   "place": "호주",
-   "summary": "호주 슈퍼마켓 체인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 앱이 다운되었습니다.",
-   "details": "호주의 슈퍼마켓 체인인 울워스가 일주일 만에 두 번째 사이버 공격을 받아 웹사이트와 앱이 중단되었습니다.",
-   "originalText": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
-   "impactScore": 45,
-   "locationName": "호주",
-   "lat": -24.852,
-   "lng": 133.4542,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-ec2f00cc",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇧🇷"
-   ],
-   "countryCodes": [
-    "BR"
-   ],
-   "primaryCountry": "BR",
-   "title": "브라질리아 외교부 밖 차량 폭발 협박범 체포",
-   "brief": "브라질리아 차량 폭발 위협",
-   "place": "브라질리아",
-   "summary": "브라질 외교부 밖에서 차량 폭발을 위협한 남성이 군사경찰에 붙잡혔으며, 이로 인해 이타마라티 궁전이 대피했습니다.",
-   "details": "브라질 군사경찰이 브라질리아에 위치한 브라질 외교부 본부 밖에서 자신의 차량을 폭발시키겠다고 위협한 남성을 구금하였으며, 이로 인해 이타마라티 궁전의 대피와 모누멘탈 축의 임시 폐쇄가 촉발되었습니다.",
-   "originalText": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
-   "impactScore": 45,
-   "locationName": "브라질리아",
-   "lat": -15.801,
-   "lng": -47.867,
-   "parties": [
-    {
-     "code": "BR",
-     "name": "브라질",
-     "flag": "🇧🇷",
-     "lat": -15.801,
-     "lng": -47.867
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "AFP via CNA",
-     "type": "Press",
-     "url": "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/americas/brazil-police-shut-down-key-brasilia-avenue-after-man-threatens-blow-up-car-2026-12-08/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-6292f6a8",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 경찰, 방화 용의자 2명 체포",
-   "brief": "방화 용의자 체포",
-   "place": "케손시티",
-   "summary": "필리핀 케손시티에서 7명이 사망한 방화 사건과 관련해 경찰이 용의자 2명을 체포했습니다.",
-   "details": "필리핀 경찰이 전날 Mabalacat에서 7명이 사망한 방화 사건과 관련하여 케손시티에서 수색 작전 중 용의자 2명을 체포했습니다.",
-   "originalText": "Philippine police arrests two suspects during a manhunt operation in Quezon City, in relation to an arson attack that killed seven people in Mabalacat the previous day.",
-   "impactScore": 45,
-   "locationName": "케손시티",
-   "lat": 14.65,
-   "lng": 121.0475,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 14.65,
-     "lng": 121.0475
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "Daily Tribune",
-     "type": "Press",
-     "url": "https://tribune.net.ph/2026/12/08/suspected-mabalacat-arsonist-arrested-in-quezon-city"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261208-7606e119",
-   "date": "2026-12-08",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇹🇷"
-   ],
-   "countryCodes": [
-    "TR"
-   ],
-   "primaryCountry": "TR",
-   "title": "튀르키예 이스탄불서 암호화폐 불법 해외송금 연루 간부 체포",
-   "brief": "암호화폐 불법송금 수사",
-   "place": "이스탄불",
-   "summary": "튀르키예 이스탄불에서 암호화폐를 통한 불법 해외송금 혐의로 시청 간부들이 체포되었습니다.",
-   "details": "암호화폐 플랫폼을 통한 불법 해외 송금 의혹 수사의 일환으로 튀르키예 이스탄불에서 여러 시청 관계자들이 체포되었습니다.",
-   "originalText": "Several municipality officials are arrested in Istanbul, Turkey, as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.",
-   "impactScore": 45,
-   "locationName": "이스탄불",
-   "lat": 41.0136,
-   "lng": 28.955,
-   "parties": [
-    {
-     "code": "TR",
-     "name": "튀르키예",
-     "flag": "🇹🇷",
-     "lat": 41.0136,
-     "lng": 28.955
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_8"
-    },
-    {
-     "name": "Hürriyet Daily News",
-     "type": "Press",
-     "url": "https://www.hurriyetdailynews.com/istanbul-officials-detained-in-money-laundering-probe-230296"
     }
    ],
    "tags": [],
