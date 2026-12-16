@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-15T14:06:54+00:00",
+ "updatedAt": "2026-12-16T07:01:56+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,626 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261216-08e00693",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 아산솔 탄광 폭발 사고 사망자 18명으로 증가",
+   "brief": "탄광 폭발 사망자 18명",
+   "place": "아산솔",
+   "summary": "인도 서벵골주 아산솔의 지나쿠리 탄광에서 구조대원들이 시신 10구를 추가로 수습하여 일요일 폭발 사고 사망자가 18명으로 늘었습니다.",
+   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 지나쿠리 탄광 내부에서 시신 10구를 수습했으며, 일요일 발생한 폭발 사고의 사망자는 총 18명으로 증가했습니다.",
+   "originalText": "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
+   "impactScore": 68,
+   "locationName": "아산솔",
+   "lat": 23.68,
+   "lng": 86.99,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.68,
+     "lng": 86.99
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "The Hindu",
+     "type": "Press",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-e6a19c44",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "중국 닝샤·간쑤 지진 사망자 62명으로 증가",
+   "brief": "중국 지진 사상자 증가",
+   "place": "간쑤성",
+   "summary": "중국 닝샤와 간쑤성에서 발생한 지진으로 사망자가 62명으로 늘고 150명 이상이 부상당했습니다.",
+   "details": "중국 닝샤 후이족 자치구와 간쑤성에서 발생한 지진으로 인한 인명 피해가 사망 62명, 부상 150명 이상으로 증가했습니다.",
+   "originalText": "The casualty toll for the earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
+   "impactScore": 82,
+   "locationName": "간쑤성",
+   "lat": 38,
+   "lng": 102,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 38,
+     "lng": 102
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "AFP via Hong Kong Free Press",
+     "type": "Press",
+     "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-2b627ad7",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇾",
+    "🇷🇺",
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "BY",
+    "RU",
+    "UA"
+   ],
+   "primaryCountry": "BY",
+   "title": "러시아와 우크라이나, 벨라루스 호멜에서 포로 500명 교환",
+   "brief": "포로 교환",
+   "place": "호멜",
+   "summary": "러시아와 우크라이나가 벨라루스 호멜에서 500명의 포로를 교환했습니다. 이는 전체 3,404명을 대상으로 하는 전쟁 역사상 최대 규모 포로 교환의 1단계입니다.",
+   "details": "러시아와 우크라이나는 벨라루스 호멜에서 500명의 포로를 교환했습니다. 이는 총 3,404명의 포로가 연루된 이번 전쟁 역사상 최대 규모의 포로 교환의 첫 번째 단계의 일환입니다.",
+   "originalText": "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
+   "impactScore": 72,
+   "locationName": "호멜",
+   "lat": 52.4453,
+   "lng": 30.9842,
+   "parties": [
+    {
+     "code": "BY",
+     "name": "벨라루스",
+     "flag": "🇧🇾",
+     "lat": 52.4453,
+     "lng": 30.9842
+    },
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 59.4247,
+     "lng": 103.6441
+    },
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 48.8142,
+     "lng": 31.0832
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261215-2b627ad7",
+     "startLat": 59.4247,
+     "startLng": 103.6441,
+     "endLat": 52.4453,
+     "endLng": 30.9842,
+     "sourceName": "러시아",
+     "targetName": "벨라루스",
+     "sourceFlag": "🇷🇺",
+     "targetFlag": "🇧🇾",
+     "label": "포로 교환",
+     "relationType": "포로 교환"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-80304a36",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "수단 군사 드론전으로 160명 이상 사망",
+   "brief": "드론전으로 160명 사망",
+   "place": "니알라",
+   "summary": "수단 남다르푸르주 니알라 외곽의 신속지원군 훈련소에 드론전이 발생해 160명 이상이 숨지고 200여 명이 다쳤다.",
+   "details": "수단 당국은 주말에 남다르푸르주 니알라 외곽에 있는 신속지원군의 훈련소를 군사 드론전이 타격하여 최소 160명이 사망하고 약 200명이 부상당했다고 보고했다.",
+   "originalText": "Officials in Sudan report that military drone strikes hit a training camp of the Rapid Support Forces outside Nyala, South Darfur, on weekend, killing at least 160 people and injuring about 200 others.",
+   "impactScore": 72,
+   "locationName": "니알라",
+   "lat": 12.05,
+   "lng": 24.8833,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 12.05,
+     "lng": 24.8833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-f4e4fc71",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 야당 의원 자택에 화염병 투척",
+   "brief": "화염병 투척 사건",
+   "place": "가지푸르구",
+   "summary": "방글라데시 가지푸르구에서 방글라데시 민족주의당 국회의원의 자택에 화염병 3발이 던져졌다.",
+   "details": "방글라데시 가지푸르구의 스리푸르 우파질라에 위치한 방글라데시 민족주의당 S. M. 라피굴 이슬람 국회의원의 조상 대대로 내려온 집에 화염병 3발이 던져졌다.",
+   "originalText": "Three petrol bombs are hurled at the ancestral home of Bangladesh Nationalist Party MP S. M. Rafiqul Islam in Sreepur Upazila, Gazipur District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "가지푸르구",
+   "lat": 24.2,
+   "lng": 90.4667,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 24.2,
+     "lng": 90.4667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-gazipur-3-mps-ancestral-home-1633966"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-9c9112df",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "판차가르구서 Sarjis Alam 본가 방화",
+   "brief": "본가 방화 사건",
+   "place": "판차가르구",
+   "summary": "방글라데시 판차가르구에서 National Citizen Party 지도자 Sarjis Alam의 본가가 휘발유와 흑색화약으로 방화되었습니다.",
+   "details": "National Citizen Party 지도자 Sarjis Alam의 조상의 집이 Panchagarh District의 Atwari Upazila에서 휘발유와 흑색화약을 사용하여 불에 타버렸습니다.",
+   "originalText": "The ancestral home of National Citizen Party leader Sarjis Alam is set on fire using petrol and gunpowder in Atwari Upazila, Panchagarh District.",
+   "impactScore": 72,
+   "locationName": "판차가르구",
+   "lat": 26.3083,
+   "lng": 88.4583,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 26.3083,
+     "lng": 88.4583
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/arson-attack-targets-ncp-leader-sarjis-alams-family-home-panchagarh-1633716"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-4706cb3a",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇿",
+    "🇧🇼",
+    "🇿🇲"
+   ],
+   "countryCodes": [
+    "MZ",
+    "BW",
+    "ZM"
+   ],
+   "primaryCountry": "MZ",
+   "title": "잠비아 잠베지강서 이주민 7명 익사체 발견",
+   "brief": "잠비아 이주민 익사",
+   "place": "카중굴라",
+   "summary": "보츠와나 국경 인근 잠비아 카중굴라의 잠베지강에서 에티오피아인 6명을 포함한 7명의 이주민이 익사한 채 발견되었습니다.",
+   "details": "보츠와나와의 국경 근처인 잠비아 카중굴라의 잠베지강에서 에티오피아인 6명과 잠비아인을 포함해 이주민으로 추정되는 7명이 익사한 채 발견되었습니다.",
+   "originalText": "Seven suspected migrants, including six Ethiopians and a Zambian, are found drowned in the Zambezi River in Kazungula, Zambia, near the border with Botswana.",
+   "impactScore": 68,
+   "locationName": "카중굴라",
+   "lat": -18.5706,
+   "lng": 36.4703,
+   "parties": [
+    {
+     "code": "MZ",
+     "name": "모잠비크",
+     "flag": "🇲🇿",
+     "lat": -18.5706,
+     "lng": 36.4703
+    },
+    {
+     "code": "BW",
+     "name": "보츠와나",
+     "flag": "🇧🇼",
+     "lat": -22.2452,
+     "lng": 24.6638
+    },
+    {
+     "code": "ZM",
+     "name": "잠비아",
+     "flag": "🇿🇲",
+     "lat": -13.0997,
+     "lng": 27.6868
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261215-4706cb3a",
+     "startLat": -22.2452,
+     "startLng": 24.6638,
+     "endLat": -18.5706,
+     "endLng": 36.4703,
+     "sourceName": "보츠와나",
+     "targetName": "모잠비크",
+     "sourceFlag": "🇧🇼",
+     "targetFlag": "🇲🇿",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "The Independent",
+     "type": "Press",
+     "url": "https://www.independent.co.uk/news/world/africa/zambia-border-botswana-migrants-deaths-b3103203.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-a906296d",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 아산솔 탄광 폭발 사고로 사망자 증가",
+   "brief": "인도 아산솔 탄광 폭발",
+   "place": "아산솔",
+   "summary": "인도 서벵골주 아산솔의 탄광 폭발 사고로 시신 7채가 추가 수습되어 사망자는 8명이 되었고, 50여 명의 구조 작업이 진행 중이다.",
+   "details": "인도 서벵골주 아산솔의 한 탄광에서 시신 7채가 수습되면서 일요일 폭발 사고로 인한 사망자가 8명으로 늘어났다. 매몰된 50여 명의 광부를 위한 탐색 구조 작업이 계속 진행되고 있다.",
+   "originalText": "Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to eight. Rescue operation is ongoing for more than 50 miners remained trapped.",
+   "impactScore": 68,
+   "locationName": "아산솔",
+   "lat": 23.68,
+   "lng": 86.99,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.68,
+     "lng": 86.99
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-b8f2e5f6",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘 예루살렘 아파트 화재로 28명 부상",
+   "brief": "예루살렘 아파트 화재",
+   "place": "예루살렘",
+   "summary": "이스라엘 예루살렘의 한 고층 아파트 건물에서 화재가 발생해 2명이 위독한 상태를 포함해 총 28명이 부상당했습니다.",
+   "details": "이스라엘 예루살렘의 고층 아파트 건물에서 발생한 화재로 2명의 위독한 부상자를 포함해 28명이 부상당했습니다.",
+   "originalText": "Twenty-eight people are injured, including two critically, in a fire at a high-rise apartment building in Jerusalem, Israel.",
+   "impactScore": 68,
+   "locationName": "예루살렘",
+   "lat": 31.7789,
+   "lng": 35.2256,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.7789,
+     "lng": 35.2256
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261215-b8f2e5f6",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.7789,
+     "endLng": 35.2256,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "The Times of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/blaze-erupts-at-jerusalem-high-rise-trapping-dozens-inside-2-people-seriously-hurt/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-0a74c179",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 롬블론주 등서 바다거북 152마리 발견",
+   "brief": "바다거북 폐사체 발견",
+   "place": "필리핀",
+   "summary": "필리핀 롬블론주 등에서 발견된 바다거북 폐사체가 총 152마리로 늘어났습니다.",
+   "details": "필리핀 롬블론주 전역에서 수거된 바다거북상과 폐사체의 수가 143마리로 증가했습니다. 게다가 동민도로주에서 6마리, 마스바테주에서 3마리가 각각 발견된 것으로 보고되었습니다.",
+   "originalText": "The number of dead sea turtles recovered across Romblon, Philippines, rises to 143. Moreover, six others are reported found in Oriental Mindoro and three in Masbate.",
+   "impactScore": 68,
+   "locationName": "필리핀",
+   "lat": 12.55,
+   "lng": 122.28,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 12.55,
+     "lng": 122.28
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "ABS-CBN News",
+     "type": "Press",
+     "url": "https://www.abs-cbn.com/news/regions/2026/12/15/sea-turtle-death-toll-in-romblon-rises-to-143-congress-moves-to-probe-mass-mortality-2144"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-a2796614",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 법원, 자넷 림나폴레스 등 유죄 선고",
+   "brief": "부패 혐의 유죄 선고",
+   "place": "필리핀",
+   "summary": "필리핀 반부패 법원이 자넷 림나폴레스 등에게 횡령 및 부패 혐의로 최대 40년의 징역형을 선고했습니다.",
+   "details": "필리핀 반부패 법원은 구속된 사업가 자넷 림나폴레스, 그녀의 직원 4명, 그리고 농업개혁부 전직 관료 4명에게 2009년 말말파야 기금의 불법 지출과 관련하여 97건의 공금횡령 및 97건의 부패 혐의로 유죄를 선고하고 최대 40년의 징역형에 처했습니다.",
+   "originalText": "The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees, and four former officials of the Department of Agrarian Reform of 97 counts of malversation and 97 counts of graft, and sentences them to prison terms of up to 40 years in relation to the illegal disbursement of Malampaya funds in 2009.",
+   "impactScore": 45,
+   "locationName": "필리핀",
+   "lat": 15.521,
+   "lng": 122.0325,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.521,
+     "lng": 122.0325
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "GMA News",
+     "type": "Press",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012725/napoles-8-others-found-guilty-in-p900-m-malampaya-fund-misuse/story/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261214-cb9276ee",
    "date": "2026-12-14",
@@ -156,6 +776,77 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261214-0e99d325",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇦",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "MA",
+    "IL"
+   ],
+   "primaryCountry": "MA",
+   "title": "모로코, 이스라엘 첫 주재 대사 임명",
+   "brief": "이스라엘 첫 대사 임명",
+   "place": "모로코",
+   "summary": "모로코 국왕이 양국 관계 정상화 6년 만에 이스라엘 주재 첫 대사를 임명했다.",
+   "details": "모로코의 무함마드 6세 국왕은 양국 관계가 정상화된 지 6년 만에 직업 외교관인 지네브 벤타힐라를 이스라엘 주재 첫 대사로 임명했다.",
+   "originalText": "King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six years after bilateral relations normalized.",
+   "impactScore": 62,
+   "locationName": "모로코",
+   "lat": 28.5904,
+   "lng": -9.0725,
+   "parties": [
+    {
+     "code": "MA",
+     "name": "모로코",
+     "flag": "🇲🇦",
+     "lat": 28.5904,
+     "lng": -9.0725
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261214-0e99d325",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 28.5904,
+     "endLng": -9.0725,
+     "sourceName": "이스라엘",
+     "targetName": "모로코",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇲🇦",
+     "label": "외교 수립",
+     "relationType": "외교 수립"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261214-f15f6cda",
    "date": "2026-12-14",
    "time": "",
@@ -204,7 +895,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261214-0ff429ca",
+   "id": "wiki-20261214-3f8e3361",
    "date": "2026-12-14",
    "time": "",
    "category": "trade",
@@ -218,12 +909,12 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "US",
-   "title": "미-인도, 5억 달러 무역협정 체결",
-   "brief": "미-인도 무역협정 체결",
+   "title": "미국과 인도, 5천억 달러 무역협정 체결",
+   "brief": "미·인도 무역협정 체결",
    "place": "도랄",
-   "summary": "인도 총리와 미국 대통령이 플로리다주 도랄에서 열린 G20 정상회의 중 5억 달러 규모의 무역협정 체결을 발표했다.",
-   "details": "인도 총리 나렌드라 모디와 미국 대통령 도널드 트럼프가 플로리다주 도랄에서 열린 G20 정상회의 중 인도와 미국 간의 5억 미국 달러 규모 무역협정 체결을 발표했다.",
-   "originalText": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 million trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
+   "summary": "인도 총리와 미국 대통령이 G20 정상회의 중 5천억 달러 규모의 무역협정 체결을 발표했다.",
+   "details": "인도의 나렌드라 모디 총리와 미국의 도널드 트럼프 대통령은 플로리다주 도랄에서 열린 G20 정상회의 중 인도와 미국 간의 500억 미국 달러 규모 무역협정 체결을 발표했다.",
+   "originalText": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 billion trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
    "impactScore": 58,
    "locationName": "도랄",
    "lat": 25.8239,
@@ -246,7 +937,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261214-0ff429ca",
+     "id": "arc-wiki-20261214-3f8e3361",
      "startLat": 21.7298,
      "startLng": 82.7896,
      "endLat": 25.8239,
@@ -269,6 +960,230 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261214-dfe2e5d8",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇲🇼",
+    "🇦🇺",
+    "🇰🇿"
+   ],
+   "countryCodes": [
+    "MW",
+    "AU",
+    "KZ"
+   ],
+   "primaryCountry": "MW",
+   "title": "말라위 첫 희토류 광산 가동",
+   "brief": "말라위 희토류 광산",
+   "place": "발라카현",
+   "summary": "호주 기업 린디안 리소시스가 말라위 발라카현에 첫 희토류 광산을 열었습니다.",
+   "details": "호주 기업 린디안 리소시스는 말라위 발라카현에 첫 희토류 광산인 캉안쿤데 광산을 개장했으며, 2027년 1월 카자흐스탄으로 모나자이트 정광을 첫 수출할 예정입니다.",
+   "originalText": "Australian company Lindian Resources opens the first rare earth mine in Malawi, the Kangankunde mine in Balaka District, with initial exports of monazite concentrate to Kazakhstan scheduled for January 2027.",
+   "impactScore": 58,
+   "locationName": "발라카현",
+   "lat": -15,
+   "lng": 35,
+   "parties": [
+    {
+     "code": "MW",
+     "name": "말라위",
+     "flag": "🇲🇼",
+     "lat": -15,
+     "lng": 35
+    },
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    },
+    {
+     "code": "KZ",
+     "name": "카자흐스탄",
+     "flag": "🇰🇿",
+     "lat": 48.0238,
+     "lng": 66.9132
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261214-dfe2e5d8",
+     "startLat": -24.852,
+     "startLng": 133.4542,
+     "endLat": -15,
+     "endLng": 35,
+     "sourceName": "호주",
+     "targetName": "말라위",
+     "sourceFlag": "🇦🇺",
+     "targetFlag": "🇲🇼",
+     "label": "광산 개발",
+     "relationType": "광산 개발"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261214-3f2c154d",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "tech",
+   "type": "tech",
+   "flags": [
+    "🇦🇪"
+   ],
+   "countryCodes": [
+    "AE"
+   ],
+   "primaryCountry": "AE",
+   "title": "두바이, 첫 전기 에어택시 시험비행 완료",
+   "brief": "에어택시 시험비행 완료",
+   "place": "두바이",
+   "summary": "두바이 왕세자 알막툼이 두바이 국제공항에서 두바이 마리나까지의 첫 전기 에어택시 시험비행 완료를 발표했다.",
+   "details": "두바이 왕세자 알막툼은 아랍에미리트 두바이가 두바이 국제공항에서 두바이 마리나까지 에어택시의 첫 시험비행을 완료했다고 발표했다.",
+   "originalText": "Dubai crown prince Hamdan bin Mohammed Al Maktoum announces that Dubai, United Arab Emirates, has completed its first test flight of its electric flying taxi from Dubai International Airport to Dubai Marina.",
+   "impactScore": 55,
+   "locationName": "두바이",
+   "lat": 25.2047,
+   "lng": 55.2708,
+   "parties": [
+    {
+     "code": "AE",
+     "name": "아랍에미리트",
+     "flag": "🇦🇪",
+     "lat": 25.2047,
+     "lng": 55.2708
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "Khaleej Times",
+     "type": "Press",
+     "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261214-cf28c2ed",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "메리엄-웹스터, 2026년 올해의 단어 선정",
+   "brief": "올해의 단어 발표",
+   "place": "미국",
+   "summary": "메리엄-웹스터가 2026년 올해의 단어로 에이전시를 선언했다.",
+   "details": "메리엄-웹스터는 단어 에이전시를 2026년 올해의 단어로 선언했다.",
+   "originalText": "Merriam-Webster declares the word \"agency\" their word of the year for 2026.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261214-e16073c4",
+   "date": "2026-12-14",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇯🇵"
+   ],
+   "countryCodes": [
+    "JP"
+   ],
+   "primaryCountry": "JP",
+   "title": "도쿄 지법, 루피 강도단 총책에 사형 선고",
+   "brief": "강도단 총책 사형 선고",
+   "place": "도쿄",
+   "summary": "도쿄 지방재판소는 필리핀 수감 중 원격으로 강도를 지시해 사망에 이르게 한 총책에게 사형을 선고했습니다.",
+   "details": "일본의 도쿄 지방재판소는 필리핀의 출입국 시설에 구금된 상태에서 일련의 강도 범행을 원격으로 총괄하고 이 중 한 사건으로 피해자를 사망하게 한 범죄 조직의 우두머리에게 사형을 선고했습니다. 이번 판결은 단 한 명의 사망자가 발생한 강도 사건에 대해 사형이 선고된 첫 사례인 것으로 전해졌습니다.",
+   "originalText": "The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an immigration facility in the Philippines. The ruling is reportedly the first time the death penalty has been given for a robbery with a single fatality.",
+   "impactScore": 45,
+   "locationName": "도쿄",
+   "lat": 35.675,
+   "lng": 139.7531,
+   "parties": [
+    {
+     "code": "JP",
+     "name": "일본",
+     "flag": "🇯🇵",
+     "lat": 35.675,
+     "lng": 139.7531
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro"
     }
    ],
    "tags": [],
@@ -467,6 +1382,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261213-8a3933a3",
+   "date": "2026-12-13",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 부카부 건물 붕괴",
+   "brief": "부카부 건물 붕괴 사고",
+   "place": "부카부",
+   "summary": "콩고민주공화국의 부카부에서 공사 중인 건물이 붕괴되어 최소 19명이 사망했습니다.",
+   "details": "콩고민주공화국 부카부에서 공사 중인 건물이 붕괴되어 적어도 19명이 사망했습니다.",
+   "originalText": "At least nineteen people are killed after an under construction building collapsed in Bukavu, Democratic Republic of the Congo.",
+   "impactScore": 68,
+   "locationName": "부카부",
+   "lat": -2.5061,
+   "lng": 28.8608,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -2.5061,
+     "lng": 28.8608
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261214/afcb2c4020cb4db9b3998cdb9ea9c917/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261213-b6028b80",
    "date": "2026-12-13",
    "time": "",
@@ -557,6 +1520,107 @@ window.LIVE_NEWS = {
      "name": "AFP via CNA",
      "type": "Press",
      "url": "https://www.channelnewsasia.com/asia/indonesia-helicopter-crash-military-kills-six-6713311"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261213-1622de25",
+   "date": "2026-12-13",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 서벵골주 탄광 폭발로 인명피해 발생",
+   "brief": "인도 탄광 폭발 사고",
+   "place": "서벵골주",
+   "summary": "인도 서벵골주 쿨티의 지하 탄광에서 폭발이 일어나 1명 또는 2명의 노동자가 사망하고 50명 이상이 매몰된 것으로 추정됩니다.",
+   "details": "인도 서벵골주 쿨티의 지하 탄광에서 발생한 폭발로 인해 1명 또는 2명의 노동자가 사망했습니다. 50명 이상의 다른 노동자들도 매몰된 것으로 추정됩니다.",
+   "originalText": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead. More than 50 others are believed trapped.",
+   "impactScore": 68,
+   "locationName": "서벵골주",
+   "lat": 23.73,
+   "lng": 86.85,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.73,
+     "lng": 86.85
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cm2klej1zw49o"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261213-bd9d7981",
+   "date": "2026-12-13",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇨"
+   ],
+   "countryCodes": [
+    "EC"
+   ],
+   "primaryCountry": "EC",
+   "title": "에콰도르, 엘니뇨 폭우로 90일 비상사태 선포",
+   "brief": "에콰도르 비상사태 선포",
+   "place": "에콰도르",
+   "summary": "에콰도르 정부는 엘니뇨로 인한 광범위한 홍수로 90일간의 전국 비상사태를 선포했습니다.",
+   "details": "에콰도르 정부는 엘니뇨와 관련된 광범위한 홍수와 관련하여 전국에 90일간의 비상사태를 선포했습니다. 한편 교육 당국은 2027년 학년도 종료 시점을 2월에서 1월 8일로 앞당긴다고 발표했습니다.",
+   "originalText": "The government of Ecuador declares a 90-day nationwide state of emergency in relation to widespread flooding associated with El Niño. Meanwhile, education officials announce the moving of the 2027 end of the school year from February to January 8.",
+   "impactScore": 68,
+   "locationName": "에콰도르",
+   "lat": -1.7891,
+   "lng": -78.1007,
+   "parties": [
+    {
+     "code": "EC",
+     "name": "에콰도르",
+     "flag": "🇪🇨",
+     "lat": -1.7891,
+     "lng": -78.1007
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
+    },
+    {
+     "name": "AFP via Euronews",
+     "type": "Press",
+     "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage"
     }
    ],
    "tags": [],
@@ -1728,6 +2792,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261211-c778be36",
+   "date": "2026-12-11",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 밀워키 모스크 총기 난사 사건 발생",
+   "brief": "밀워키 총기 난사",
+   "place": "밀워키",
+   "summary": "미국 위스콘신주 밀워키의 모스크에서 네오나치 총기 난사로 1명이 사망하고 1명이 부상당했습니다.",
+   "details": "미국 위스콘신주 밀워키의 한 이슬람 센터에서 네오나치 추종자가 총기를 난사해 21세 남성이 숨지고 다른 1명이 부상당했습니다. 범인인 19세 남성은 무장한 민간인에 의해 사살되었습니다.",
+   "originalText": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
+   "impactScore": 45,
+   "locationName": "밀워키",
+   "lat": 43.05,
+   "lng": -87.95,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 43.05,
+     "lng": -87.95
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261211-aada375a",
    "date": "2026-12-11",
    "time": "",
@@ -2362,837 +3474,6 @@ window.LIVE_NEWS = {
      "name": "CBS News",
      "type": "Press",
      "url": "https://www.cbsnews.com/pittsburgh/news/mercer-county-woman-named-oldest-living-person-on-earth/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-09118254",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "ID"
-   ],
-   "primaryCountry": "ID",
-   "title": "인도네시아 파푸아주 폭력 사태 대응 지시",
-   "brief": "파푸아주 폭력 사태",
-   "place": "파푸아주",
-   "summary": "인도네시아 대통령이 파푸아주 추가 종족 폭력 방지를 지시했으며 군이 5,100명을 대피시켰다.",
-   "details": "인도네시아 대통령 프라보워 수비안토는 동남술라웨시주 큰다리에서의 파푸아 학생 피습으로 촉발된 폭동 이후 파푸아주에서의 추가적인 종족 간 폭력을 방지하도록 보안군에 지시했다. 군은 자야위자야군 와메나에서 5,100명 이상의 사람들을 대피시켰다.",
-   "originalText": "Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an attack on Papuan students in Kendari, Southeast Sulawesi. The military evacuates more than 5,100 people from Wamena, Jayawijaya Regency.",
-   "impactScore": 72,
-   "locationName": "파푸아주",
-   "lat": -2.5333,
-   "lng": 140.7167,
-   "parties": [
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -2.5333,
-     "lng": 140.7167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261209-indonesia-orders-forces-to-prevent-wider-violence-in-papua"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-93f9c140",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇴"
-   ],
-   "countryCodes": [
-    "CO"
-   ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 대통령 드론 공격 시도, 1명 사망",
-   "brief": "대통령헬기 드론공격",
-   "place": "파스토",
-   "summary": "나리뇨주 파스토에서 아벨라르도 데 라 에스프리에야 콜롬비아 대통령의 헬기를 향한 드론 공격으로 1명이 사망하고 1명이 부상당했습니다. 대통령은 무사합니다.",
-   "details": "나리뇨주 파스토에서 아벨라르도 데 라 에스프리에야 콜롬비아 대통령의 헬기를 겨냥한 드론 공격 시도로 1명이 사망하고 다른 1명이 부상을 입었습니다. 대통령은 부상을 입지 않고 무사합니다.",
-   "originalText": "One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
-   "impactScore": 72,
-   "locationName": "파스토",
-   "lat": 1.2078,
-   "lng": -77.2772,
-   "parties": [
-    {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 1.2078,
-     "lng": -77.2772
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-c646e2b6",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "SA",
-   "title": "후티, 사우디 리야드 킹덤 센터 미사일 공격",
-   "brief": "후티, 리야드 타격",
-   "place": "리야드",
-   "summary": "후티가 사우디아라비아 리야드의 킹덤 센터를 미사일로 공격해 13명이 다쳤습니다.",
-   "details": "후티가 사우디아라비아 리야드의 킹덤 센터 마천루를 미사일로 공격하여 건물이 파손되고 13명이 부상을 입었다.",
-   "originalText": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
-   "impactScore": 72,
-   "locationName": "리야드",
-   "lat": 24.7113,
-   "lng": 46.6744,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.7113,
-     "lng": 46.6744
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261209-c646e2b6",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 24.7113,
-     "endLng": 46.6744,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-a1a1cac9",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇳",
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "IN",
-    "BD"
-   ],
-   "primaryCountry": "IN",
-   "title": "방글라데시 실렛구서 경찰 습격 부상",
-   "brief": "경찰 습격 부상",
-   "place": "방글라데시",
-   "summary": "방글라데시 실렛구 카나이갓 우파질라에서 체포 작전 중 경찰 3명이 아와미 연맹 지지자들의 공격으로 부상당했다.",
-   "details": "방글라데시 실렛구 카나이갓 우파질라에서 체포 작전 중 Chhatra League와 아와미 연맹 지지자들의 벽돌 및 돌팔매 공격으로 경찰관 3명이 부상당했다.",
-   "originalText": "Three police officers are injured in a brick and stone throwing attack by Chhatra League and Awami League supporters during an arrest raid in Kanaighat Upazila, Sylhet District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 25.0167,
-   "lng": 92.2467,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 25.0167,
-     "lng": 92.2467
-    },
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261209-a1a1cac9",
-     "startLat": 23.5587,
-     "startLng": 90.3786,
-     "endLat": 25.0167,
-     "endLng": 92.2467,
-     "sourceName": "방글라데시",
-     "targetName": "인도",
-     "sourceFlag": "🇧🇩",
-     "targetFlag": "🇮🇳",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-a849bb68",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇾"
-   ],
-   "countryCodes": [
-    "PY"
-   ],
-   "primaryCountry": "PY",
-   "title": "파라과이 아순시온 폭풍으로 11명 사망 및 정전",
-   "brief": "아순시온 폭풍 피해",
-   "place": "아순시온",
-   "summary": "파라과이 아순시온에서 발생한 폭풍으로 최소 11명이 숨지고 광범위한 정전이 보고되었습니다.",
-   "details": "파라과이 아순시온에서 발생한 폭풍으로 인해 최소 11명이 사망하고 광범위한 정전이 발생했다고 보고되었습니다.",
-   "originalText": "At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay.",
-   "impactScore": 68,
-   "locationName": "아순시온",
-   "lat": -25.28,
-   "lng": -57.6344,
-   "parties": [
-    {
-     "code": "PY",
-     "name": "파라과이",
-     "flag": "🇵🇾",
-     "lat": -25.28,
-     "lng": -57.6344
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-1f2ac629",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇭"
-   ],
-   "countryCodes": [
-    "CH"
-   ],
-   "primaryCountry": "CH",
-   "title": "스위스 의회, 마르코 키에사 연방참여의원으로 선출",
-   "brief": "연방참여의원 선출",
-   "place": "스위스",
-   "summary": "스위스 연방의회가 마르코 키에사를 연방참여의원으로 선출했습니다.",
-   "details": "스위스 연방의회는 연말에 은퇴하는 기 파르멜랭 대통령의 후임으로 전주의회 의원인 마르코 키에사를 연방참여의원으로 선출했습니다.",
-   "originalText": "The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
-   "impactScore": 62,
-   "locationName": "스위스",
-   "lat": 46.8039,
-   "lng": 8.2327,
-   "parties": [
-    {
-     "code": "CH",
-     "name": "스위스",
-     "flag": "🇨🇭",
-     "lat": 46.8039,
-     "lng": 8.2327
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/"
-    },
-    {
-     "name": "Swissinfo",
-     "type": "Press",
-     "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-elects-marco-chiesa-to-federal-council/92511081"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-47605e60",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇭"
-   ],
-   "countryCodes": [
-    "CH"
-   ],
-   "primaryCountry": "CH",
-   "title": "이냐치오 카시스 스위스 대통령 당선",
-   "brief": "카시스 대통령 당선",
-   "place": "스위스",
-   "summary": "파르멜랭의 뒤를 이어 이냐치오 카시스가 부통령에서 대통령으로 선출되었습니다.",
-   "details": "파르멜랭의 뒤를 이어 부통령 이냐치오 카시스가 대통령으로 선출되었습니다.",
-   "originalText": "Vice president Ignazio Cassis is elected president to succeed Parmelin.",
-   "impactScore": 62,
-   "locationName": "스위스",
-   "lat": 46.8039,
-   "lng": 8.2327,
-   "parties": [
-    {
-     "code": "CH",
-     "name": "스위스",
-     "flag": "🇨🇭",
-     "lat": 46.8039,
-     "lng": 8.2327
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "Swissinfo",
-     "type": "Press",
-     "url": "https://www.swissinfo.ch/eng/swiss-politics/ignazio-cassis-elected-as-next-swiss-president/92512400"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-ebf2cf7d",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "삼성전자, 모덱서스 145억 달러에 인수",
-   "brief": "삼성전자, 모덱서스 인수",
-   "place": "미국",
-   "summary": "삼성전자가 AI 인프라 사업 확장을 위해 미국의 모덱서스를 145억 달러에 인수하기로 합의했습니다.",
-   "details": "삼성전자는 AI 인프라 사업을 확장하기 위해 145억 미국 달러(19조 1천억 대한민국 원) 규모로 미국의 냉각 시스템 제조업체인 모덱서스 솔루션을 인수하기로 합의했으며, 이는 한국 기업의 해외 인수 합병 중 최대 규모가 될 것입니다.",
-   "originalText": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
-   "impactScore": 58,
-   "locationName": "미국",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/samsung-buy-modexus-solutions-145-bln-ai-data-centre-push"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-0898c67f",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "내셔널 오스트레일리아 은행 5시간 중단",
-   "brief": "NAB 사이버 공격",
-   "place": "오스트레일리아",
-   "summary": "내셔널 오스트레일리아 은행이 공격으로 5시간 동안 마비되었습니다.",
-   "details": "공격이 지속되면서 내셔널 오스트레일리아 은행이 5시간 동안 오프라인 상태가 되었습니다.",
-   "originalText": "Attacks continue with the National Australia Bank brought offline for five hours.",
-   "impactScore": 45,
-   "locationName": "오스트레일리아",
-   "lat": -24.852,
-   "lng": 133.4542,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "The Sydney Morning Herald",
-     "type": "Press",
-     "url": "https://www.smh.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-b9719d9e",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇺",
-    "🇺🇸",
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "AU",
-    "US",
-    "CN"
-   ],
-   "primaryCountry": "AU",
-   "title": "호주 법원, 대니얼 더건 미국 송환 금지명령 해제",
-   "brief": "더건 송환 금지명령 해제",
-   "place": "오스트레일리아",
-   "summary": "호주 연방법원이 전직 미 해병대 조종사 대니얼 더건의 미국 송환을 막는 금지명령을 해제했습니다.",
-   "details": "호주 연방법원이 호주 시민권자이자 전직 미국 해병대 조종사인 대니얼 더건을 중국 군사 조종사들에게 무단 훈련을 제공한 혐의로 미국에 인도하는 것을 막는 금지명령을 해제했습니다.",
-   "originalText": "The Federal Court of Australia lifts an injunction blocking the extradition of Australian citizen and former United States Marine Corps pilot Daniel Duggan to the United States over allegations of providing unauthorized training to Chinese military pilots.",
-   "impactScore": 45,
-   "locationName": "오스트레일리아",
-   "lat": -33.8689,
-   "lng": 151.2117,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -33.8689,
-     "lng": 151.2117
-    },
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    },
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 36.8706,
-     "lng": 104.3508
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261209-b9719d9e",
-     "startLat": 37.2345,
-     "startLng": -95.8259,
-     "endLat": -33.8689,
-     "endLng": 151.2117,
-     "sourceName": "미국",
-     "targetName": "호주",
-     "sourceFlag": "🇺🇸",
-     "targetFlag": "🇦🇺",
-     "label": "범죄인 인도",
-     "relationType": "범죄인 인도"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/australian-court-clears-way-extradition-ex-us-marines-pilot"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-124715b8",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 법원, 부정부패 혐의로 레가르다 상원 의원 등 체포 영장",
-   "brief": "부정부패 체포 영장 발부",
-   "place": "필리핀",
-   "summary": "필리핀 상소법원은 358억 페소 규모의 태양광 계약 비리 혐의로 로렌 레가르다 상원의원 등의 체포를 명령했다.",
-   "details": "필리핀의 Sandiganbayan 상소법원은 정부가 수주한 358억 필리핀 페소(미국 5억 5,700만 달러) 상당의 태양광 에너지 계약과 관련된 부정 혐의로 로렌 레가르다 상원의원과 그의 아들이자 하원의원인 레안드로 레비스테, 그리고 알폰소 쿠시 전 에너지 장관에 대한 체포를 명령했다.",
-   "originalText": "The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
-   "impactScore": 45,
-   "locationName": "필리핀",
-   "lat": 15.521,
-   "lng": 122.0325,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 15.521,
-     "lng": 122.0325
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-ce306a6a",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇷"
-   ],
-   "countryCodes": [
-    "AR"
-   ],
-   "primaryCountry": "AR",
-   "title": "아르헨티나 로사리오 정의당 본부 방화 공격",
-   "brief": "정의당 본부 방화",
-   "place": "로사리오",
-   "summary": "아르헨티나 로사리오의 정의당 본부가 소이탄 방화 공격을 받았으나 부상자는 없었습니다.",
-   "details": "아르헨티나 로사리오에 있는 정의당의 부서 본부가 간이 소이탄을 이용한 방화 공격의 표적이 되었습니다. 이 공격으로 출입문이 파손되었으나 부상자는 발생하지 않았습니다.",
-   "originalText": "The departmental headquarters of the Justicialist Party in Rosario, Argentina, is targeted in an arson attack involving an improvised incendiary device which damaged its entrance doors but resulted in no injuries.",
-   "impactScore": 45,
-   "locationName": "로사리오",
-   "lat": -34.6112,
-   "lng": -58.4001,
-   "parties": [
-    {
-     "code": "AR",
-     "name": "아르헨티나",
-     "flag": "🇦🇷",
-     "lat": -34.6112,
-     "lng": -58.4001
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "Diario El Clarín {{small|in Spanish}}",
-     "type": "Press",
-     "url": "https://www.clarin.com/videos/ataque-incendiario-quemaron-puerta-pj-rosario_3_bIVgpwQa3o.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-6a15a0f8",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇬🇧"
-   ],
-   "countryCodes": [
-    "GB"
-   ],
-   "primaryCountry": "GB",
-   "title": "앤드루 테이트, 성범죄 혐의로 영국 검찰 기소",
-   "brief": "앤드루 테이트 기소",
-   "place": "잉글랜드 웨일스",
-   "summary": "영국 검찰청은 남성계 인플루언서 앤드루 테이트를 2012년 15세 소녀와의 성적 행위 4개 혐의로 기소했다고 발표했습니다.",
-   "details": "잉글랜드 웨일스의 영국 검찰청은 남성계 인플루언서 Andrew Tate가 2012년에 15세 소녀와 관련된 네 건의 성적 행위 혐의로 기소되었다고 발표했습니다.",
-   "originalText": "The Crown Prosecution Service of England and Wales announces that manosphere influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
-   "impactScore": 45,
-   "locationName": "잉글랜드 웨일스",
-   "lat": 54.2975,
-   "lng": -2.2342,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 54.2975,
-     "lng": -2.2342
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/c6jeqpj7zvwjo"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://edition.cnn.com/2026/12/09/uk/andrew-tate-further-charges-uk-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-3eb4f6dc",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇱",
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "IL",
-    "PS"
-   ],
-   "primaryCountry": "IL",
-   "title": "이스라엘군, 팔레스타인 의원 칼리다 자라르 재체포",
-   "brief": "칼리다 자라르 재체포",
-   "place": "라말라",
-   "summary": "이스라엘군이 요르단강 서안 지구 라말라에서 팔레스타인 의원 칼리다 자라르를 다시 체포했습니다.",
-   "details": "이스라엘군은 2025년 1월 가자 전쟁 휴전 합의에 따른 이스라엘 구금 상태 석방 이후, 요르단강 서안 지구 라말라에서 팔레스타인 의원이자 팔레스타인 해방대중전선 회원인 칼리다 자라르를 다시 체포했다.",
-   "originalText": "Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement.",
-   "impactScore": 45,
-   "locationName": "라말라",
-   "lat": 31.3894,
-   "lng": 35.0509,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    },
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261209-3eb4f6dc",
-     "startLat": 31.943,
-     "startLng": 35.2365,
-     "endLat": 31.3894,
-     "endLng": 35.0509,
-     "sourceName": "팔레스타인",
-     "targetName": "이스라엘",
-     "sourceFlag": "🇵🇸",
-     "targetFlag": "🇮🇱",
-     "label": "체포",
-     "relationType": "체포"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "AFP via RFI",
-     "type": "Press",
-     "url": "https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261209-e282d91e",
-   "date": "2026-12-09",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 교육부, ABA의 로스쿨 인증 기관 지위 철회",
-   "brief": "ABA 인증 지위 철회",
-   "place": "미국",
-   "summary": "미국 교육부가 미국 변호사 협회(ABA)의 로스쿨 연방 인정 인증 기관 지위를 철회했다.",
-   "details": "미국 교육부는 미국 변호사 협회(American Bar Association)가 국가 내 로스쿨들의 연방 인정 인증 기관으로 누려왔던 지위를 철회했다.",
-   "originalText": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 38.8865,
-   "lng": -77.0189,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8865,
-     "lng": -77.0189
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_9"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
     }
    ],
    "tags": [],
