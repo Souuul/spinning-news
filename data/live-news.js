@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-16T07:01:56+00:00",
+ "updatedAt": "2026-12-16T18:05:10+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,183 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261216-08e00693",
+   "id": "wiki-20261216-dbee1871",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 공사장 무장대습격으로 15명 부상",
+   "brief": "방글라데시 공사장 습격",
+   "place": "반다르반구",
+   "summary": "방글라데시 반다르반구의 도로 건설 현장이 무장 집단의 공격을 받아 최소 15명의 노동자가 부상을 입었습니다.",
+   "details": "방글라데시 반다르반구 라마 우파질라의 도로 건설 현장을 무장 단체가 습격하여 최소 15명의 노동자가 부상을 입었습니다.",
+   "originalText": "At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "반다르반구",
+   "lat": 21.775,
+   "lng": 92.2,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 21.775,
+     "lng": 92.2
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/least-15-workers-injured-armed-attack-bandarbans-lama-1634976"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-b2fb0b9c",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧",
+    "🇳🇵",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "LB",
+    "NP",
+    "IL"
+   ],
+   "primaryCountry": "LB",
+   "title": "이스라엘 포격으로 네팔 유엔 평화유지군 사망",
+   "brief": "유엔 초소 피격",
+   "place": "헤르몬산",
+   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격을 받아 네팔 평화유지군 2명이 숨지고 15명이 다쳤습니다.",
+   "details": "이스라엘의 포격이 헤르몬산 인근의 유엔 초소를 타격하면서 2명의 네팔인 유엔 평화유지군이 사망하고 15명이 부상을 입었습니다.",
+   "originalText": "Two Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after Israeli artillery fire strikes a UN post near Mount Hermon.",
+   "impactScore": 72,
+   "locationName": "헤르몬산",
+   "lat": 33.4161,
+   "lng": 35.8575,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.4161,
+     "lng": 35.8575
+    },
+    {
+     "code": "NP",
+     "name": "네팔",
+     "flag": "🇳🇵",
+     "lat": 28.4103,
+     "lng": 84.1316
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-b2fb0b9c",
+     "startLat": 28.4103,
+     "startLng": 84.1316,
+     "endLat": 33.4161,
+     "endLng": 35.8575,
+     "sourceName": "네팔",
+     "targetName": "레바논",
+     "sourceFlag": "🇳🇵",
+     "targetFlag": "🇱🇧",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Ynet News",
+     "type": "Press",
+     "url": "https://www.ynetnews.com/article/hyej11xez7g"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-1406fd3b",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "파스니 인근서 무장세력 공격으로 11명 사망",
+   "brief": "발루치스탄 무장세력 공격",
+   "place": "파스니",
+   "summary": "파키스탄 발루치스탄주 파스니 인근에서 무장세력의 공격과 충돌로 민간인과 군인 등 11명이 사망했습니다.",
+   "details": "파키스탄 발루치스탄주 과다르군 파스니 인근의 마크란 해안 고속도로에서 발루치스탄 해방전선 무장세력이 보안군을 공격하고 차량에 총격을 가해 적어도 10명의 민간인과 1명의 군인이 사망하고 3명이 부상했으며, 이어진 충돌로 무장세력 6명이 사망했습니다.",
+   "originalText": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes.",
+   "impactScore": 72,
+   "locationName": "파스니",
+   "lat": 25.6761,
+   "lng": 66.6092,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 25.6761,
+     "lng": 66.6092
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-43e8455b",
    "date": "2026-12-16",
    "time": "",
    "category": "crisis",
@@ -25,11 +201,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "IN",
    "title": "인도 아산솔 탄광 폭발 사고 사망자 18명으로 증가",
-   "brief": "탄광 폭발 사망자 18명",
+   "brief": "탄광 폭발 사고 사망자 18명",
    "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 지나쿠리 탄광에서 구조대원들이 시신 10구를 추가로 수습하여 일요일 폭발 사고 사망자가 18명으로 늘었습니다.",
-   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 지나쿠리 탄광 내부에서 시신 10구를 수습했으며, 일요일 발생한 폭발 사고의 사망자는 총 18명으로 증가했습니다.",
-   "originalText": "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
+   "summary": "인도 서벵골주 아산솔의 탄광에서 시신 10구가 추가로 발견되어 일요일 폭발 사고 사망자가 18명으로 늘었습니다.",
+   "details": "구조대원들이 인도 서벵골주 아산솔에 있는 Chinakuri 탄광 내부에서 시신 10구를 수색하여 찾아냈으며, 이로 인해 일요일 발생한 폭발 사고의 사망자는 18명으로 증가했습니다.",
+   "originalText": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
    "impactScore": 68,
    "locationName": "아산솔",
    "lat": 23.68,
@@ -51,9 +227,176 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
     },
     {
-     "name": "The Hindu",
+     "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-c55aa0bb",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇿",
+    "🇿🇼"
+   ],
+   "countryCodes": [
+    "MZ",
+    "ZW"
+   ],
+   "primaryCountry": "MZ",
+   "title": "짐바브웨 광산 붕괴 사고 사망자 9명으로 증가",
+   "brief": "광산 붕괴 사고",
+   "place": "펜할롱가",
+   "summary": "짐바브웨 마니칼랜드주 펜할롱가 광산 붕괴 사고의 일주일간 수색 끝에 사망자가 9명으로 늘어났다.",
+   "details": "일주일간의 수색 작업 끝에 짐바브웨 마니칼랜드주 펜할롱가의 광산 붕괴 사고 사망자가 9명으로 증가했다.",
+   "originalText": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
+   "impactScore": 68,
+   "locationName": "펜할롱가",
+   "lat": -18.8833,
+   "lng": 32.6833,
+   "parties": [
+    {
+     "code": "MZ",
+     "name": "모잠비크",
+     "flag": "🇲🇿",
+     "lat": -18.8833,
+     "lng": 32.6833
+    },
+    {
+     "code": "ZW",
+     "name": "짐바브웨",
+     "flag": "🇿🇼",
+     "lat": -18.8897,
+     "lng": 29.057
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-c55aa0bb",
+     "startLat": -18.8897,
+     "startLng": 29.057,
+     "endLat": -18.8833,
+     "endLng": 32.6833,
+     "sourceName": "짐바브웨",
+     "targetName": "모잠비크",
+     "sourceFlag": "🇿🇼",
+     "targetFlag": "🇲🇿",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/zimbabwe-mine-collapse-death-toll-rises-8d445854dc8bd03bdad37d6d7dcca7f1"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-e77fa69b",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇧🇦"
+   ],
+   "countryCodes": [
+    "BA"
+   ],
+   "primaryCountry": "BA",
+   "title": "스릅스카 공화국, 이고르 도딕 총리 선출",
+   "brief": "이고르 도딕 총리 선출",
+   "place": "스릅스카 공화국",
+   "summary": "보스니아 헤르체고비나의 스릅스카 공화국 의회가 이고르 도딕을 새 총리로 선출했습니다.",
+   "details": "보스니아 헤르체고비나의 세르브계 자치 지역인 스릅스카 공화국의 국민의회가 찬성 56표, 반대 13표, 기권 3표로 사보 미니치의 뒤를 이어 이고르 도딕을 새 총리로 선출했습니다. 사보 미니치는 일반 선거 이후 대통령이 되었습니다.",
+   "originalText": "The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three abstensions to elect Igor Dodik as the new prime minister to succeed Savo Minić, who became President following the general election.",
+   "impactScore": 62,
+   "locationName": "스릅스카 공화국",
+   "lat": 44.75,
+   "lng": 17.3167,
+   "parties": [
+    {
+     "code": "BA",
+     "name": "보스니아 헤르체고비나",
+     "flag": "🇧🇦",
+     "lat": 44.75,
+     "lng": 17.3167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/bosnia-elect-prime-minister-dodik-serb-entity-487a6e6e78e87d1f121db618170d1aac"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-da00897f",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "영국, TV 수신료 폐지하고 150파운드 부과",
+   "brief": "영국 수신료 제도 개편",
+   "place": "영국",
+   "summary": "영국 정부는 2028년부터 180파운드의 TV 수신료를 폐지하고 모든 가구에 150파운드의 보편적 부담금을 부과한다.",
+   "details": "영국 정부는 180파운드의 텔레비전 수신료 징수제가 텔레비전 소유 여부와 관계없이 모든 가구에 부과되는 150파운드의 보편적 부담금으로 대체될 것이라고 발표했다. 문화부 장관 리사 낸디에 따르면 이 새로운 수수료는 2028년부터 도입되며 '국가 미디어 라이선스'로 알려질 것이다.",
+   "originalText": "The British government annnounces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
+   "impactScore": 58,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
     }
    ],
    "tags": [],
@@ -113,6 +456,59 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261215-09edb8a4",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "러시아 탄도미사일 키이우 타격으로 7명 사망",
+   "brief": "키이우 미사일 피습",
+   "place": "키이우",
+   "summary": "우크라이나 키이우가 러시아 탄도미사일 공격을 받아 7명이 사망하고 20명이 부상했습니다.",
+   "details": "러시아의 탄도 미사일이 우크라이나의 키이우를 타격하여 7명이 사망하고 20명이 부상당했습니다.",
+   "originalText": "A Russian ballistic missile strikes Kyiv, Ukraine, killing seven people and wounding 20 others.",
+   "impactScore": 72,
+   "locationName": "키이우",
+   "lat": 50.45,
+   "lng": 30.5233,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 50.45,
+     "lng": 30.5233
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "type": "Press",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261215-2b627ad7",
    "date": "2026-12-15",
    "time": "",
@@ -120,20 +516,18 @@ window.LIVE_NEWS = {
    "type": "conflict",
    "flags": [
     "🇧🇾",
-    "🇷🇺",
-    "🇺🇦"
+    "🇷🇺"
    ],
    "countryCodes": [
     "BY",
-    "RU",
-    "UA"
+    "RU"
    ],
    "primaryCountry": "BY",
-   "title": "러시아와 우크라이나, 벨라루스 호멜에서 포로 500명 교환",
-   "brief": "포로 교환",
+   "title": "러시아와 우크라이나, 벨라루스 호멜에서 포로 교환 실시",
+   "brief": "포로 교환 실시",
    "place": "호멜",
-   "summary": "러시아와 우크라이나가 벨라루스 호멜에서 500명의 포로를 교환했습니다. 이는 전체 3,404명을 대상으로 하는 전쟁 역사상 최대 규모 포로 교환의 1단계입니다.",
-   "details": "러시아와 우크라이나는 벨라루스 호멜에서 500명의 포로를 교환했습니다. 이는 총 3,404명의 포로가 연루된 이번 전쟁 역사상 최대 규모의 포로 교환의 첫 번째 단계의 일환입니다.",
+   "summary": "러시아와 우크라이나가 벨라루스 호멜에서 500명의 포로를 교환했습니다.",
+   "details": "러시아와 우크라이나는 벨라루스 호멜에서 500명의 포로를 교환했다. 이는 총 3,404명의 포로가 연루된 이번 전쟁 역사상 최대 규모의 포로 교환의 첫 번째 단계의 일환이다.",
    "originalText": "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
    "impactScore": 72,
    "locationName": "호멜",
@@ -153,13 +547,6 @@ window.LIVE_NEWS = {
      "flag": "🇷🇺",
      "lat": 59.4247,
      "lng": 103.6441
-    },
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 48.8142,
-     "lng": 31.0832
     }
    ],
    "arcs": [
@@ -626,6 +1013,54 @@ window.LIVE_NEWS = {
      "name": "GMA News",
      "type": "Press",
      "url": "https://www.gmanetwork.com/news/topstories/nation/1012725/napoles-8-others-found-guilty-in-p900-m-malampaya-fund-misuse/story/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-ea6e5441",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇳🇴"
+   ],
+   "countryCodes": [
+    "NO"
+   ],
+   "primaryCountry": "NO",
+   "title": "노르웨이 정치인 살해 루마니아인 체포",
+   "brief": "노르웨이 정치인 살해 체포",
+   "place": "노르웨이",
+   "summary": "반이민 성향의 노르웨이 정치인 살해 사건과 관련해 루마니아인 이주민이 체포되었습니다.",
+   "details": "노르웨이에 거주하는 한 루마니아인 이주민이 반이민 성향의 진보당 소속 62세 노르웨이 정치인이자 지역 의원인 Leif Tore Haukas 살해와 관련하여 체포되었습니다.",
+   "originalText": "A Romanian immigrant residing in Norway is arrested in connection to the killing of 62-year-old Norwegian politician and local councillor Leif Tore Haukås, who was a member of the anti-immigration Progress Party.",
+   "impactScore": 45,
+   "locationName": "노르웨이",
+   "lat": 64.6322,
+   "lng": 18.1427,
+   "parties": [
+    {
+     "code": "NO",
+     "name": "노르웨이",
+     "flag": "🇳🇴",
+     "lat": 64.6322,
+     "lng": 18.1427
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "Aftenposten {{small|in Norwegian}}",
+     "type": "Press",
+     "url": "https://www.aftenposten.no/norge/i/QrxxW8/leif-tore-haukaas-62-ble-drept-i-sveio-bekrefter-politiet/"
     }
    ],
    "tags": [],
@@ -1950,6 +2385,59 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261212-2ad3999e",
+   "date": "2026-12-12",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 하비간지구 마을 충돌로 2명 사망",
+   "brief": "마을 충돌로 2명 사망",
+   "place": "하비간지구",
+   "summary": "방글라데시 하비간지구에서 두 라이벌 그룹의 충돌로 최소 2명이 사망하고 50여 명이 부상당했습니다.",
+   "details": "방글라데시 하비간지구 나비간지우파질라에서 지역 패권과 마을 모스크 위원회 통제를 둘러싼 두 라이벌 그룹 간의 충돌로 최소 2명이 사망하고 50명 이상이 부상당했으며, 이후 방화와 반달리즘이 발생했습니다.",
+   "originalText": "At least two people are killed and more than 50 others are injured in clashes between two rival groups over local dominance and control of a village mosque committee in Nabiganj Upazila, Habiganj District, Bangladesh, triggering further arson and vandalism.",
+   "impactScore": 72,
+   "locationName": "하비간지구",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/news/another-man-dies-after-mosque-committee-control-dispute-habiganj-4362371"
+    },
+    {
+     "name": "The Daily Star 2",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/man-killed-clash-habiganj-4359136"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261212-2b97ad5d",
    "date": "2026-12-12",
    "time": "",
@@ -2506,26 +2994,24 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261211-11a3209e",
+   "id": "wiki-20261211-2d7d0313",
    "date": "2026-12-11",
    "time": "",
    "category": "other",
    "type": "other",
    "flags": [
-    "🇺🇦",
-    "🇷🇺"
+    "🇺🇦"
    ],
    "countryCodes": [
-    "UA",
-    "RU"
+    "UA"
    ],
    "primaryCountry": "UA",
    "title": "우크라이나 자포리자서 버스 공습으로 25명 사망",
    "brief": "자포리자 버스 공습",
    "place": "자포리자",
    "summary": "우크라이나 자포리자에서 러시아의 버스 공습으로 25명이 사망했습니다.",
-   "details": "러시아의 버스 공습이 우크라이나 자포리자에서 발생하여 25명이 사망했습니다.",
-   "originalText": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+   "details": "우크라이나 자포리자에서 러시아의 두 대의 버스에 대한 공습으로 25명이 사망했습니다.",
+   "originalText": "Russian airstrikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
    "impactScore": 45,
    "locationName": "자포리자",
    "lat": 47.85,
@@ -2537,30 +3023,9 @@ window.LIVE_NEWS = {
      "flag": "🇺🇦",
      "lat": 47.85,
      "lng": 35.1175
-    },
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 59.4247,
-     "lng": 103.6441
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261211-11a3209e",
-     "startLat": 59.4247,
-     "startLng": 103.6441,
-     "endLat": 47.85,
-     "endLng": 35.1175,
-     "sourceName": "러시아",
-     "targetName": "우크라이나",
-     "sourceFlag": "🇷🇺",
-     "targetFlag": "🇺🇦",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -2625,7 +3090,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261211-9d6e4429",
+   "id": "wiki-20261211-9a522867",
    "date": "2026-12-11",
    "time": "",
    "category": "other",
@@ -2637,12 +3102,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미군, 태평양서 마약 밀매 연루 소형 선박 공습",
-   "brief": "미군 선박 공습",
+   "title": "미군, 태평양서 마약 연루 소형 선박 미사일 공격",
+   "brief": "미군의 선박 공격",
    "place": "태평양",
-   "summary": "미국 군경이 태평양에서 마약 밀매 연루 의혹 소형 선박을 공습해 탑승자 2명이 사망했습니다.",
-   "details": "미국 군대가 태평양에서 마약 밀매와 연관된 것으로 알려진 소형 선박을 상대로 공습을 감행하여 승선 중이던 두 사람이 사망했습니다.",
-   "originalText": "The United States military launches an airstrike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
+   "summary": "미군이 태평양에서 마약 밀매 연루 의혹 선박을 미사일로 공격해 2명이 사망했습니다.",
+   "details": "미군이 태평양에서 마약 밀매와 연관된 것으로 알려진 소형 선박을 향해 미사일 공습을 감행하여, 탑승자 2명이 사망했습니다.",
+   "originalText": "The American military launches a missile strike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
    "impactScore": 45,
    "locationName": "태평양",
    "lat": 37.2345,
@@ -2673,38 +3138,29 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261211-b61147e1",
+   "id": "wiki-20261211-3b8698dd",
    "date": "2026-12-11",
    "time": "",
    "category": "other",
    "type": "other",
    "flags": [
-    "🇮🇱",
     "🇵🇸"
    ],
    "countryCodes": [
-    "IL",
     "PS"
    ],
-   "primaryCountry": "IL",
-   "title": "가자지구 이스라엘 공습으로 8명 사망",
+   "primaryCountry": "PS",
+   "title": "가자지구 이스라엘군 공격으로 8명 사망",
    "brief": "가자지구 공습",
    "place": "가자지구",
-   "summary": "이스라엘의 가자지구 공격으로 8명이 사망하고 18명이 부상당했습니다.",
-   "details": "이스라엘의 공격으로 가자지구에서 8명이 사망하고 18명이 부상했습니다.",
-   "originalText": "Israeli attacks kill eight people and injure 18 others in Gaza.",
+   "summary": "이스라엘군의 가자지구 공격으로 8명이 사망하고 18명이 부상당했습니다.",
+   "details": "이스라엘군의 가자지구 공격으로 8명이 사망하고 18명이 부상당했습니다.",
+   "originalText": "Israeli military attacks kill eight people and injure 18 others in Gaza.",
    "impactScore": 45,
    "locationName": "가자지구",
-   "lat": 31.3894,
-   "lng": 35.0509,
+   "lat": 31.943,
+   "lng": 35.2365,
    "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    },
     {
      "code": "PS",
      "name": "팔레스타인",
@@ -2713,21 +3169,7 @@ window.LIVE_NEWS = {
      "lng": 35.2365
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261211-b61147e1",
-     "startLat": 31.943,
-     "startLng": 35.2365,
-     "endLat": 31.3894,
-     "endLng": 35.0509,
-     "sourceName": "팔레스타인",
-     "targetName": "이스라엘",
-     "sourceFlag": "🇵🇸",
-     "targetFlag": "🇮🇱",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
