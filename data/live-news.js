@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-16T18:05:10+00:00",
+ "updatedAt": "2026-12-17T00:17:56+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,276 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261217-3924128b",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇰🇷"
+   ],
+   "countryCodes": [
+    "KR"
+   ],
+   "primaryCountry": "KR",
+   "title": "아시아나항공, 마지막 운항 후 대한항공과 합병",
+   "brief": "아시아나항공 합병",
+   "place": "대한민국",
+   "summary": "아시아나항공이 마지막 비행을 마친 후 대한항공과 합병한다.",
+   "details": "아시아나항공이 마지막 비행을 마친 후 대한항공과 합병한다.",
+   "originalText": "Asiana Airlines merges with Korean Air after taking its final flight.",
+   "impactScore": 58,
+   "locationName": "대한민국",
+   "lat": 36.5011,
+   "lng": 127.7929,
+   "parties": [
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 36.5011,
+     "lng": 127.7929
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Yonhap",
+     "type": "Press",
+     "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-931f1b6f",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇴🇲",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "OM",
+    "IR"
+   ],
+   "primaryCountry": "OM",
+   "title": "호르무즈 해협서 유조선 4척 기뢰 충돌",
+   "brief": "유조선 기뢰 충돌 폭발",
+   "place": "호르무즈 해협",
+   "summary": "이슬람 혁명 수비대 해군은 호르무즈 해협에서 유조선 4척이 기뢰와 충돌해 폭발을 겪었다고 밝혔다.",
+   "details": "이슬람 혁명 수비대 해군은 네 척의 유조선이 호르무즈 해협에서 해군 기뢰에 부딪힌 후 폭발을 겪었다고 밝혔다.",
+   "originalText": "Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines.",
+   "impactScore": 72,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
+   "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-931f1b6f",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 26.6,
+     "endLng": 56.5,
+     "sourceName": "이란",
+     "targetName": "오만",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇴🇲",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/5xvref?update=5252207"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-26f993dd",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪",
+    "🇩🇯"
+   ],
+   "countryCodes": [
+    "YE",
+    "DJ"
+   ],
+   "primaryCountry": "YE",
+   "title": "지부티 인근 유조선 피격으로 다수 선원 사망",
+   "brief": "유조선 피격 선원 사망",
+   "place": "지부티",
+   "summary": "지부티 인근 바브엘만데브 해협 부근에서 유조선이 미상의 발사체 공격을 받아 여러 명의 선원이 사망했습니다.",
+   "details": "바브엘만데브 해협 인근 지부티 앞바다에서 미상의 발사체에 의해 유조선이 공격을 받아 여러 명의 선원이 사망했습니다.",
+   "originalText": "Multiple seafarers are killed during an attack on a tanker off Djibouti, near the Strait of Bab al-Mandab, by unknown projectiles.",
+   "impactScore": 72,
+   "locationName": "지부티",
+   "lat": 12.5833,
+   "lng": 43.3333,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 12.5833,
+     "lng": 43.3333
+    },
+    {
+     "code": "DJ",
+     "name": "지부티",
+     "flag": "🇩🇯",
+     "lat": 11.8133,
+     "lng": 42.4898
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-26f993dd",
+     "startLat": 11.8133,
+     "startLng": 42.4898,
+     "endLat": 12.5833,
+     "endLng": 43.3333,
+     "sourceName": "지부티",
+     "targetName": "예멘",
+     "sourceFlag": "🇩🇯",
+     "targetFlag": "🇾🇪",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/5xvref?update=5252276"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-f3f84c78",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧",
+    "🇳🇵",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "LB",
+    "NP",
+    "IL"
+   ],
+   "primaryCountry": "LB",
+   "title": "이스라엘 포격으로 네팔 유엔 평화유지군 4명 사망",
+   "brief": "네팔 평화유지군 피격",
+   "place": "헤르몬산",
+   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격을 받아 네팔 평화유지군 4명이 사망하고 15명이 부상했습니다.",
+   "details": "이스라엘의 포탄이 헤르몬산 인근의 유엔 초소를 타격하면서 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다.",
+   "originalText": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
+   "impactScore": 72,
+   "locationName": "헤르몬산",
+   "lat": 33.4161,
+   "lng": 35.8575,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.4161,
+     "lng": 35.8575
+    },
+    {
+     "code": "NP",
+     "name": "네팔",
+     "flag": "🇳🇵",
+     "lat": 28.4103,
+     "lng": 84.1316
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-f3f84c78",
+     "startLat": 28.4103,
+     "startLng": 84.1316,
+     "endLat": 33.4161,
+     "endLng": 35.8575,
+     "sourceName": "네팔",
+     "targetName": "레바논",
+     "sourceFlag": "🇳🇵",
+     "targetFlag": "🇱🇧",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Ynet News",
+     "type": "Press",
+     "url": "https://www.ynetnews.com/article/hyej11xez7g"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261216-dbee1871",
    "date": "2026-12-16",
@@ -54,86 +324,6 @@ window.LIVE_NEWS = {
      "name": "The Business Standard",
      "type": "Press",
      "url": "https://www.tbsnews.net/bangladesh/least-15-workers-injured-armed-attack-bandarbans-lama-1634976"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-b2fb0b9c",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧",
-    "🇳🇵",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "LB",
-    "NP",
-    "IL"
-   ],
-   "primaryCountry": "LB",
-   "title": "이스라엘 포격으로 네팔 유엔 평화유지군 사망",
-   "brief": "유엔 초소 피격",
-   "place": "헤르몬산",
-   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격을 받아 네팔 평화유지군 2명이 숨지고 15명이 다쳤습니다.",
-   "details": "이스라엘의 포격이 헤르몬산 인근의 유엔 초소를 타격하면서 2명의 네팔인 유엔 평화유지군이 사망하고 15명이 부상을 입었습니다.",
-   "originalText": "Two Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after Israeli artillery fire strikes a UN post near Mount Hermon.",
-   "impactScore": 72,
-   "locationName": "헤르몬산",
-   "lat": 33.4161,
-   "lng": 35.8575,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.4161,
-     "lng": 35.8575
-    },
-    {
-     "code": "NP",
-     "name": "네팔",
-     "flag": "🇳🇵",
-     "lat": 28.4103,
-     "lng": 84.1316
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-b2fb0b9c",
-     "startLat": 28.4103,
-     "startLng": 84.1316,
-     "endLat": 33.4161,
-     "endLng": 35.8575,
-     "sourceName": "네팔",
-     "targetName": "레바논",
-     "sourceFlag": "🇳🇵",
-     "targetFlag": "🇱🇧",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Ynet News",
-     "type": "Press",
-     "url": "https://www.ynetnews.com/article/hyej11xez7g"
     }
    ],
    "tags": [],
@@ -307,6 +497,102 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261216-3b2f0767",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "텍사스 휴스턴 인근 화학단지 화재 및 폭발",
+   "brief": "휴스턴 공장 화재",
+   "place": "휴스턴",
+   "summary": "미국 텍사스주 휴스턴 인근의 LyondellBasell Channelview Complex에서 산업용 화재와 폭발이 발생했습니다.",
+   "details": "미국 텍사스주 휴스턴 인근의 LyondellBasell Channelview Complex에서 산업용 화재와 폭발이 발생했습니다.",
+   "originalText": "An industrial fire and explosion occurs at the LyondellBasell Channelview Complex near Houston, Texas.",
+   "impactScore": 68,
+   "locationName": "휴스턴",
+   "lat": 29.7567,
+   "lng": -95.3653,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 29.7567,
+     "lng": -95.3653
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Bloomberg",
+     "type": "Press",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-85622502",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇰🇪"
+   ],
+   "countryCodes": [
+    "KE"
+   ],
+   "primaryCountry": "KE",
+   "title": "케냐 하마 고기 섭취로 탄저병 발생, 5명 사망",
+   "brief": "케냐 탄저병 발생",
+   "place": "케냐",
+   "summary": "케냐에서 오염된 하마 고기를 먹고 5명이 숨지고 23명이 입원했으며 약 1,456명이 노출되었습니다.",
+   "details": "케냐 보건 당국은 동물탄저에 오염된 하마 고기를 섭취한 후 최소 5명이 사망하고 23명이 입원했으며, 약 1,456명이 이 질병에 노출되었다고 보고했습니다.",
+   "originalText": "Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming anthrax-contaminated hippopotamus meat, with approximately 1,456 people exposed to the disease.",
+   "impactScore": 68,
+   "locationName": "케냐",
+   "lat": 0.4146,
+   "lng": 37.8743,
+   "parties": [
+    {
+     "code": "KE",
+     "name": "케냐",
+     "flag": "🇰🇪",
+     "lat": 0.4146,
+     "lng": 37.8743
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261216-e77fa69b",
    "date": "2026-12-16",
    "time": "",
@@ -355,7 +641,78 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261216-da00897f",
+   "id": "wiki-20261216-122ca034",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇧🇪",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BE",
+    "IN"
+   ],
+   "primaryCountry": "BE",
+   "title": "인도와 유럽 연합, 자유무역협정 체결",
+   "brief": "인도-EU FTA 체결",
+   "place": "브뤼셀",
+   "summary": "인도와 유럽 연합이 벨기에 브뤼셀에서 약 20년의 협상 끝에 자유무역협정을 체결했습니다.",
+   "details": "인도와 유럽 연합이 거의 20년에 걸친 협상 끝에 벨기에 브뤼셀에서 자유무역협정을 체결했다.",
+   "originalText": "India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
+   "impactScore": 58,
+   "locationName": "브뤼셀",
+   "lat": 50.8467,
+   "lng": 4.3525,
+   "parties": [
+    {
+     "code": "BE",
+     "name": "벨기에",
+     "flag": "🇧🇪",
+     "lat": 50.8467,
+     "lng": 4.3525
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-122ca034",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 50.8467,
+     "endLng": 4.3525,
+     "sourceName": "인도",
+     "targetName": "벨기에",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇪",
+     "label": "자유무역",
+     "relationType": "자유무역"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-a4c016d6",
    "date": "2026-12-16",
    "time": "",
    "category": "trade",
@@ -367,12 +724,12 @@ window.LIVE_NEWS = {
     "GB"
    ],
    "primaryCountry": "GB",
-   "title": "영국, TV 수신료 폐지하고 150파운드 부과",
-   "brief": "영국 수신료 제도 개편",
+   "title": "영국, 2028년부터 TV 수신료 폐지 및 150파운드 부과",
+   "brief": "수신료 개편",
    "place": "영국",
-   "summary": "영국 정부는 2028년부터 180파운드의 TV 수신료를 폐지하고 모든 가구에 150파운드의 보편적 부담금을 부과한다.",
-   "details": "영국 정부는 180파운드의 텔레비전 수신료 징수제가 텔레비전 소유 여부와 관계없이 모든 가구에 부과되는 150파운드의 보편적 부담금으로 대체될 것이라고 발표했다. 문화부 장관 리사 낸디에 따르면 이 새로운 수수료는 2028년부터 도입되며 '국가 미디어 라이선스'로 알려질 것이다.",
-   "originalText": "The British government annnounces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
+   "summary": "영국 정부는 2028년부터 기존 TV 수신료를 폐지하고 모든 가구에 150파운드의 수수료를 부과할 예정입니다.",
+   "details": "영국 정부는 180파운드의 텔레비전 수신료 징수제가 텔레비전 소유 여부와 관계없이 모든 가구에 부과되는 150파운드의 보편적 부담금으로 대체될 것이라고 발표했습니다. 문화부 장관 리사 낸디에 따르면 2028년부터 도입되는 이 새로운 수수료는 \"국립 미디어 라이선스\"로 알려질 것입니다.",
+   "originalText": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
    "impactScore": 58,
    "locationName": "영국",
    "lat": 54.2975,
@@ -1013,6 +1370,104 @@ window.LIVE_NEWS = {
      "name": "GMA News",
      "type": "Press",
      "url": "https://www.gmanetwork.com/news/topstories/nation/1012725/napoles-8-others-found-guilty-in-p900-m-malampaya-fund-misuse/story/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-ccd04ade",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇺",
+    "🇻🇦"
+   ],
+   "countryCodes": [
+    "CU",
+    "VA"
+   ],
+   "primaryCountry": "CU",
+   "title": "쿠바 정부, 바티칸과 합의로 수감자 709명 사면",
+   "brief": "쿠바, 수감자 사면",
+   "place": "쿠바",
+   "summary": "쿠바 정부가 바티칸 시국과의 합의를 통해 709명의 수감자를 사면한다고 발표했습니다.",
+   "details": "쿠바 정부는 바티칸 시국과의 합의에 따라 709명의 수감자에 대한 사면을 발표했다. 인권 단체 큐바렉스는 정치적 이유나 반정부 시위 참여로 투옥되었던 14명의 석방을 확인했다.",
+   "originalText": "The Cuban government announces presidential pardons for 709 prisoners under an agreement with Vatican City. Human rights organization Cubalex confirms the release of 14 people imprisoned for political reasons or participation in anti-government demonstrations.",
+   "impactScore": 45,
+   "locationName": "쿠바",
+   "lat": 21.522,
+   "lng": -79.5765,
+   "parties": [
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 21.522,
+     "lng": -79.5765
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/cuba-pardons-over-700-prisoners-including-political-detainees"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-f74fdecc",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미네소타주 검찰, 미니애폴리스 관세국경보호청 직원 기소",
+   "brief": "관세국경보호청 직원 기소",
+   "place": "미니애폴리스",
+   "summary": "미국 미네소타주 검찰이 미니애폴리스에서 알렉스 프레티를 살해한 혐의를 받는 미국 관세국경보호청 직원을 기소했습니다.",
+   "details": "미국의 주 미네소타의 검찰은 미니애폴리스에서 알렉스 프레티를 살해한 혐의를 받는 미국 관세국경보호청 직원을 기소했습니다.",
+   "originalText": "Prosecutors in the U.S. state of Minnesota charge the U.S. Customs and Border Protection officer accused of killing Alex Pretti in Minneapolis.",
+   "impactScore": 45,
+   "locationName": "미니애폴리스",
+   "lat": 46,
+   "lng": -94,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 46,
+     "lng": -94
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
     }
    ],
    "tags": [],
@@ -3372,550 +3827,6 @@ window.LIVE_NEWS = {
      "name": "AFP via France 24",
      "type": "Press",
      "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-a81627dc",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 파브나구 충돌로 1명 사망",
-   "brief": "방글라데시 충돌 사망",
-   "place": "파브나구",
-   "summary": "방글라데시 파브나구에서 이권 다툼으로 총격전이 벌어져 1명이 사망하고 차량과 주택이 방화 및 약탈당했습니다.",
-   "details": "방글라데시 파브나구 이시와르디우파질라에서 지역 모래 사업을 둘러싼 방글라데시 민족주의당, 자마트에이슬람, 아와미 연맹 지지 세력 간의 총격전 이후 Jubodal 지도자가 총에 맞아 숨졌습니다. 또한 자마트에이슬람 지도자들의 차량 여러 대와 주택 4채가 약탈당하고 불에 탔습니다.",
-   "originalText": "A Jubodal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
-   "impactScore": 72,
-   "locationName": "파브나구",
-   "lat": 24.15,
-   "lng": 89.0667,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.15,
-     "lng": 89.0667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "The Daily Observer",
-     "type": "Press",
-     "url": "https://observerbd.com/news/612590"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-9138a831",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "PS"
-   ],
-   "primaryCountry": "PS",
-   "title": "가자지구 폭우 속 건물 붕괴로 어린이 포함 3명 사망",
-   "brief": "가자지구 건물 붕괴",
-   "place": "가자",
-   "summary": "가자시티에서 폭우 중 건물 두 채가 붕괴해 어린이를 포함한 팔레스타인인 3명이 숨지고 40여 명이 구조되었습니다.",
-   "details": "폭우 속에서 가자시티의 건물 두 채가 붕괴되면서 어린이를 포함해 팔레스타인인 3명이 사망하고 40여 명이 구조되었습니다.",
-   "originalText": "Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.",
-   "impactScore": 68,
-   "locationName": "가자",
-   "lat": 31.5075,
-   "lng": 34.4597,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.5075,
-     "lng": 34.4597
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://aje.news/kmds9h?update=5230940"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-995edcea",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇧🇷",
-    "🇧🇴"
-   ],
-   "countryCodes": [
-    "BR",
-    "BO"
-   ],
-   "primaryCountry": "BR",
-   "title": "마투그로수주, 판타나우에 재규어 자연보전지역 조성",
-   "brief": "재규어 자연보전지역 조성",
-   "place": "마투그로수주",
-   "summary": "브라질 마투그로수주가 판타나우 습지에 재규어 자연보전지역을 세워 볼리비아와 브라질을 잇는 생태통로를 형성했다.",
-   "details": "브라질의 주 마투그로수주는 판타나우 습지에 재규어 자연보전지역을 설립하여 기존 보호구역들을 연결함으로써 볼리비아와 브라질 사이에 350만 헥타르 규모의 생태통로를 형성했다.",
-   "originalText": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
-   "impactScore": 68,
-   "locationName": "마투그로수주",
-   "lat": -15.5667,
-   "lng": -56.075,
-   "parties": [
-    {
-     "code": "BR",
-     "name": "브라질",
-     "flag": "🇧🇷",
-     "lat": -15.5667,
-     "lng": -56.075
-    },
-    {
-     "code": "BO",
-     "name": "볼리비아",
-     "flag": "🇧🇴",
-     "lat": -16.3175,
-     "lng": -63.5444
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261210-995edcea",
-     "startLat": -16.3175,
-     "startLng": -63.5444,
-     "endLat": -15.5667,
-     "endLng": -56.075,
-     "sourceName": "볼리비아",
-     "targetName": "브라질",
-     "sourceFlag": "🇧🇴",
-     "targetFlag": "🇧🇷",
-     "label": "국경 생태 협력",
-     "relationType": "국경 생태 협력"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/new-brazil-jaguar-reserve-secures-key-wildlife-corridor-bolivia"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/new-giant-reserve-unveiled-protect-jaguar-habitat-brazil-2026-12-10/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-49e5c0c4",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇬🇧",
-    "🇪🇷"
-   ],
-   "countryCodes": [
-    "GB",
-    "ER"
-   ],
-   "primaryCountry": "GB",
-   "title": "영국, 에리트리아 국적자 입국 금지",
-   "brief": "에리트리아인 입국 금지",
-   "place": "영국",
-   "summary": "영국 내무장관 샤바나 마흐무드가 에리트리아 국적자의 입국을 금지했다. 에리트리아 정부가 실패한 망명 신청자들의 송환을 거부했기 때문이다.",
-   "details": "영국의 내무장관 Shabana Mahmood는 에리트리아 정부가 실패한 망명 신청자들을 다시 받아들이는 것을 거부한 후 에리트리아 국적자들의 영국 입국을 금지했습니다.",
-   "originalText": "British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
-   "impactScore": 62,
-   "locationName": "영국",
-   "lat": 54.2975,
-   "lng": -2.2342,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 54.2975,
-     "lng": -2.2342
-    },
-    {
-     "code": "ER",
-     "name": "에리트리아",
-     "flag": "🇪🇷",
-     "lat": 15.2269,
-     "lng": 39.7022
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261210-49e5c0c4",
-     "startLat": 15.2269,
-     "startLng": 39.7022,
-     "endLat": 54.2975,
-     "endLng": -2.2342,
-     "sourceName": "에리트리아",
-     "targetName": "영국",
-     "sourceFlag": "🇪🇷",
-     "targetFlag": "🇬🇧",
-     "label": "외교 갈등",
-     "relationType": "외교 갈등"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://edition.cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-9aa80a0a",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "가디 아이젠코트, 이스라엘 총리 당선",
-   "brief": "이스라엘 총리 선출",
-   "place": "이스라엘",
-   "summary": "크네세트가 가디 아이젠코트를 이스라엘 총리로 인준하여 베냐민 네타냐후를 축출했다.",
-   "details": "크네세트가 찬성 58표, 반대 50표, 기권 11표, 출석 1표로 가디 아이젠코트를 이스라엘의 총리로 인준하여 베냐민 네타냐후를 축출했다.",
-   "originalText": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
-   "impactScore": 62,
-   "locationName": "이스라엘",
-   "lat": 31.7767,
-   "lng": 35.2053,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.7767,
-     "lng": 35.2053
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261210-9aa80a0a",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.7767,
-     "endLng": 35.2053,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "정권 교체",
-     "relationType": "정권 교체"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-418b0beb",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇦",
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "CA",
-    "US"
-   ],
-   "primaryCountry": "CA",
-   "title": "캐나다, 첫 해외 정보기관 설립 발표",
-   "brief": "해외 정보기관 설립",
-   "place": "캐나다",
-   "summary": "캐나다는 미국의 중앙정보국에 대한 의존도를 줄이기 위해 첫 해외 정보기관을 설립한다고 발표했습니다.",
-   "details": "캐나다 총리 마크 카니는 캐나다의 첫 해외 정보기관 설립을 발표하며, 지정학 및 경제 문제에 대한 해외 정보 수집을 위해 캐나다 안보정보청의 임무를 확대하고 미국의 중앙정보국에 대한 의존도를 줄이겠다고 밝혔습니다.",
-   "originalText": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
-   "impactScore": 62,
-   "locationName": "캐나다",
-   "lat": 45.4374,
-   "lng": -75.6139,
-   "parties": [
-    {
-     "code": "CA",
-     "name": "캐나다",
-     "flag": "🇨🇦",
-     "lat": 45.4374,
-     "lng": -75.6139
-    },
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261210-418b0beb",
-     "startLat": 37.2345,
-     "startLng": -95.8259,
-     "endLat": 45.4374,
-     "endLng": -75.6139,
-     "sourceName": "미국",
-     "targetName": "캐나다",
-     "sourceFlag": "🇺🇸",
-     "targetFlag": "🇨🇦",
-     "label": "정보 협력",
-     "relationType": "정보 협력"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-bae9965e",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇰🇷"
-   ],
-   "countryCodes": [
-    "KR"
-   ],
-   "primaryCountry": "KR",
-   "title": "대한민국 국회, 조희대 대법원장 탄핵소추안 가결",
-   "brief": "조희대 대법원장 탄핵",
-   "place": "대한민국",
-   "summary": "대한민국 국회가 12.3 내란 당시 사법권 독립 미보호 등의 이유로 조희대 대법원장 탄핵소추안을 가결했습니다.",
-   "details": "대한민국 국회는 2024년 계엄 사태 당시 사법권의 독립을 지키지 못한 점과 당시 대선 후보이자 현직 대통령인 이재명에 대한 선거법 사건 처리 관련 의혹 등 다양한 혐의를 이유로 대한민국 대법원장 조희대에 대한 탄핵소추안을 169대 4로 가결했습니다.",
-   "originalText": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate and incumbent president Lee Jae Myung.",
-   "impactScore": 62,
-   "locationName": "대한민국",
-   "lat": 37.4922,
-   "lng": 127.0052,
-   "parties": [
-    {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 37.4922,
-     "lng": 127.0052
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "AFP via RFI",
-     "type": "Press",
-     "url": "https://www.rfi.fr/en/international-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first"
-    },
-    {
-     "name": "The Korea Herald",
-     "type": "Press",
-     "url": "https://www.koreaherald.com/article/10966022"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-ad1ddeba",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "더 게임 어워즈 2026: 그랜드 테프트 오토 VI 8관왕",
-   "brief": "GTA VI 8관왕",
-   "place": "로스앤젤레스",
-   "summary": "미국 로스앤젤레스에서 열린 더 게임 어워드 2026에서 록스타 게임스의 그랜드 테프트 오토 VI가 올해의 게임을 포함해 8개 상을 받았습니다.",
-   "details": "더 게임 어워드는 미국 캘리포니아주 로스앤젤레스의 피콕 시어터에서 개최되었으며, 록스타 게임스의 그랜드 테프트 오토 VI가 9개 부문 후보에 올라 올해의 게임을 포함해 8개의 상을 수상했습니다.",
-   "originalText": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
-   "impactScore": 45,
-   "locationName": "로스앤젤레스",
-   "lat": 34.0444,
-   "lng": -118.2675,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 34.0444,
-     "lng": -118.2675
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261210-385f0dcc",
-   "date": "2026-12-10",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇬🇧"
-   ],
-   "countryCodes": [
-    "GB"
-   ],
-   "primaryCountry": "GB",
-   "title": "세계 최고령자 에델 카터럼 별세",
-   "brief": "최고령자 변경",
-   "place": "영국",
-   "summary": "영국의 에델 카터럼이 117세의 나이로 별세하며 미국의 나오미 화이트헤드가 세계 최고령자가 되었습니다.",
-   "details": "영국의 여성 에델 카터럼이 117세의 나이로 사망하면서 미국의 여성 나오미 화이트헤드가 가장 나이가 많은 생존 인물이 되었습니다.",
-   "originalText": "English woman Ethel Caterham dies at age 117, making American woman Naomi Whitehead the oldest living person.",
-   "impactScore": 45,
-   "locationName": "영국",
-   "lat": 54.2975,
-   "lng": -2.2342,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 54.2975,
-     "lng": -2.2342
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_10"
-    },
-    {
-     "name": "AFP via Al Arabiya",
-     "type": "Press",
-     "url": "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117"
-    },
-    {
-     "name": "CBS News",
-     "type": "Press",
-     "url": "https://www.cbsnews.com/pittsburgh/news/mercer-county-woman-named-oldest-living-person-on-earth/"
     }
    ],
    "tags": [],
