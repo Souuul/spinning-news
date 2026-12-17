@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-17T07:22:30+00:00",
+ "updatedAt": "2026-12-17T15:11:05+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,60 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261217-3924128b",
+   "id": "wiki-20261217-03d7e794",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "사라 두테르테 필리핀 부통령 직위 해제 및 공직 영구 박탈",
+   "brief": "사라 두테르테 탄핵",
+   "place": "필리핀",
+   "summary": "사라 두테르테 필리핀 부통령이 공직 유죄 판결로 직위에서 해제되고 공직 수행이 영구히 금지되었습니다.",
+   "details": "사라 두테르테 필리핀 부통령은 대중의 신뢰 배반 및 필리핀의 헌법 위반 혐의로 유죄 판결을 받아 직위에서 해제되었으며, 공직 보유가 영구적으로 박탈되었습니다.",
+   "originalText": "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually disqualified from holding public office.",
+   "impactScore": 62,
+   "locationName": "필리핀",
+   "lat": 15.521,
+   "lng": 122.0325,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.521,
+     "lng": 122.0325
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+    },
+    {
+     "name": "Rappler",
+     "type": "Press",
+     "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-8b48a3ab",
    "date": "2026-12-17",
    "time": "",
    "category": "trade",
@@ -25,13 +78,13 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "KR",
    "title": "아시아나항공, 마지막 운항 후 대한항공과 합병",
-   "brief": "아시아나항공 합병",
-   "place": "대한민국",
-   "summary": "아시아나항공이 마지막 비행을 마친 후 대한항공과 합병한다.",
-   "details": "아시아나항공이 마지막 비행을 마친 후 대한항공과 합병한다.",
-   "originalText": "Asiana Airlines merges with Korean Air after taking its final flight.",
+   "brief": "아시아나·대한항공 합병",
+   "place": "한국",
+   "summary": "아시아나항공이 마지막 운항을 마친 후 대한항공과 합병합니다.",
+   "details": "아시아나항공이 마지막 운항을 마친 후 대한항공과 합병합니다.",
+   "originalText": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
    "impactScore": 58,
-   "locationName": "대한민국",
+   "locationName": "한국",
    "lat": 36.5011,
    "lng": 127.7929,
    "parties": [
@@ -211,86 +264,6 @@ window.LIVE_NEWS = {
      "name": "Arab News",
      "type": "Press",
      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-f3f84c78",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧",
-    "🇳🇵",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "LB",
-    "NP",
-    "IL"
-   ],
-   "primaryCountry": "LB",
-   "title": "이스라엘 포격으로 네팔 유엔 평화유지군 4명 사망",
-   "brief": "네팔 평화유지군 피격",
-   "place": "헤르몬산",
-   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격을 받아 네팔 평화유지군 4명이 사망하고 15명이 부상했습니다.",
-   "details": "이스라엘의 포탄이 헤르몬산 인근의 유엔 초소를 타격하면서 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다.",
-   "originalText": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
-   "impactScore": 72,
-   "locationName": "헤르몬산",
-   "lat": 33.4161,
-   "lng": 35.8575,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.4161,
-     "lng": 35.8575
-    },
-    {
-     "code": "NP",
-     "name": "네팔",
-     "flag": "🇳🇵",
-     "lat": 28.4103,
-     "lng": 84.1316
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-f3f84c78",
-     "startLat": 28.4103,
-     "startLng": 84.1316,
-     "endLat": 33.4161,
-     "endLng": 35.8575,
-     "sourceName": "네팔",
-     "targetName": "레바논",
-     "sourceFlag": "🇳🇵",
-     "targetFlag": "🇱🇧",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Ynet News",
-     "type": "Press",
-     "url": "https://www.ynetnews.com/article/hyej11xez7g"
     }
    ],
    "tags": [],
@@ -721,6 +694,54 @@ window.LIVE_NEWS = {
      "name": "The Guardian",
      "type": "Press",
      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-0346c8d2",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇹"
+   ],
+   "countryCodes": [
+    "IT"
+   ],
+   "primaryCountry": "IT",
+   "title": "이탈리아, 13세 미만 소셜미디어 금지",
+   "brief": "소셜미디어 연령 제한",
+   "place": "이탈리아",
+   "summary": "이탈리아는 13세 미만의 소셜미디어 계정을 금지하고, 9개월 내에 연령 인증 시스템 도입을 의무화했습니다.",
+   "details": "이탈리아는 13세 미만의 소셜미디어 계정을 금지하며, 13세와 14세 청소년이 소셜미디어를 이용하려면 부모와 연계된 계정을 사용해야 합니다. 소셜미디어 기업들은 이탈리아에서 계속 운영하기 위해 9개월 이내에 연령 인증 시스템을 도입해야 합니다.",
+   "originalText": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement age verification to continue operating in Italy.",
+   "impactScore": 45,
+   "locationName": "이탈리아",
+   "lat": 42.5121,
+   "lng": 12.6151,
+   "parties": [
+    {
+     "code": "IT",
+     "name": "이탈리아",
+     "flag": "🇮🇹",
+     "lat": 42.5121,
+     "lng": 12.6151
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Reuters via The Straits Times",
+     "type": "Press",
+     "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use"
     }
    ],
    "tags": [],
