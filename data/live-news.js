@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-17T19:47:37+00:00",
+ "updatedAt": "2026-12-17T23:40:35+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,318 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261217-2945a2d3",
+   "id": "wiki-20261217-7837143b",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "이란, 24시간 동안 유조선 최소 8척 공격",
+   "brief": "유조선 최소 8척 공격",
+   "place": "이란",
+   "summary": "이란이 24시간 동안 유조선 최소 8척을 공격했으며 이는 전쟁 발발 이후 하루 기준 최다 기록입니다.",
+   "details": "이란이 24시간 동안 최소 8척의 유조선을 공격했으며 이는 전쟁 발발 이후 하루 기준 가장 많은 수치입니다.",
+   "originalText": "Iran attacks at least eight tankers in 24 hours, the most in a single day since the start of the war.",
+   "impactScore": 72,
+   "locationName": "이란",
+   "lat": 32.3956,
+   "lng": 53.7129,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-c0213b77",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈 주민들, 후티의 도시 포위 해제 촉구 시위",
+   "brief": "타이즈 주민 포위 규탄 시위",
+   "place": "타이즈",
+   "summary": "예멘 타이즈 주민들이 정부의 후티 포위망 해제 실패에 항의하는 시위를 열었다.",
+   "details": "예멘 타이즈의 주민들이 후티에 의한 도시의 포위망을 해제하지 못한 정부의 실패에 항의하여 시위를 벌였다.",
+   "originalText": "Protests are held by residents in Taiz, Yemen, against the government's failure to break the siege of the city by the Houthis.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 13.58,
+   "lng": 44.02,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 13.58,
+     "lng": 44.02
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "The National",
+     "type": "Press",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-a4cd37a9",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇩🇯"
+   ],
+   "countryCodes": [
+    "DJ"
+   ],
+   "primaryCountry": "DJ",
+   "title": "지부티 탱커 피습 후 7명 실종, 수색 구조 작전 중",
+   "brief": "탱커 피습 7명 실종",
+   "place": "지부티",
+   "summary": "탱커 피습으로 7명이 실종되어 지부티 해군과 해경이 프랑스군의 지원을 받아 수색 구조 작전을 벌이고 있습니다.",
+   "details": "지부티 대통령실은 전날 유조선 Lilac에 대한 공격 이후 7명이 실종되었다고 발표했으며, 지부티 해군과 해경이 자국 내 프랑스군의 지원을 받아 수색 및 구조 작전을 벌이고 있다고 밝혔다.",
+   "originalText": "The presidency of Djibouti announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
+   "impactScore": 72,
+   "locationName": "지부티",
+   "lat": 11.8133,
+   "lng": 42.4898,
+   "parties": [
+    {
+     "code": "DJ",
+     "name": "지부티",
+     "flag": "🇩🇯",
+     "lat": 11.8133,
+     "lng": 42.4898
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-53462376",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇲🇱",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "ML",
+    "CN"
+   ],
+   "primaryCountry": "ML",
+   "title": "말리군, 납치된 중국인 광산 노동자 18명 구조",
+   "brief": "중국인 노동자 18명 구조",
+   "place": "부구니",
+   "summary": "말리 군경이 부구니 지역에서 무장단체에 납치된 중국인 광산 노동자 18명을 구조했다고 밝혔습니다.",
+   "details": "말리 군 당국은 부구니 지역의 중국계 광산 두 곳에서 신원 미상의 무장단체에 의해 납치되었던 중국인 광산 노동자 18명을 구조했다고 발표했습니다.",
+   "originalText": "The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region.",
+   "impactScore": 72,
+   "locationName": "부구니",
+   "lat": 11.4167,
+   "lng": -7.4833,
+   "parties": [
+    {
+     "code": "ML",
+     "name": "말리공화국",
+     "flag": "🇲🇱",
+     "lat": 11.4167,
+     "lng": -7.4833
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261217-53462376",
+     "startLat": 36.8706,
+     "startLng": 104.3508,
+     "endLat": 11.4167,
+     "endLng": -7.4833,
+     "sourceName": "중국",
+     "targetName": "말리공화국",
+     "sourceFlag": "🇨🇳",
+     "targetFlag": "🇲🇱",
+     "label": "인질 구조",
+     "relationType": "인질 구조"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-4e44b05e",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇪"
+   ],
+   "countryCodes": [
+    "PE"
+   ],
+   "primaryCountry": "PE",
+   "title": "페루 우앙카벨리카주 폭우 산사태로 13명 사망",
+   "brief": "페루 산사태 사망",
+   "place": "우앙카벨리카주",
+   "summary": "페루 우앙카벨리카주에서 폭우로 인한 산사태가 발생해 최소 13명이 숨지고 12명이 부상했습니다.",
+   "details": "국가시민방위대에 따르면 페루 우앙카벨리카주에서 폭우로 발생한 산사태로 인해 최소 13명이 사망하고 12명이 부상했습니다.",
+   "originalText": "A landslide caused by heavy rain kills at least thirteen people and injures twelve others in Huancavelica, Peru, according to the National Institute of Civil Defence.",
+   "impactScore": 68,
+   "locationName": "우앙카벨리카주",
+   "lat": -13.02,
+   "lng": -75.09,
+   "parties": [
+    {
+     "code": "PE",
+     "name": "페루",
+     "flag": "🇵🇪",
+     "lat": -13.02,
+     "lng": -75.09
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Internazionale",
+     "type": "Press",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-833f47d2",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "가자지구 겨울 폭풍으로 18명 사망",
+   "brief": "가자지구 폭풍 피해",
+   "place": "가자지구",
+   "summary": "가자지구에서 겨울 폭풍으로 인한 홍수로 팔레스타인인 최소 18명이 사망하고 난민 텐트 16만여 개가 파손되었습니다.",
+   "details": "가자지구에서 겨울 폭풍으로 발생한 홍수로 인해 최소 18명의 팔레스타인인이 사망하고 16만 개가 넘는 난민 텐트가 파손되었습니다.",
+   "originalText": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
+   "impactScore": 68,
+   "locationName": "가자지구",
+   "lat": 31.943,
+   "lng": 35.2365,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AA",
+     "type": "Press",
+     "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-261e9934",
    "date": "2026-12-17",
    "time": "",
    "category": "crisis",
@@ -24,12 +335,12 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "IN",
-   "title": "인도 아산솔 석탄 광산 폭발 사고 사망자 33명으로 증가",
-   "brief": "광산 폭발 사망자 33명",
+   "title": "인도 아산솔 탄광 폭발 사고 사망자 33명으로 증가",
+   "brief": "탄광 폭발 사망자 증가",
    "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 석탄 광산에서 시신 15구가 추가로 발견되어 일요일 폭발 사고 사망자가 33명으로 늘었습니다.",
-   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 치나쿠리 석탄 광산 내부에서 15구의 시신을 추가로 수색하여 일요일 폭발 사고로 인한 사망자 수를 33명으로 늘렸습니다.",
-   "originalText": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
+   "summary": "인도 서벵골주 아산솔의 한 탄광에서 시신 15구가 추가로 발견되어 일요일 폭발 사고의 사망자가 33명으로 늘었습니다.",
+   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 한 탄광 내부에서 15구의 시신을 추가로 수습했으며, 이로써 일요일 발생한 폭발 사고의 사망자는 33명으로 늘어났습니다.",
+   "originalText": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
    "impactScore": 68,
    "locationName": "아산솔",
    "lat": 23.68,
@@ -54,6 +365,54 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-d88714b8",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "영국 총리 앤디 버넘, 상원 폐지 및 선출직 원로원 추진",
+   "brief": "상원 폐지 및 선출직 추진",
+   "place": "영국",
+   "summary": "영국 총리 앤디 버넘이 700년 된 비선출 상원을 선출직 원로원으로 대체하는 방안을 발표했습니다.",
+   "details": "영국 총리 앤디 버넘이 700년 역사의 비선출 영국 상원을 선출직 원로원으로 대체하는 제안을 발표했습니다.",
+   "originalText": "British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+   "impactScore": 62,
+   "locationName": "영국",
+   "lat": 51.4988,
+   "lng": -0.1249,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 51.4988,
+     "lng": -0.1249
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
     }
    ],
    "tags": [],
@@ -157,7 +516,7 @@ window.LIVE_NEWS = {
      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
     },
     {
-     "name": "Korean Air Newsroom",
+     "name": "Korean Air Newsroom {{small|in Korean}}",
      "type": "Press",
      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
     },
@@ -242,6 +601,125 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261217-72012e9e",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 전력망 붕괴로 전국적 대정전 발생",
+   "brief": "전국적 대정전 발생",
+   "place": "나이지리아",
+   "summary": "나이지리아의 국가 전력망이 실패하면서 전국에 대규모 정전 사태가 발생했습니다.",
+   "details": "나이지리아는 국가 전력망의 실패로 인해 전국에 걸쳐 대규모의 광범위한 정전을 겪었습니다.",
+   "originalText": "Nigeria experiences a major widespread power outage across the country following the failure of the national power grid.",
+   "impactScore": 58,
+   "locationName": "나이지리아",
+   "lat": 9.0533,
+   "lng": 8.6344,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 9.0533,
+     "lng": 8.6344
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-08f40c5c",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇬🇧",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "GB",
+    "IR"
+   ],
+   "primaryCountry": "GB",
+   "title": "이란 기자를 사찰한 이란인 2명, 영국 법원서 실형 선고",
+   "brief": "이란 간첩 2명 실형",
+   "place": "런던",
+   "summary": "런던에서 이슬람 혁명 수비대를 위해 이란 인터내셔널 기자들을 사찰한 이란인 2명이 각각 징역 4년과 9년을 선고받았다.",
+   "details": "울리치 크라운 코트는 이슬람 혁명 수비대를 돕기 위해 런던에서 Iran International 기자들을 사찰한 혐의로 유죄 판결을 받은 두 명의 이란 남성에게 각각 4년과 9년의 징역형을 선고했다.",
+   "originalText": "The Woolwich Crown Court sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
+   "impactScore": 45,
+   "locationName": "런던",
+   "lat": 51.4967,
+   "lng": 0.09,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 51.4967,
+     "lng": 0.09
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261217-08f40c5c",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 51.4967,
+     "endLng": 0.09,
+     "sourceName": "이란",
+     "targetName": "영국",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇬🇧",
+     "label": "외교 갈등",
+     "relationType": "외교 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261217-7a2fb0dc",
    "date": "2026-12-17",
    "time": "",
@@ -289,6 +767,77 @@ window.LIVE_NEWS = {
      "name": "BBC News",
      "type": "Press",
      "url": "https://www.bbc.co.uk/news/live/cmgqx40vkwwjt"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-160b9a06",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇶",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IQ",
+    "IR"
+   ],
+   "primaryCountry": "IQ",
+   "title": "이라크 대테러부대, 바그다드 창고서 드론 181대 압수",
+   "brief": "드론 압수",
+   "place": "바그다드",
+   "summary": "이라크 대테러부대가 바그다드의 한 창고에서 친이란 민병대 단속 중 드론 181대 등 군사 장비를 압수했다.",
+   "details": "이라크 대테러부대가 카타이브 헤즈볼라 및 기타 이란 지원을 받는 이라크 민병대에 대한 단속 중에 바그다드의 한 창고에서 181대의 드론과 기타 군사 장비를 압수했다.",
+   "originalText": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias.",
+   "impactScore": 45,
+   "locationName": "바그다드",
+   "lat": 33.3153,
+   "lng": 44.3661,
+   "parties": [
+    {
+     "code": "IQ",
+     "name": "이라크",
+     "flag": "🇮🇶",
+     "lat": 33.3153,
+     "lng": 44.3661
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261217-160b9a06",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 33.3153,
+     "endLng": 44.3661,
+     "sourceName": "이란",
+     "targetName": "이라크",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇮🇶",
+     "label": "민병대 단속",
+     "relationType": "민병대 단속"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Iran International",
+     "type": "Press",
+     "url": "https://www.iranintl.com/en/202612178860"
     }
    ],
    "tags": [],
@@ -366,7 +915,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261216-b915c811",
+   "id": "wiki-20261216-b0239309",
    "date": "2026-12-16",
    "time": "",
    "category": "conflict",
@@ -380,12 +929,12 @@ window.LIVE_NEWS = {
     "DJ"
    ],
    "primaryCountry": "YE",
-   "title": "지부티 해상서 후티 공격으로 유조선 침몰… 4명 실종",
-   "brief": "유조선 침몰과 실종",
+   "title": "지부티 해상서 후티 공격으로 유조선 침몰… 7명 실종",
+   "brief": "유조선 침몰·실종",
    "place": "지부티",
-   "summary": "후티의 공격으로 지부티 인근 해상에서 도미니카 연방 국적 유조선이 침몰하여 선원 4명이 실종되었습니다.",
-   "details": "후티의 소행으로 지목된 공격으로 인해 바브엘만데브 해협 인근의 지부티 앞바다에서 도미니카 연방 국적의 유조선이 침몰하면서 4명의 선원이 실종되었습니다. 지부티 해경이 수색 및 구조 작업을 조율하고 있습니다.",
-   "originalText": "Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
+   "summary": "후티의 공격으로 지부티 인근 해상에서 도미니카 연방 국적 유조선이 침몰해 선원 7명이 실종되었습니다.",
+   "details": "후티의 소행으로 지목된 공격으로 바브엘만데브 해협 인근 지부티 앞바다에서 도미니카 연방 국적 유조선이 침몰하면서 선원 7명이 실종되었습니다. 지부티 해안경비대가 탐색 구조 작전을 조율하고 있습니다.",
+   "originalText": "Seven seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
    "impactScore": 72,
    "locationName": "지부티",
    "lat": 12.5833,
@@ -408,7 +957,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261216-b915c811",
+     "id": "arc-wiki-20261216-b0239309",
      "startLat": 11.8133,
      "startLng": 42.4898,
      "endLat": 12.5833,
@@ -417,8 +966,8 @@ window.LIVE_NEWS = {
      "targetName": "예멘",
      "sourceFlag": "🇩🇯",
      "targetFlag": "🇾🇪",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
+     "label": "피습 사건",
+     "relationType": "피습 사건"
     }
    ],
    "sources": [
@@ -436,6 +985,11 @@ window.LIVE_NEWS = {
      "name": "Arab News",
      "type": "Press",
      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
     }
    ],
    "tags": [],
@@ -955,11 +1509,11 @@ window.LIVE_NEWS = {
     "IT"
    ],
    "primaryCountry": "IT",
-   "title": "이탈리아, 13세 미만 소셜미디어 금지",
-   "brief": "소셜미디어 연령 제한",
+   "title": "이탈리아, 13세 미만 소셜 미디어 금지",
+   "brief": "이탈리아 소셜 미디어 규제",
    "place": "이탈리아",
-   "summary": "이탈리아는 13세 미만의 소셜미디어 계정을 금지하고, 9개월 내에 연령 인증 시스템 도입을 의무화했습니다.",
-   "details": "이탈리아는 13세 미만의 소셜미디어 계정을 금지하며, 13세와 14세 청소년이 소셜미디어를 이용하려면 부모와 연계된 계정을 사용해야 합니다. 소셜미디어 기업들은 이탈리아에서 계속 운영하기 위해 9개월 이내에 연령 인증 시스템을 도입해야 합니다.",
+   "summary": "이탈리아는 13세 미만의 소셜 미디어 계정을 금지하고 9개월 내 연령 인증을 의무화했다.",
+   "details": "이탈리아는 13세 미만의 소셜 미디어 계정을 금지하며, 13세와 14세 이용자는 부모와 연동된 계정을 사용해야 한다. 소셜 미디어 기업들은 이탈리아에서 계속 운영하기 위해 9개월 이내에 연령 인증 시스템을 도입해야 한다.",
    "originalText": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement age verification to continue operating in Italy.",
    "impactScore": 45,
    "locationName": "이탈리아",
