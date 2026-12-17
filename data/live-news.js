@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-17T15:11:05+00:00",
+ "updatedAt": "2026-12-17T19:47:37+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261217-2945a2d3",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 아산솔 석탄 광산 폭발 사고 사망자 33명으로 증가",
+   "brief": "광산 폭발 사망자 33명",
+   "place": "아산솔",
+   "summary": "인도 서벵골주 아산솔의 석탄 광산에서 시신 15구가 추가로 발견되어 일요일 폭발 사고 사망자가 33명으로 늘었습니다.",
+   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 치나쿠리 석탄 광산 내부에서 15구의 시신을 추가로 수색하여 일요일 폭발 사고로 인한 사망자 수를 33명으로 늘렸습니다.",
+   "originalText": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
+   "impactScore": 68,
+   "locationName": "아산솔",
+   "lat": 23.68,
+   "lng": 86.99,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.68,
+     "lng": 86.99
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261217-03d7e794",
    "date": "2026-12-17",
@@ -117,6 +165,130 @@ window.LIVE_NEWS = {
      "name": "NHK",
      "type": "Press",
      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-e92bd684",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇮🇪",
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "IE",
+    "GB"
+   ],
+   "primaryCountry": "IE",
+   "title": "파운드랜드, 마지막 거래로 폐쇄 위기 모면",
+   "brief": "파운드랜드 폐쇄 위기 모면",
+   "place": "영국",
+   "summary": "영국과 아일랜드의 파운드랜드가 마지막 극적 거래로 전면 폐쇄와 1만 500개의 일자리 소실 위기를 모면했습니다.",
+   "details": "영국과 아일랜드의 파운드랜드가 마지막 극적 거래로 전면 폐쇄와 1만 500개의 일자리 소실 위기를 모면했습니다.",
+   "originalText": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
+   "impactScore": 58,
+   "locationName": "영국",
+   "lat": 53,
+   "lng": -8,
+   "parties": [
+    {
+     "code": "IE",
+     "name": "아일랜드",
+     "flag": "🇮🇪",
+     "lat": 53,
+     "lng": -8
+    },
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261217-e92bd684",
+     "startLat": 54.2975,
+     "startLng": -2.2342,
+     "endLat": 53,
+     "endLng": -8,
+     "sourceName": "영국",
+     "targetName": "아일랜드",
+     "sourceFlag": "🇬🇧",
+     "targetFlag": "🇮🇪",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-7a2fb0dc",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 의회, 트럼프 거부권 거부",
+   "brief": "거부권 거부 가결",
+   "place": "미국",
+   "summary": "미국 하원과 상원이 도널드 트럼프의 법안 거부권을 각각 무력화했습니다.",
+   "details": "미국 하원과 미국 상원이 모두 투표를 실시하여 Epstein Files Transparency Act II에 대한 도널드 트럼프의 거부권을 무력화했습니다.",
+   "originalText": "The United States House of Representatives and the United States Senate both vote to override Donald Trump's veto of the Epstein Files Transparency Act II.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 38.8889,
+   "lng": -77.0089,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8889,
+     "lng": -77.0089
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "RTÉ",
+     "type": "Press",
+     "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.co.uk/news/live/cmgqx40vkwwjt"
     }
    ],
    "tags": [],
@@ -264,6 +436,77 @@ window.LIVE_NEWS = {
      "name": "Arab News",
      "type": "Press",
      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-addf9671",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧",
+    "🇳🇵"
+   ],
+   "countryCodes": [
+    "LB",
+    "NP"
+   ],
+   "primaryCountry": "LB",
+   "title": "이스라엘 포격으로 유엔 평화유지군 4명 사망",
+   "brief": "유엔 초소 피격",
+   "place": "헤르몬산",
+   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격으로 타격받아 네팔 국적 평화유지군 4명이 사망하고 15명이 부상했습니다.",
+   "details": "헤르몬산 인근의 유엔 초소가 이스라엘군의 포격을 받아 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다.",
+   "originalText": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
+   "impactScore": 72,
+   "locationName": "헤르몬산",
+   "lat": 33.4161,
+   "lng": 35.8575,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.4161,
+     "lng": 35.8575
+    },
+    {
+     "code": "NP",
+     "name": "네팔",
+     "flag": "🇳🇵",
+     "lat": 28.4103,
+     "lng": 84.1316
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-addf9671",
+     "startLat": 28.4103,
+     "startLng": 84.1316,
+     "endLat": 33.4161,
+     "endLng": 35.8575,
+     "sourceName": "네팔",
+     "targetName": "레바논",
+     "sourceFlag": "🇳🇵",
+     "targetFlag": "🇱🇧",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Ynet News",
+     "type": "Press",
+     "url": "https://www.ynetnews.com/article/hyej11xez7g"
     }
    ],
    "tags": [],
