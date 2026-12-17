@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-17T00:17:56+00:00",
+ "updatedAt": "2026-12-17T07:22:30+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -54,6 +54,16 @@ window.LIVE_NEWS = {
      "name": "Yonhap",
      "type": "Press",
      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+    },
+    {
+     "name": "Korean Air Newsroom",
+     "type": "Press",
+     "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+    },
+    {
+     "name": "NHK",
+     "type": "Press",
+     "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
     }
    ],
    "tags": [],
@@ -131,7 +141,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261216-26f993dd",
+   "id": "wiki-20261216-b915c811",
    "date": "2026-12-16",
    "time": "",
    "category": "conflict",
@@ -145,12 +155,12 @@ window.LIVE_NEWS = {
     "DJ"
    ],
    "primaryCountry": "YE",
-   "title": "지부티 인근 유조선 피격으로 다수 선원 사망",
-   "brief": "유조선 피격 선원 사망",
+   "title": "지부티 해상서 후티 공격으로 유조선 침몰… 4명 실종",
+   "brief": "유조선 침몰과 실종",
    "place": "지부티",
-   "summary": "지부티 인근 바브엘만데브 해협 부근에서 유조선이 미상의 발사체 공격을 받아 여러 명의 선원이 사망했습니다.",
-   "details": "바브엘만데브 해협 인근 지부티 앞바다에서 미상의 발사체에 의해 유조선이 공격을 받아 여러 명의 선원이 사망했습니다.",
-   "originalText": "Multiple seafarers are killed during an attack on a tanker off Djibouti, near the Strait of Bab al-Mandab, by unknown projectiles.",
+   "summary": "후티의 공격으로 지부티 인근 해상에서 도미니카 연방 국적 유조선이 침몰하여 선원 4명이 실종되었습니다.",
+   "details": "후티의 소행으로 지목된 공격으로 인해 바브엘만데브 해협 인근의 지부티 앞바다에서 도미니카 연방 국적의 유조선이 침몰하면서 4명의 선원이 실종되었습니다. 지부티 해경이 수색 및 구조 작업을 조율하고 있습니다.",
+   "originalText": "Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
    "impactScore": 72,
    "locationName": "지부티",
    "lat": 12.5833,
@@ -173,7 +183,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261216-26f993dd",
+     "id": "arc-wiki-20261216-b915c811",
      "startLat": 11.8133,
      "startLng": 42.4898,
      "endLat": 12.5833,
@@ -182,8 +192,8 @@ window.LIVE_NEWS = {
      "targetName": "예멘",
      "sourceFlag": "🇩🇯",
      "targetFlag": "🇾🇪",
-     "label": "",
-     "relationType": ""
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
     }
    ],
    "sources": [
@@ -196,6 +206,11 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://aje.news/5xvref?update=5252276"
+    },
+    {
+     "name": "Arab News",
+     "type": "Press",
+     "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
     }
    ],
    "tags": [],
@@ -497,54 +512,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261216-3b2f0767",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "텍사스 휴스턴 인근 화학단지 화재 및 폭발",
-   "brief": "휴스턴 공장 화재",
-   "place": "휴스턴",
-   "summary": "미국 텍사스주 휴스턴 인근의 LyondellBasell Channelview Complex에서 산업용 화재와 폭발이 발생했습니다.",
-   "details": "미국 텍사스주 휴스턴 인근의 LyondellBasell Channelview Complex에서 산업용 화재와 폭발이 발생했습니다.",
-   "originalText": "An industrial fire and explosion occurs at the LyondellBasell Channelview Complex near Houston, Texas.",
-   "impactScore": 68,
-   "locationName": "휴스턴",
-   "lat": 29.7567,
-   "lng": -95.3653,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 29.7567,
-     "lng": -95.3653
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Bloomberg",
-     "type": "Press",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261216-85622502",
    "date": "2026-12-16",
    "time": "",
@@ -754,6 +721,54 @@ window.LIVE_NEWS = {
      "name": "The Guardian",
      "type": "Press",
      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-70080a5a",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇶🇦"
+   ],
+   "countryCodes": [
+    "QA"
+   ],
+   "primaryCountry": "QA",
+   "title": "파리 생제르맹, FIFA 인터콘티넨털컵 우승",
+   "brief": "인터콘티넨털컵 우승",
+   "place": "알라이얀",
+   "summary": "파리 생제르맹 FC가 마멜로디 선다운스 FC를 2-0으로 꺾고 FIFA 인터콘티넨털컵에서 2년 연속 우승했다.",
+   "details": "축구에서 프랑스 클럽 파리 생제르맹 FC는 카타르 알라이얀의 아흐마드 빈 알리 스타디움에서 열린 결승전에서 남아프리카공화국 클럽 마멜로디 선다운스 FC를 2-0으로 꺾고 2년 연속 FIFA 인터콘티넨털컵에서 우승했다.",
+   "originalText": "In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar.",
+   "impactScore": 45,
+   "locationName": "알라이얀",
+   "lat": 25.3296,
+   "lng": 51.3423,
+   "parties": [
+    {
+     "code": "QA",
+     "name": "카타르",
+     "flag": "🇶🇦",
+     "lat": 25.3296,
+     "lng": 51.3423
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "BBC",
+     "type": "Press",
+     "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
     }
    ],
    "tags": [],
