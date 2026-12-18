@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-18T18:11:38+00:00",
+ "updatedAt": "2026-12-18T22:08:44+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -134,6 +134,150 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-cc45176f",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "이란 지르쿠 카운티 모스크 인근 총기 난사로 2명 사망",
+   "brief": "이란 모스크 총기 난사",
+   "place": "Zirkuh County",
+   "summary": "이란 지르쿠 카운티의 한 모스크 인근에서 총기 난사 사건이 발생해 2명이 숨지고 10명이 다쳤으며 범인은 체포되었습니다.",
+   "details": "이란 지르쿠 카운티의 한 모스크 인근에서 발생한 총기 난사로 2명이 사망하고 10명이 부상을 입었습니다. 범인은 체포되었습니다.",
+   "originalText": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
+   "impactScore": 45,
+   "locationName": "Zirkuh County",
+   "lat": 33.5333,
+   "lng": 60.1667,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 33.5333,
+     "lng": 60.1667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "type": "Press",
+     "url": "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-8bacec5a",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국, 네오나치 집단 테러단체 지정",
+   "brief": "테러단체 지정",
+   "place": "미국",
+   "summary": "미국 국무부는 네오나치 집단 Maniac Murder Cult를 외국 테러 조직으로 지정했습니다.",
+   "details": "네오나치 집단인 Maniac Murder Cult는 미국 국무부에 의해 외국 테러 조직으로 지정되었습니다.",
+   "originalText": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 38.8942,
+   "lng": -77.0483,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8942,
+     "lng": -77.0483
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-adda470e",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "루이지 망고네, 35년 이상 연방 교도소 징역형",
+   "brief": "망고네 징역형 선고",
+   "place": "미국",
+   "summary": "루이지 망고네가 2024년 유나이티드헬스그룹 CEO 피살 사건으로 35년 이상의 연방 교도소 징역형을 선고받았다.",
+   "details": "루이지 망고네는 2024년 유나이티드헬스그룹 CEO Brian Thompson의 살해 및 스토킹 혐의로 미국 연방 교도소에서 35년 이상의 징역형을 선고받았다. 망고네는 뉴욕주가 제기한 총격 관련 추가 기소 대상에도 여전히 올라 있다.",
+   "originalText": "Luigi Mangione is sentenced to over 35 years in United States federal prison for murder and stalking of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 43,
+   "lng": -76,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 43,
+     "lng": -76
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
     }
    ],
    "tags": [],
