@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-17T23:40:35+00:00",
+ "updatedAt": "2026-12-18T05:34:16+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -51,7 +51,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
     },
     {
-     "name": "Al Jazeera",
+     "name": "Al Jazeera and AFP",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
     }
@@ -108,7 +108,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-a4cd37a9",
+   "id": "wiki-20261217-1da55aae",
    "date": "2026-12-17",
    "time": "",
    "category": "conflict",
@@ -120,12 +120,12 @@ window.LIVE_NEWS = {
     "DJ"
    ],
    "primaryCountry": "DJ",
-   "title": "지부티 탱커 피습 후 7명 실종, 수색 구조 작전 중",
-   "brief": "탱커 피습 7명 실종",
+   "title": "지부티 대통령, 릴락호 피습 실종자 수색 발표",
+   "brief": "실종자 수색 작전",
    "place": "지부티",
-   "summary": "탱커 피습으로 7명이 실종되어 지부티 해군과 해경이 프랑스군의 지원을 받아 수색 구조 작전을 벌이고 있습니다.",
-   "details": "지부티 대통령실은 전날 유조선 Lilac에 대한 공격 이후 7명이 실종되었다고 발표했으며, 지부티 해군과 해경이 자국 내 프랑스군의 지원을 받아 수색 및 구조 작전을 벌이고 있다고 밝혔다.",
-   "originalText": "The presidency of Djibouti announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
+   "summary": "유조선 릴락호 피습으로 7명이 실종되었으며 지부티와 프랑스군이 수색 중입니다.",
+   "details": "지부티 대통령 이스마일 오마르 겔레는 전날 유조선 릴락호에 대한 공격 이후 7명이 실종되었다고 발표했습니다. 지부티 해군과 해경은 이 국가에 주둔 중인 프랑스군의 지원을 받아 탐색 구조 작업을 벌이고 있습니다.",
+   "originalText": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
    "impactScore": 72,
    "locationName": "지부티",
    "lat": 11.8133,
@@ -227,7 +227,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-4e44b05e",
+   "id": "wiki-20261217-4e3801b6",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아 바예델카우카주 군 초소 드론 공격",
+   "brief": "드론 공격으로 군인 1명 사망",
+   "place": "윰보",
+   "summary": "바예델카우카주 윰보의 군 초소가 드론 공격을 받아 군인 1명이 숨지고 3명이 다쳤습니다.",
+   "details": "콜롬비아 바예델카우카주 윰보에 있는 군 초소를 향한 드론 공격으로 군인 1명이 사망하고 3명이 부상을 입었습니다.",
+   "originalText": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, left one soldier killed and three more wounded.",
+   "impactScore": 72,
+   "locationName": "윰보",
+   "lat": 3.585,
+   "lng": -76.4958,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 3.585,
+     "lng": -76.4958
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Revista Semana",
+     "type": "Press",
+     "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-4a67c8aa",
    "date": "2026-12-17",
    "time": "",
    "category": "crisis",
@@ -239,12 +287,12 @@ window.LIVE_NEWS = {
     "PE"
    ],
    "primaryCountry": "PE",
-   "title": "페루 우앙카벨리카주 폭우 산사태로 13명 사망",
+   "title": "페루 우앙카벨리카주 폭우 산사태로 19명 사망",
    "brief": "페루 산사태 사망",
    "place": "우앙카벨리카주",
-   "summary": "페루 우앙카벨리카주에서 폭우로 인한 산사태가 발생해 최소 13명이 숨지고 12명이 부상했습니다.",
-   "details": "국가시민방위대에 따르면 페루 우앙카벨리카주에서 폭우로 발생한 산사태로 인해 최소 13명이 사망하고 12명이 부상했습니다.",
-   "originalText": "A landslide caused by heavy rain kills at least thirteen people and injures twelve others in Huancavelica, Peru, according to the National Institute of Civil Defence.",
+   "summary": "페루 우앙카벨리카주에서 폭우로 인한 산사태가 발생해 어린이 8명을 포함해 19명이 사망하고 12명이 부상했습니다.",
+   "details": "페루의 우앙카벨리카주에서 폭우로 인한 산사태가 발생하여 어린이를 포함해 8명이 사망하고, 총 19명이 숨졌으며 12명이 부상했습니다.",
+   "originalText": "Nineteen people are killed, including eight children, and 12 more injured during a landslide caused by heavy rain in Huancavelica, Peru.",
    "impactScore": 68,
    "locationName": "우앙카벨리카주",
    "lat": -13.02,
@@ -266,9 +314,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
     },
     {
-     "name": "Internazionale",
+     "name": "Reuters",
      "type": "Press",
-     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
+     "url": "https://www.reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17/"
     }
    ],
    "tags": [],
@@ -383,11 +431,11 @@ window.LIVE_NEWS = {
     "GB"
    ],
    "primaryCountry": "GB",
-   "title": "영국 총리 앤디 버넘, 상원 폐지 및 선출직 원로원 추진",
-   "brief": "상원 폐지 및 선출직 추진",
+   "title": "영국 상원 폐지 및 선출직 원로원 교체 제안",
+   "brief": "상원 개혁 제안",
    "place": "영국",
-   "summary": "영국 총리 앤디 버넘이 700년 된 비선출 상원을 선출직 원로원으로 대체하는 방안을 발표했습니다.",
-   "details": "영국 총리 앤디 버넘이 700년 역사의 비선출 영국 상원을 선출직 원로원으로 대체하는 제안을 발표했습니다.",
+   "summary": "영국 총리 앤디 버넘이 700년 된 선출되지 않은 상원을 선출직 원로원으로 교체하는 안을 발표했다.",
+   "details": "영국 총리 앤디 버넘이 700년 역사의 선출되지 않은 영국 상원을 선출직 원로원으로 대체하는 제안을 발표했다.",
    "originalText": "British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
    "impactScore": 62,
    "locationName": "영국",
@@ -410,6 +458,11 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
     },
     {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
+    },
+    {
      "name": "CNN",
      "type": "Press",
      "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
@@ -419,7 +472,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-03d7e794",
+   "id": "wiki-20261217-aead3d55",
    "date": "2026-12-17",
    "time": "",
    "category": "treaty",
@@ -431,12 +484,12 @@ window.LIVE_NEWS = {
     "PH"
    ],
    "primaryCountry": "PH",
-   "title": "사라 두테르테 필리핀 부통령 직위 해제 및 공직 영구 박탈",
+   "title": "필리핀 상원, 사라 두테르테 부통령 탄핵",
    "brief": "사라 두테르테 탄핵",
    "place": "필리핀",
-   "summary": "사라 두테르테 필리핀 부통령이 공직 유죄 판결로 직위에서 해제되고 공직 수행이 영구히 금지되었습니다.",
-   "details": "사라 두테르테 필리핀 부통령은 대중의 신뢰 배반 및 필리핀의 헌법 위반 혐의로 유죄 판결을 받아 직위에서 해제되었으며, 공직 보유가 영구적으로 박탈되었습니다.",
-   "originalText": "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually disqualified from holding public office.",
+   "summary": "필리핀 상원이 사라 두테르테 부통령을 헌법 위반 등으로 탄핵하여 파면하고 공직을 영구 박탈했다.",
+   "details": "필리핀 상원은 15대 4 대 1의 표결로 사라 두테르테 부통령에 대해 대중의 신뢰 배반 및 헌법 유죄 위반 혐의로 유죄를 선고하고 직위에서 해임했으며, 공직 보유를 영구적으로 실격시켰다.",
+   "originalText": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
    "impactScore": 62,
    "locationName": "필리핀",
    "lat": 15.521,
@@ -466,6 +519,54 @@ window.LIVE_NEWS = {
      "name": "Rappler",
      "type": "Press",
      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-6646f10e",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇪🇸"
+   ],
+   "countryCodes": [
+    "ES"
+   ],
+   "primaryCountry": "ES",
+   "title": "지브롤터 첫 여성 수석장관 탄생",
+   "brief": "첫 여성 수석장관 취임",
+   "place": "지브롤터",
+   "summary": "파비안 피카르도의 사임에 따라 젬마 아리아스바스케스가 지브롤터의 첫 여성 수석장관이 되었습니다.",
+   "details": "파비안 피카르도의 사임 이후 젬마 아리아스바스케스가 지브롤터의 첫 여성 수석장관이 되었습니다.",
+   "originalText": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
+   "impactScore": 62,
+   "locationName": "지브롤터",
+   "lat": 36.14,
+   "lng": -5.35,
+   "parties": [
+    {
+     "code": "ES",
+     "name": "스페인",
+     "flag": "🇪🇸",
+     "lat": 36.14,
+     "lng": -5.35
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Euronews",
+     "type": "Press",
+     "url": "https://www.euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister"
     }
    ],
    "tags": [],
@@ -511,19 +612,14 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
     },
     {
-     "name": "Yonhap",
-     "type": "Press",
-     "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
-    },
-    {
-     "name": "Korean Air Newsroom {{small|in Korean}}",
-     "type": "Press",
-     "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
-    },
-    {
      "name": "NHK",
      "type": "Press",
      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+    },
+    {
+     "name": "Yonhap",
+     "type": "Press",
+     "url": "https://en.yna.co.kr/view/AEN20261216002551320"
     }
    ],
    "tags": [],
@@ -649,7 +745,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-08f40c5c",
+   "id": "wiki-20261217-edbec3a8",
    "date": "2026-12-17",
    "time": "",
    "category": "other",
@@ -663,12 +759,12 @@ window.LIVE_NEWS = {
     "IR"
    ],
    "primaryCountry": "GB",
-   "title": "이란 기자를 사찰한 이란인 2명, 영국 법원서 실형 선고",
-   "brief": "이란 간첩 2명 실형",
+   "title": "영국 법원, 이슬람 혁명 수비대 도운 이란 간첩 2명 실형 선고",
+   "brief": "이란 간첩 2명 실형 선고",
    "place": "런던",
-   "summary": "런던에서 이슬람 혁명 수비대를 위해 이란 인터내셔널 기자들을 사찰한 이란인 2명이 각각 징역 4년과 9년을 선고받았다.",
-   "details": "울리치 크라운 코트는 이슬람 혁명 수비대를 돕기 위해 런던에서 Iran International 기자들을 사찰한 혐의로 유죄 판결을 받은 두 명의 이란 남성에게 각각 4년과 9년의 징역형을 선고했다.",
-   "originalText": "The Woolwich Crown Court sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
+   "summary": "영국 울리치 형사법원이 이란 국제방송 기자들을 감시한 이란인 2명에게 각각 징역 4년과 9년을 선고했습니다.",
+   "details": "영국의 울리치 형사법원은 이슬람 혁명 수비대를 돕기 위해 런던에서 Iran International 기자들을 감시한 혐의로 유죄 판결을 받은 두 명의 이란 남성에게 각각 징역 4년과 9년을 선고했다.",
+   "originalText": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
    "impactScore": 45,
    "locationName": "런던",
    "lat": 51.4967,
@@ -691,7 +787,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261217-08f40c5c",
+     "id": "arc-wiki-20261217-edbec3a8",
      "startLat": 32.3956,
      "startLng": 53.7129,
      "endLat": 51.4967,
@@ -700,8 +796,8 @@ window.LIVE_NEWS = {
      "targetName": "영국",
      "sourceFlag": "🇮🇷",
      "targetFlag": "🇬🇧",
-     "label": "외교 갈등",
-     "relationType": "외교 갈등"
+     "label": "영국-이란 관계",
+     "relationType": "영국-이란 관계"
     }
    ],
    "sources": [
@@ -720,7 +816,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-7a2fb0dc",
+   "id": "wiki-20261217-f8c42f59",
    "date": "2026-12-17",
    "time": "",
    "category": "other",
@@ -732,22 +828,22 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미국 의회, 트럼프 거부권 거부",
-   "brief": "거부권 거부 가결",
+   "title": "미 의회, 트럼프의 법안 거부권 무력화",
+   "brief": "거부권 무력화 투표",
    "place": "미국",
-   "summary": "미국 하원과 상원이 도널드 트럼프의 법안 거부권을 각각 무력화했습니다.",
-   "details": "미국 하원과 미국 상원이 모두 투표를 실시하여 Epstein Files Transparency Act II에 대한 도널드 트럼프의 거부권을 무력화했습니다.",
-   "originalText": "The United States House of Representatives and the United States Senate both vote to override Donald Trump's veto of the Epstein Files Transparency Act II.",
+   "summary": "미국 의회가 도널드 트럼프 대통령의 엡스타인 파일 투명성법 2 거부권을 무력화하는 투표를 진행했다.",
+   "details": "미국 의회가 도널드 트럼프 대통령의 엡스타인 파일 투명성법 2 거부권을 무력화하기 위한 투표를 가결했다.",
+   "originalText": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
    "impactScore": 45,
    "locationName": "미국",
-   "lat": 38.8889,
+   "lat": 38.8897,
    "lng": -77.0089,
    "parties": [
     {
      "code": "US",
      "name": "미국",
      "flag": "🇺🇸",
-     "lat": 38.8889,
+     "lat": 38.8897,
      "lng": -77.0089
     }
    ],
@@ -759,14 +855,14 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
     },
     {
-     "name": "RTÉ",
-     "type": "Press",
-     "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
-    },
-    {
      "name": "BBC News",
      "type": "Press",
-     "url": "https://www.bbc.co.uk/news/live/cmgqx40vkwwjt"
+     "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
     }
    ],
    "tags": [],
@@ -835,7 +931,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
     },
     {
-     "name": "Iran International",
+     "name": "AFP via Iran International",
      "type": "Press",
      "url": "https://www.iranintl.com/en/202612178860"
     }
@@ -1593,59 +1689,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261215-e6a19c44",
-   "date": "2026-12-15",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "중국 닝샤·간쑤 지진 사망자 62명으로 증가",
-   "brief": "중국 지진 사상자 증가",
-   "place": "간쑤성",
-   "summary": "중국 닝샤와 간쑤성에서 발생한 지진으로 사망자가 62명으로 늘고 150명 이상이 부상당했습니다.",
-   "details": "중국 닝샤 후이족 자치구와 간쑤성에서 발생한 지진으로 인한 인명 피해가 사망 62명, 부상 150명 이상으로 증가했습니다.",
-   "originalText": "The casualty toll for the earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
-   "impactScore": 82,
-   "locationName": "간쑤성",
-   "lat": 38,
-   "lng": 102,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 38,
-     "lng": 102
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
-    },
-    {
-     "name": "AFP via Hong Kong Free Press",
-     "type": "Press",
-     "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261215-09edb8a4",
    "date": "2026-12-15",
    "time": "",
@@ -2349,6 +2392,77 @@ window.LIVE_NEWS = {
      "name": "Aftenposten {{small|in Norwegian}}",
      "type": "Press",
      "url": "https://www.aftenposten.no/norge/i/QrxxW8/leif-tore-haukaas-62-ble-drept-i-sveio-bekrefter-politiet/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-3b2bef6c",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇲",
+    "🇬🇶"
+   ],
+   "countryCodes": [
+    "CM",
+    "GQ"
+   ],
+   "primaryCountry": "CM",
+   "title": "적도 기니 전직 금융조사청장 석방",
+   "brief": "전직 청장 석방",
+   "place": "말라보",
+   "summary": "횡령죄로 복역 중이던 적도 기니의 발타사르 에방 엥곤가가 약 16개월 만에 말라보의 교도소에서 출소했습니다.",
+   "details": "적도 기니의 국가금융조사청 전직 책임자인 발타사르 에방 엥곤가가 횡령죄로 선고받은 8년 형기 중 약 16개월을 복역한 후 말라보의 교도소를 떠났습니다. 그의 변호사는 석방 경위를 밝히지 않았습니다.",
+   "originalText": "Baltasar Ebang Engonga, former director of Equatorial Guinea's National Financial Investigation Agency, leaves a prison in Malabo after serving approximately 16 months of an eight-year sentence for embezzlement. His lawyer does not disclose the circumstances of his release.",
+   "impactScore": 45,
+   "locationName": "말라보",
+   "lat": 3.7456,
+   "lng": 8.7744,
+   "parties": [
+    {
+     "code": "CM",
+     "name": "카메룬",
+     "flag": "🇨🇲",
+     "lat": 3.7456,
+     "lng": 8.7744
+    },
+    {
+     "code": "GQ",
+     "name": "적도 기니",
+     "flag": "🇬🇶",
+     "lat": 1.647,
+     "lng": 10.2953
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261215-3b2bef6c",
+     "startLat": 1.647,
+     "startLng": 10.2953,
+     "endLat": 3.7456,
+     "endLng": 8.7744,
+     "sourceName": "적도 기니",
+     "targetName": "카메룬",
+     "sourceFlag": "🇬🇶",
+     "targetFlag": "🇨🇲",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261217-corruption-convicted-eq-guinea-official-in-cheating-sex-tapes-scandal-freed"
     }
    ],
    "tags": [],
@@ -4132,534 +4246,6 @@ window.LIVE_NEWS = {
      "name": "World Archery",
      "type": "Press",
      "url": "https://www.worldarchery.sport/news/202747/tsybikzhapov-secures-maiden-title-holds-korean-challenge-singapore-indoor-world-series"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-4355fe8e",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇸🇴"
-   ],
-   "countryCodes": [
-    "SO"
-   ],
-   "primaryCountry": "SO",
-   "title": "소말리아군 헬기 추락으로 13명 사망",
-   "brief": "소말리아 헬기 추락",
-   "place": "바이다보",
-   "summary": "소말리아 남서부주 바이다보 인근에서 소말리아군 헬기가 추락하여 13명이 사망했습니다.",
-   "details": "소말리아 남서부주 바이다보 인근에서 소말리아군 헬기가 추락하여 13명이 사망했습니다.",
-   "originalText": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people.",
-   "impactScore": 68,
-   "locationName": "바이다보",
-   "lat": 3.1167,
-   "lng": 43.65,
-   "parties": [
-    {
-     "code": "SO",
-     "name": "소말리아",
-     "flag": "🇸🇴",
-     "lat": 3.1167,
-     "lng": 43.65
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-4bca940d",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇪"
-   ],
-   "countryCodes": [
-    "PE"
-   ],
-   "primaryCountry": "PE",
-   "title": "페루 뎅기열 환자 급증, 보건 비상사태 선포 계획",
-   "brief": "페루 뎅기열 확산",
-   "place": "페루",
-   "summary": "2026년 페루의 뎅기열 환자가 15만 명을 넘으며 정부가 보건 비상사태를 선포할 계획입니다.",
-   "details": "페루 보건부는 2026년에 뎅기열 환자 154,415명과 사망자 193명이 발생했다고 보고했으며, 이는 2025년 수치의 3배 이상입니다. 정부는 공중보건 비상사태를 선포할 계획입니다.",
-   "originalText": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures. The government plans to declare a public health emergency.",
-   "impactScore": 68,
-   "locationName": "페루",
-   "lat": -9.2026,
-   "lng": -75.038,
-   "parties": [
-    {
-     "code": "PE",
-     "name": "페루",
-     "flag": "🇵🇪",
-     "lat": -9.2026,
-     "lng": -75.038
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-461b3b59",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "ID"
-   ],
-   "primaryCountry": "ID",
-   "title": "인도네시아 농업장관, 부통령에 선출",
-   "brief": "인도네시아 부통령 선출",
-   "place": "인도네시아",
-   "summary": "인도네시아의 농업장관 안디 암란 술라이만이 국민협의회에 의해 부통령으로 선출되었습니다.",
-   "details": "인도네시아의 농업장관 Andi Amran Sulaiman이 국민협의회에 의해 부통령으로 선출되었습니다.",
-   "originalText": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
-   "impactScore": 62,
-   "locationName": "인도네시아",
-   "lat": -6.2103,
-   "lng": 106.8,
-   "parties": [
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -6.2103,
-     "lng": 106.8
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-2d7d0313",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "우크라이나 자포리자서 버스 공습으로 25명 사망",
-   "brief": "자포리자 버스 공습",
-   "place": "자포리자",
-   "summary": "우크라이나 자포리자에서 러시아의 버스 공습으로 25명이 사망했습니다.",
-   "details": "우크라이나 자포리자에서 러시아의 두 대의 버스에 대한 공습으로 25명이 사망했습니다.",
-   "originalText": "Russian airstrikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
-   "impactScore": 45,
-   "locationName": "자포리자",
-   "lat": 47.85,
-   "lng": 35.1175,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 47.85,
-     "lng": 35.1175
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cm782y0v445do"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-e89e49ef",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "키이우 차량 폭탄 폭발로 4명 사망",
-   "brief": "키이우 차량 폭탄 테러",
-   "place": "키이우",
-   "summary": "우크라이나 키이우에서 차량 폭탄이 폭발해 우크라이나 육군 고위 장교 3명을 포함해 4명이 사망했습니다.",
-   "details": "우크라이나 키이우에서 차량 폭탄이 폭발하여 우크라이나 지상군의 고위 장교 3명을 포함한 네 명이 사망했습니다.",
-   "originalText": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
-   "impactScore": 45,
-   "locationName": "키이우",
-   "lat": 50.45,
-   "lng": 30.5233,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 50.45,
-     "lng": 30.5233
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-9a522867",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미군, 태평양서 마약 연루 소형 선박 미사일 공격",
-   "brief": "미군의 선박 공격",
-   "place": "태평양",
-   "summary": "미군이 태평양에서 마약 밀매 연루 의혹 선박을 미사일로 공격해 2명이 사망했습니다.",
-   "details": "미군이 태평양에서 마약 밀매와 연관된 것으로 알려진 소형 선박을 향해 미사일 공습을 감행하여, 탑승자 2명이 사망했습니다.",
-   "originalText": "The American military launches a missile strike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
-   "impactScore": 45,
-   "locationName": "태평양",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-3b8698dd",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "PS"
-   ],
-   "primaryCountry": "PS",
-   "title": "가자지구 이스라엘군 공격으로 8명 사망",
-   "brief": "가자지구 공습",
-   "place": "가자지구",
-   "summary": "이스라엘군의 가자지구 공격으로 8명이 사망하고 18명이 부상당했습니다.",
-   "details": "이스라엘군의 가자지구 공격으로 8명이 사망하고 18명이 부상당했습니다.",
-   "originalText": "Israeli military attacks kill eight people and injure 18 others in Gaza.",
-   "impactScore": 45,
-   "locationName": "가자지구",
-   "lat": 31.943,
-   "lng": 35.2365,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://aje.news/vryjwf?update=5235178"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-a2fde63c",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇦🇺"
-   ],
-   "countryCodes": [
-    "AU"
-   ],
-   "primaryCountry": "AU",
-   "title": "호주 버닝스, 고객 7만 명 해킹 피해 발생",
-   "brief": "버닝스 해킹 피해",
-   "place": "호주",
-   "summary": "호주 하드웨어 체인 버닝스가 7만 명의 고객 기록이 해킹당했다고 발표했다.",
-   "details": "호주의 하드웨어 체인 버닝스가 7만 명의 고객 기록이 해킹되었다고 발표했다.",
-   "originalText": "Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
-   "impactScore": 45,
-   "locationName": "호주",
-   "lat": -24.852,
-   "lng": 133.4542,
-   "parties": [
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-c778be36",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 밀워키 모스크 총기 난사 사건 발생",
-   "brief": "밀워키 총기 난사",
-   "place": "밀워키",
-   "summary": "미국 위스콘신주 밀워키의 모스크에서 네오나치 총기 난사로 1명이 사망하고 1명이 부상당했습니다.",
-   "details": "미국 위스콘신주 밀워키의 한 이슬람 센터에서 네오나치 추종자가 총기를 난사해 21세 남성이 숨지고 다른 1명이 부상당했습니다. 범인인 19세 남성은 무장한 민간인에 의해 사살되었습니다.",
-   "originalText": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
-   "impactScore": 45,
-   "locationName": "밀워키",
-   "lat": 43.05,
-   "lng": -87.95,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 43.05,
-     "lng": -87.95
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-aada375a",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "일리아 말리닌, 그랑프리 파이널 4연속 우승",
-   "brief": "말리닌 우승",
-   "place": "충칭시",
-   "summary": "미국의 일리아 말리닌이 중국 충칭시에서 열린 피겨스케이팅 그랑프리 파이널 남자 싱글에서 4연속 우승을 차지했다.",
-   "details": "피겨스케이팅에서 미국의 스케이터 일리아 말리닌이 중국 충칭시에서 열린 ISU 피겨스케이팅 그랑프리 파이널 남자 싱글에서 298.23점을 기록하며 4연속 우승을 차지했고, 동포인 네이선 첸의 10연속 그랑프리 우승 기록과 동률을 이뤘다.",
-   "originalText": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
-   "impactScore": 45,
-   "locationName": "충칭시",
-   "lat": 29.5637,
-   "lng": 106.5504,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 29.5637,
-     "lng": 106.5504
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261211-150a2f87",
-   "date": "2026-12-11",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 레슬링 연맹, 비네시 포가트 6개월 자격 정지",
-   "brief": "비네시 포가트 징계",
-   "place": "인도",
-   "summary": "인도 레슬링 연맹이 2023년 시위를 주도한 비네시 포가트를 징계했다.",
-   "details": "인도 레슬링 연맹은 2023년 지도부에 대한 항의 시위를 주도했던 레슬링 선수 비네시 포가트를 2024년 하계 올림픽 체중 미달 문제를 포함한 징계 사유로 6개월 동안 자격 정지 처분을 내렸다.",
-   "originalText": "The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the 2024 Summer Olympics.",
-   "impactScore": 45,
-   "locationName": "인도",
-   "lat": 21.7298,
-   "lng": 82.7896,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_11"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
     }
    ],
    "tags": [],
