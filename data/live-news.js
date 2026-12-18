@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-18T05:34:16+00:00",
+ "updatedAt": "2026-12-18T12:57:46+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,29 +12,86 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261217-7837143b",
+   "id": "wiki-20261218-a6fc1e88",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 아산솔 탄광 폭발 사고 사망자 42명으로 증가",
+   "brief": "탄광 폭발 사망자 증가",
+   "place": "아산솔",
+   "summary": "인도 서벵골주 아산솔의 한 탄광에서 시신 6구가 추가로 수습되어 일요일 폭발 사고의 사망자가 42명으로 늘어났습니다.",
+   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 한 탄광 내부에서 시신 6구를 추가로 발견했으며, 이에 따라 일요일 폭발 사고로 인한 사망자 수는 42명으로 증가했습니다.",
+   "originalText": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
+   "impactScore": 68,
+   "locationName": "아산솔",
+   "lat": 23.68,
+   "lng": 86.99,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.68,
+     "lng": 86.99
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-1be9d180",
    "date": "2026-12-17",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
+    "🇴🇲",
     "🇮🇷"
    ],
    "countryCodes": [
+    "OM",
     "IR"
    ],
-   "primaryCountry": "IR",
-   "title": "이란, 24시간 동안 유조선 최소 8척 공격",
-   "brief": "유조선 최소 8척 공격",
-   "place": "이란",
-   "summary": "이란이 24시간 동안 유조선 최소 8척을 공격했으며 이는 전쟁 발발 이후 하루 기준 최다 기록입니다.",
-   "details": "이란이 24시간 동안 최소 8척의 유조선을 공격했으며 이는 전쟁 발발 이후 하루 기준 가장 많은 수치입니다.",
-   "originalText": "Iran attacks at least eight tankers in 24 hours, the most in a single day since the start of the war.",
+   "primaryCountry": "OM",
+   "title": "이란, 호르무즈 해협 유조선 8척 이상 공격",
+   "brief": "유조선 공격",
+   "place": "호르무즈 해협",
+   "summary": "이란이 지난 24시간 동안 호르무즈 해협을 통과하던 유조선 최소 8척을 공격했습니다.",
+   "details": "이란은 지난 24시간 동안 호르무즈 해협을 통과하는 유조선 최소 8척을 공격했으며, 이는 전쟁 발발 이후 단일 기준 최다 기록입니다.",
+   "originalText": "Iran attacks at least eight tankers transiting the Strait of Hormuz in the past 24 hours, the most in a single day since the start of the war.",
    "impactScore": 72,
-   "locationName": "이란",
-   "lat": 32.3956,
-   "lng": 53.7129,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
    "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    },
     {
      "code": "IR",
      "name": "이란",
@@ -43,7 +100,21 @@ window.LIVE_NEWS = {
      "lng": 53.7129
     }
    ],
-   "arcs": [],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261217-1be9d180",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 26.6,
+     "endLng": 56.5,
+     "sourceName": "이란",
+     "targetName": "오만",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇴🇲",
+     "label": "군사 공격",
+     "relationType": "군사 공격"
+    }
+   ],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -227,7 +298,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-4e3801b6",
+   "id": "wiki-20261217-8db93b5c",
    "date": "2026-12-17",
    "time": "",
    "category": "conflict",
@@ -239,14 +310,14 @@ window.LIVE_NEWS = {
     "CO"
    ],
    "primaryCountry": "CO",
-   "title": "콜롬비아 바예델카우카주 군 초소 드론 공격",
-   "brief": "드론 공격으로 군인 1명 사망",
-   "place": "윰보",
-   "summary": "바예델카우카주 윰보의 군 초소가 드론 공격을 받아 군인 1명이 숨지고 3명이 다쳤습니다.",
-   "details": "콜롬비아 바예델카우카주 윰보에 있는 군 초소를 향한 드론 공격으로 군인 1명이 사망하고 3명이 부상을 입었습니다.",
-   "originalText": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, left one soldier killed and three more wounded.",
+   "title": "콜롬비아 군사 초소 드론 공격",
+   "brief": "콜롬비아 드론 공격",
+   "place": "슘보",
+   "summary": "콜롬비아 바예델카우카주 슘보의 군사 초소가 드론 공격을 받아 군인 1명이 사망하고 3명이 부상했습니다.",
+   "details": "콜롬비아 바예델카우카주 슘보의 군사 초소에 대한 드론 공격으로 군인 1명이 사망하고 3명이 부상했습니다.",
+   "originalText": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, leaves one soldier dead and three more wounded.",
    "impactScore": 72,
-   "locationName": "윰보",
+   "locationName": "슘보",
    "lat": 3.585,
    "lng": -76.4958,
    "parties": [
@@ -269,6 +340,54 @@ window.LIVE_NEWS = {
      "name": "Revista Semana",
      "type": "Press",
      "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-9924e522",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 샤리아트푸르구 충돌로 30여 명 부상",
+   "brief": "샤리아트푸르구 충돌",
+   "place": "자지라",
+   "summary": "방글라데시 샤리아트푸르구에서 아와미 연맹 지지자들이 보안군과 충돌해 총상 환자 7명을 포함해 최소 30명이 부상당했습니다.",
+   "details": "방글라데시 샤리아트푸르구의 Zajira Upazila에서 아와미 연맹 지지자들이 경찰서를 향해 행진하던 중 보안군과 충돌하여 총상 환자 7명을 포함해 최소 30명이 부상당했습니다. 이 과정에서 총격전과 100발이 넘는 사제 폭탄 폭발이 있었습니다.",
+   "originalText": "At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur District, Bangladesh, amid exchanges of gunfire and more than 100 crude bomb explosions.",
+   "impactScore": 72,
+   "locationName": "자지라",
+   "lat": 23.35,
+   "lng": 90.3333,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.35,
+     "lng": 90.3333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "National Herald",
+     "type": "Press",
+     "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
     }
    ],
    "tags": [],
@@ -386,8 +505,8 @@ window.LIVE_NEWS = {
    "title": "인도 아산솔 탄광 폭발 사고 사망자 33명으로 증가",
    "brief": "탄광 폭발 사망자 증가",
    "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 한 탄광에서 시신 15구가 추가로 발견되어 일요일 폭발 사고의 사망자가 33명으로 늘었습니다.",
-   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 한 탄광 내부에서 15구의 시신을 추가로 수습했으며, 이로써 일요일 발생한 폭발 사고의 사망자는 33명으로 늘어났습니다.",
+   "summary": "인도 서벵골주 아산솔의 한 탄광에서 추가로 15구의 시신이 발견되어 일요일 폭발 사고의 사망자가 33명으로 늘어났다.",
+   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 한 탄광 내부에서 15구의 시신을 추가로 수색해 찾아냈으며, 이로 인해 일요일 발생한 폭발 사고의 사망자 수는 33명으로 늘어났다.",
    "originalText": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
    "impactScore": 68,
    "locationName": "아산솔",
@@ -413,6 +532,77 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-1958687c",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇺",
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "CU",
+    "US"
+   ],
+   "primaryCountry": "CU",
+   "title": "쿠바 지도부, 미국에 망명 지원 요청",
+   "brief": "쿠바 지도부 미국 망명 요청",
+   "place": "쿠바",
+   "summary": "경제 위기와 미국의 침공 위협 속에서 일부 쿠바 지도부가 미국에 출국 지원을 요청했습니다.",
+   "details": "미국 연방정부 관리에 따르면, 계속되는 봉쇄, 심화되는 경제 위기, 전국적인 정전, 그리고 미국 정부의 군사 침공 위협 속에서 일부 쿠바 지도부가 미국 측에 쿠바를 떠나는 것을 도와달라고 요청했습니다.",
+   "originalText": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
+   "impactScore": 62,
+   "locationName": "쿠바",
+   "lat": 21.522,
+   "lng": -79.5765,
+   "parties": [
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 21.522,
+     "lng": -79.5765
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261217-1958687c",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 21.522,
+     "endLng": -79.5765,
+     "sourceName": "미국",
+     "targetName": "쿠바",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇨🇺",
+     "label": "미국-쿠바 관계",
+     "relationType": "미국-쿠바 관계"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
     }
    ],
    "tags": [],
@@ -586,10 +776,10 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "KR",
    "title": "아시아나항공, 마지막 운항 후 대한항공과 합병",
-   "brief": "아시아나·대한항공 합병",
+   "brief": "아시아나항공 합병",
    "place": "한국",
-   "summary": "아시아나항공이 마지막 운항을 마친 후 대한항공과 합병합니다.",
-   "details": "아시아나항공이 마지막 운항을 마친 후 대한항공과 합병합니다.",
+   "summary": "아시아나항공이 마지막 운항을 마친 뒤 대한항공과 합병합니다.",
+   "details": "한국의 아시아나항공이 마지막 비행을 마친 후 대한항공과 합병한다.",
    "originalText": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
    "impactScore": 58,
    "locationName": "한국",
@@ -697,7 +887,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-72012e9e",
+   "id": "wiki-20261217-a36d4785",
    "date": "2026-12-17",
    "time": "",
    "category": "trade",
@@ -712,9 +902,9 @@ window.LIVE_NEWS = {
    "title": "나이지리아 전력망 붕괴로 전국적 대정전 발생",
    "brief": "전국적 대정전 발생",
    "place": "나이지리아",
-   "summary": "나이지리아의 국가 전력망이 실패하면서 전국에 대규모 정전 사태가 발생했습니다.",
-   "details": "나이지리아는 국가 전력망의 실패로 인해 전국에 걸쳐 대규모의 광범위한 정전을 겪었습니다.",
-   "originalText": "Nigeria experiences a major widespread power outage across the country following the failure of the national power grid.",
+   "summary": "나이지리아의 국가 전력망이 실패하면서 전국에 걸쳐 대규모 정전이 발생했습니다.",
+   "details": "나이지리아는 국가 전력망의 실패로 인해 전국에 걸쳐 주요하고 광범위한 정전 사태를 겪었습니다.",
+   "originalText": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
    "impactScore": 58,
    "locationName": "나이지리아",
    "lat": 9.0533,
@@ -1211,6 +1401,125 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261216-a069d457",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇳",
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "IN",
+    "BD"
+   ],
+   "primaryCountry": "IN",
+   "title": "방글라데시 충돌로 경찰 5명 부상",
+   "brief": "방글라데시 충돌",
+   "place": "차파이나와브간지구",
+   "summary": "방글라데시 차파이나와브간지구에서 아와미 연맹 지지자와 보안군이 충돌하여 경찰 5명이 부상당했습니다.",
+   "details": "방글라데시 차파이나와브간지구 시브간지우파질라에서 아와미 연맹 지지자들과 보안군 간의 충돌로 최소 5명의 경찰 인력이 부상당하고 4대의 차량이 파손되었으며, 경찰은 이들을 해산하기 위해 최루제를 발사했습니다.",
+   "originalText": "At least five police personnel are injured and four vehicles are vandalized in clashes between Awami League supporters and security forces in Shibganj Upazila, Chapainawabganj District, Bangladesh, with police firing tear gas to disperse them.",
+   "impactScore": 72,
+   "locationName": "차파이나와브간지구",
+   "lat": 24.6833,
+   "lng": 88.1667,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 24.6833,
+     "lng": 88.1667
+    },
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261216-a069d457",
+     "startLat": 23.5587,
+     "startLng": 90.3786,
+     "endLat": 24.6833,
+     "endLng": 88.1667,
+     "sourceName": "방글라데시",
+     "targetName": "인도",
+     "sourceFlag": "🇧🇩",
+     "targetFlag": "🇮🇳",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "UNB",
+     "type": "Press",
+     "url": "https://unb.com.bd/category/Bangladesh/five-joint-force-members-injured-in-attack-by-al-activists-in-chapainawabganj/202967"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-28d73147",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 페니구서 민족주의당 파벌 충돌로 10명 부상",
+   "brief": "방글라데시 파벌 충돌",
+   "place": "페니구",
+   "summary": "방글라데시 페니구에서 방글라데시 민족주의당의 두 라이벌 파벌 간 충돌로 최소 10명이 부상당했습니다.",
+   "details": "페니구 페니 사다르 우파질라에서 방글라데시 민족주의당의 두 라이벌 파벌 간의 충돌로 적어도 10명이 부상을 입었습니다.",
+   "originalText": "At least 10 people are injured in a clash between two rival factions of the Bangladesh Nationalist Party in Feni Sadar Upazila, Feni District.",
+   "impactScore": 72,
+   "locationName": "페니구",
+   "lat": 23.0167,
+   "lng": 91.3917,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.0167,
+     "lng": 91.3917
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Jago News 24",
+     "type": "Press",
+     "url": "https://www.jagonews24.com/en/politics/news/99641"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261216-1406fd3b",
    "date": "2026-12-16",
    "time": "",
@@ -1272,10 +1581,10 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "IN",
    "title": "인도 아산솔 탄광 폭발 사고 사망자 18명으로 증가",
-   "brief": "탄광 폭발 사고 사망자 18명",
+   "brief": "인도 탄광 폭발 사망자 18명",
    "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 탄광에서 시신 10구가 추가로 발견되어 일요일 폭발 사고 사망자가 18명으로 늘었습니다.",
-   "details": "구조대원들이 인도 서벵골주 아산솔에 있는 Chinakuri 탄광 내부에서 시신 10구를 수색하여 찾아냈으며, 이로 인해 일요일 발생한 폭발 사고의 사망자는 18명으로 증가했습니다.",
+   "summary": "인도 서벵골주 아산솔의 지나쿠리 탄광에서 시신 10구가 추가로 발견되어 일요일 폭발 사고의 사망자가 18명으로 늘었습니다.",
+   "details": "구조대원들이 인도 서벵골주 아산솔에 있는 지나쿠리 탄광 내에서 시신 10구를 수색해 찾아냈으며, 이로써 일요일 발생한 폭발 사고의 사망자는 18명으로 증가했습니다.",
    "originalText": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
    "impactScore": 68,
    "locationName": "아산솔",
@@ -2049,11 +2358,11 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "IN",
-   "title": "인도 아산솔 탄광 폭발 사고로 사망자 증가",
-   "brief": "인도 아산솔 탄광 폭발",
+   "title": "인도 아산솔 탄광 폭발로 시신 7구 추가 수습",
+   "brief": "인도 탄광 폭발 사고",
    "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 탄광 폭발 사고로 시신 7채가 추가 수습되어 사망자는 8명이 되었고, 50여 명의 구조 작업이 진행 중이다.",
-   "details": "인도 서벵골주 아산솔의 한 탄광에서 시신 7채가 수습되면서 일요일 폭발 사고로 인한 사망자가 8명으로 늘어났다. 매몰된 50여 명의 광부를 위한 탐색 구조 작업이 계속 진행되고 있다.",
+   "summary": "인도 서벵골주 아산솔의 탄광에서 폭발 사고로 시신 7구가 추가 수습되어 사망자가 8명으로 늘었습니다.",
+   "details": "인도 서벵골주 아산솔의 한 석탄 광산에서 시신 7구가 수습되면서 일요일 폭발 사고로 인한 사망자가 8명으로 늘었다. 50명 넘는 광부들이 매몰된 상태로 남아 있어 탐색 구조 작업이 계속 진행 중이다.",
    "originalText": "Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to eight. Rescue operation is ongoing for more than 50 miners remained trapped.",
    "impactScore": 68,
    "locationName": "아산솔",
@@ -2198,6 +2507,54 @@ window.LIVE_NEWS = {
      "name": "ABS-CBN News",
      "type": "Press",
      "url": "https://www.abs-cbn.com/news/regions/2026/12/15/sea-turtle-death-toll-in-romblon-rises-to-143-congress-moves-to-probe-mass-mortality-2144"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261215-9543a2c4",
+   "date": "2026-12-15",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아, 쿠바 및 니카라과의 외교 관계 단절",
+   "brief": "외교 관계 단절",
+   "place": "콜롬비아",
+   "summary": "아벨라르도 데 라 에스프리에야 대통령은 쿠바 및 니카라과의 외교 관계를 공식 단절하고 24시간 내 퇴거를 명했다.",
+   "details": "아벨라르도 데 라 에스프리에야 대통령은 쿠바 및 니카라과의 외교 관계를 공식적으로 단절하고, 두 국가의 외교진에게 24시간 이내에 떠날 것을 명령했다.",
+   "originalText": "President Abelardo de la Espriella formally severs diplomatic relations with Cuba and Nicaragua, ordering both countries' diplomatic personnel to leave within 24 hours.",
+   "impactScore": 62,
+   "locationName": "콜롬비아",
+   "lat": 4.0696,
+   "lng": -72.9336,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 4.0696,
+     "lng": -72.9336
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_15"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
     }
    ],
    "tags": [],
@@ -3376,13 +3733,13 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "IN",
    "title": "인도 서벵골주 탄광 폭발로 인명피해 발생",
-   "brief": "인도 탄광 폭발 사고",
-   "place": "서벵골주",
-   "summary": "인도 서벵골주 쿨티의 지하 탄광에서 폭발이 일어나 1명 또는 2명의 노동자가 사망하고 50명 이상이 매몰된 것으로 추정됩니다.",
-   "details": "인도 서벵골주 쿨티의 지하 탄광에서 발생한 폭발로 인해 1명 또는 2명의 노동자가 사망했습니다. 50명 이상의 다른 노동자들도 매몰된 것으로 추정됩니다.",
+   "brief": "인도 탄광 폭발",
+   "place": "쿨티",
+   "summary": "인도 서벵골주 쿨티의 탄광에서 폭발이 일어나 작업자 1~2명이 숨지고 50여 명이 매몰된 것으로 추정됩니다.",
+   "details": "인도 서벵골주 쿨티에 있는 지하 탄광에서 발생한 폭발 사고로 1명 또는 2명의 노동자가 사망했습니다. 50명이 넘는 다른 노동자들도 매몰된 것으로 추정됩니다.",
    "originalText": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead. More than 50 others are believed trapped.",
    "impactScore": 68,
-   "locationName": "서벵골주",
+   "locationName": "쿨티",
    "lat": 23.73,
    "lng": 86.85,
    "parties": [
