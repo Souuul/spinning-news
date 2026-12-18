@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-18T12:57:46+00:00",
+ "updatedAt": "2026-12-18T18:11:38+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -54,6 +54,86 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-910388c5",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇳",
+    "🇱🇾",
+    "🇮🇹"
+   ],
+   "countryCodes": [
+    "TN",
+    "LY",
+    "IT"
+   ],
+   "primaryCountry": "TN",
+   "title": "이탈리아 람페두사섬 앞바다 난민선 좌초로 15명 사망",
+   "brief": "난민선 좌초 사고",
+   "place": "람페두사섬",
+   "summary": "리비아에서 출발한 난민선이 이탈리아 람페두사섬 인근에서 좌초해 아동 7명을 포함해 15명이 숨졌습니다.",
+   "details": "리비아에서 출발한 아프리카로부터의 이민 49명을 태운 보트가 이탈리아 람페두사섬 인근에서 암초에 부딪혀 어린이 7명을 포함해 15명이 숨졌습니다. 32명이 생존하였고 그중 4명은 입원이 필요하며, 2명은 실종 상태입니다.",
+   "originalText": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
+   "impactScore": 68,
+   "locationName": "람페두사섬",
+   "lat": 35.515,
+   "lng": 12.58,
+   "parties": [
+    {
+     "code": "TN",
+     "name": "튀니지",
+     "flag": "🇹🇳",
+     "lat": 35.515,
+     "lng": 12.58
+    },
+    {
+     "code": "LY",
+     "name": "리비아",
+     "flag": "🇱🇾",
+     "lat": 26.3587,
+     "lng": 17.2421
+    },
+    {
+     "code": "IT",
+     "name": "이탈리아",
+     "flag": "🇮🇹",
+     "lat": 42.5121,
+     "lng": 12.6151
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261218-910388c5",
+     "startLat": 26.3587,
+     "startLng": 17.2421,
+     "endLat": 35.515,
+     "endLng": 12.58,
+     "sourceName": "리비아",
+     "targetName": "튀니지",
+     "sourceFlag": "🇱🇾",
+     "targetFlag": "🇹🇳",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
     }
    ],
    "tags": [],
@@ -609,7 +689,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-d88714b8",
+   "id": "wiki-20261217-e3435756",
    "date": "2026-12-17",
    "time": "",
    "category": "treaty",
@@ -621,12 +701,12 @@ window.LIVE_NEWS = {
     "GB"
    ],
    "primaryCountry": "GB",
-   "title": "영국 상원 폐지 및 선출직 원로원 교체 제안",
-   "brief": "상원 개혁 제안",
+   "title": "영국 총리 앤디 버넘, 상원 폐지 및 선출직 원로원 제안",
+   "brief": "상원 개편안 발표",
    "place": "영국",
-   "summary": "영국 총리 앤디 버넘이 700년 된 선출되지 않은 상원을 선출직 원로원으로 교체하는 안을 발표했다.",
-   "details": "영국 총리 앤디 버넘이 700년 역사의 선출되지 않은 영국 상원을 선출직 원로원으로 대체하는 제안을 발표했다.",
-   "originalText": "British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+   "summary": "영국 총리 앤디 버넘이 700년 역사의 비선출 영국 상원을 선출직 원로원으로 교체하는 안을 발표했습니다.",
+   "details": "영국 총리 앤디 버넘이 700년 된 비선출 영국 상원을 선출직 원로원으로 교체하는 제안을 발표했습니다.",
+   "originalText": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
    "impactScore": 62,
    "locationName": "영국",
    "lat": 51.4988,
@@ -1282,7 +1362,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261216-addf9671",
+   "id": "wiki-20261216-f2ec2c91",
    "date": "2026-12-16",
    "time": "",
    "category": "conflict",
@@ -1297,11 +1377,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "LB",
    "title": "이스라엘 포격으로 유엔 평화유지군 4명 사망",
-   "brief": "유엔 초소 피격",
+   "brief": "유엔 초소 포격 피격",
    "place": "헤르몬산",
-   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격으로 타격받아 네팔 국적 평화유지군 4명이 사망하고 15명이 부상했습니다.",
-   "details": "헤르몬산 인근의 유엔 초소가 이스라엘군의 포격을 받아 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다.",
-   "originalText": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
+   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격으로 피격되어 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다.",
+   "details": "이스라엘의 포탄이 헤르몬산 인근의 유엔 초소를 타격하여 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다. 이스라엘 측은 포탄이 실수로 경로를 이탈했다고 주장했습니다.",
+   "originalText": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon, with Israel claiming the shell inadvertently veered off course.",
    "impactScore": 72,
    "locationName": "헤르몬산",
    "lat": 33.4161,
@@ -1324,7 +1404,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261216-addf9671",
+     "id": "arc-wiki-20261216-f2ec2c91",
      "startLat": 28.4103,
      "startLng": 84.1316,
      "endLat": 33.4161,
@@ -1514,6 +1594,54 @@ window.LIVE_NEWS = {
      "name": "Jago News 24",
      "type": "Press",
      "url": "https://www.jagonews24.com/en/politics/news/99641"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-a22fe3fa",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 승전 기념일 충돌로 3명 부상",
+   "brief": "방글라데시 충돌",
+   "place": "가우로나디",
+   "summary": "방글라데시 바리살구 가우로나디 파시라에서 승전 기념일 행사 중 방글라데시 민족주의당 두 파벌 간 충돌로 최소 3명이 부상당했다.",
+   "details": "바리살구 가우로나디 파시라에서 열린 승전 기념일 행사 도중 방글라데시 민족주의당의 두 라이벌 파벌 간에 충돌이 발생해 최소 3명이 부상당했다.",
+   "originalText": "At least three people are injured in clashes between two rival factions of the Bangladesh Jatiotabadi Mohila Dal during Victory Day observances in Gournadi Upazila, Barishal District.",
+   "impactScore": 72,
+   "locationName": "가우로나디",
+   "lat": 22.9733,
+   "lng": 90.23,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 22.9733,
+     "lng": 90.23
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371"
     }
    ],
    "tags": [],
