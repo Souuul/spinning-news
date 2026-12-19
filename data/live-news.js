@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-18T22:08:44+00:00",
+ "updatedAt": "2026-12-19T01:24:02+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,125 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261218-d82d55f7",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "후티, 사우디아라비아 지잔주 발전소 공격",
+   "brief": "후티의 발전소 공격",
+   "place": "지잔주",
+   "summary": "후티 반군이 사우디아라비아 지잔주의 한 발전소를 공격했습니다.",
+   "details": "후티가 사우디아라비아 지잔주에 있는 발전소를 공격했다.",
+   "originalText": "The Houthis attack a power station in Jazan Province, Saudi Arabia.",
+   "impactScore": 72,
+   "locationName": "지잔주",
+   "lat": 17.5,
+   "lng": 42.5,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 17.5,
+     "lng": 42.5
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261218-d82d55f7",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 17.5,
+     "endLng": 42.5,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Al Arabiya",
+     "type": "Press",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-fd3dee1f",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "유엔 안보리, 2027년 유엔 레바논 임시군 철수 승인",
+   "brief": "임시군 철수 승인",
+   "place": "레바논",
+   "summary": "유엔 안전 보장 이사회는 2027년 동안 유엔 레바논 임시군의 점진적 철수 계획을 승인했습니다.",
+   "details": "유엔 안전 보장 이사회는 2027년 동안 유엔 레바논 임시군의 점진적인 철수를 위한 계획을 승인했으며, 그동안 평화 유지군이 레바논 군대를 계속 지원할 수 있도록 허용했습니다.",
+   "originalText": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime.",
+   "impactScore": 72,
+   "locationName": "레바논",
+   "lat": 33.1667,
+   "lng": 35.3833,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.1667,
+     "lng": 35.3833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261218-a6fc1e88",
    "date": "2026-12-18",
@@ -77,10 +196,10 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "TN",
    "title": "이탈리아 람페두사섬 앞바다 난민선 좌초로 15명 사망",
-   "brief": "난민선 좌초 사고",
+   "brief": "난민선 좌초",
    "place": "람페두사섬",
-   "summary": "리비아에서 출발한 난민선이 이탈리아 람페두사섬 인근에서 좌초해 아동 7명을 포함해 15명이 숨졌습니다.",
-   "details": "리비아에서 출발한 아프리카로부터의 이민 49명을 태운 보트가 이탈리아 람페두사섬 인근에서 암초에 부딪혀 어린이 7명을 포함해 15명이 숨졌습니다. 32명이 생존하였고 그중 4명은 입원이 필요하며, 2명은 실종 상태입니다.",
+   "summary": "리비아에서 출발한 아프리카 난민선이 람페두사섬 인근에서 좌초되어 어린이 7명을 포함해 15명이 숨졌다.",
+   "details": "리비아에서 온 아프리카 이민자 49명을 태운 보트가 이탈리아 람페두사섬 앞바다에서 암초에 부딪혀 어린이 7명을 포함해 15명이 사망했습니다. 32명이 생존했으며 이 중 4명은 입원 치료가 필요하고 2명은 실종 상태입니다.",
    "originalText": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
    "impactScore": 68,
    "locationName": "람페두사섬",
@@ -140,55 +259,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261218-cc45176f",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IR"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란 지르쿠 카운티 모스크 인근 총기 난사로 2명 사망",
-   "brief": "이란 모스크 총기 난사",
-   "place": "Zirkuh County",
-   "summary": "이란 지르쿠 카운티의 한 모스크 인근에서 총기 난사 사건이 발생해 2명이 숨지고 10명이 다쳤으며 범인은 체포되었습니다.",
-   "details": "이란 지르쿠 카운티의 한 모스크 인근에서 발생한 총기 난사로 2명이 사망하고 10명이 부상을 입었습니다. 범인은 체포되었습니다.",
-   "originalText": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
-   "impactScore": 45,
-   "locationName": "Zirkuh County",
-   "lat": 33.5333,
-   "lng": 60.1667,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 33.5333,
-     "lng": 60.1667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Asharq Al-Awsat",
-     "type": "Press",
-     "url": "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-8bacec5a",
+   "id": "wiki-20261218-90a5af7e",
    "date": "2026-12-18",
    "time": "",
    "category": "other",
@@ -200,12 +271,60 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미국, 네오나치 집단 테러단체 지정",
-   "brief": "테러단체 지정",
+   "title": "루이지 망기오네, 징역 35년 이상 선고 받아",
+   "brief": "망기오네 징역형 선고",
    "place": "미국",
-   "summary": "미국 국무부는 네오나치 집단 Maniac Murder Cult를 외국 테러 조직으로 지정했습니다.",
-   "details": "네오나치 집단인 Maniac Murder Cult는 미국 국무부에 의해 외국 테러 조직으로 지정되었습니다.",
-   "originalText": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State.",
+   "summary": "루이지 망기오네가 2024년 유나이티드헬스그룹 CEO 브라이언 톰슨 살해 및 스토킹 혐의로 미국 연방 교도소에서 징역 35년 이상을 선고받았다.",
+   "details": "루이지 망기오네는 2024년 유나이티드헬스그룹 CEO 브라이언 톰슨의 스토킹과 살해 혐의로 미국 연방 교도소에서 35년 이상의 징역형을 선고받았다. 망기오네는 뉴욕주가 제기한 총격 관련 추가 혐의에 대해서도 계속 재판을 받게 된다.",
+   "originalText": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 43,
+   "lng": -76,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 43,
+     "lng": -76
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-78238d72",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 국무부, Maniac Murder Cult 테러 조직 지정",
+   "brief": "테러 조직 지정",
+   "place": "미국",
+   "summary": "미국 국무부가 네오나치 집단인 Maniac Murder Cult를 외국 테러 조직으로 지정했습니다.",
+   "details": "신나치주의 성향의 Maniac Murder Cult가 미국 국무부에 의해 외국 테러 조직으로 지정되었습니다.",
+   "originalText": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
    "impactScore": 45,
    "locationName": "미국",
    "lat": 38.8942,
@@ -236,35 +355,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261218-adda470e",
+   "id": "wiki-20261218-3b1846a4",
    "date": "2026-12-18",
    "time": "",
    "category": "other",
    "type": "other",
    "flags": [
-    "🇺🇸"
+    "🇮🇷"
    ],
    "countryCodes": [
-    "US"
+    "IR"
    ],
-   "primaryCountry": "US",
-   "title": "루이지 망고네, 35년 이상 연방 교도소 징역형",
-   "brief": "망고네 징역형 선고",
-   "place": "미국",
-   "summary": "루이지 망고네가 2024년 유나이티드헬스그룹 CEO 피살 사건으로 35년 이상의 연방 교도소 징역형을 선고받았다.",
-   "details": "루이지 망고네는 2024년 유나이티드헬스그룹 CEO Brian Thompson의 살해 및 스토킹 혐의로 미국 연방 교도소에서 35년 이상의 징역형을 선고받았다. 망고네는 뉴욕주가 제기한 총격 관련 추가 기소 대상에도 여전히 올라 있다.",
-   "originalText": "Luigi Mangione is sentenced to over 35 years in United States federal prison for murder and stalking of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+   "primaryCountry": "IR",
+   "title": "이란 모스크 인근 총기 난사로 4명 사망",
+   "brief": "이란 총기 난사",
+   "place": "Zirkuh County",
+   "summary": "이란의 한 모스크 인근에서 총기 난사 사건이 발생해 4명이 사망하고 9명이 부상했으며, 범인은 체포되었습니다.",
+   "details": "이란의 Zirkuh County에 위치한 한 모스크 인근에서 발생한 총기 난사로 4명이 사망하고 9명이 부상당했습니다. 범인은 체포되었습니다.",
+   "originalText": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
    "impactScore": 45,
-   "locationName": "미국",
-   "lat": 43,
-   "lng": -76,
+   "locationName": "Zirkuh County",
+   "lat": 33.5333,
+   "lng": 60.1667,
    "parties": [
     {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 43,
-     "lng": -76
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 33.5333,
+     "lng": 60.1667
     }
    ],
    "arcs": [],
@@ -277,7 +396,7 @@ window.LIVE_NEWS = {
     {
      "name": "Reuters",
      "type": "Press",
-     "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+     "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
     }
    ],
    "tags": [],
@@ -403,7 +522,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-1da55aae",
+   "id": "wiki-20261217-8c70a8a0",
    "date": "2026-12-17",
    "time": "",
    "category": "conflict",
@@ -415,12 +534,12 @@ window.LIVE_NEWS = {
     "DJ"
    ],
    "primaryCountry": "DJ",
-   "title": "지부티 대통령, 릴락호 피습 실종자 수색 발표",
-   "brief": "실종자 수색 작전",
+   "title": "지부티 유조선 피습 후 실종자 수색",
+   "brief": "유조선 피습 실종자 수색",
    "place": "지부티",
-   "summary": "유조선 릴락호 피습으로 7명이 실종되었으며 지부티와 프랑스군이 수색 중입니다.",
-   "details": "지부티 대통령 이스마일 오마르 겔레는 전날 유조선 릴락호에 대한 공격 이후 7명이 실종되었다고 발표했습니다. 지부티 해군과 해경은 이 국가에 주둔 중인 프랑스군의 지원을 받아 탐색 구조 작업을 벌이고 있습니다.",
-   "originalText": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
+   "summary": "유조선 라일락호 피습으로 7명이 실종되어 지부티와 프랑스군이 수색 작전을 벌이고 있습니다.",
+   "details": "지부티의 이스마일 오마르 겔레 대통령은 전날 유조선 라일락호에 대한 공격 이후 7명이 실종되었다고 발표했으며, 해군과 해경이 국내 프랑스군의 지원을 받아 탐색 구조 작전을 벌이고 있다고 밝혔다.",
+   "originalText": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that the navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
    "impactScore": 72,
    "locationName": "지부티",
    "lat": 11.8133,
@@ -445,6 +564,102 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-9924e522",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 샤리아트푸르구 충돌로 30여 명 부상",
+   "brief": "샤리아트푸르구 충돌",
+   "place": "자지라",
+   "summary": "방글라데시 샤리아트푸르구에서 아와미 연맹 지지자들이 보안군과 충돌해 총상 환자 7명을 포함해 최소 30명이 부상당했습니다.",
+   "details": "방글라데시 샤리아트푸르구의 Zajira Upazila에서 아와미 연맹 지지자들이 경찰서를 향해 행진하던 중 보안군과 충돌하여 총상 환자 7명을 포함해 최소 30명이 부상당했습니다. 이 과정에서 총격전과 100발이 넘는 사제 폭탄 폭발이 있었습니다.",
+   "originalText": "At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur District, Bangladesh, amid exchanges of gunfire and more than 100 crude bomb explosions.",
+   "impactScore": 72,
+   "locationName": "자지라",
+   "lat": 23.35,
+   "lng": 90.3333,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.35,
+     "lng": 90.3333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "National Herald",
+     "type": "Press",
+     "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-549d6f82",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아 바예델카우카주 군 초소 드론 공격",
+   "brief": "드론 공격으로 사상자 발생",
+   "place": "바예델카우카주",
+   "summary": "콜롬비아 바예델카우카주의 군 초소가 드론 공격을 받아 군인 1명이 숨지고 3명이 부상했습니다.",
+   "details": "콜롬비아 바예델카우카주의 한 군 초소에 대한 드론 공격으로 군인 1명이 사망하고 3명이 부상당했습니다.",
+   "originalText": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, kills one soldier and wounds three.",
+   "impactScore": 72,
+   "locationName": "바예델카우카주",
+   "lat": 3.585,
+   "lng": -76.4958,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 3.585,
+     "lng": -76.4958
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "Semana {{small|in Spanish}}",
+     "type": "Press",
+     "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
     }
    ],
    "tags": [],
@@ -522,102 +737,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-8db93b5c",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇴"
-   ],
-   "countryCodes": [
-    "CO"
-   ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 군사 초소 드론 공격",
-   "brief": "콜롬비아 드론 공격",
-   "place": "슘보",
-   "summary": "콜롬비아 바예델카우카주 슘보의 군사 초소가 드론 공격을 받아 군인 1명이 사망하고 3명이 부상했습니다.",
-   "details": "콜롬비아 바예델카우카주 슘보의 군사 초소에 대한 드론 공격으로 군인 1명이 사망하고 3명이 부상했습니다.",
-   "originalText": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, leaves one soldier dead and three more wounded.",
-   "impactScore": 72,
-   "locationName": "슘보",
-   "lat": 3.585,
-   "lng": -76.4958,
-   "parties": [
-    {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 3.585,
-     "lng": -76.4958
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "Revista Semana",
-     "type": "Press",
-     "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-9924e522",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 샤리아트푸르구 충돌로 30여 명 부상",
-   "brief": "샤리아트푸르구 충돌",
-   "place": "자지라",
-   "summary": "방글라데시 샤리아트푸르구에서 아와미 연맹 지지자들이 보안군과 충돌해 총상 환자 7명을 포함해 최소 30명이 부상당했습니다.",
-   "details": "방글라데시 샤리아트푸르구의 Zajira Upazila에서 아와미 연맹 지지자들이 경찰서를 향해 행진하던 중 보안군과 충돌하여 총상 환자 7명을 포함해 최소 30명이 부상당했습니다. 이 과정에서 총격전과 100발이 넘는 사제 폭탄 폭발이 있었습니다.",
-   "originalText": "At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur District, Bangladesh, amid exchanges of gunfire and more than 100 crude bomb explosions.",
-   "impactScore": 72,
-   "locationName": "자지라",
-   "lat": 23.35,
-   "lng": 90.3333,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.35,
-     "lng": 90.3333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "National Herald",
-     "type": "Press",
-     "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261217-4a67c8aa",
    "date": "2026-12-17",
    "time": "",
@@ -666,54 +785,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-833f47d2",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "PS"
-   ],
-   "primaryCountry": "PS",
-   "title": "가자지구 겨울 폭풍으로 18명 사망",
-   "brief": "가자지구 폭풍 피해",
-   "place": "가자지구",
-   "summary": "가자지구에서 겨울 폭풍으로 인한 홍수로 팔레스타인인 최소 18명이 사망하고 난민 텐트 16만여 개가 파손되었습니다.",
-   "details": "가자지구에서 겨울 폭풍으로 발생한 홍수로 인해 최소 18명의 팔레스타인인이 사망하고 16만 개가 넘는 난민 텐트가 파손되었습니다.",
-   "originalText": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
-   "impactScore": 68,
-   "locationName": "가자지구",
-   "lat": 31.943,
-   "lng": 35.2365,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AA",
-     "type": "Press",
-     "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261217-261e9934",
    "date": "2026-12-17",
    "time": "",
@@ -756,6 +827,54 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-833f47d2",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "가자지구 겨울 폭풍으로 18명 사망",
+   "brief": "가자지구 폭풍 피해",
+   "place": "가자지구",
+   "summary": "가자지구에서 겨울 폭풍으로 인한 홍수로 팔레스타인인 최소 18명이 사망하고 난민 텐트 16만여 개가 파손되었습니다.",
+   "details": "가자지구에서 겨울 폭풍으로 발생한 홍수로 인해 최소 18명의 팔레스타인인이 사망하고 16만 개가 넘는 난민 텐트가 파손되었습니다.",
+   "originalText": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
+   "impactScore": 68,
+   "locationName": "가자지구",
+   "lat": 31.943,
+   "lng": 35.2365,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AA",
+     "type": "Press",
+     "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
     }
    ],
    "tags": [],
@@ -886,7 +1005,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-aead3d55",
+   "id": "wiki-20261217-8a940d02",
    "date": "2026-12-17",
    "time": "",
    "category": "treaty",
@@ -898,12 +1017,12 @@ window.LIVE_NEWS = {
     "PH"
    ],
    "primaryCountry": "PH",
-   "title": "필리핀 상원, 사라 두테르테 부통령 탄핵",
+   "title": "필리핀 상원, 사라 두테르테 부통령 탄핵 유죄 선고",
    "brief": "사라 두테르테 탄핵",
    "place": "필리핀",
-   "summary": "필리핀 상원이 사라 두테르테 부통령을 헌법 위반 등으로 탄핵하여 파면하고 공직을 영구 박탈했다.",
-   "details": "필리핀 상원은 15대 4 대 1의 표결로 사라 두테르테 부통령에 대해 대중의 신뢰 배반 및 헌법 유죄 위반 혐의로 유죄를 선고하고 직위에서 해임했으며, 공직 보유를 영구적으로 실격시켰다.",
-   "originalText": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
+   "summary": "필리핀 상원이 사라 두테르테 부통령에 대해 탄핵 유죄를 선고하고 직위 해제와 영구 공직 박탈을 결정했다.",
+   "details": "필리핀 상원은 찬성 15표, 반대 4표, 기권 1표로 사라 두테르테 부통령의 대중 신뢰 배반 및 헌법 유죄 위반 혐의에 대해 유죄를 선고하고, 그녀를 직위에서 해제하며 영구적으로 공직에 취임하지 못하도록 박탈했다.",
+   "originalText": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
    "impactScore": 62,
    "locationName": "필리핀",
    "lat": 15.521,
@@ -4263,618 +4382,6 @@ window.LIVE_NEWS = {
      "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-c67f5706",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇴🇲",
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "OM",
-    "IR"
-   ],
-   "primaryCountry": "OM",
-   "title": "호르무즈 해협서 원유 운반선 기뢰 충돌",
-   "brief": "호르무즈 해협 기뢰 충돌",
-   "place": "호르무즈 해협",
-   "summary": "이란 이슬람 혁명 수비대에 따르면 호르무즈 해협 남부에서 원유 200만 배럴 이상을 실은 유조선이 기뢰에 부딪혀 화재가 발생했습니다.",
-   "details": "이란 이슬람 혁명 수비대는 200만 배럴 이상의 원유를 실은 유조선이 무단 항로로 이동하던 중 호르무즈 해협 남부에서 해군 기뢰와 충돌하여 화재가 발생했으며, 기관실에 큰 피해를 입은 채 선박이 유기되었다고 밝혔다.",
-   "originalText": "The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
-   "impactScore": 72,
-   "locationName": "호르무즈 해협",
-   "lat": 26.6,
-   "lng": 56.5,
-   "parties": [
-    {
-     "code": "OM",
-     "name": "오만",
-     "flag": "🇴🇲",
-     "lat": 26.6,
-     "lng": 56.5
-    },
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261212-c67f5706",
-     "startLat": 32.3956,
-     "startLng": 53.7129,
-     "endLat": 26.6,
-     "endLng": 56.5,
-     "sourceName": "이란",
-     "targetName": "오만",
-     "sourceFlag": "🇮🇷",
-     "targetFlag": "🇴🇲",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "Dawn",
-     "type": "Press",
-     "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
-    },
-    {
-     "name": "Middle East Monitor",
-     "type": "Press",
-     "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-8b82069f",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "이스라엘 가자지구 공격으로 임산부 등 6명 사망",
-   "brief": "가자지구 공습",
-   "place": "가자지구",
-   "summary": "이스라엘의 가자지구 공습으로 임산부와 남편을 포함해 최소 6명의 팔레스타인인이 사망했습니다.",
-   "details": "이스라엘이 가자지구 전역을 공격하여 칸유니스의 알마와시에서 임산부와 그녀의 남편을 포함해 최소 6명의 팔레스타인인이 사망하고 자발리아에서도 여러 명이 숨졌습니다.",
-   "originalText": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
-   "impactScore": 72,
-   "locationName": "가자지구",
-   "lat": 31.3289,
-   "lng": 34.23,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.3289,
-     "lng": 34.23
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261212-8b82069f",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.3289,
-     "endLng": 34.23,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-2ad3999e",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 하비간지구 마을 충돌로 2명 사망",
-   "brief": "마을 충돌로 2명 사망",
-   "place": "하비간지구",
-   "summary": "방글라데시 하비간지구에서 두 라이벌 그룹의 충돌로 최소 2명이 사망하고 50여 명이 부상당했습니다.",
-   "details": "방글라데시 하비간지구 나비간지우파질라에서 지역 패권과 마을 모스크 위원회 통제를 둘러싼 두 라이벌 그룹 간의 충돌로 최소 2명이 사망하고 50명 이상이 부상당했으며, 이후 방화와 반달리즘이 발생했습니다.",
-   "originalText": "At least two people are killed and more than 50 others are injured in clashes between two rival groups over local dominance and control of a village mosque committee in Nabiganj Upazila, Habiganj District, Bangladesh, triggering further arson and vandalism.",
-   "impactScore": 72,
-   "locationName": "하비간지구",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/news/another-man-dies-after-mosque-committee-control-dispute-habiganj-4362371"
-    },
-    {
-     "name": "The Daily Star 2",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/man-killed-clash-habiganj-4359136"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-2b97ad5d",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 공군, 영공서 미확인 비행물체 격추",
-   "brief": "방글라데시 비행물체 격추",
-   "place": "방글라데시",
-   "summary": "방글라데시 공군이 방글라데시 영공 내 22,000피트 상공에서 미확인 비행물체를 격추했다.",
-   "details": "방글라데시 공군은 방글라데시 영공 내 22,000피트 상공에서 미확인 비행물체를 격추했다.",
-   "originalText": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "Daily Sun",
-     "type": "Press",
-     "url": "https://www.daily-sun.com/bangladesh/914449/air-force-downs-unidentified-flying-object-ispr"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-413fddd2",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇷🇸"
-   ],
-   "countryCodes": [
-    "RS"
-   ],
-   "primaryCountry": "RS",
-   "title": "세르비아 베오그라드 바리치 공장 폭발",
-   "brief": "바리치 공장 폭발",
-   "place": "바리치",
-   "summary": "세르비아 베오그라드 바리치의 프르바 이스크라 탄약 공장에서 연쇄 폭발이 일어나 최소 11명이 숨지고 1,600명 이상이 다쳤습니다.",
-   "details": "세르비아 베오그라드 바리치에 위치한 프르바 이스크라 탄약 공장에서 연쇄 폭발이 발생하여 적어도 11명이 사망하고 1,600명이 넘는 부상자가 발생했으며, 인근의 여러 건물들도 피해를 입었다.",
-   "originalText": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
-   "impactScore": 68,
-   "locationName": "바리치",
-   "lat": 44.6522,
-   "lng": 20.2594,
-   "parties": [
-    {
-     "code": "RS",
-     "name": "세르비아",
-     "flag": "🇷🇸",
-     "lat": 44.6522,
-     "lng": 20.2594
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-ae327902",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 파리드푸르구 폭발물 사고로 어린이 사망",
-   "brief": "파리드푸르구 폭발 사고",
-   "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구 5개 지역에서 폭발물이 터져 어린이 1명이 숨지고 민간인 2명이 다쳤습니다.",
-   "details": "방글라데시 파리드푸르구의 5개 장소에서 폭탄 유사 물체가 폭발하여 어린이 1명이 사망하고 2명의 민간인이 부상을 입었습니다. 현지 주민들은 저공 비행하는 헬리콥터가 해당 지역에 신원 미상의 물체를 떨어뜨렸다고 주장하고 있습니다.",
-   "originalText": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects in the area.",
-   "impactScore": 68,
-   "locationName": "파리드푸르구",
-   "lat": 23.5,
-   "lng": 89.83,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5,
-     "lng": 89.83
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "Dhaka Tribune",
-     "type": "Press",
-     "url": "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions?hl=en-US"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-70fd5ef3",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "네바다주 칼린 터널 14중 추돌 및 화재 발생",
-   "brief": "칼린 터널 추돌 화재",
-   "place": "엘코군",
-   "summary": "미국 네바다주 엘코군의 칼린 터널에서 14중 추돌 사고와 화재로 9명 이상이 다쳤습니다.",
-   "details": "미국 네바다주 엘코군의 Carlin Tunnel에서 14대의 차량이 충돌하는 사고와 함께 화재가 발생하여 최소 9명이 부상당했습니다. 이에 따라 조 롬바르도 주지사는 I-80 및 US 93 고속도로의 통행 차단으로 비상사태를 선포했습니다.",
-   "originalText": "At least nine people are injured when a 14-vehicle collision causes a fire in the Carlin Tunnel in Elko County, Nevada, United States. State governor Joe Lombardo subsequently declares a state of emergency due to the blockage of the I-80 and US 93 highways.",
-   "impactScore": 68,
-   "locationName": "엘코군",
-   "lat": 40.7217,
-   "lng": -116.0141,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 40.7217,
-     "lng": -116.0141
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "KVTN",
-     "type": "Press",
-     "url": "https://www.2news.com/news/local/gov-lombardo-declares-state-of-emergency-after-carlin-tunnel-crash-westbound-80-reopens/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html"
-    },
-    {
-     "name": "Elko Daily Free Press",
-     "type": "Press",
-     "url": "https://elkodaily.com/news/local/article_e5a3f018-3f85-401e-a1d2-10425bffbcb1.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-c7842a07",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇧🇪"
-   ],
-   "countryCodes": [
-    "BE"
-   ],
-   "primaryCountry": "BE",
-   "title": "벨기에 총리 사직",
-   "brief": "총리 사직 수리",
-   "place": "벨기에",
-   "summary": "필리프 벨기에 국왕이 예산 협상 결렬로 바르트 더 베버르 총리의 사직을 수락했습니다.",
-   "details": "예산 협상 결렬에 따라 필리프 벨기에 국왕은 바르트 더 베버르 벨기에 총리의 사직을 수락했습니다. 더 베버르는 새 총리가 임명될 때까지 임시 총리직을 수행합니다.",
-   "originalText": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
-   "impactScore": 62,
-   "locationName": "벨기에",
-   "lat": 50.5023,
-   "lng": 4.3351,
-   "parties": [
-    {
-     "code": "BE",
-     "name": "벨기에",
-     "flag": "🇧🇪",
-     "lat": 50.5023,
-     "lng": 4.3351
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-3fd3becd",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇳",
-    "🇯🇵"
-   ],
-   "countryCodes": [
-    "CN",
-    "JP"
-   ],
-   "primaryCountry": "CN",
-   "title": "시마다가 시니어 그랑프리 파이널 우승",
-   "brief": "시마마 오 우승",
-   "place": "충칭시",
-   "summary": "일본의 시마단 마오가 충칭에서 열린 피겨 그랑프리 파이널 여자 싱글에서 우승했다.",
-   "details": "피겨스케이팅에서 일본의 스케이터 시마마 오가 중국 충칭시에서 개인 최고점인 247.42점으로 첫 시니어 ISU 피겨스케이팅 그랑프리 파이널 여자 싱글 타이틀을 차지했으며, 동포인 나카이 아미와 지바 모네가 그 뒤를 이었다.",
-   "originalText": "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba.",
-   "impactScore": 45,
-   "locationName": "충칭시",
-   "lat": 29.5637,
-   "lng": 106.5504,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 29.5637,
-     "lng": 106.5504
-    },
-    {
-     "code": "JP",
-     "name": "일본",
-     "flag": "🇯🇵",
-     "lat": 36.2041,
-     "lng": 135.6614
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261212-3fd3becd",
-     "startLat": 36.2041,
-     "startLng": 135.6614,
-     "endLat": 29.5637,
-     "endLng": 106.5504,
-     "sourceName": "일본",
-     "targetName": "중국",
-     "sourceFlag": "🇯🇵",
-     "targetFlag": "🇨🇳",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/teenager-shimada-shines-win-isu-grand-prix-final-gold"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-697ad602",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "제레미아 스미스, 2026 하이스먼 트로피 수상",
-   "brief": "하이스먼 트로피 수상",
-   "place": "미국",
-   "summary": "오하이오 주립 대학교 벅스 와이드 리시버 제레미아 스미스가 2026년 하이스먼 트로피를 수상했습니다.",
-   "details": "칼리지 풋볼에서 오하이오 주립 대학교 벅스 와이드 리시버 제레미아 스미스가 2026 하이스먼 트로피를 수상했다.",
-   "originalText": "In college football, Ohio State Buckeyes wide receiver Jeremiah Smith wins the 2026 Heisman Trophy.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "ESPN",
-     "type": "Press",
-     "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261212-d88e0abe",
-   "date": "2026-12-12",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇷🇺"
-   ],
-   "countryCodes": [
-    "RU"
-   ],
-   "primaryCountry": "RU",
-   "title": "러시아의 알다르 츠비크자포프, 싱가포르 궁술 대회 금메달",
-   "brief": "러시아 궁술 금메달",
-   "place": "싱가포르",
-   "summary": "궁술 종목에서 러시아의 알다르 츠비크자포프가 2027 현대 실내 양궁 월드 시리즈 싱가포르 스테이지에서 금메달을 획득했다.",
-   "details": "궁술에서 러시아의 알다르 츠비크자포프가 2027 현대 실내 양궁 월드 시리즈의 I 아처리 싱가포르 스테이지에서 금메달을 차지했다.",
-   "originalText": "In archery, Russia's Aldar Tsybikzhapov wins gold at the I Archery Singapore Stage of the 2027 Hyundai Indoor Archery World Series",
-   "impactScore": 45,
-   "locationName": "싱가포르",
-   "lat": 59.4247,
-   "lng": 103.6441,
-   "parties": [
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 59.4247,
-     "lng": 103.6441
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_12"
-    },
-    {
-     "name": "World Archery",
-     "type": "Press",
-     "url": "https://www.worldarchery.sport/news/202747/tsybikzhapov-secures-maiden-title-holds-korean-challenge-singapore-indoor-world-series"
     }
    ],
    "tags": [],
