@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-19T08:01:55+00:00",
+ "updatedAt": "2026-12-19T19:09:21+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261219-968a10f9",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "RU"
+   ],
+   "primaryCountry": "RU",
+   "title": "우크라이나 드론, 러시아 로스토프나도누 공장 공격",
+   "brief": "우크라이나 드론 러시아 공장 공격",
+   "place": "로스토프나도누",
+   "summary": "우크라이나 드론들이 러시아 로스토프나도누의 로스베르톨 군사 헬리콥터 제조 공장을 공격했다.",
+   "details": "우크라이나 드론들이 러시아 로스토프나도누에 위치한 로스베르톨 군사 헬리콥터 제조 공장을 공격했다.",
+   "originalText": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
+   "impactScore": 72,
+   "locationName": "로스토프나도누",
+   "lat": 47.2225,
+   "lng": 39.71,
+   "parties": [
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 47.2225,
+     "lng": 39.71
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Kyiv Post",
+     "type": "Press",
+     "url": "https://www.kyivpost.com/post/93429"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261218-d82d55f7",
    "date": "2026-12-18",
@@ -125,6 +173,86 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-f919ab82",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇷🇺",
+    "🇷🇴",
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "RU",
+    "RO",
+    "TR"
+   ],
+   "primaryCountry": "RU",
+   "title": "루마니아 술리나 해역서 상선 피습",
+   "brief": "상선 드론 피습",
+   "place": "술리나",
+   "summary": "루마니아 술리나 해역에서 미확인 드론이 상선 3척을 공격해 1척이 화재에 휩싸이고 선장이 실종되었습니다.",
+   "details": "루마니아 술리나 해역의 흑해에서 미확인 드론들이 3척의 상선을 공격하여 1척이 화재 피해를 입고 선장이 실종되었습니다. 이 상선들은 튀르키예에서 출항하여 다뉴브강의 항구들로 향하고 있었습니다.",
+   "originalText": "Unidentified drones attack three merchant ships in the Black Sea off the coast of Sulina, Romania, leaving one ship on fire and its captain still missing. The ships departed from Turkey and were headed to ports on the Danube river.",
+   "impactScore": 72,
+   "locationName": "술리나",
+   "lat": 44,
+   "lng": 35,
+   "parties": [
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 44,
+     "lng": 35
+    },
+    {
+     "code": "RO",
+     "name": "루마니아",
+     "flag": "🇷🇴",
+     "lat": 45.9547,
+     "lng": 24.9234
+    },
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 38.9309,
+     "lng": 35.4824
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261218-f919ab82",
+     "startLat": 45.9547,
+     "startLng": 24.9234,
+     "endLat": 44,
+     "endLng": 35,
+     "sourceName": "루마니아",
+     "targetName": "러시아",
+     "sourceFlag": "🇷🇴",
+     "targetFlag": "🇷🇺",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
     }
    ],
    "tags": [],
@@ -3194,7 +3322,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261215-f74fdecc",
+   "id": "wiki-20261215-7c4207e0",
    "date": "2026-12-15",
    "time": "",
    "category": "other",
@@ -3206,12 +3334,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미네소타주 검찰, 미니애폴리스 관세국경보호청 직원 기소",
-   "brief": "관세국경보호청 직원 기소",
+   "title": "미네소타 검찰, 관세국경보호청 요원 2급 살인 기소",
+   "brief": "미네소타 요원 살인 기소",
    "place": "미니애폴리스",
-   "summary": "미국 미네소타주 검찰이 미니애폴리스에서 알렉스 프레티를 살해한 혐의를 받는 미국 관세국경보호청 직원을 기소했습니다.",
-   "details": "미국의 주 미네소타의 검찰은 미니애폴리스에서 알렉스 프레티를 살해한 혐의를 받는 미국 관세국경보호청 직원을 기소했습니다.",
-   "originalText": "Prosecutors in the U.S. state of Minnesota charge the U.S. Customs and Border Protection officer accused of killing Alex Pretti in Minneapolis.",
+   "summary": "미국 미네소타주 검찰이 알렉스 프레티를 살해한 혐의로 미국 관세국경보호청 요원 헤수스 오초아를 2급 살인죄로 기소했습니다.",
+   "details": "미국 미네소타주의 검찰은 미니애폴리스에서 알렉스 프레티를 살해한 혐의로 미국 관세국경보호청 요원 헤수스 오초아를 2급 살인으로 기소했다.",
+   "originalText": "Prosecutors in the U.S. state of Minnesota charge U.S. Customs and Border Protection officer Jesus Ochoa with 2nd degree murder for the killing Alex Pretti in Minneapolis.",
    "impactScore": 45,
    "locationName": "미니애폴리스",
    "lat": 46,
