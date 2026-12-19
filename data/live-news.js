@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-19T01:24:02+00:00",
+ "updatedAt": "2026-12-19T08:01:55+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -259,6 +259,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261218-69505d17",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "중국, 11년 만에 첫 중동호흡기증후군 확진 및 사망 보고",
+   "brief": "중동호흡기증후군 발생",
+   "place": "중국",
+   "summary": "중국에서 11년 만에 첫 중동호흡기증후군 환자가 발생하여 1명이 사망했습니다.",
+   "details": "중국에서 1명 사망을 포함하여 11년 만에 처음으로 중동호흡기증후군 사례가 보고되었습니다.",
+   "originalText": "China reports its first cases of MERS in 11 years including one death.",
+   "impactScore": 68,
+   "locationName": "중국",
+   "lat": 36.8706,
+   "lng": 104.3508,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "CNA",
+     "type": "Press",
+     "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261218-90a5af7e",
    "date": "2026-12-18",
    "time": "",
@@ -397,6 +445,54 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-5890d5ae",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇦"
+   ],
+   "countryCodes": [
+    "CA"
+   ],
+   "primaryCountry": "CA",
+   "title": "밴쿠버 화이트캡스 FC, 첫 MLS 우승",
+   "brief": "밴쿠버 화이트캡스 우승",
+   "place": "밴쿠버",
+   "summary": "밴쿠버 화이트캡스 FC가 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 첫 메이저 리그 사커 우승을 차지했습니다.",
+   "details": "밴쿠버 화이트캡스 FC가 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 메이저 리그 사커 첫 우승을 차지했습니다.",
+   "originalText": "Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+   "impactScore": 45,
+   "locationName": "밴쿠버",
+   "lat": 49.2767,
+   "lng": -123.1119,
+   "parties": [
+    {
+     "code": "CA",
+     "name": "캐나다",
+     "flag": "🇨🇦",
+     "lat": 49.2767,
+     "lng": -123.1119
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
     }
    ],
    "tags": [],
@@ -875,6 +971,54 @@ window.LIVE_NEWS = {
      "name": "AA",
      "type": "Press",
      "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-b9e07439",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇿"
+   ],
+   "countryCodes": [
+    "MZ"
+   ],
+   "primaryCountry": "MZ",
+   "title": "모잠비크 콜레라 확산으로 150명 입원",
+   "brief": "모잠비크 콜레라 발병",
+   "place": "모잠비크",
+   "summary": "모잠비크에서 콜레라가 발생하여 약 150명이 병원에 입원했습니다.",
+   "details": "모잠비크에서 콜레라 발병이 보고된 후 약 150명이 병원에 입원했습니다.",
+   "originalText": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
+   "impactScore": 68,
+   "locationName": "모잠비크",
+   "lat": -18.5296,
+   "lng": 35.4775,
+   "parties": [
+    {
+     "code": "MZ",
+     "name": "모잠비크",
+     "flag": "🇲🇿",
+     "lat": -18.5296,
+     "lng": 35.4775
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0"
     }
    ],
    "tags": [],
