@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-19T19:09:21+00:00",
+ "updatedAt": "2026-12-19T22:16:26+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,82 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261219-98eeeadd",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘의 공격으로 팔레스타인인 8명 사망",
+   "brief": "이스라엘 공격 사망",
+   "place": "칸유니스",
+   "summary": "이스라엘의 공격과 칸유니스 경찰서 공습으로 소녀와 남성을 포함해 팔레스타인인 8명이 숨졌습니다.",
+   "details": "이스라엘의 공격으로 전날 밤 부상을 입어 사망한 소녀와 남성을 포함해 팔레스타인인 8명이 사망했습니다. 또한 칸유니스의 경찰서를 겨냥한 이스라엘의 공습으로 3명의 팔레스타인인이 숨지고 부상자가 발생했습니다.",
+   "originalText": "The Israeli attacks resulted in the deaths of eight Palestinians, including a girl and a man, who died from wounds sustained the previous night, and resulted in an Israeli strike targeting a police station in Khan Younis, resulting in the death of three Palestinians and injuries to others.",
+   "impactScore": 72,
+   "locationName": "칸유니스",
+   "lat": 31.3444,
+   "lng": 34.3031,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.3444,
+     "lng": 34.3031
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261219-98eeeadd",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.3444,
+     "endLng": 34.3031,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Anadolu Agency",
+     "type": "Press",
+     "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261219-968a10f9",
    "date": "2026-12-19",
@@ -24,23 +100,23 @@ window.LIVE_NEWS = {
     "RU"
    ],
    "primaryCountry": "RU",
-   "title": "우크라이나 드론, 러시아 로스토프나도누 공장 공격",
-   "brief": "우크라이나 드론 러시아 공장 공격",
+   "title": "우크라이나 드론, 러시아 로스토프나도누 공장 타격",
+   "brief": "로스토프나도누 공장 타격",
    "place": "로스토프나도누",
-   "summary": "우크라이나 드론들이 러시아 로스토프나도누의 로스베르톨 군사 헬리콥터 제조 공장을 공격했다.",
-   "details": "우크라이나 드론들이 러시아 로스토프나도누에 위치한 로스베르톨 군사 헬리콥터 제조 공장을 공격했다.",
+   "summary": "우크라이나 드론이 러시아 로스토프나도누의 로스트베르톨 군사 헬리콥터 제조 공장을 공격했습니다.",
+   "details": "우크라이나 드론이 러시아 로스토프나도누에 위치한 로스트베르톨 군사 헬리콥터 제조 공장을 공격했습니다.",
    "originalText": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
    "impactScore": 72,
    "locationName": "로스토프나도누",
-   "lat": 47.2225,
-   "lng": 39.71,
+   "lat": 47.2562,
+   "lng": 39.7343,
    "parties": [
     {
      "code": "RU",
      "name": "러시아",
      "flag": "🇷🇺",
-     "lat": 47.2225,
-     "lng": 39.71
+     "lat": 47.2562,
+     "lng": 39.7343
     }
    ],
    "arcs": [],
@@ -54,6 +130,54 @@ window.LIVE_NEWS = {
      "name": "Kyiv Post",
      "type": "Press",
      "url": "https://www.kyivpost.com/post/93429"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-7df67b79",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇫🇷"
+   ],
+   "countryCodes": [
+    "FR"
+   ],
+   "primaryCountry": "FR",
+   "title": "프랑스 생활비 시위로 662명 체포",
+   "brief": "프랑스 생활비 시위",
+   "place": "프랑스",
+   "summary": "프랑스에서 생활비 시위 중 662명이 체포되고 최루탄이 발사되었습니다.",
+   "details": "프랑스 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등지에서 약 7만 3천 명의 시위대가 참여한 생활비 시위를 통제하기 위해 7만 명의 보안 인력이 배치된 가운데 662명이 체포되고 최루탄이 발사되었다고 발표했습니다.",
+   "originalText": "French Interior Minister Laurent Nuñez announced this , the arrest of 662 people and the firing of tear gas to contain cost-of-living protests involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+   "impactScore": 45,
+   "locationName": "프랑스",
+   "lat": 48.8567,
+   "lng": 2.3522,
+   "parties": [
+    {
+     "code": "FR",
+     "name": "프랑스",
+     "flag": "🇫🇷",
+     "lat": 48.8567,
+     "lng": 2.3522
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
     }
    ],
    "tags": [],
@@ -387,7 +511,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261218-69505d17",
+   "id": "wiki-20261218-aade0226",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇪"
+   ],
+   "countryCodes": [
+    "PE"
+   ],
+   "primaryCountry": "PE",
+   "title": "페루 우앙카벨리카주 산사태 사망자 21명으로 증가",
+   "brief": "산사태 사망자 21명",
+   "place": "우앙카벨리카주",
+   "summary": "페루 우앙카벨리카주에서 발생한 산사태로 사망자가 21명으로 늘었고 11명이 실종 상태입니다.",
+   "details": "이틀 전 페루 우앙카벨리카주에서 발생한 산사태로 인한 사망자 수가 21명으로 증가했으며, 여전히 11명이 실종 상태이다.",
+   "originalText": "The death toll from a mudslide in Huancavelica, Peru, two days ago increases to 21, with eleven people still missing.",
+   "impactScore": 68,
+   "locationName": "우앙카벨리카주",
+   "lat": -13.02,
+   "lng": -75.09,
+   "parties": [
+    {
+     "code": "PE",
+     "name": "페루",
+     "flag": "🇵🇪",
+     "lat": -13.02,
+     "lng": -75.09
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-e996af75",
    "date": "2026-12-18",
    "time": "",
    "category": "crisis",
@@ -399,12 +571,12 @@ window.LIVE_NEWS = {
     "CN"
    ],
    "primaryCountry": "CN",
-   "title": "중국, 11년 만에 첫 중동호흡기증후군 확진 및 사망 보고",
-   "brief": "중동호흡기증후군 발생",
+   "title": "중국, 11년 만에 첫 중동호흡기증후군 사례 보고",
+   "brief": "중국 중동호흡기증후군 발생",
    "place": "중국",
-   "summary": "중국에서 11년 만에 첫 중동호흡기증후군 환자가 발생하여 1명이 사망했습니다.",
-   "details": "중국에서 1명 사망을 포함하여 11년 만에 처음으로 중동호흡기증후군 사례가 보고되었습니다.",
-   "originalText": "China reports its first cases of MERS in 11 years including one death.",
+   "summary": "중국에서 11년 만에 첫 중동호흡기증후군 사례가 보고되었으며 사망자 1명이 포함되었습니다.",
+   "details": "중국이 11년 만에 사망자 1명을 포함한 첫 중동호흡기증후군 사례들을 보고했습니다.",
+   "originalText": "China reports its first cases of MERS in 11 years, including one death.",
    "impactScore": 68,
    "locationName": "중국",
    "lat": 36.8706,
@@ -429,6 +601,125 @@ window.LIVE_NEWS = {
      "name": "CNA",
      "type": "Press",
      "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-74283a48",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇱"
+   ],
+   "countryCodes": [
+    "CL"
+   ],
+   "primaryCountry": "CL",
+   "title": "칠레 법원, 대형 산불 방화범들에 중형 선고",
+   "brief": "산불 방화범 징역형 선고",
+   "place": "비냐델마르",
+   "summary": "2024년 비냐델마르 인근에서 138명을 숨지게 한 방화범들에게 법원이 21년에서 38년의 징역형을 선고했다.",
+   "details": "칠레의 한 법원이 2024년 비냐델마르 인근에서 138명의 사망자를 낸 산불을 일으킨 혐의 등으로 소방관과 임업 노동자 7명에게 방화 및 공모죄로 21년에서 38년 사이의 징역형을 선고했다.",
+   "originalText": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
+   "impactScore": 45,
+   "locationName": "비냐델마르",
+   "lat": -33.0244,
+   "lng": -71.5517,
+   "parties": [
+    {
+     "code": "CL",
+     "name": "칠레",
+     "flag": "🇨🇱",
+     "lat": -33.0244,
+     "lng": -71.5517
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261218-190039c9",
+   "date": "2026-12-18",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸",
+    "🇻🇪"
+   ],
+   "countryCodes": [
+    "US",
+    "VE"
+   ],
+   "primaryCountry": "US",
+   "title": "미군 병사, 베네수엘라 관련 내부 정보로 배팅해 유죄",
+   "brief": "미군 병사 내부정보 배팅 유죄",
+   "place": "맨해튼",
+   "summary": "맨해튼 연방법원 배심원단이 내부 정보를 이용해 폴리마켓에서 베네수엘라 전 대통령 축출에 배팅해 40만 달러 이상을 벌어들인 미군 병사 개넌 켄 밴 다이크에게 통신 사기 혐의로 유죄를 선고했습니다.",
+   "details": "맨해튼 연방법원 배심원단은 미군 병사 Gannon Ken Van Dyke가 내부 정보를 이용해 니콜라스 마두로 전 베네수엘라 대통령의 축출에 배팅하고 Polymarket에서 40만 달러 이상을 획득한 혐의에 대해 통신 사기로 유죄를 선고했습니다. Van Dyke는 다른 4건의 사기 관련 혐의에 대해서는 무죄를 선고받았습니다.",
+   "originalText": "A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket. Van Dyke was acquitted of charges of four other charges related to fraud.",
+   "impactScore": 45,
+   "locationName": "맨해튼",
+   "lat": 40.7136,
+   "lng": -74.0008,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 40.7136,
+     "lng": -74.0008
+    },
+    {
+     "code": "VE",
+     "name": "베네수엘라",
+     "flag": "🇻🇪",
+     "lat": 6.4434,
+     "lng": -66.5316
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261218-190039c9",
+     "startLat": 6.4434,
+     "startLng": -66.5316,
+     "endLat": 40.7136,
+     "endLng": -74.0008,
+     "sourceName": "베네수엘라",
+     "targetName": "미국",
+     "sourceFlag": "🇻🇪",
+     "targetFlag": "🇺🇸",
+     "label": "정치 개입",
+     "relationType": "정치 개입"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/"
     }
    ],
    "tags": [],
@@ -579,7 +870,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261218-5890d5ae",
+   "id": "wiki-20261218-1064a682",
    "date": "2026-12-18",
    "time": "",
    "category": "other",
@@ -591,12 +882,12 @@ window.LIVE_NEWS = {
     "CA"
    ],
    "primaryCountry": "CA",
-   "title": "밴쿠버 화이트캡스 FC, 첫 MLS 우승",
-   "brief": "밴쿠버 화이트캡스 우승",
+   "title": "밴쿠버 화이트캡스 FC, 첫 MLS 챔피언십 우승",
+   "brief": "밴쿠버 우승",
    "place": "밴쿠버",
-   "summary": "밴쿠버 화이트캡스 FC가 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 첫 메이저 리그 사커 우승을 차지했습니다.",
-   "details": "밴쿠버 화이트캡스 FC가 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 메이저 리그 사커 첫 우승을 차지했습니다.",
-   "originalText": "Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+   "summary": "밴쿠버 화이트캡스 FC가 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 첫 메이저 리그 사커 챔피언십에서 우승했습니다.",
+   "details": "축구에서 밴쿠버 화이트캡스 FC는 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 사상 첫 메이저 리그 사커 챔피언십 우승을 차지했습니다.",
+   "originalText": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
    "impactScore": 45,
    "locationName": "밴쿠버",
    "lat": 49.2767,
@@ -2607,6 +2898,59 @@ window.LIVE_NEWS = {
      "name": "Reuters via The Straits Times",
      "type": "Press",
      "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-a63e3d37",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇬"
+   ],
+   "countryCodes": [
+    "UG"
+   ],
+   "primaryCountry": "UG",
+   "title": "우간다군, 야당 지도자 무기샤 문투 체포",
+   "brief": "무기샤 문투 체포",
+   "place": "우간다",
+   "summary": "우간다 군부는 국가 안보 위협 혐의로 무기샤 문투를 체포했으며, 그는 군사법원에서 재판을 받을 예정이다.",
+   "details": "우간다 군부는 국가 안보를 위협하는 활동 혐의로 전 사령관이자 Alliance for National Transformation 지도자인 Mugisha Muntu를 체포했습니다. 그는 군사법원 앞에서 재판을 받을 것으로 예상됩니다.",
+   "originalText": "The Ugandan military arrests former commander and Alliance for National Transformation leader Mugisha Muntu over alleged activities threatening national security. He is expected to face trial before a military court.",
+   "impactScore": 45,
+   "locationName": "우간다",
+   "lat": 1.4033,
+   "lng": 32.3077,
+   "parties": [
+    {
+     "code": "UG",
+     "name": "우간다",
+     "flag": "🇺🇬",
+     "lat": 1.4033,
+     "lng": 32.3077
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261219-uganda-ex-army-chief-s-arrest-exposes-succession-tensions"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/c6zxvj0npl0go"
     }
    ],
    "tags": [],
