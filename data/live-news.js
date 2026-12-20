@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-20T18:33:55+00:00",
+ "updatedAt": "2026-12-20T22:32:08+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -83,7 +83,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-3db433f3",
+   "id": "wiki-20261220-b4d1d51c",
    "date": "2026-12-20",
    "time": "",
    "category": "conflict",
@@ -95,12 +95,12 @@ window.LIVE_NEWS = {
     "LB"
    ],
    "primaryCountry": "LB",
-   "title": "베이루트 반정부 시위 직후 총기 난사로 2명 사망",
-   "brief": "베이루트 총기 난사",
+   "title": "베이루트 반정부 시위 중 총격으로 1명 사망",
+   "brief": "베이루트 총격 사건",
    "place": "베이루트",
-   "summary": "레바논 베이루트에서 헤즈볼라 주최 반정부 시위 직후 총격으로 2명이 숨지고 여러 명이 다쳤으며 용의자는 체포되었습니다.",
-   "details": "레바논 베이루트에서 헤즈볼라가 조직한 반정부 시위 직후 발생한 총격으로 2명이 사망하고 여러 명이 부상당했습니다. 용의자는 레바논군에 의해 체포되었습니다.",
-   "originalText": "Two people are killed and several other are injured in a shooting shortly after an Hezbollah-organized anti-government protest in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+   "summary": "레바논 베이루트에서 헤즈볼라 반대 시위 중 총격이 발생해 1명이 숨지고 23명이 다쳤습니다.",
+   "details": "레바논 베이루트에서 헤즈볼라의 무장 해제 계획에 반대하는 헤즈볼라 조직 반정부 시위 직후 발생한 총격으로 1명이 사망하고 23명이 부상을 입었습니다. 용의자는 레바논군에 의해 체포되었습니다.",
+   "originalText": "One person is killed and 23 others are injured in a shooting shortly after an Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
    "impactScore": 72,
    "locationName": "베이루트",
    "lat": 33.8981,
@@ -122,9 +122,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
     },
     {
-     "name": "Al-Monitor",
+     "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut"
+     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
     }
    ],
    "tags": [],
@@ -178,6 +178,54 @@ window.LIVE_NEWS = {
      "name": "The Jerusalem Post",
      "type": "Press",
      "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-6d9359d4",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "우크라이나 자포리자 러시아 드론 공격으로 5명 사망",
+   "brief": "자포리자 드론 공격",
+   "place": "자포리자",
+   "summary": "우크라이나 자포리자에서 러시아의 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
+   "details": "우크라이나 자포리자에서 벌어진 여러 차례의 러시아 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
+   "originalText": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+   "impactScore": 72,
+   "locationName": "자포리자",
+   "lat": 47.85,
+   "lng": 35.1175,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 47.85,
+     "lng": 35.1175
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "type": "Press",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
     }
    ],
    "tags": [],
@@ -271,7 +319,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
     },
     {
-     "name": "La Reppublica",
+     "name": "La Repubblica",
      "type": "Press",
      "url": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/"
     }
@@ -322,6 +370,59 @@ window.LIVE_NEWS = {
      "name": "Asharq Al-Awsat",
      "type": "Press",
      "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-b05aa7c9",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 9개 상업은행, 사이버 공격 우려로 디지털 뱅킹 중단",
+   "brief": "은행 9곳 디지털 뱅킹 중단",
+   "place": "방글라데시",
+   "summary": "방글라데시의 9개 상업은행이 사이버 공격 우려로 디지털 뱅킹 서비스를 중단했습니다. 국가 데이터센터 등에 AI 에이전트가 공격에 사용된 것으로 보고되었습니다.",
+   "details": "3개 은행이 공격을 받아 그중 한 곳이 130만 방글라데시 타카를 잃은 후, 방글라데시의 9개 상업은행이 사이버 공격 우려로 디지털 뱅킹 서비스를 중단했습니다. BGD e-Gov CIRT는 국가 데이터센터와 기타 시스템을 공격하는 데 AI 에이전트가 사용되었다고 보고했습니다.",
+   "originalText": "Nine Bangladeshi commercial banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+   "impactScore": 45,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "The Financial Express",
+     "type": "Press",
+     "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
+    },
+    {
+     "name": "Times of Bangladesh",
+     "type": "Press",
+     "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
     }
    ],
    "tags": [],
@@ -588,6 +689,54 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-56027ca9",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "이란 시스탄오발루체스탄주에서 파키스탄인 피습",
+   "brief": "파키스탄인 피격",
+   "place": "시스탄오발루체스탄주",
+   "summary": "이란 시스탄오발루체스탄주 다르카스에서 공격으로 파키스탄 국적자 4명이 사망하고 2명이 부상을 입었습니다.",
+   "details": "이란 시스탄오발루체스탄주 다르카스에서 발생한 공격으로 파키스탄 국적자 4명이 사망하고 다른 2명이 부상을 입었습니다.",
+   "originalText": "Four Pakistani nationals are killed and two others are injured in an attack in Darkas, Sistan and Baluchestan province, Iran.",
+   "impactScore": 72,
+   "locationName": "시스탄오발루체스탄주",
+   "lat": 25.845,
+   "lng": 61.5053,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 25.845,
+     "lng": 61.5053
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Dawn",
+     "type": "Press",
+     "url": "https://www.dawn.com/news/2052591"
     }
    ],
    "tags": [],
