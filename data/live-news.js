@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-19T22:16:26+00:00",
+ "updatedAt": "2026-12-20T01:10:39+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,7 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261219-98eeeadd",
+   "id": "wiki-20261219-2c95d04e",
    "date": "2026-12-19",
    "time": "",
    "category": "conflict",
@@ -27,11 +27,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "PS",
    "title": "이스라엘의 공격으로 팔레스타인인 8명 사망",
-   "brief": "이스라엘 공격 사망",
+   "brief": "이스라엘 공격으로 8명 사망",
    "place": "칸유니스",
-   "summary": "이스라엘의 공격과 칸유니스 경찰서 공습으로 소녀와 남성을 포함해 팔레스타인인 8명이 숨졌습니다.",
-   "details": "이스라엘의 공격으로 전날 밤 부상을 입어 사망한 소녀와 남성을 포함해 팔레스타인인 8명이 사망했습니다. 또한 칸유니스의 경찰서를 겨냥한 이스라엘의 공습으로 3명의 팔레스타인인이 숨지고 부상자가 발생했습니다.",
-   "originalText": "The Israeli attacks resulted in the deaths of eight Palestinians, including a girl and a man, who died from wounds sustained the previous night, and resulted in an Israeli strike targeting a police station in Khan Younis, resulting in the death of three Palestinians and injuries to others.",
+   "summary": "이스라엘의 공격으로 소녀와 전날 부상을 입은 남성을 포함해 팔레스타인인 8명이 사망했습니다.",
+   "details": "이스라엘의 공격으로 소녀 1명과 전날 밤 부상을 입고 사망한 남성을 포함해 팔레스타인인 8명이 사망했으며, 칸유니스의 경찰서에 대한 이스라엘의 공습으로 3명이 사망했습니다.",
+   "originalText": "Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in Khan Younis.",
    "impactScore": 72,
    "locationName": "칸유니스",
    "lat": 31.3444,
@@ -54,7 +54,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261219-98eeeadd",
+     "id": "arc-wiki-20261219-2c95d04e",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.3444,
@@ -136,7 +136,60 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-7df67b79",
+   "id": "wiki-20261219-c7bd7ae8",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 충돌로 7명 사망",
+   "brief": "방글라데시 충돌",
+   "place": "방글라데시",
+   "summary": "방글라데시에서 아와미 연맹 지지자와 보안군 간 충돌로 최소 7명이 사망하고 62명 이상이 부상당했습니다.",
+   "details": "방글라데시의 목수드푸르우파질라(고팔간지구)와 라조이르우파질라(마다리푸르구)에서 아와미 연맹 지지자들과 보안군 간의 충돌로 최소 7명이 사망하고 62명 이상이 부상당했습니다.",
+   "originalText": "At least seven people are killed and at least 62 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.3167,
+   "lng": 89.8667,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.3167,
+     "lng": 89.8667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-8f311d02",
    "date": "2026-12-19",
    "time": "",
    "category": "other",
@@ -148,14 +201,14 @@ window.LIVE_NEWS = {
     "FR"
    ],
    "primaryCountry": "FR",
-   "title": "프랑스 생활비 시위로 662명 체포",
-   "brief": "프랑스 생활비 시위",
-   "place": "프랑스",
-   "summary": "프랑스에서 생활비 시위 중 662명이 체포되고 최루탄이 발사되었습니다.",
-   "details": "프랑스 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등지에서 약 7만 3천 명의 시위대가 참여한 생활비 시위를 통제하기 위해 7만 명의 보안 인력이 배치된 가운데 662명이 체포되고 최루탄이 발사되었다고 발표했습니다.",
-   "originalText": "French Interior Minister Laurent Nuñez announced this , the arrest of 662 people and the firing of tear gas to contain cost-of-living protests involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+   "title": "프랑스 물가 시위로 662명 체포 및 최루탄 사용",
+   "brief": "프랑스 물가 시위 662명 체포",
+   "place": "파리",
+   "summary": "프랑스에서 물가 상승 항의 시위로 662명이 체포되고 7만 명의 보안 인력이 배치되었습니다.",
+   "details": "프랑스의 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등에서 약 7만 3천 명의 시위대가 참여한 물가 상승 항의 시위를 진압하기 위해 7만 명의 보안 인력을 배치하고 최루탄 사용을 허가하며 662명이 체포되었다고 발표했습니다.",
+   "originalText": "French Interior Minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
    "impactScore": 45,
-   "locationName": "프랑스",
+   "locationName": "파리",
    "lat": 48.8567,
    "lng": 2.3522,
    "parties": [
@@ -2570,6 +2623,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261216-9b3edd50",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇬🇭"
+   ],
+   "countryCodes": [
+    "GH"
+   ],
+   "primaryCountry": "GH",
+   "title": "가나 동부 지역 트럭 계곡 추락... 18명 이상 사망",
+   "brief": "가나 트럭 추락 사고",
+   "place": "동부 지역",
+   "summary": "가나 동부 지역에서 트럭이 계곡으로 추락해 최소 18명이 숨지고 10명 이상이 다쳤습니다.",
+   "details": "가나의 동부 지역에서 트럭이 계곡으로 추락하는 사고가 발생하여 적어도 18명이 숨지고 10명 이상의 부상자가 발생했습니다.",
+   "originalText": "At least eighteen people are killed and more than ten others are injured after a truck plunged into a valley in the Eastern Region, Ghana.",
+   "impactScore": 68,
+   "locationName": "동부 지역",
+   "lat": 7.9044,
+   "lng": -1.0921,
+   "parties": [
+    {
+     "code": "GH",
+     "name": "가나공화국",
+     "flag": "🇬🇭",
+     "lat": 7.9044,
+     "lng": -1.0921
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261218/a04744a70dad4462b8a4c9bb96398468/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261216-c55aa0bb",
    "date": "2026-12-16",
    "time": "",
@@ -4385,619 +4486,6 @@ window.LIVE_NEWS = {
      "name": "BBC News",
      "type": "Press",
      "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-0d20bea0",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "중국 닝샤 시지현 지진 발생",
-   "brief": "시지현 지진",
-   "place": "시지현",
-   "summary": "중국 닝샤 후이족 자치구 시지현에서 지진이 발생해 최소 61명이 숨지고 121명이 부상당했습니다.",
-   "details": "중국 닝샤 후이족 자치구 시지현에서 지진이 발생한 후 최소 61명이 사망하고 121명이 부상했으며 44명이 갇힌 것으로 전해졌습니다.",
-   "originalText": "At least 61 people are killed, 121 others are injured, and 44 are reportedly trapped after a earthquake strikes Xiji County, Ningxia, China.",
-   "impactScore": 82,
-   "locationName": "시지현",
-   "lat": 35.9683,
-   "lng": 105.7173,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 35.9683,
-     "lng": 105.7173
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-8ffa82d5",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 충돌로 12명 이상 부상",
-   "brief": "방글라데시 정치 충돌",
-   "place": "방글라데시",
-   "summary": "방글라데시에서 정당 지지자 간 충돌로 사제폭탄이 폭발해 12명 이상이 부상당했다.",
-   "details": "방글라데시의 마다리푸르구와 샤리아트푸르구에서 방글라데시 민족주의당과 아와미 연맹 지지자들 간의 충돌 과정에서 200개가 넘는 사제폭탄이 폭발해 앙사르 대원을 포함해 최소 12명이 부상당했다.",
-   "originalText": "At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between Bangladesh Nationalist Party and Awami League supporters in Madaripur and Shariatpur District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 23.17,
-   "lng": 90.1,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.17,
-     "lng": 90.1
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "Prothom Alo",
-     "type": "Press",
-     "url": "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-d7e5488c",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇴"
-   ],
-   "countryCodes": [
-    "CO"
-   ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 아브레고 드론 공격으로 군인 6명 사망",
-   "brief": "콜롬비아 드론 공격",
-   "place": "아브레고",
-   "summary": "콜롬비아 노르테데산탄데르주 아브레고에서 드론 공격으로 군인 6명이 사망하고 4명이 부상당했습니다.",
-   "details": "콜롬비아 노르테데산탄데르주 아브레고에서 발생한 드론 공격으로 6명의 군인이 사망하고 4명이 부상당했습니다. 볼리바르주와 나리뇨주에서 발생한 별도의 공격으로 민간인 5명을 포함해 11명이 추가로 부상당했습니다.",
-   "originalText": "A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia. Separate attacks in Bolívar and Nariño departments injure eleven additional people, including five civilians.",
-   "impactScore": 72,
-   "locationName": "아브레고",
-   "lat": 8,
-   "lng": -73.2,
-   "parties": [
-    {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 8,
-     "lng": -73.2
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/six-soldiers-killed-drone-attack-colombia-army"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-83fd0463",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇷🇸"
-   ],
-   "countryCodes": [
-    "RS"
-   ],
-   "primaryCountry": "RS",
-   "title": "세르비아, 바리치 공장 폭발 희생자 애도",
-   "brief": "세르비아 국가 애도의 날",
-   "place": "베오그라드",
-   "summary": "세르비아가 베오그라드 바리치의 프르바 이스크라 탄약 공장 폭발 사고 희생자를 위해 3일간의 국가 애도의 날을 시작했습니다.",
-   "details": "세르비아는 베오그라드 바리치의 Prva Iskra 탄약 공장에서 발생한 폭발 사고의 희생자들을 기리기 위해 3일간의 국가 애도의 날을 시작했습니다.",
-   "originalText": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory in Barič, Belgrade.",
-   "impactScore": 68,
-   "locationName": "베오그라드",
-   "lat": 44.6522,
-   "lng": 20.2594,
-   "parties": [
-    {
-     "code": "RS",
-     "name": "세르비아",
-     "flag": "🇷🇸",
-     "lat": 44.6522,
-     "lng": 20.2594
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "AFP via Channels TV",
-     "type": "Press",
-     "url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-8a3933a3",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 부카부 건물 붕괴",
-   "brief": "부카부 건물 붕괴 사고",
-   "place": "부카부",
-   "summary": "콩고민주공화국의 부카부에서 공사 중인 건물이 붕괴되어 최소 19명이 사망했습니다.",
-   "details": "콩고민주공화국 부카부에서 공사 중인 건물이 붕괴되어 적어도 19명이 사망했습니다.",
-   "originalText": "At least nineteen people are killed after an under construction building collapsed in Bukavu, Democratic Republic of the Congo.",
-   "impactScore": 68,
-   "locationName": "부카부",
-   "lat": -2.5061,
-   "lng": 28.8608,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -2.5061,
-     "lng": 28.8608
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261214/afcb2c4020cb4db9b3998cdb9ea9c917/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-b6028b80",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇰🇪"
-   ],
-   "countryCodes": [
-    "KE"
-   ],
-   "primaryCountry": "KE",
-   "title": "케냐 고속도로서 미니버스 충돌로 12명 사망",
-   "brief": "미니버스 교통사고",
-   "place": "몸바사-나이로비 고속도로",
-   "summary": "케냐 몸바사-나이로비 고속도로에서 미니버스와 버스가 충돌해 12명이 사망하고 2명이 중상을 입었습니다.",
-   "details": "케냐의 몸바사-나이로비 고속도로에서 미니버스가 버스와 정면으로 충돌한 후 12명이 사망하고 다른 2명이 심각한 부상을 입었습니다.",
-   "originalText": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
-   "impactScore": 68,
-   "locationName": "몸바사-나이로비 고속도로",
-   "lat": -2.4178,
-   "lng": 37.9608,
-   "parties": [
-    {
-     "code": "KE",
-     "name": "케냐",
-     "flag": "🇰🇪",
-     "lat": -2.4178,
-     "lng": 37.9608
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261213/ba6c7b5bd0bb49dea4454b6b8ce28adb/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-be7667d1",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "ID"
-   ],
-   "primaryCountry": "ID",
-   "title": "인도네시아 군용 헬기 추락 사고로 6명 사망",
-   "brief": "인도네시아 헬기 추락",
-   "place": "인도네시아",
-   "summary": "인도네시아군 벨 412 헬기가 훈련 중 추락하여 6명의 군인이 사망하고 1명이 부상했습니다.",
-   "details": "인도네시아군 소속 벨 412 헬기 한 대가 훈련 비행 중 추락하여 6명의 군인이 사망하고 다른 1명이 부상했습니다.",
-   "originalText": "An Indonesian Bell-412EP military helicopter crashes during a training exercise, killing six soldiers and injuring one other.",
-   "impactScore": 68,
-   "locationName": "인도네시아",
-   "lat": -2.0151,
-   "lng": 122.0041,
-   "parties": [
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -2.0151,
-     "lng": 122.0041
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "AFP via CNA",
-     "type": "Press",
-     "url": "https://www.channelnewsasia.com/asia/indonesia-helicopter-crash-military-kills-six-6713311"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-1622de25",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 서벵골주 탄광 폭발로 인명피해 발생",
-   "brief": "인도 탄광 폭발",
-   "place": "쿨티",
-   "summary": "인도 서벵골주 쿨티의 탄광에서 폭발이 일어나 작업자 1~2명이 숨지고 50여 명이 매몰된 것으로 추정됩니다.",
-   "details": "인도 서벵골주 쿨티에 있는 지하 탄광에서 발생한 폭발 사고로 1명 또는 2명의 노동자가 사망했습니다. 50명이 넘는 다른 노동자들도 매몰된 것으로 추정됩니다.",
-   "originalText": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead. More than 50 others are believed trapped.",
-   "impactScore": 68,
-   "locationName": "쿨티",
-   "lat": 23.73,
-   "lng": 86.85,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.73,
-     "lng": 86.85
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cm2klej1zw49o"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-bd9d7981",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇪🇨"
-   ],
-   "countryCodes": [
-    "EC"
-   ],
-   "primaryCountry": "EC",
-   "title": "에콰도르, 엘니뇨 폭우로 90일 비상사태 선포",
-   "brief": "에콰도르 비상사태 선포",
-   "place": "에콰도르",
-   "summary": "에콰도르 정부는 엘니뇨로 인한 광범위한 홍수로 90일간의 전국 비상사태를 선포했습니다.",
-   "details": "에콰도르 정부는 엘니뇨와 관련된 광범위한 홍수와 관련하여 전국에 90일간의 비상사태를 선포했습니다. 한편 교육 당국은 2027년 학년도 종료 시점을 2월에서 1월 8일로 앞당긴다고 발표했습니다.",
-   "originalText": "The government of Ecuador declares a 90-day nationwide state of emergency in relation to widespread flooding associated with El Niño. Meanwhile, education officials announce the moving of the 2027 end of the school year from February to January 8.",
-   "impactScore": 68,
-   "locationName": "에콰도르",
-   "lat": -1.7891,
-   "lng": -78.1007,
-   "parties": [
-    {
-     "code": "EC",
-     "name": "에콰도르",
-     "flag": "🇪🇨",
-     "lat": -1.7891,
-     "lng": -78.1007
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "AFP via Euronews",
-     "type": "Press",
-     "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-4491cfdb",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇲🇩"
-   ],
-   "countryCodes": [
-    "MD"
-   ],
-   "primaryCountry": "MD",
-   "title": "트란스니스트리아, 대통령 선거 개최",
-   "brief": "대통령 선거 개최",
-   "place": "트란스니스트리아",
-   "summary": "몰도바의 분리주의 지역인 트란스니스트리아에서 대통령 선거가 치러진다.",
-   "details": "몰도바의 승인되지 않은 분리주의 지역 트란스니스트리아가 대통령 선거를 개최한다. 승인된 유일한 두 후보는 부총리 Vitali Neagu와 국회의원 Vadim Kravchuk이다.",
-   "originalText": "Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
-   "impactScore": 62,
-   "locationName": "트란스니스트리아",
-   "lat": 47.3,
-   "lng": 29.25,
-   "parties": [
-    {
-     "code": "MD",
-     "name": "몰도바",
-     "flag": "🇲🇩",
-     "lat": 47.3,
-     "lng": 29.25
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-bf8d1f97",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇴"
-   ],
-   "countryCodes": [
-    "CO"
-   ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 카우카주 주택가 총기 난사로 14명 사망",
-   "brief": "콜롬비아 총기 난사",
-   "place": "파디야",
-   "summary": "콜롬비아 카우카주의 한 주택에서 괴한들의 총기 공격으로 14명이 사망하고 11명이 부상했습니다.",
-   "details": "콜롬비아 카우카주 파디야의 한 주택에서 괴한들의 공격으로 14명이 사망하고 11명이 부상했습니다. 이 대학살의 배후를 주장한 단체는 아직 없습니다.",
-   "originalText": "Fourteen people are killed and eleven others are injured in an attack by gunmen at a residence in Padilla, Cauca Department, Colombia. No group has claimed responsibility for the massacre.",
-   "impactScore": 45,
-   "locationName": "파디야",
-   "lat": 3.2333,
-   "lng": -76.3167,
-   "parties": [
-    {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 3.2333,
-     "lng": -76.3167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/surging-guerrilla-violence-leaves-20-dead-colombia"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261213-2128c580",
-   "date": "2026-12-13",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇳",
-    "🇩🇰",
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "CN",
-    "DK",
-    "ID"
-   ],
-   "primaryCountry": "CN",
-   "title": "안톤센·왕즈이, BWF 월드투어 파이널스 우승",
-   "brief": "BWF 파이널스 우승",
-   "place": "항저우시",
-   "summary": "덴마크의 앤더스 안톤센과 중국의 왕즈이가 항저우시에서 열린 BWF 월드투어 파이널스 남녀 단식에서 각각 두 번째 우승을 차지했다.",
-   "details": "배드민턴 종목에서 덴마크 선수 앤더스 안톤센과 중국 선수 왕즈이가 중국 항저우시에서 각각 인도네시아 선수 알위 파르한과 중국 선수 천위페이를 꺾고 BWF 월드투어 파이널스 남녀 단식 통산 두 번째 우승을 차지했다.",
-   "originalText": "In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou, China, defeating Indonesian player Alwi Farhan and Chinese player Chen Yufei.",
-   "impactScore": 45,
-   "locationName": "항저우시",
-   "lat": 30.267,
-   "lng": 120.153,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 30.267,
-     "lng": 120.153
-    },
-    {
-     "code": "DK",
-     "name": "덴마크",
-     "flag": "🇩🇰",
-     "lat": 56.2804,
-     "lng": 9.5011
-    },
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -2.0151,
-     "lng": 122.0041
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261213-2128c580",
-     "startLat": 56.2804,
-     "startLng": 9.5011,
-     "endLat": 30.267,
-     "endLng": 120.153,
-     "sourceName": "덴마크",
-     "targetName": "중국",
-     "sourceFlag": "🇩🇰",
-     "targetFlag": "🇨🇳",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_13"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"
     }
    ],
    "tags": [],
