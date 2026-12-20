@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-20T01:10:39+00:00",
+ "updatedAt": "2026-12-20T06:33:08+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -27,10 +27,10 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "PS",
    "title": "이스라엘의 공격으로 팔레스타인인 8명 사망",
-   "brief": "이스라엘 공격으로 8명 사망",
+   "brief": "이스라엘 공격 사망",
    "place": "칸유니스",
-   "summary": "이스라엘의 공격으로 소녀와 전날 부상을 입은 남성을 포함해 팔레스타인인 8명이 사망했습니다.",
-   "details": "이스라엘의 공격으로 소녀 1명과 전날 밤 부상을 입고 사망한 남성을 포함해 팔레스타인인 8명이 사망했으며, 칸유니스의 경찰서에 대한 이스라엘의 공습으로 3명이 사망했습니다.",
+   "summary": "이스라엘의 공격으로 어린이와 경찰서 피격 사망자를 포함해 팔레스타인인 8명이 사망했습니다.",
+   "details": "이스라엘의 공격으로 소녀와 전날 밤 입은 부상으로 숨진 남성을 포함해 팔레스타인인 8명이 사망했으며, 칸유니스의 경찰서에 대한 이스라엘의 공습으로 3명이 사망했습니다.",
    "originalText": "Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in Khan Younis.",
    "impactScore": 72,
    "locationName": "칸유니스",
@@ -74,7 +74,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
     },
     {
-     "name": "Anadolu Agency",
+     "name": "AFP via Anadolu Agency",
      "type": "Press",
      "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
     },
@@ -82,6 +82,196 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-1fd737f8",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "후티, 사우디 지잔주 발전소 3곳 공격",
+   "brief": "후티의 지잔주 발전소 공격",
+   "place": "지잔주",
+   "summary": "후티 반군이 사우디아라비아 지잔주의 발전소 3곳을 공격했습니다.",
+   "details": "후티가 사우디아라비아 지잔주의 Al Madaya를 포함한 발전소 3곳을 공격했다.",
+   "originalText": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
+   "impactScore": 72,
+   "locationName": "지잔주",
+   "lat": 17.5,
+   "lng": 42.5,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 17.5,
+     "lng": 42.5
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261219-1fd737f8",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 17.5,
+     "endLng": 42.5,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-730fd3f7",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디 공습으로 사나에서 7명 사망, 20명 부상",
+   "brief": "사우디 공습 사망",
+   "place": "사나",
+   "summary": "후티 통제하의 예멘 사나에서 사우디아라비아의 공습으로 7명이 사망하고 20명이 부상당했습니다.",
+   "details": "후티가 통제하는 예멘 사나에서 사우디아라비아의 공습으로 인해 7명이 사망하고 20명이 부상당했습니다.",
+   "originalText": "Seven people are killed and 20 are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
+   "impactScore": 72,
+   "locationName": "사나",
+   "lat": 15.3483,
+   "lng": 44.2064,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.3483,
+     "lng": 44.2064
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-ae6ac5ac",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "사우디, 예멘 해역서 무기 밀반입 척결 조치",
+   "brief": "사우디, 예멘 해역서 조치",
+   "place": "예멘",
+   "summary": "사우디아라비아가 후티 반군에 무기를 밀반입하려던 예멘 해역의 선박 3척에 대해 조치를 취했습니다.",
+   "details": "사우디아라비아는 후티에게 무기를 밀반입한다고 비난하며 예멘 해역에 있는 세 척의 선박에 대해 조치를 취했습니다.",
+   "originalText": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis.",
+   "impactScore": 72,
+   "locationName": "예멘",
+   "lat": 24.2544,
+   "lng": 45.1495,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261219-ae6ac5ac",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 24.2544,
+     "endLng": 45.1495,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "군사 대치",
+     "relationType": "군사 대치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
     }
    ],
    "tags": [],
@@ -189,7 +379,60 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-8f311d02",
+   "id": "wiki-20261219-65daa712",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "IL"
+   ],
+   "primaryCountry": "IL",
+   "title": "이스라엘 텔아비브서 반정부 시위 충돌",
+   "brief": "이스라엘 시위 충돌",
+   "place": "텔아비브",
+   "summary": "가디 아이젠코트 총리의 신임 정부에 반대하는 시위 중 경찰과 시위대가 충돌해 다수 부상자가 발생했다.",
+   "details": "가디 아이젠코트 총리의 새로운 정부에 반대하는 시위 도중, 전 총리 베냐민 네타냐후의 지지자 수천 명이 이스라엘 텔아비브에서 경찰과 충돌하여 최소 43명의 경찰관과 24명의 시위대가 부상을 입었다. 이들은 아얄론 고속도로를 차단하고 경찰 차량에 불을 지르며 돌과 파이로테크닉스를 던졌다.",
+   "originalText": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of Prime Minister Gadi Eisenkot.",
+   "impactScore": 72,
+   "locationName": "텔아비브",
+   "lat": 32.08,
+   "lng": 34.78,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 32.08,
+     "lng": 34.78
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+    },
+    {
+     "name": "Ynet",
+     "type": "Press",
+     "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-9c2e73ed",
    "date": "2026-12-19",
    "time": "",
    "category": "other",
@@ -201,12 +444,12 @@ window.LIVE_NEWS = {
     "FR"
    ],
    "primaryCountry": "FR",
-   "title": "프랑스 물가 시위로 662명 체포 및 최루탄 사용",
-   "brief": "프랑스 물가 시위 662명 체포",
+   "title": "프랑스 생활비 시위로 662명 체포",
+   "brief": "프랑스 시위 체포",
    "place": "파리",
-   "summary": "프랑스에서 물가 상승 항의 시위로 662명이 체포되고 7만 명의 보안 인력이 배치되었습니다.",
-   "details": "프랑스의 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등에서 약 7만 3천 명의 시위대가 참여한 물가 상승 항의 시위를 진압하기 위해 7만 명의 보안 인력을 배치하고 최루탄 사용을 허가하며 662명이 체포되었다고 발표했습니다.",
-   "originalText": "French Interior Minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+   "summary": "프랑스에서 생활비 시위와 폭동으로 662명이 체포되고 최루탄이 사용되었습니다.",
+   "details": "프랑스의 로랑 누녜스 내무장관은 파리, 리옹, 마르세유 등에서 약 7만 3천 명의 시위대가 참가한 생활비 항의 시위와 폭동을 진압하기 위해 662명을 체포하고 최루탄 사용을 허가했습니다. 이는 7만 명의 보안 인력이 배치된 가운데 이루어졌습니다.",
+   "originalText": "French Interior Minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris, and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
    "impactScore": 45,
    "locationName": "파리",
    "lat": 48.8567,
@@ -226,6 +469,11 @@ window.LIVE_NEWS = {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
     },
     {
      "name": "Reuters",
@@ -888,10 +1136,10 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "IR",
    "title": "이란 모스크 인근 총기 난사로 4명 사망",
-   "brief": "이란 총기 난사",
+   "brief": "이란 모스크 총기 난사",
    "place": "Zirkuh County",
-   "summary": "이란의 한 모스크 인근에서 총기 난사 사건이 발생해 4명이 사망하고 9명이 부상했으며, 범인은 체포되었습니다.",
-   "details": "이란의 Zirkuh County에 위치한 한 모스크 인근에서 발생한 총기 난사로 4명이 사망하고 9명이 부상당했습니다. 범인은 체포되었습니다.",
+   "summary": "이란 지르쿠 카운티의 한 모스크 인근에서 총기 난사 사건이 발생해 4명이 사망하고 9명이 부상했으며 범인은 체포되었습니다.",
+   "details": "이란 지르쿠 카운티의 한 모스크 인근에서 발생한 총기 난사 사건으로 4명이 사망하고 9명이 부상을 입었습니다. 범인은 체포되었습니다.",
    "originalText": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
    "impactScore": 45,
    "locationName": "Zirkuh County",
@@ -2635,23 +2883,23 @@ window.LIVE_NEWS = {
     "GH"
    ],
    "primaryCountry": "GH",
-   "title": "가나 동부 지역 트럭 계곡 추락... 18명 이상 사망",
+   "title": "가나 이스턴주 트럭 계곡 추락, 18명 사망",
    "brief": "가나 트럭 추락 사고",
-   "place": "동부 지역",
-   "summary": "가나 동부 지역에서 트럭이 계곡으로 추락해 최소 18명이 숨지고 10명 이상이 다쳤습니다.",
-   "details": "가나의 동부 지역에서 트럭이 계곡으로 추락하는 사고가 발생하여 적어도 18명이 숨지고 10명 이상의 부상자가 발생했습니다.",
+   "place": "이스턴주",
+   "summary": "가나 이스턴주에서 트럭이 계곡으로 추락해 최소 18명이 사망하고 10여 명이 부상했습니다.",
+   "details": "가나의 이스턴주에서 트럭이 계곡으로 추락하여 적어도 18명이 사망하고 10명이 넘는 부상자가 발생했습니다.",
    "originalText": "At least eighteen people are killed and more than ten others are injured after a truck plunged into a valley in the Eastern Region, Ghana.",
    "impactScore": 68,
-   "locationName": "동부 지역",
-   "lat": 7.9044,
-   "lng": -1.0921,
+   "locationName": "이스턴주",
+   "lat": 6.5,
+   "lng": -0.5,
    "parties": [
     {
      "code": "GH",
      "name": "가나공화국",
      "flag": "🇬🇭",
-     "lat": 7.9044,
-     "lng": -1.0921
+     "lat": 6.5,
+     "lng": -0.5
     }
    ],
    "arcs": [],
