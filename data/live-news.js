@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-20T13:30:21+00:00",
+ "updatedAt": "2026-12-20T18:33:55+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,49 +11,6 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
-  {
-   "id": "wiki-20261220-42c9d15c",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇷🇸"
-   ],
-   "countryCodes": [
-    "RS"
-   ],
-   "primaryCountry": "RS",
-   "title": "세르비아 폭발 사고 배후로 러시아 GRU 지목",
-   "brief": "세르비아 폭발 배후 러시아",
-   "place": "바리치",
-   "summary": "뉴욕 타임스에 따르면 미국 정보기관은 세르비아 바리치 폭발 사고의 배후로 러시아 GRU를 지목했습니다.",
-   "details": "뉴욕 타임스의 보도에 따르면 미국 정보기관은 바리치의 세르비아 폭발물 공장에서 발생한 치명적인 폭발 사고의 배후에 러시아의 군사 정보기관인 러시아 정보총국(GRU)이 있었다고 믿고 있다.",
-   "originalText": "US intelligence believes Russia's military intelligence service, the GRU was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report. [https://www.rferl.org/amp/serbia-explosives-russia-involvement-gru-intelligence/33924187.html]",
-   "impactScore": 72,
-   "locationName": "바리치",
-   "lat": 44.6522,
-   "lng": 20.2594,
-   "parties": [
-    {
-     "code": "RS",
-     "name": "세르비아",
-     "flag": "🇷🇸",
-     "lat": 44.6522,
-     "lng": 20.2594
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
   {
    "id": "wiki-20261220-178b80bd",
    "date": "2026-12-20",
@@ -120,6 +77,251 @@ window.LIVE_NEWS = {
      "name": "AFP via France 24",
      "type": "Press",
      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-3db433f3",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "베이루트 반정부 시위 직후 총기 난사로 2명 사망",
+   "brief": "베이루트 총기 난사",
+   "place": "베이루트",
+   "summary": "레바논 베이루트에서 헤즈볼라 주최 반정부 시위 직후 총격으로 2명이 숨지고 여러 명이 다쳤으며 용의자는 체포되었습니다.",
+   "details": "레바논 베이루트에서 헤즈볼라가 조직한 반정부 시위 직후 발생한 총격으로 2명이 사망하고 여러 명이 부상당했습니다. 용의자는 레바논군에 의해 체포되었습니다.",
+   "originalText": "Two people are killed and several other are injured in a shooting shortly after an Hezbollah-organized anti-government protest in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.8981,
+   "lng": 35.5058,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.8981,
+     "lng": 35.5058
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "Al-Monitor",
+     "type": "Press",
+     "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-cb3358d1",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "이란 테헤란주 차량 폭탄 테러로 2명 사망",
+   "brief": "이란 차량 폭탄 테러",
+   "place": "이란",
+   "summary": "이란 테헤란주 사파다슈트에서 차량 폭탄 테러로 2명이 사망했습니다.",
+   "details": "이란 테헤란주 사파다슈트에서 발생한 차량 폭탄 테러로 2명이 사망했습니다. 이란과 이스라엘 매체들은 이번 폭탄 테러가 이란의 핵 프로그램과 관련된 연구원들을 겨냥한 표적 암살이라고 보도했습니다.",
+   "originalText": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media have described the bombing as a targeted assassination of researchers related to the nuclear program of Iran.",
+   "impactScore": 72,
+   "locationName": "이란",
+   "lat": 35.6919,
+   "lng": 50.8481,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 35.6919,
+     "lng": 50.8481
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "AFP via L'Orient Today",
+     "type": "Press",
+     "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "type": "Press",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-7b25aefd",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 구자라트주 창고 화재로 9명 사망",
+   "brief": "인도 창고 화재",
+   "place": "수라트",
+   "summary": "인도 구자라트주 수라트의 한 창고에서 화재가 발생해 9명이 숨지고 소방관 1명이 부상했습니다.",
+   "details": "인도 구자라트주 수라트의 한 창고에서 발생한 화재로 9명이 사망하고 소방관 1명이 부상했습니다.",
+   "originalText": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
+   "impactScore": 72,
+   "locationName": "수라트",
+   "lat": 21.205,
+   "lng": 72.84,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.205,
+     "lng": 72.84
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "The Tribune",
+     "type": "Press",
+     "url": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-abe69d80",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇹"
+   ],
+   "countryCodes": [
+    "IT"
+   ],
+   "primaryCountry": "IT",
+   "title": "이탈리아 롬바르디아주 고속도로서 3중 추돌사고",
+   "brief": "이탈리아 교통사고",
+   "place": "브레시아",
+   "summary": "이탈리아 브레시아 인근 아우토스트라다 A4 고속도로에서 3중 추돌사고가 발생해 3명이 사망하고 9명이 부상했다.",
+   "details": "이탈리아 롬바르디아주 브레시아 인근 아우토스트라다 A4 고속도로에서 차량 3대가 충돌하는 사고가 발생하여 3명이 숨지고 9명이 부상을 입었다.",
+   "originalText": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
+   "impactScore": 72,
+   "locationName": "브레시아",
+   "lat": 45.5417,
+   "lng": 10.2167,
+   "parties": [
+    {
+     "code": "IT",
+     "name": "이탈리아",
+     "flag": "🇮🇹",
+     "lat": 45.5417,
+     "lng": 10.2167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "La Reppublica",
+     "type": "Press",
+     "url": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-29a87a8b",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇯🇴"
+   ],
+   "countryCodes": [
+    "JO"
+   ],
+   "primaryCountry": "JO",
+   "title": "요르단, 테러 범죄자 9명 사형 집행",
+   "brief": "테러범 9명 사형 집행",
+   "place": "요르단",
+   "summary": "요르단이 테러 혐의로 유죄 판결을 받은 수감자 9명에 대한 사형을 집행했습니다.",
+   "details": "요르단은 테러 범죄로 유죄 판결을 받은 수감자 9명을 처형했습니다. 이들에는 11월 암만의 스리랑카의 재외공관 목록에서 보안관 1명을 살해한 흉기 난동범, 10월 하무드의 교회 총격으로 10명을 살해한 범인 3명, 2016년 카라크에서 10명을 살해한 공격의 범인 2명이 포함되어 있습니다.",
+   "originalText": "Jordan executes nine prisoners convicted of terrorism offenses. They include the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
+   "impactScore": 45,
+   "locationName": "요르단",
+   "lat": 31.9497,
+   "lng": 35.9328,
+   "parties": [
+    {
+     "code": "JO",
+     "name": "요르단",
+     "flag": "🇯🇴",
+     "lat": 31.9497,
+     "lng": 35.9328
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "type": "Press",
+     "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
     }
    ],
    "tags": [],
@@ -540,6 +742,107 @@ window.LIVE_NEWS = {
      "name": "Ynet",
      "type": "Press",
      "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-e43fcde6",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "뉴욕 타임스, 세르비아 폭발 사고 배후로 러시아 지목",
+   "brief": "바리치 폭발 사고",
+   "place": "바리치",
+   "summary": "미국 정보당국은 세르비아 바리치의 폭발 사고 배후에 러시아 정보총국이 있다고 보고 있습니다.",
+   "details": "뉴욕 타임스 보도에 따르면 미국 정보당국은 바리치의 세르비아 폭발물 공장에서 발생한 치명적인 폭발 사고의 배후에 러시아의 군사 정보기관인 러시아 정보총국이 있었다고 믿고 있습니다.",
+   "originalText": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
+   "impactScore": 72,
+   "locationName": "바리치",
+   "lat": 44.6522,
+   "lng": 20.2594,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.6522,
+     "lng": 20.2594
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "The New York Times",
+     "type": "Press",
+     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-3c5d04aa",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 아산솔 탄광 폭발 사고 사망자 50명으로 증가",
+   "brief": "인도 탄광 폭발",
+   "place": "아산솔",
+   "summary": "인도 서벵골주 아산솔의 탄광 폭발 사고 사망자가 50명으로 늘었고 8명이 실종되었습니다.",
+   "details": "인도 서벵골주 아산솔의 한 탄광에서 발생한 폭발 사고로 인한 사망자가 50명으로 늘어났으며, 약 8명이 실종 상태이다. 주인도 Suvendu Adhikari 수석장관은 광산을 운영하는 민간 기업의 대표이사를 포함해 기소된 10명 중 6명이 체포되었다고 발표했다.",
+   "originalText": "The death toll from the explosion in a coal mine in Asansol, West Bengal, India, rises to 50, while around eight others are ‌missing. State chief minister Suvendu Adhikari announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested.",
+   "impactScore": 68,
+   "locationName": "아산솔",
+   "lat": 23.68,
+   "lng": 86.99,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.68,
+     "lng": 86.99
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
+    },
+    {
+     "name": "The Times of India",
+     "type": "Press",
+     "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
     }
    ],
    "tags": [],
