@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-20T06:33:08+00:00",
+ "updatedAt": "2026-12-20T13:30:21+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,120 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261220-42c9d15c",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아 폭발 사고 배후로 러시아 GRU 지목",
+   "brief": "세르비아 폭발 배후 러시아",
+   "place": "바리치",
+   "summary": "뉴욕 타임스에 따르면 미국 정보기관은 세르비아 바리치 폭발 사고의 배후로 러시아 GRU를 지목했습니다.",
+   "details": "뉴욕 타임스의 보도에 따르면 미국 정보기관은 바리치의 세르비아 폭발물 공장에서 발생한 치명적인 폭발 사고의 배후에 러시아의 군사 정보기관인 러시아 정보총국(GRU)이 있었다고 믿고 있다.",
+   "originalText": "US intelligence believes Russia's military intelligence service, the GRU was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report. [https://www.rferl.org/amp/serbia-explosives-russia-involvement-gru-intelligence/33924187.html]",
+   "impactScore": 72,
+   "locationName": "바리치",
+   "lat": 44.6522,
+   "lng": 20.2594,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.6522,
+     "lng": 20.2594
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-178b80bd",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BD",
+    "IN"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시, 시위 대응해 132개 소대 배치",
+   "brief": "국경수비대 배치",
+   "place": "방글라데시",
+   "summary": "방글라데시는 전 총리 지지 시위 대응을 위해 9개 구에 132개 소대를 배치했다.",
+   "details": "방글라데시 국경수비대는 인도에서 귀환하려는 셰이크 하시나 전 총리를 지지하는 치명적인 시위 속에 9개 구에 걸쳐 132개 소대를 배치했다.",
+   "originalText": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261220-178b80bd",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 23.5587,
+     "endLng": 90.3786,
+     "sourceName": "인도",
+     "targetName": "방글라데시",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇩",
+     "label": "정치 갈등",
+     "relationType": "정치 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261219-2c95d04e",
    "date": "2026-12-19",
@@ -432,7 +546,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-9c2e73ed",
+   "id": "wiki-20261219-a6fb6969",
    "date": "2026-12-19",
    "time": "",
    "category": "other",
@@ -444,14 +558,14 @@ window.LIVE_NEWS = {
     "FR"
    ],
    "primaryCountry": "FR",
-   "title": "프랑스 생활비 시위로 662명 체포",
-   "brief": "프랑스 시위 체포",
-   "place": "파리",
-   "summary": "프랑스에서 생활비 시위와 폭동으로 662명이 체포되고 최루탄이 사용되었습니다.",
-   "details": "프랑스의 로랑 누녜스 내무장관은 파리, 리옹, 마르세유 등에서 약 7만 3천 명의 시위대가 참가한 생활비 항의 시위와 폭동을 진압하기 위해 662명을 체포하고 최루탄 사용을 허가했습니다. 이는 7만 명의 보안 인력이 배치된 가운데 이루어졌습니다.",
-   "originalText": "French Interior Minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris, and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+   "title": "프랑스 물가 시위 격화로 662명 체포",
+   "brief": "프랑스 시위 662명 체포",
+   "place": "프랑스",
+   "summary": "프랑스에서 물가 상승 항의 시위가 격화되면서 662명이 체포되고 최루제가 사용되었습니다.",
+   "details": "프랑스 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등에서 약 7만 3천 명의 시위대가 참여한 물가 폭등 항의 시위와 폭동을 진압하기 위해 7만 명의 보안 인력이 배치된 가운데 662명이 체포되었다고 발표하고 최루제 사용을 승인했다.",
+   "originalText": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris, and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
    "impactScore": 45,
-   "locationName": "파리",
+   "locationName": "프랑스",
    "lat": 48.8567,
    "lng": 2.3522,
    "parties": [
