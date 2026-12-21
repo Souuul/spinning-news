@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-20T22:32:08+00:00",
+ "updatedAt": "2026-12-21T02:17:58+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,77 +11,6 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
-  {
-   "id": "wiki-20261220-178b80bd",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩",
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "BD",
-    "IN"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시, 시위 대응해 132개 소대 배치",
-   "brief": "국경수비대 배치",
-   "place": "방글라데시",
-   "summary": "방글라데시는 전 총리 지지 시위 대응을 위해 9개 구에 132개 소대를 배치했다.",
-   "details": "방글라데시 국경수비대는 인도에서 귀환하려는 셰이크 하시나 전 총리를 지지하는 치명적인 시위 속에 9개 구에 걸쳐 132개 소대를 배치했다.",
-   "originalText": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    },
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261220-178b80bd",
-     "startLat": 21.7298,
-     "startLng": 82.7896,
-     "endLat": 23.5587,
-     "endLng": 90.3786,
-     "sourceName": "인도",
-     "targetName": "방글라데시",
-     "sourceFlag": "🇮🇳",
-     "targetFlag": "🇧🇩",
-     "label": "정치 갈등",
-     "relationType": "정치 갈등"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
   {
    "id": "wiki-20261220-b4d1d51c",
    "date": "2026-12-20",
@@ -178,6 +107,244 @@ window.LIVE_NEWS = {
      "name": "The Jerusalem Post",
      "type": "Press",
      "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-e99e6f98",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "후티, 사우디 지다 액화석유가스 회사 공격",
+   "brief": "후티의 지다 공습",
+   "place": "지다",
+   "summary": "후티가 사우디아라비아 지다의 한 액화석유가스 회사를 공격했습니다.",
+   "details": "후티가 사우디아라비아 지다에 있는 액화석유가스 회사를 공격했습니다.",
+   "originalText": "The Houthis attack a liquefied petroleum gas company in Jeddah, Saudi Arabia.",
+   "impactScore": 72,
+   "locationName": "지다",
+   "lat": 21.5433,
+   "lng": 39.1728,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 21.5433,
+     "lng": 39.1728
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261220-e99e6f98",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 21.5433,
+     "endLng": 39.1728,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "The New Arab",
+     "type": "Press",
+     "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-2edf7014",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디 공습으로 예멘서 5명 사망",
+   "brief": "사우디 공습으로 5명 사망",
+   "place": "예멘",
+   "summary": "사우디아라비아의 공습으로 호데이다주에서 4명, 사나에서 1명이 사망했습니다.",
+   "details": "사우디아라비아의 공습으로 후티 통제하의 예멘 호데이다주에서 4명이 사망하고 사나에서 1명이 사망했습니다.",
+   "originalText": "Saudi airstrikes kill four people in Hodeidah Governorate and one person in Sanaa, Houthi-controlled Yemen.",
+   "impactScore": 72,
+   "locationName": "예멘",
+   "lat": 14.7667,
+   "lng": 43.25,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 14.7667,
+     "lng": 43.25
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "The New Arab",
+     "type": "Press",
+     "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-9378ee54",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘 포격으로 가자지구서 팔레스타인인 5명 사망",
+   "brief": "가자지구 포격 사망",
+   "place": "가자지구",
+   "summary": "2025년 10월 휴전 합의를 위반한 이스라엘의 가자지구 포격으로 팔레스타인인 5명이 사망했다.",
+   "details": "2025년 10월에 체결된 휴전 협정을 위반하여 가자지구 지역에 가해진 이스라엘의 포격으로 5명의 팔레스타인인이 사망했다.",
+   "originalText": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+   "impactScore": 72,
+   "locationName": "가자지구",
+   "lat": 31.943,
+   "lng": 35.2365,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-178b80bd",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BD",
+    "IN"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시, 시위 대응해 132개 소대 배치",
+   "brief": "국경수비대 배치",
+   "place": "방글라데시",
+   "summary": "방글라데시는 전 총리 지지 시위 대응을 위해 9개 구에 132개 소대를 배치했다.",
+   "details": "방글라데시 국경수비대는 인도에서 귀환하려는 셰이크 하시나 전 총리를 지지하는 치명적인 시위 속에 9개 구에 걸쳐 132개 소대를 배치했다.",
+   "originalText": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261220-178b80bd",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 23.5587,
+     "endLng": 90.3786,
+     "sourceName": "인도",
+     "targetName": "방글라데시",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇩",
+     "label": "정치 갈등",
+     "relationType": "정치 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
     }
    ],
    "tags": [],
@@ -4742,564 +4909,6 @@ window.LIVE_NEWS = {
      "name": "AFP via France 24",
      "type": "Press",
      "url": "https://www.france24.com/en/live-news/20261217-corruption-convicted-eq-guinea-official-in-cheating-sex-tapes-scandal-freed"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-cb9276ee",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 산타로사 주택지 화재로 6명 사망",
-   "brief": "산타로사 주택지 화재",
-   "place": "산타로사",
-   "summary": "필리핀 누에바에시하주 산타로사의 주택지에서 화재가 발생해 6명이 숨지고 2명이 부상당했습니다.",
-   "details": "필리핀 누에바에시하주 산타로사의 주택지에서 화재가 발생해 6명이 사망하고 다른 2명이 부상을 입었습니다.",
-   "originalText": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
-   "impactScore": 68,
-   "locationName": "산타로사",
-   "lat": 15.4239,
-   "lng": 120.9389,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 15.4239,
-     "lng": 120.9389
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "Philippine Daily Inquirer",
-     "type": "Press",
-     "url": "https://newsinfo.inquirer.net/2357632/6-including-7-year-old-boy-dead-in-nueva-ecija-fire/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-d67a54e1",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇪"
-   ],
-   "countryCodes": [
-    "PE"
-   ],
-   "primaryCountry": "PE",
-   "title": "페루, 뎅기열 확산으로 90일간 국가 비상사태 선포",
-   "brief": "페루 뎅기열 비상사태",
-   "place": "페루",
-   "summary": "페루 보건부는 엘니뇨로 인한 뎅기열 감염 증가로 90일간 전국적인 공중보건 비상사태를 선포했습니다.",
-   "details": "페루 보건부는 엘니뇨와 연관된 뎅기열 감염 증가에 따라 90일간의 전국적인 공중보건 비상사태를 선포했으며, 2026년 12월 10일 기준 154,415건의 감염과 193건의 사망이 기록되었습니다.",
-   "originalText": "The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated with El Niño, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
-   "impactScore": 68,
-   "locationName": "페루",
-   "lat": -9.2026,
-   "lng": -75.038,
-   "parties": [
-    {
-     "code": "PE",
-     "name": "페루",
-     "flag": "🇵🇪",
-     "lat": -9.2026,
-     "lng": -75.038
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-413949e0",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 롬블론주서 바다거북 85마리 폐사 발견",
-   "brief": "바다거북 대량 폐사",
-   "place": "롬블론주",
-   "summary": "필리핀 롬블론주 해안에서 11월 27일부터 12월 13일 사이 바다거북 최소 85마리가 폐사한 채 발견되었습니다.",
-   "details": "필리핀에서 롬블론주 주지사 트리나 피르말로파빅은 11월 27일부터 12월 13일 사이에 이 주의 해안을 따라 최소 85마리의 바다거북상과가 죽은 채 발견되었다고 보고했으며, 이는 이 국가에서 기록된 바다거북의 가장 큰 대량 폐사 사례입니다.",
-   "originalText": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's coastline between November 27 and December 13, marking the country's largest recorded mass mortality of sea turtles.",
-   "impactScore": 68,
-   "locationName": "롬블론주",
-   "lat": 12.55,
-   "lng": 122.28,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 12.55,
-     "lng": 122.28
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-0e99d325",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇲🇦",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "MA",
-    "IL"
-   ],
-   "primaryCountry": "MA",
-   "title": "모로코, 이스라엘 첫 주재 대사 임명",
-   "brief": "이스라엘 첫 대사 임명",
-   "place": "모로코",
-   "summary": "모로코 국왕이 양국 관계 정상화 6년 만에 이스라엘 주재 첫 대사를 임명했다.",
-   "details": "모로코의 무함마드 6세 국왕은 양국 관계가 정상화된 지 6년 만에 직업 외교관인 지네브 벤타힐라를 이스라엘 주재 첫 대사로 임명했다.",
-   "originalText": "King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six years after bilateral relations normalized.",
-   "impactScore": 62,
-   "locationName": "모로코",
-   "lat": 28.5904,
-   "lng": -9.0725,
-   "parties": [
-    {
-     "code": "MA",
-     "name": "모로코",
-     "flag": "🇲🇦",
-     "lat": 28.5904,
-     "lng": -9.0725
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261214-0e99d325",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 28.5904,
-     "endLng": -9.0725,
-     "sourceName": "이스라엘",
-     "targetName": "모로코",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇲🇦",
-     "label": "외교 수립",
-     "relationType": "외교 수립"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-f15f6cda",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇲🇩"
-   ],
-   "countryCodes": [
-    "MD"
-   ],
-   "primaryCountry": "MD",
-   "title": "트란스니스트리아 대선 예비 결과, 비탈리 네아구 당선",
-   "brief": "트란스니스트리아 대선",
-   "place": "트란스니스트리아",
-   "summary": "몰도바의 분리주의 지역 트란스니스트리아 대선 예비 결과 비탈리 네아구 부총리가 대통령으로 당선되었습니다.",
-   "details": "몰도바의 승인되지 않은 분리주의 지역 트란스니스트리아에서 열린 어제 선거의 예비 결과, 비탈리 네아구 부총리가 대통령으로 당선되었습니다.",
-   "originalText": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
-   "impactScore": 62,
-   "locationName": "트란스니스트리아",
-   "lat": 47.3,
-   "lng": 29.25,
-   "parties": [
-    {
-     "code": "MD",
-     "name": "몰도바",
-     "flag": "🇲🇩",
-     "lat": 47.3,
-     "lng": 29.25
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-3f8e3361",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇺🇸",
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "US",
-    "IN"
-   ],
-   "primaryCountry": "US",
-   "title": "미국과 인도, 5천억 달러 무역협정 체결",
-   "brief": "미·인도 무역협정 체결",
-   "place": "도랄",
-   "summary": "인도 총리와 미국 대통령이 G20 정상회의 중 5천억 달러 규모의 무역협정 체결을 발표했다.",
-   "details": "인도의 나렌드라 모디 총리와 미국의 도널드 트럼프 대통령은 플로리다주 도랄에서 열린 G20 정상회의 중 인도와 미국 간의 500억 미국 달러 규모 무역협정 체결을 발표했다.",
-   "originalText": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 billion trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
-   "impactScore": 58,
-   "locationName": "도랄",
-   "lat": 25.8239,
-   "lng": -80.3717,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 25.8239,
-     "lng": -80.3717
-    },
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261214-3f8e3361",
-     "startLat": 21.7298,
-     "startLng": 82.7896,
-     "endLat": 25.8239,
-     "endLng": -80.3717,
-     "sourceName": "인도",
-     "targetName": "미국",
-     "sourceFlag": "🇮🇳",
-     "targetFlag": "🇺🇸",
-     "label": "무역 협정",
-     "relationType": "무역 협정"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-dfe2e5d8",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇲🇼",
-    "🇦🇺",
-    "🇰🇿"
-   ],
-   "countryCodes": [
-    "MW",
-    "AU",
-    "KZ"
-   ],
-   "primaryCountry": "MW",
-   "title": "말라위 첫 희토류 광산 가동",
-   "brief": "말라위 희토류 광산",
-   "place": "발라카현",
-   "summary": "호주 기업 린디안 리소시스가 말라위 발라카현에 첫 희토류 광산을 열었습니다.",
-   "details": "호주 기업 린디안 리소시스는 말라위 발라카현에 첫 희토류 광산인 캉안쿤데 광산을 개장했으며, 2027년 1월 카자흐스탄으로 모나자이트 정광을 첫 수출할 예정입니다.",
-   "originalText": "Australian company Lindian Resources opens the first rare earth mine in Malawi, the Kangankunde mine in Balaka District, with initial exports of monazite concentrate to Kazakhstan scheduled for January 2027.",
-   "impactScore": 58,
-   "locationName": "발라카현",
-   "lat": -15,
-   "lng": 35,
-   "parties": [
-    {
-     "code": "MW",
-     "name": "말라위",
-     "flag": "🇲🇼",
-     "lat": -15,
-     "lng": 35
-    },
-    {
-     "code": "AU",
-     "name": "호주",
-     "flag": "🇦🇺",
-     "lat": -24.852,
-     "lng": 133.4542
-    },
-    {
-     "code": "KZ",
-     "name": "카자흐스탄",
-     "flag": "🇰🇿",
-     "lat": 48.0238,
-     "lng": 66.9132
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261214-dfe2e5d8",
-     "startLat": -24.852,
-     "startLng": 133.4542,
-     "endLat": -15,
-     "endLng": 35,
-     "sourceName": "호주",
-     "targetName": "말라위",
-     "sourceFlag": "🇦🇺",
-     "targetFlag": "🇲🇼",
-     "label": "광산 개발",
-     "relationType": "광산 개발"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-3f2c154d",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "tech",
-   "type": "tech",
-   "flags": [
-    "🇦🇪"
-   ],
-   "countryCodes": [
-    "AE"
-   ],
-   "primaryCountry": "AE",
-   "title": "두바이, 첫 전기 에어택시 시험비행 완료",
-   "brief": "에어택시 시험비행 완료",
-   "place": "두바이",
-   "summary": "두바이 왕세자 알막툼이 두바이 국제공항에서 두바이 마리나까지의 첫 전기 에어택시 시험비행 완료를 발표했다.",
-   "details": "두바이 왕세자 알막툼은 아랍에미리트 두바이가 두바이 국제공항에서 두바이 마리나까지 에어택시의 첫 시험비행을 완료했다고 발표했다.",
-   "originalText": "Dubai crown prince Hamdan bin Mohammed Al Maktoum announces that Dubai, United Arab Emirates, has completed its first test flight of its electric flying taxi from Dubai International Airport to Dubai Marina.",
-   "impactScore": 55,
-   "locationName": "두바이",
-   "lat": 25.2047,
-   "lng": 55.2708,
-   "parties": [
-    {
-     "code": "AE",
-     "name": "아랍에미리트",
-     "flag": "🇦🇪",
-     "lat": 25.2047,
-     "lng": 55.2708
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "Khaleej Times",
-     "type": "Press",
-     "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-cf28c2ed",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "메리엄-웹스터, 2026년 올해의 단어 선정",
-   "brief": "올해의 단어 발표",
-   "place": "미국",
-   "summary": "메리엄-웹스터가 2026년 올해의 단어로 에이전시를 선언했다.",
-   "details": "메리엄-웹스터는 단어 에이전시를 2026년 올해의 단어로 선언했다.",
-   "originalText": "Merriam-Webster declares the word \"agency\" their word of the year for 2026.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 37.2345,
-   "lng": -95.8259,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261214-e16073c4",
-   "date": "2026-12-14",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇯🇵"
-   ],
-   "countryCodes": [
-    "JP"
-   ],
-   "primaryCountry": "JP",
-   "title": "도쿄 지법, 루피 강도단 총책에 사형 선고",
-   "brief": "강도단 총책 사형 선고",
-   "place": "도쿄",
-   "summary": "도쿄 지방재판소는 필리핀 수감 중 원격으로 강도를 지시해 사망에 이르게 한 총책에게 사형을 선고했습니다.",
-   "details": "일본의 도쿄 지방재판소는 필리핀의 출입국 시설에 구금된 상태에서 일련의 강도 범행을 원격으로 총괄하고 이 중 한 사건으로 피해자를 사망하게 한 범죄 조직의 우두머리에게 사형을 선고했습니다. 이번 판결은 단 한 명의 사망자가 발생한 강도 사건에 대해 사형이 선고된 첫 사례인 것으로 전해졌습니다.",
-   "originalText": "The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an immigration facility in the Philippines. The ruling is reportedly the first time the death penalty has been given for a robbery with a single fatality.",
-   "impactScore": 45,
-   "locationName": "도쿄",
-   "lat": 35.675,
-   "lng": 139.7531,
-   "parties": [
-    {
-     "code": "JP",
-     "name": "일본",
-     "flag": "🇯🇵",
-     "lat": 35.675,
-     "lng": 139.7531
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_14"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro"
     }
    ],
    "tags": [],
