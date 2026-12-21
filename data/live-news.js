@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-21T10:49:15+00:00",
+ "updatedAt": "2026-12-21T20:18:12+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,204 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261221-e666970b",
+   "id": "wiki-20261221-8debfc39",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇶"
+   ],
+   "countryCodes": [
+    "IQ"
+   ],
+   "primaryCountry": "IQ",
+   "title": "이라크 고속도로 미군 드론 공습으로 4명 사망",
+   "brief": "이라크 드론 공습 사망",
+   "place": "이라크",
+   "summary": "이라크 고속도로에서 미군의 드론 공습으로 추정되는 공격으로 이란인 2명을 포함해 4명이 숨지고 1명이 다쳤습니다.",
+   "details": "이라크의 Highway 6에서 차량을 겨냥한 미군의 드론 공습으로 추정되는 공격으로 이란인 2명을 포함해 4명이 사망하고 1명이 부상을 입었습니다.",
+   "originalText": "Four people, including two Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
+   "impactScore": 72,
+   "locationName": "이라크",
+   "lat": 33.2421,
+   "lng": 43.6802,
+   "parties": [
+    {
+     "code": "IQ",
+     "name": "이라크",
+     "flag": "🇮🇶",
+     "lat": 33.2421,
+     "lng": 43.6802
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Ynet News",
+     "type": "Press",
+     "url": "https://www.ynetnews.com/article/r2r2w170d"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-55bba654",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 반군, 우비라 향해 진격 재개",
+   "brief": "반군 우비라 진격",
+   "place": "우비라",
+   "summary": "콩고민주공화국 남키부주의 우비라를 향해 반군의 진격이 재개되었습니다.",
+   "details": "Front for the Refoundation of the Nation 반군이 콩고민주공화국 남키부주의 우비라를 향한 진격을 재개했으며, 현지 소식통에 따르면 반군은 도시에서 얼마 안 남은 거리에 있습니다.",
+   "originalText": "Front for the Refoundation of the Nation rebels renew their advance toward Uvira, South Kivu, Democratic Republic of the Congo, with local sources saying they are less than from the city.",
+   "impactScore": 72,
+   "locationName": "우비라",
+   "lat": -3.4,
+   "lng": 29.15,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -3.4,
+     "lng": 29.15
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-604a96c1",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "수단 니알라 공습으로 43명 이상 사망",
+   "brief": "니알라 시장 공습",
+   "place": "니알라",
+   "summary": "수단 남다르푸르주 니알라의 시장과 축구장에서 발생한 드론 공격으로 어린이 10명을 포함해 43명 이상이 사망했습니다.",
+   "details": "국경없는의사회는 수단 남다르푸르주 니알라의 붐비는 시장과 축구장에서 어린아이 10명을 포함해 43명 이상을 사망하게 한 치명적인 드론 공격을 규탄했다.",
+   "originalText": "The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
+   "impactScore": 72,
+   "locationName": "니알라",
+   "lat": 12.05,
+   "lng": 24.8833,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 12.05,
+     "lng": 24.8833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
+    },
+    {
+     "name": "MEO",
+     "type": "Press",
+     "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-62105c28",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "수단 금광 붕괴 사고로 30여 명 사망",
+   "brief": "수단 금광 붕괴",
+   "place": "수단",
+   "summary": "수단의 한 금광이 붕괴하여 정부 관료들에 따르면 30명이 넘는 사람들이 사망했습니다.",
+   "details": "수단의 한 금광이 붕괴하여 정부 관료들에 따르면 30명이 넘는 사람들이 사망했습니다.",
+   "originalText": "A gold mine collapses in Sudan, killing more than 30 people, according to government officials.",
+   "impactScore": 68,
+   "locationName": "수단",
+   "lat": 15.1146,
+   "lng": 30.1734,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 15.1146,
+     "lng": 30.1734
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-828fea4e",
    "date": "2026-12-21",
    "time": "",
    "category": "treaty",
@@ -24,12 +221,12 @@ window.LIVE_NEWS = {
     "PH"
    ],
    "primaryCountry": "PH",
-   "title": "마르코스 대통령, 새 필리핀 부통령에 티토 소토 지명",
-   "brief": "티토 소토 부통령 지명",
+   "title": "필리핀 대통령, 새 부통령에 티토 소토 지명",
+   "brief": "부통령 지명",
    "place": "필리핀",
-   "summary": "필리핀 대통령이 탄핵된 사라 두테르테의 후임으로 티토 소토를 부통령에 지명했습니다.",
-   "details": "필리핀 대통령 페르디난드 마르코스 주니어는 설명되지 않은 재산 문제로 탄핵 유죄 판결을 받아 해임된 사라 두테르테를 대신할 필리핀 부통령으로 상원 임시의장 티토 소토를 지명했습니다.",
-   "originalText": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as the vice president of the Philippines to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+   "summary": "필리핀 대통령이 탄핵된 사라 두테르테의 후임으로 티토 소토를 부통령으로 지명했습니다.",
+   "details": "필리핀 대통령 페르디난드 마르코스 주니어는 설명되지 않은 부로 인해 탄핵되어 직위에서 해임된 사라 두테르테의 후임으로 상원 임시의장 티토 소토를 부통령으로 지명했습니다.",
+   "originalText": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
    "impactScore": 62,
    "locationName": "필리핀",
    "lat": 15.521,
@@ -65,35 +262,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-4b0e734e",
+   "id": "wiki-20261221-93895de7",
    "date": "2026-12-21",
    "time": "",
-   "category": "trade",
-   "type": "trade",
+   "category": "treaty",
+   "type": "treaty",
    "flags": [
-    "🇰🇷"
+    "🇱🇾"
    ],
    "countryCodes": [
-    "KR"
+    "LY"
    ],
-   "primaryCountry": "KR",
-   "title": "삼성 갤럭시 뉴스 앱 자정 종료",
-   "brief": "뉴스 앱 종료",
-   "place": "한국",
-   "summary": "삼성전자는 갤럭시 기기의 삼성 뉴스 앱이 자정에 종료되었다고 발표했다.",
-   "details": "삼성전자는 갤럭시 기기의 삼성 뉴스 앱이 자정에 종료되었다고 발표했다.",
-   "originalText": "Samsung Electronics announced that Samsung News app on Galaxy devices was shut down at midnight. SamMobile",
-   "impactScore": 58,
-   "locationName": "한국",
-   "lat": 36.5011,
-   "lng": 127.7929,
+   "primaryCountry": "LY",
+   "title": "리비아 국민군 하프타르, 아들에게 권력 이양",
+   "brief": "권력 이양",
+   "place": "리비아",
+   "summary": "리비아 국민군 사령관 칼리파 하프타르가 아들 사담 하프타르에게 지도부 권력을 이양했다.",
+   "details": "리비아 국민군 사령관 칼리파 하프타르는 그의 아들 사담 하프타르에게 지도부 권력을 이양했다.",
+   "originalText": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
+   "impactScore": 62,
+   "locationName": "리비아",
+   "lat": 26.3587,
+   "lng": 17.2421,
    "parties": [
     {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 36.5011,
-     "lng": 127.7929
+     "code": "LY",
+     "name": "리비아",
+     "flag": "🇱🇾",
+     "lat": 26.3587,
+     "lng": 17.2421
     }
    ],
    "arcs": [],
@@ -102,44 +299,72 @@ window.LIVE_NEWS = {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-7341b1df",
+   "id": "wiki-20261220-9378ee54",
    "date": "2026-12-20",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇱🇧"
+    "🇮🇱",
+    "🇵🇸"
    ],
    "countryCodes": [
-    "LB"
+    "IL",
+    "PS"
    ],
-   "primaryCountry": "LB",
-   "title": "베이루트 반정부 시위 중 총격으로 1명 사망",
-   "brief": "베이루트 시위 총격",
-   "place": "베이루트",
-   "summary": "레바논 베이루트에서 헤즈볼라 반대 시위 후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다.",
-   "details": "레바논 베이루트에서 헤즈볼라의 무장 해제 계획에 반대하는 헤즈볼라 주최 반정부 시위 직후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다. 용의자는 레바논군에 의해 체포되었습니다.",
-   "originalText": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+   "primaryCountry": "IL",
+   "title": "이스라엘의 가자지구 포격으로 팔레스타인인 5명 사망",
+   "brief": "이스라엘 포격",
+   "place": "가자지구",
+   "summary": "이스라엘의 가자지구 포격으로 2025년 10월 휴전 합의를 위반하며 팔레스타인인 5명이 사망했다.",
+   "details": "2025년 10월에 서명된 휴전 합의를 위반하여 가자지구 지역에 대한 이스라엘의 포격으로 팔레스타인인 5명이 사망했다.",
+   "originalText": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
    "impactScore": 72,
-   "locationName": "베이루트",
-   "lat": 33.8981,
-   "lng": 35.5058,
+   "locationName": "가자지구",
+   "lat": 31.3894,
+   "lng": 35.0509,
    "parties": [
     {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.8981,
-     "lng": 35.5058
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
     }
    ],
-   "arcs": [],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261220-9378ee54",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -149,60 +374,7 @@ window.LIVE_NEWS = {
     {
      "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-cb3358d1",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IR"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란 테헤란주 차량 폭탄 테러로 2명 사망",
-   "brief": "이란 차량 폭탄 테러",
-   "place": "이란",
-   "summary": "이란 테헤란주 사파다슈트에서 차량 폭탄 테러로 2명이 사망했습니다.",
-   "details": "이란 테헤란주 사파다슈트에서 발생한 차량 폭탄 테러로 2명이 사망했습니다. 이란과 이스라엘 매체들은 이번 폭탄 테러가 이란의 핵 프로그램과 관련된 연구원들을 겨냥한 표적 암살이라고 보도했습니다.",
-   "originalText": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media have described the bombing as a targeted assassination of researchers related to the nuclear program of Iran.",
-   "impactScore": 72,
-   "locationName": "이란",
-   "lat": 35.6919,
-   "lng": 50.8481,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 35.6919,
-     "lng": 50.8481
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "AFP via L'Orient Today",
-     "type": "Press",
-     "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
-    },
-    {
-     "name": "The Jerusalem Post",
-     "type": "Press",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
     }
    ],
    "tags": [],
@@ -328,35 +500,88 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-9378ee54",
+   "id": "wiki-20261220-79d422a4",
    "date": "2026-12-20",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇵🇸"
+    "🇮🇷"
    ],
    "countryCodes": [
-    "PS"
+    "IR"
    ],
-   "primaryCountry": "PS",
-   "title": "이스라엘 가자지구 포격으로 팔레스타인인 5명 사망",
-   "brief": "가자지구 포격",
-   "place": "가자지구",
-   "summary": "이스라엘의 가자지구 포격으로 팔레스타인인 5명이 사망하며 휴전 협정이 위반되었습니다.",
-   "details": "2025년 10월에 체결된 휴전 협정을 위반하여 이스라엘이 가자지구 일대를 포격한 결과 팔레스타인인 5명이 사망했습니다.",
-   "originalText": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+   "primaryCountry": "IR",
+   "title": "이란 테헤란주 차량 폭탄 테러로 2명 사망",
+   "brief": "테헤란주 차량 폭탄 테러",
+   "place": "사파다슈트",
+   "summary": "이란 테헤란주 사파다슈트에서 차량 폭탄 테러로 2명이 사망했습니다.",
+   "details": "이란 테헤란주 사파다슈트에서 발생한 차량 폭탄 테러로 2명이 사망했습니다. 이란과 이스라엘 언론은 이번 폭탄 테러를 이란의 핵 프로그램과 관련된 연구원들을 겨냥한 표적 암살로 보도했습니다.",
+   "originalText": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media describe the bombing as a targeted assassination of researchers related to the Iranian nuclear program.",
    "impactScore": 72,
-   "locationName": "가자지구",
-   "lat": 31.943,
-   "lng": 35.2365,
+   "locationName": "사파다슈트",
+   "lat": 35.6919,
+   "lng": 50.8481,
    "parties": [
     {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 35.6919,
+     "lng": 50.8481
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "AFP via L'Orient Today",
+     "type": "Press",
+     "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "type": "Press",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-7341b1df",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "베이루트 반정부 시위 중 총격으로 1명 사망",
+   "brief": "베이루트 시위 총격",
+   "place": "베이루트",
+   "summary": "레바논 베이루트에서 헤즈볼라 반대 시위 후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다.",
+   "details": "레바논 베이루트에서 헤즈볼라의 무장 해제 계획에 반대하는 헤즈볼라 주최 반정부 시위 직후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다. 용의자는 레바논군에 의해 체포되었습니다.",
+   "originalText": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.8981,
+   "lng": 35.5058,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.8981,
+     "lng": 35.5058
     }
    ],
    "arcs": [],
@@ -369,7 +594,55 @@ window.LIVE_NEWS = {
     {
      "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-6d9359d4",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "우크라이나 자포리자 러시아 드론 공격으로 5명 사망",
+   "brief": "자포리자 드론 공격",
+   "place": "자포리자",
+   "summary": "우크라이나 자포리자에서 러시아의 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
+   "details": "우크라이나 자포리자에서 벌어진 여러 차례의 러시아 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
+   "originalText": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+   "impactScore": 72,
+   "locationName": "자포리자",
+   "lat": 47.85,
+   "lng": 35.1175,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 47.85,
+     "lng": 35.1175
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "type": "Press",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
     }
    ],
    "tags": [],
@@ -447,35 +720,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-6d9359d4",
+   "id": "wiki-20261220-541faad8",
    "date": "2026-12-20",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇺🇦"
+    "🇨🇩"
    ],
    "countryCodes": [
-    "UA"
+    "CD"
    ],
-   "primaryCountry": "UA",
-   "title": "우크라이나 자포리자 러시아 드론 공격으로 5명 사망",
-   "brief": "자포리자 드론 공격",
-   "place": "자포리자",
-   "summary": "우크라이나 자포리자에서 러시아의 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
-   "details": "우크라이나 자포리자에서 벌어진 여러 차례의 러시아 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
-   "originalText": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 남키부주 상제 장악",
+   "brief": "상제 반군 장악",
+   "place": "상제",
+   "summary": "조제프 카빌라 전 대통령 측 반군이 정부군과의 교전 끝에 상제를 장악했습니다.",
+   "details": "조제프 카빌라 전 대통령과 동맹을 맺은 반군 세력이 정부군 및 친정부 민병대와의 치열한 교전 끝에 콩고민주공화국의 남키부주에 위치한 상제 마을을 장악했습니다.",
+   "originalText": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
    "impactScore": 72,
-   "locationName": "자포리자",
-   "lat": 47.85,
-   "lng": 35.1175,
+   "locationName": "상제",
+   "lat": -4.0006,
+   "lng": 21.6782,
    "parties": [
     {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 47.85,
-     "lng": 35.1175
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.0006,
+     "lng": 21.6782
     }
    ],
    "arcs": [],
@@ -486,9 +759,80 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
     },
     {
-     "name": "Ukrainska Pravda",
+     "name": "AP",
      "type": "Press",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+     "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-83c0d116",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇷",
+    "🇮🇶"
+   ],
+   "countryCodes": [
+    "IR",
+    "IQ"
+   ],
+   "primaryCountry": "IR",
+   "title": "이란, 그랜드 테프트 오토 VI 판매 금지",
+   "brief": "GTA VI 판매 금지",
+   "place": "이란",
+   "summary": "이란 컴퓨터 비디오게임 재단이 이라크에 이어 그랜드 테프트 오토 VI의 국내 판매를 금지한다고 발표했다.",
+   "details": "이란 컴퓨터 비디오게임 재단은 이라크에 이어 이란에서도 그랜드 테프트 오토 VI의 판매를 금지한다고 발표했다.",
+   "originalText": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of Grand Theft Auto VI in the country, joining Iraq in doing so.",
+   "impactScore": 45,
+   "locationName": "이란",
+   "lat": 32.3956,
+   "lng": 53.7129,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    },
+    {
+     "code": "IQ",
+     "name": "이라크",
+     "flag": "🇮🇶",
+     "lat": 33.2421,
+     "lng": 43.6802
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261220-83c0d116",
+     "startLat": 33.2421,
+     "startLng": 43.6802,
+     "endLat": 32.3956,
+     "endLng": 53.7129,
+     "sourceName": "이라크",
+     "targetName": "이란",
+     "sourceFlag": "🇮🇶",
+     "targetFlag": "🇮🇷",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
     }
    ],
    "tags": [],
@@ -498,8 +842,8 @@ window.LIVE_NEWS = {
    "id": "wiki-20261220-7b25aefd",
    "date": "2026-12-20",
    "time": "",
-   "category": "conflict",
-   "type": "conflict",
+   "category": "other",
+   "type": "other",
    "flags": [
     "🇮🇳"
    ],
@@ -513,7 +857,7 @@ window.LIVE_NEWS = {
    "summary": "인도 구자라트주 수라트의 한 창고에서 화재가 발생해 9명이 숨지고 소방관 1명이 부상했습니다.",
    "details": "인도 구자라트주 수라트의 한 창고에서 발생한 화재로 9명이 사망하고 소방관 1명이 부상했습니다.",
    "originalText": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
-   "impactScore": 72,
+   "impactScore": 45,
    "locationName": "수라트",
    "lat": 21.205,
    "lng": 72.84,
@@ -546,8 +890,8 @@ window.LIVE_NEWS = {
    "id": "wiki-20261220-abe69d80",
    "date": "2026-12-20",
    "time": "",
-   "category": "conflict",
-   "type": "conflict",
+   "category": "other",
+   "type": "other",
    "flags": [
     "🇮🇹"
    ],
@@ -561,7 +905,7 @@ window.LIVE_NEWS = {
    "summary": "이탈리아 브레시아 인근 아우토스트라다 A4 고속도로에서 3중 추돌사고가 발생해 3명이 사망하고 9명이 부상했다.",
    "details": "이탈리아 롬바르디아주 브레시아 인근 아우토스트라다 A4 고속도로에서 차량 3대가 충돌하는 사고가 발생하여 3명이 숨지고 9명이 부상을 입었다.",
    "originalText": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
-   "impactScore": 72,
+   "impactScore": 45,
    "locationName": "브레시아",
    "lat": 45.5417,
    "lng": 10.2167,
@@ -591,7 +935,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-29a87a8b",
+   "id": "wiki-20261220-4777f2fc",
    "date": "2026-12-20",
    "time": "",
    "category": "other",
@@ -606,9 +950,9 @@ window.LIVE_NEWS = {
    "title": "요르단, 테러 범죄자 9명 사형 집행",
    "brief": "테러범 9명 사형 집행",
    "place": "요르단",
-   "summary": "요르단이 테러 혐의로 유죄 판결을 받은 수감자 9명에 대한 사형을 집행했습니다.",
-   "details": "요르단은 테러 범죄로 유죄 판결을 받은 수감자 9명을 처형했습니다. 이들에는 11월 암만의 스리랑카의 재외공관 목록에서 보안관 1명을 살해한 흉기 난동범, 10월 하무드의 교회 총격으로 10명을 살해한 범인 3명, 2016년 카라크에서 10명을 살해한 공격의 범인 2명이 포함되어 있습니다.",
-   "originalText": "Jordan executes nine prisoners convicted of terrorism offenses. They include the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
+   "summary": "요르단이 테러 혐의로 유죄 판결을 받은 사형수 9명에 대한 형을 집행했습니다.",
+   "details": "요르단은 11월 암만 스리랑카의 재외공관 목록에서 보안관 1명을 살해한 흉기 난동범, 10월 10명을 살해한 Hamoud 교회 총기 난동범 3명, 2016년 10명을 살해한 카라크 공격범 2명을 포함하여 테러 범죄로 유죄 판결을 받은 수감자 9명을 처형했습니다.",
+   "originalText": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
    "impactScore": 45,
    "locationName": "요르단",
    "lat": 31.9497,
@@ -639,7 +983,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-e201521d",
+   "id": "wiki-20261220-382dee67",
    "date": "2026-12-20",
    "time": "",
    "category": "other",
@@ -652,11 +996,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "BD",
    "title": "방글라데시 은행 17곳, 사이버 공격 우려로 디지털 금융 중단",
-   "brief": "방글라데시 은행 사이버 중단",
+   "brief": "방글라데시 은행 디지털 금융 중단",
    "place": "방글라데시",
-   "summary": "방글라데시 은행 최소 17곳이 사이버 공격 우려로 디지털 금융 서비스를 중단했습니다.",
-   "details": "사이버 공격 우려 속에 최소 17개의 방글라데시 은행들이 디지털 금융 서비스 운영을 중단했습니다. 이는 3개 은행이 공격을 받아 그중 한 곳에서 130만 방글라데시 타카를 잃은 사건 이후에 발생했습니다. BGD e-Gov CIRT는 국가 데이터 센터와 기타 시스템에 대한 공격에 AI 에이전트가 사용되었다고 보고했습니다.",
-   "originalText": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+   "summary": "사이버 공격 우려로 방글라데시 은행 최소 17곳이 디지털 금융 서비스를 중단했습니다.",
+   "details": "사이버 공격에 대한 우려로 적어도 17개의 방글라데시 은행들이 디지털 금융 서비스를 중단했습니다. 이는 3개 은행이 공격을 받은 뒤에 일어난 일이며, 그중 한 은행은 130만 방글라데시 타카(10,400 미국 달러)를 잃었습니다. BGD e-Gov CIRT는 국가 데이터 센터와 기타 시스템을 공격하는 데 AI 에이전트가 사용되었다고 보고했습니다.",
+   "originalText": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million (US$10,400). BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
    "impactScore": 45,
    "locationName": "방글라데시",
    "lat": 23.5587,
@@ -692,82 +1036,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-2c95d04e",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "이스라엘의 공격으로 팔레스타인인 8명 사망",
-   "brief": "이스라엘 공격 사망",
-   "place": "칸유니스",
-   "summary": "이스라엘의 공격으로 어린이와 경찰서 피격 사망자를 포함해 팔레스타인인 8명이 사망했습니다.",
-   "details": "이스라엘의 공격으로 소녀와 전날 밤 입은 부상으로 숨진 남성을 포함해 팔레스타인인 8명이 사망했으며, 칸유니스의 경찰서에 대한 이스라엘의 공습으로 3명이 사망했습니다.",
-   "originalText": "Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in Khan Younis.",
-   "impactScore": 72,
-   "locationName": "칸유니스",
-   "lat": 31.3444,
-   "lng": 34.3031,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.3444,
-     "lng": 34.3031
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261219-2c95d04e",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.3444,
-     "endLng": 34.3031,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "AFP via Anadolu Agency",
-     "type": "Press",
-     "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261219-1fd737f8",
    "date": "2026-12-19",
    "time": "",
@@ -783,10 +1051,10 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "SA",
    "title": "후티, 사우디 지잔주 발전소 3곳 공격",
-   "brief": "후티의 지잔주 발전소 공격",
+   "brief": "후티, 발전소 공격",
    "place": "지잔주",
    "summary": "후티 반군이 사우디아라비아 지잔주의 발전소 3곳을 공격했습니다.",
-   "details": "후티가 사우디아라비아 지잔주의 Al Madaya를 포함한 발전소 3곳을 공격했다.",
+   "details": "후티가 사우디아라비아 지잔주의 알 마다야를 포함해 발전소 3곳을 공격했습니다.",
    "originalText": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
    "impactScore": 72,
    "locationName": "지잔주",
@@ -839,7 +1107,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-730fd3f7",
+   "id": "wiki-20261219-e6145285",
    "date": "2026-12-19",
    "time": "",
    "category": "conflict",
@@ -851,12 +1119,12 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "사우디 공습으로 사나에서 7명 사망, 20명 부상",
-   "brief": "사우디 공습 사망",
+   "title": "사우디 공습으로 예멘 사나서 7명 사망",
+   "brief": "사우디 공습으로 사나서 사상자…",
    "place": "사나",
-   "summary": "후티 통제하의 예멘 사나에서 사우디아라비아의 공습으로 7명이 사망하고 20명이 부상당했습니다.",
-   "details": "후티가 통제하는 예멘 사나에서 사우디아라비아의 공습으로 인해 7명이 사망하고 20명이 부상당했습니다.",
-   "originalText": "Seven people are killed and 20 are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
+   "summary": "예멘 사나에서 사우디아라비아 주도 연합군의 공습으로 7명이 사망하고 20명이 부상당했습니다.",
+   "details": "후티 통제하의 예멘 사나에서 사우디아라비아 주도 연합군의 공습으로 7명이 사망하고 다른 20명이 부상당했습니다.",
+   "originalText": "Seven people are killed and 20 others are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
    "impactScore": 72,
    "locationName": "사나",
    "lat": 15.3483,
@@ -887,7 +1155,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-ae6ac5ac",
+   "id": "wiki-20261219-512b914f",
    "date": "2026-12-19",
    "time": "",
    "category": "conflict",
@@ -901,12 +1169,12 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "SA",
-   "title": "사우디, 예멘 해역서 무기 밀반입 척결 조치",
-   "brief": "사우디, 예멘 해역서 조치",
+   "title": "사우디, 예멘 해역서 후티 무기 밀수 선박 조치",
+   "brief": "사우디, 무기 밀수 선박 조치",
    "place": "예멘",
-   "summary": "사우디아라비아가 후티 반군에 무기를 밀반입하려던 예멘 해역의 선박 3척에 대해 조치를 취했습니다.",
-   "details": "사우디아라비아는 후티에게 무기를 밀반입한다고 비난하며 예멘 해역에 있는 세 척의 선박에 대해 조치를 취했습니다.",
-   "originalText": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis.",
+   "summary": "사우디아라비아가 후티에 대한 무기 밀수 혐의로 예멘 해역의 선박 3척에 조치를 취했다.",
+   "details": "사우디아라비아는 후티에 대한 무기 밀수 혐의로 예멘 해역에 있던 3척의 선박에 대해 조치를 취했다.",
+   "originalText": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling weapons to the Houthis.",
    "impactScore": 72,
    "locationName": "예멘",
    "lat": 24.2544,
@@ -929,7 +1197,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261219-ae6ac5ac",
+     "id": "arc-wiki-20261219-512b914f",
      "startLat": 15.793,
      "startLng": 47.8567,
      "endLat": 24.2544,
@@ -938,8 +1206,8 @@ window.LIVE_NEWS = {
      "targetName": "사우디아라비아",
      "sourceFlag": "🇾🇪",
      "targetFlag": "🇸🇦",
-     "label": "군사 대치",
-     "relationType": "군사 대치"
+     "label": "무기 밀수",
+     "relationType": "무기 밀수"
     }
    ],
    "sources": [
@@ -952,6 +1220,82 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-77a36299",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘 가자지구 공격으로 8명 사망",
+   "brief": "이스라엘 공습 사망",
+   "place": "가자지구",
+   "summary": "이스라엘의 가자지구 공격으로 소녀와 부상자를 포함해 팔레스타인인 8명이 사망했습니다.",
+   "details": "이스라엘의 가자지구 공격으로 전날 밤 부상으로 사망한 소녀와 남성을 포함해 팔레스타인인 8명이 사망했습니다. 칸유니스의 경찰서에 대한 이스라엘의 공습으로 다른 3명도 사망했습니다.",
+   "originalText": "Israeli attacks kill eight Palestinians in the Gaza Strip, including a girl and a man who died from wounds sustained the previous night. Three other people are killed in an Israeli strike on a police station in Khan Younis.",
+   "impactScore": 72,
+   "locationName": "가자지구",
+   "lat": 31.3444,
+   "lng": 34.3031,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.3444,
+     "lng": 34.3031
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261219-77a36299",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.3444,
+     "endLng": 34.3031,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "AFP via Anadolu Agency",
+     "type": "Press",
+     "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
     }
    ],
    "tags": [],
@@ -1107,7 +1451,103 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-65daa712",
+   "id": "wiki-20261219-633296dd",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 충돌로 15명 부상",
+   "brief": "방글라데시 충돌 부상",
+   "place": "사트키라 지구",
+   "summary": "방글라데시 사트키라 지구에서 방글라데시 민족주의당과 학생 조직원 간의 충돌로 최소 15명이 부상당했습니다.",
+   "details": "방글라데시 사트키라 지구에서 방글라데시 민족주의당원들과 그 학생 조직인 Chhatra Dal 회원들 간의 충돌로 적어도 15명이 부상당했습니다.",
+   "originalText": "At least 15 people are injured in clashes between members of the Bangladesh Nationalist Party and its student wing, Chhatra Dal, in Satkhira District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "사트키라 지구",
+   "lat": 22.35,
+   "lng": 89.08,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 22.35,
+     "lng": 89.08
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-e43fcde6",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아 공장 폭발에 러시아 정보총국 연루",
+   "brief": "바리치 폭발 사고",
+   "place": "바리치",
+   "summary": "미국 정보당국은 세르비아 바리치 폭발 사고의 배후로 러시아 정보총국을 지목했습니다.",
+   "details": "뉴욕 타임스 보도에 따르면 미국 정보당국은 세르비아 바리치의 폭발물 공장에서 발생한 치명적인 폭발 사고의 배후에 러시아의 군사 정보 조직인 러시아 정보총국이 있었다고 믿고 있다.",
+   "originalText": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
+   "impactScore": 72,
+   "locationName": "바리치",
+   "lat": 44.6522,
+   "lng": 20.2594,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.6522,
+     "lng": 20.2594
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "The New York Times",
+     "type": "Press",
+     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-f25e6969",
    "date": "2026-12-19",
    "time": "",
    "category": "conflict",
@@ -1120,11 +1560,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "IL",
    "title": "이스라엘 텔아비브서 반정부 시위 충돌",
-   "brief": "이스라엘 시위 충돌",
+   "brief": "텔아비브 반정부 시위",
    "place": "텔아비브",
-   "summary": "가디 아이젠코트 총리의 신임 정부에 반대하는 시위 중 경찰과 시위대가 충돌해 다수 부상자가 발생했다.",
-   "details": "가디 아이젠코트 총리의 새로운 정부에 반대하는 시위 도중, 전 총리 베냐민 네타냐후의 지지자 수천 명이 이스라엘 텔아비브에서 경찰과 충돌하여 최소 43명의 경찰관과 24명의 시위대가 부상을 입었다. 이들은 아얄론 고속도로를 차단하고 경찰 차량에 불을 지르며 돌과 파이로테크닉스를 던졌다.",
-   "originalText": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of Prime Minister Gadi Eisenkot.",
+   "summary": "이스라엘 텔아비브에서 가디 아이젠코트 총리 정부에 반대하는 시위가 일어나 경찰과 충돌했습니다.",
+   "details": "가디 아이젠코트 현 총리의 새 정부에 반대하는 시위 도중 텔아비브에서 베냐민 네타냐후 전 총리의 지지자 수천 명이 경찰과 충돌하여 최소 43명의 경찰관과 24명의 시위대가 부상을 입었습니다. 이들은 아얄론 고속도로를 봉쇄하고 경찰 차량에 불을 지르며 돌과 파이로테크닉스를 던졌습니다.",
+   "originalText": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
    "impactScore": 72,
    "locationName": "텔아비브",
    "lat": 32.08,
@@ -1151,57 +1591,9 @@ window.LIVE_NEWS = {
      "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
     },
     {
-     "name": "Ynet",
+     "name": "Ynet News",
      "type": "Press",
      "url": "https://www.ynetnews.com/article/r1m3z2ezql"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-e43fcde6",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇷🇸"
-   ],
-   "countryCodes": [
-    "RS"
-   ],
-   "primaryCountry": "RS",
-   "title": "뉴욕 타임스, 세르비아 폭발 사고 배후로 러시아 지목",
-   "brief": "바리치 폭발 사고",
-   "place": "바리치",
-   "summary": "미국 정보당국은 세르비아 바리치의 폭발 사고 배후에 러시아 정보총국이 있다고 보고 있습니다.",
-   "details": "뉴욕 타임스 보도에 따르면 미국 정보당국은 바리치의 세르비아 폭발물 공장에서 발생한 치명적인 폭발 사고의 배후에 러시아의 군사 정보기관인 러시아 정보총국이 있었다고 믿고 있습니다.",
-   "originalText": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
-   "impactScore": 72,
-   "locationName": "바리치",
-   "lat": 44.6522,
-   "lng": 20.2594,
-   "parties": [
-    {
-     "code": "RS",
-     "name": "세르비아",
-     "flag": "🇷🇸",
-     "lat": 44.6522,
-     "lng": 20.2594
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "The New York Times",
-     "type": "Press",
-     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
     }
    ],
    "tags": [],
@@ -1309,7 +1701,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-a6fb6969",
+   "id": "wiki-20261219-069a5ec1",
    "date": "2026-12-19",
    "time": "",
    "category": "other",
@@ -1322,13 +1714,13 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "FR",
    "title": "프랑스 물가 시위 격화로 662명 체포",
-   "brief": "프랑스 시위 662명 체포",
-   "place": "프랑스",
-   "summary": "프랑스에서 물가 상승 항의 시위가 격화되면서 662명이 체포되고 최루제가 사용되었습니다.",
-   "details": "프랑스 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등에서 약 7만 3천 명의 시위대가 참여한 물가 폭등 항의 시위와 폭동을 진압하기 위해 7만 명의 보안 인력이 배치된 가운데 662명이 체포되었다고 발표하고 최루제 사용을 승인했다.",
-   "originalText": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris, and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+   "brief": "프랑스 시위 체포",
+   "place": "파리",
+   "summary": "프랑스에서 물가 상승 항의 시위가 격화되어 662명이 체포되고 최루제가 사용되었습니다.",
+   "details": "프랑스 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등에서 열린 약 7만 3천 명 규모의 물가 상승 항의 시위 및 폭동을 진압하기 위해 662명이 체포되었으며 최루제 사용을 승인했다고 밝혔습니다. 이번 조치는 7만 명의 보안 인력이 배치된 가운데 이루어졌습니다.",
+   "originalText": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
    "impactScore": 45,
-   "locationName": "프랑스",
+   "locationName": "파리",
    "lat": 48.8567,
    "lng": 2.3522,
    "parties": [
@@ -2167,7 +2559,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261217-c0213b77",
+   "id": "wiki-20261217-a1e05464",
    "date": "2026-12-17",
    "time": "",
    "category": "conflict",
@@ -2179,12 +2571,12 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "예멘 타이즈 주민들, 후티의 도시 포위 해제 촉구 시위",
-   "brief": "타이즈 주민 포위 규탄 시위",
+   "title": "예멘 타이즈에서 아덴 정부 규탄 시위 개최",
+   "brief": "타이즈 주민 시위",
    "place": "타이즈",
-   "summary": "예멘 타이즈 주민들이 정부의 후티 포위망 해제 실패에 항의하는 시위를 열었다.",
-   "details": "예멘 타이즈의 주민들이 후티에 의한 도시의 포위망을 해제하지 못한 정부의 실패에 항의하여 시위를 벌였다.",
-   "originalText": "Protests are held by residents in Taiz, Yemen, against the government's failure to break the siege of the city by the Houthis.",
+   "summary": "예멘 타이즈 주민들이 후티의 도시 포위망을 해제하지 못한 아덴 정부에 항의하는 시위를 벌였다.",
+   "details": "예멘 타이즈의 주민들이 후티의 도시 포위망을 깨뜨리지 못한 아덴 정부의 무능에 항의하며 시위를 개최했다.",
+   "originalText": "Protests are held by residents in Taiz, Yemen, against the Aden government's failure to break the siege of the city by the Houthis.",
    "impactScore": 72,
    "locationName": "타이즈",
    "lat": 13.58,
