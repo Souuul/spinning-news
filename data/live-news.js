@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-21T02:17:58+00:00",
+ "updatedAt": "2026-12-21T10:49:15+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,103 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261220-b4d1d51c",
+   "id": "wiki-20261221-e666970b",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "마르코스 대통령, 새 필리핀 부통령에 티토 소토 지명",
+   "brief": "티토 소토 부통령 지명",
+   "place": "필리핀",
+   "summary": "필리핀 대통령이 탄핵된 사라 두테르테의 후임으로 티토 소토를 부통령에 지명했습니다.",
+   "details": "필리핀 대통령 페르디난드 마르코스 주니어는 설명되지 않은 재산 문제로 탄핵 유죄 판결을 받아 해임된 사라 두테르테를 대신할 필리핀 부통령으로 상원 임시의장 티토 소토를 지명했습니다.",
+   "originalText": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as the vice president of the Philippines to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+   "impactScore": 62,
+   "locationName": "필리핀",
+   "lat": 15.521,
+   "lng": 122.0325,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.521,
+     "lng": 122.0325
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Rappler",
+     "type": "Press",
+     "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-4b0e734e",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇰🇷"
+   ],
+   "countryCodes": [
+    "KR"
+   ],
+   "primaryCountry": "KR",
+   "title": "삼성 갤럭시 뉴스 앱 자정 종료",
+   "brief": "뉴스 앱 종료",
+   "place": "한국",
+   "summary": "삼성전자는 갤럭시 기기의 삼성 뉴스 앱이 자정에 종료되었다고 발표했다.",
+   "details": "삼성전자는 갤럭시 기기의 삼성 뉴스 앱이 자정에 종료되었다고 발표했다.",
+   "originalText": "Samsung Electronics announced that Samsung News app on Galaxy devices was shut down at midnight. SamMobile",
+   "impactScore": 58,
+   "locationName": "한국",
+   "lat": 36.5011,
+   "lng": 127.7929,
+   "parties": [
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 36.5011,
+     "lng": 127.7929
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-7341b1df",
    "date": "2026-12-20",
    "time": "",
    "category": "conflict",
@@ -25,11 +121,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "LB",
    "title": "베이루트 반정부 시위 중 총격으로 1명 사망",
-   "brief": "베이루트 총격 사건",
+   "brief": "베이루트 시위 총격",
    "place": "베이루트",
-   "summary": "레바논 베이루트에서 헤즈볼라 반대 시위 중 총격이 발생해 1명이 숨지고 23명이 다쳤습니다.",
-   "details": "레바논 베이루트에서 헤즈볼라의 무장 해제 계획에 반대하는 헤즈볼라 조직 반정부 시위 직후 발생한 총격으로 1명이 사망하고 23명이 부상을 입었습니다. 용의자는 레바논군에 의해 체포되었습니다.",
-   "originalText": "One person is killed and 23 others are injured in a shooting shortly after an Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+   "summary": "레바논 베이루트에서 헤즈볼라 반대 시위 후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다.",
+   "details": "레바논 베이루트에서 헤즈볼라의 무장 해제 계획에 반대하는 헤즈볼라 주최 반정부 시위 직후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다. 용의자는 레바논군에 의해 체포되었습니다.",
+   "originalText": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
    "impactScore": 72,
    "locationName": "베이루트",
    "lat": 33.8981,
@@ -244,11 +340,11 @@ window.LIVE_NEWS = {
     "PS"
    ],
    "primaryCountry": "PS",
-   "title": "이스라엘 포격으로 가자지구서 팔레스타인인 5명 사망",
-   "brief": "가자지구 포격 사망",
+   "title": "이스라엘 가자지구 포격으로 팔레스타인인 5명 사망",
+   "brief": "가자지구 포격",
    "place": "가자지구",
-   "summary": "2025년 10월 휴전 합의를 위반한 이스라엘의 가자지구 포격으로 팔레스타인인 5명이 사망했다.",
-   "details": "2025년 10월에 체결된 휴전 협정을 위반하여 가자지구 지역에 가해진 이스라엘의 포격으로 5명의 팔레스타인인이 사망했다.",
+   "summary": "이스라엘의 가자지구 포격으로 팔레스타인인 5명이 사망하며 휴전 협정이 위반되었습니다.",
+   "details": "2025년 10월에 체결된 휴전 협정을 위반하여 이스라엘이 가자지구 일대를 포격한 결과 팔레스타인인 5명이 사망했습니다.",
    "originalText": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
    "impactScore": 72,
    "locationName": "가자지구",
@@ -543,7 +639,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-b05aa7c9",
+   "id": "wiki-20261220-e201521d",
    "date": "2026-12-20",
    "time": "",
    "category": "other",
@@ -555,12 +651,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 9개 상업은행, 사이버 공격 우려로 디지털 뱅킹 중단",
-   "brief": "은행 9곳 디지털 뱅킹 중단",
+   "title": "방글라데시 은행 17곳, 사이버 공격 우려로 디지털 금융 중단",
+   "brief": "방글라데시 은행 사이버 중단",
    "place": "방글라데시",
-   "summary": "방글라데시의 9개 상업은행이 사이버 공격 우려로 디지털 뱅킹 서비스를 중단했습니다. 국가 데이터센터 등에 AI 에이전트가 공격에 사용된 것으로 보고되었습니다.",
-   "details": "3개 은행이 공격을 받아 그중 한 곳이 130만 방글라데시 타카를 잃은 후, 방글라데시의 9개 상업은행이 사이버 공격 우려로 디지털 뱅킹 서비스를 중단했습니다. BGD e-Gov CIRT는 국가 데이터센터와 기타 시스템을 공격하는 데 AI 에이전트가 사용되었다고 보고했습니다.",
-   "originalText": "Nine Bangladeshi commercial banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+   "summary": "방글라데시 은행 최소 17곳이 사이버 공격 우려로 디지털 금융 서비스를 중단했습니다.",
+   "details": "사이버 공격 우려 속에 최소 17개의 방글라데시 은행들이 디지털 금융 서비스 운영을 중단했습니다. 이는 3개 은행이 공격을 받아 그중 한 곳에서 130만 방글라데시 타카를 잃은 사건 이후에 발생했습니다. BGD e-Gov CIRT는 국가 데이터 센터와 기타 시스템에 대한 공격에 AI 에이전트가 사용되었다고 보고했습니다.",
+   "originalText": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
    "impactScore": 45,
    "locationName": "방글라데시",
    "lat": 23.5587,
@@ -587,9 +683,9 @@ window.LIVE_NEWS = {
      "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
     },
     {
-     "name": "Times of Bangladesh",
+     "name": "The Daily Star",
      "type": "Press",
-     "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
+     "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
     }
    ],
    "tags": [],
@@ -1159,6 +1255,54 @@ window.LIVE_NEWS = {
      "name": "The Times of India",
      "type": "Press",
      "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-5b403171",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 기마라스주에서 차량 사고로 5명 사망",
+   "brief": "기마라스주 교통사고",
+   "place": "기마라스주",
+   "summary": "필리핀 기마라스주 산로렌소에서 픽업 트럭이 나무와 충돌해 5명이 사망했습니다.",
+   "details": "필리핀 기마라스주 산로렌소에서 조르단으로 향하던 픽업 트럭이 나무와 충돌하는 사고가 발생하여 5명이 사망했습니다.",
+   "originalText": "Five people are killed after a pickup truck crashes into a tree in San Lorenzo, Guimaras, Philippines, while heading to Jordan.",
+   "impactScore": 68,
+   "locationName": "기마라스주",
+   "lat": 10.588,
+   "lng": 122.702,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 10.588,
+     "lng": 122.702
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "Manila Bulletin",
+     "type": "Press",
+     "url": "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash"
     }
    ],
    "tags": [],
@@ -2614,11 +2758,11 @@ window.LIVE_NEWS = {
     "PH"
    ],
    "primaryCountry": "PH",
-   "title": "필리핀 상원, 사라 두테르테 부통령 탄핵 유죄 선고",
+   "title": "필리핀 상원, 사라 두테르테 부통령 탄핵",
    "brief": "사라 두테르테 탄핵",
    "place": "필리핀",
-   "summary": "필리핀 상원이 사라 두테르테 부통령에 대해 탄핵 유죄를 선고하고 직위 해제와 영구 공직 박탈을 결정했다.",
-   "details": "필리핀 상원은 찬성 15표, 반대 4표, 기권 1표로 사라 두테르테 부통령의 대중 신뢰 배반 및 헌법 유죄 위반 혐의에 대해 유죄를 선고하고, 그녀를 직위에서 해제하며 영구적으로 공직에 취임하지 못하도록 박탈했다.",
+   "summary": "필리핀 상원이 사라 두테르테 부통령을 탄핵하여 직위에서 해임하고 공직 진출을 영구 박탈했다.",
+   "details": "필리핀 상원은 찬성 15표, 반대 4표, 기권 1표로 사라 두테르테 부통령에 대해 공신력 배신 및 헌법 유죄 위반 혐의로 유죄를 선고하고, 직위에서 해임하며 공직 취임을 영구적으로 금지했습니다.",
    "originalText": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
    "impactScore": 62,
    "locationName": "필리핀",
@@ -3064,6 +3208,82 @@ window.LIVE_NEWS = {
      "name": "AFP via Iran International",
      "type": "Press",
      "url": "https://www.iranintl.com/en/202612178860"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261217-32f8bfb9",
+   "date": "2026-12-17",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇲🇾",
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "MY",
+    "PH"
+   ],
+   "primaryCountry": "MY",
+   "title": "말레이시아 법원, 필리핀인 7명에 징역 15년 선고",
+   "brief": "필리핀인 7명 징역형",
+   "place": "라하드 다투",
+   "summary": "말레이시아 사바주 라하드 다투 법원은 총기 및 이민법 위반 혐의로 필리핀인 7명에게 각각 징역 15년을 선고했다.",
+   "details": "말레이시아 사바주 라하드 다투의 세션스 법원은 총기, 탄약, 이민법 위반 혐의를 인정한 경찰관 2명을 포함한 필리핀인 7명에게 각각 징역 15년을 선고했다. 이들은 12월 8일 필리핀 타위타위주의 시탕카이에서 팡리마 수갈라로 이동하던 중 라하드 다투 지구의 한 마을 인근 해상에서 보트가 차단된 이후 구금되어 있었다.",
+   "originalText": "A Sessions Court in Lahad Datu, Sabah, Malaysia, sentences seven Filipinos, including two policemen, to 15 years in prison each after pleading guilty to firearms, ammunition, and immigration offenses. They have been detained since their boat was intercepted off a village in the Lahad Datu District on December 8 while reportedly travelling from Sitangkai to Panglima Sugala in Tawi-Tawi, Philippines.",
+   "impactScore": 45,
+   "locationName": "라하드 다투",
+   "lat": 5.03,
+   "lng": 118.34,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 5.03,
+     "lng": 118.34
+    },
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.521,
+     "lng": 122.0325
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261217-32f8bfb9",
+     "startLat": 15.521,
+     "startLng": 122.0325,
+     "endLat": 5.03,
+     "endLng": 118.34,
+     "sourceName": "필리핀",
+     "targetName": "말레이시아",
+     "sourceFlag": "🇵🇭",
+     "targetFlag": "🇲🇾",
+     "label": "사법 처리",
+     "relationType": "사법 처리"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
+    },
+    {
+     "name": "The Manila Times",
+     "type": "Press",
+     "url": "https://www.manilatimes.net/2026/12/19/regions/7-filipinos-sentenced-to-15-years-in-sabah/2494445/"
+    },
+    {
+     "name": "New Straits Times",
+     "type": "Press",
+     "url": "https://www.nst.com.my/amp/news/regional/2026/12/1601131/updated-seven-filipinos-jailed-illegal-entry-sabah-five-given-rotan"
     }
    ],
    "tags": [],
