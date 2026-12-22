@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-22T18:00:30+00:00",
+ "updatedAt": "2026-12-22T23:16:01+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,183 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261222-8fff81b4",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇪"
+   ],
+   "countryCodes": [
+    "PE"
+   ],
+   "primaryCountry": "PE",
+   "title": "페루 푸노주 산사태로 23명 이상 사망",
+   "brief": "푸노주 산사태 발생",
+   "place": "푸노주",
+   "summary": "페루 푸노주에서 산사태가 발생해 최소 23명이 숨지고 여러 명이 실종되었습니다.",
+   "details": "페루의 푸노주에서 발생한 산사태로 인해 적어도 23명이 사망하고 여러 명이 여전히 실종 상태입니다. 이는 우앙카벨리카주에서 적어도 25명이 사망한 또 다른 진흙 사태가 발생한 지 5일 만에 일어난 일입니다.",
+   "originalText": "At least 23 people are killed and several others are still missing following a landslide in Puno Department of Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
+   "impactScore": 82,
+   "locationName": "푸노주",
+   "lat": -15.07,
+   "lng": -70.12,
+   "parties": [
+    {
+     "code": "PE",
+     "name": "페루",
+     "flag": "🇵🇪",
+     "lat": -15.07,
+     "lng": -70.12
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/c8755641ylxeo"
+    },
+    {
+     "name": "UPI",
+     "type": "Press",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-84aea4c6",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "가자지구 이스라엘 공격으로 12명 사망",
+   "brief": "이스라엘 공습으로 사망",
+   "place": "가자",
+   "summary": "가자지구에서 이스라엘의 공격과 미사일 공습으로 팔레스타인인 12명이 사망했습니다.",
+   "details": "가자 보건부는 지난 24시간 동안 가자지구에서 이스라엘의 공격으로 팔레스타인인 9명이 사망하고 32명이 부상했다고 밝혔으며, 가자에서는 드론이 발사한 미사일이 차량을 타격하여 팔레스타인인 3명이 사망했습니다.",
+   "originalText": "The Gaza Health Ministry announced that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
+   "impactScore": 72,
+   "locationName": "가자",
+   "lat": 31.5075,
+   "lng": 34.4597,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.5075,
+     "lng": 34.4597
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261222-84aea4c6",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.5075,
+     "endLng": 34.4597,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AA",
+     "type": "Press",
+     "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-b5334912",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘군, 서안 지구서 팔레스타인인 수십 명 구금",
+   "brief": "팔레스타인인 수십 명 구금",
+   "place": "나블루스",
+   "summary": "이스라엘군이 나블루스 인근 발라타 난민촌에서 팔레스타인인 수십 명을 구금하고 정착민 전초기지를 철거했습니다.",
+   "details": "이스라엘 방위군은 서안 지구 나블루스 인근의 발라타 난민촌에서 수십 명의 팔레스타인을 구금했으며, 별도로 무허가 정착민 전초기지를 해체하고 8명을 체포했습니다.",
+   "originalText": "Israeli forces detain dozens of Palestinians at the Balata refugee camp near Nablus, West Bank, and separately dismantle an unauthorized settler outpost, arresting eight people.",
+   "impactScore": 72,
+   "locationName": "나블루스",
+   "lat": 32.2064,
+   "lng": 35.2866,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 32.2064,
+     "lng": 35.2866
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AFP via Dawn",
+     "type": "Press",
+     "url": "https://www.dawn.com/news/2053047"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261222-7b904944",
    "date": "2026-12-22",
@@ -24,11 +201,11 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 고팔간지 정치 충돌로 2명 사망",
-   "brief": "방글라데시 충돌 사망",
+   "title": "방글라데시 충돌로 2명 사망, 30여 명 부상",
+   "brief": "정치 충돌로 2명 사망",
    "place": "고팔간지구",
-   "summary": "방글라데시 고팔간지구에서 방글라데시 민족주의당과 아와미 연맹 지지자 간 충돌로 2명이 사망하고 30명 이상이 부상당했습니다.",
-   "details": "방글라데시 고팔간지구 고팔간지 사다르 우파질라에서 방글라데시 민족주의당과 아와미 연맹 지지자들 사이에 충돌이 발생해 2명이 사망하고 최소 30명 이상이 부상당했습니다.",
+   "summary": "방글라데시 고팔간지구에서 방글라데시 민족주의당과 아와미 연맹 지지자 간 충돌로 2명이 사망하고 30여 명이 부상했습니다.",
+   "details": "방글라데시 고팔간지구의 Gopalganj Sadar Upazila에서 방글라데시 민족주의당과 아와미 연맹 지지자들 간의 충돌로 2명이 사망하고 최소 30명이 부상했습니다.",
    "originalText": "Two people are killed and at least 30 others are injured in clashes between Bangladesh Nationalist Party and Awami League supporters in Gopalganj Sadar Upazila, Gopalganj District, Bangladesh.",
    "impactScore": 72,
    "locationName": "고팔간지구",
@@ -65,7 +242,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-121d738a",
+   "id": "wiki-20261222-49c44a21",
    "date": "2026-12-22",
    "time": "",
    "category": "conflict",
@@ -77,12 +254,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 장관 및 고위 인사 자택 화염병 피습",
-   "brief": "화염병 피습 사건",
+   "title": "방글라데시 장관 등 주택에 화염병 투척",
+   "brief": "화염병 투척 사건",
    "place": "방글라데시",
-   "summary": "방글라데시에서 식품장관과 전직 고위 인사 자택이 화염병 공격을 받았습니다.",
-   "details": "방글라데시 마니크간지구 하리람푸르 우파질라의 아프로자 카남 리타 식품장관 자택과 다카의 리즈와나 하산 전 과도정부 자문관 자택에 화염병이 투척되었습니다.",
-   "originalText": "Petrol bombs are hurled at the residences of Food Minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka, Bangladesh.",
+   "summary": "방글라데시에서 시위대가 식품 장관 등의 자택에 화염병을 투척했습니다.",
+   "details": "시위대가 마니크간지구 하리람푸르우파질라의 아프로자 카남 리타 식품 장관 자택과 다카의 리즈와나 하산 전 임시정부 고문 자택에 화염병을 던졌다.",
+   "originalText": "Protesters hurl petrol bombs at the residences of food minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka.",
    "impactScore": 72,
    "locationName": "방글라데시",
    "lat": 23.7333,
@@ -112,6 +289,368 @@ window.LIVE_NEWS = {
      "name": "The Daily Star",
      "type": "Press",
      "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-rizwana-hasans-residence-4366776"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-7b805691",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇳🇪"
+   ],
+   "countryCodes": [
+    "NE"
+   ],
+   "primaryCountry": "NE",
+   "title": "니제르 틸라베리 사남 초소 피습으로 13명 사망",
+   "brief": "사남 초소 피습",
+   "place": "틸라베리",
+   "summary": "니제르 틸라베리의 사남에서 무장 괴한들의 공격으로 니제르 국가경비대원 13명이 사망하고 20명이 부상했습니다.",
+   "details": "신원 미상의 무장 괴한들이 틸라베리 사남에 있는 니제르 국가경비대 초소를 공격하여 13명의 대원이 사망하고 20명이 부상당했습니다.",
+   "originalText": "Unidentified armed men attack a Nigerien National Guard outpost in Sanam, Tillabéri, killing 13 members and wounding 20 others.",
+   "impactScore": 72,
+   "locationName": "틸라베리",
+   "lat": 14.8333,
+   "lng": 3.9167,
+   "parties": [
+    {
+     "code": "NE",
+     "name": "니제르",
+     "flag": "🇳🇪",
+     "lat": 14.8333,
+     "lng": 3.9167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-99c8a6e1",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아 베오그라드 폭발 사고 사망자 20명으로 증가",
+   "brief": "바리치 폭발 사망자 증가",
+   "place": "베오그라드",
+   "summary": "세르비아 베오그라드 바리치 폭발 사고로 부상자들이 병원에서 추가로 사망해 사망자가 20명으로 늘었다.",
+   "details": "이달 초 세르비아 베오그라드 바리치의 폭발물 제조 공장에서 발생한 폭발 사고로 부상자들이 병원에서 추가로 사망하면서 사망자 수가 20명으로 늘어났다.",
+   "originalText": "The death toll from the explosions at an explsoives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital.",
+   "impactScore": 68,
+   "locationName": "베오그라드",
+   "lat": 44.6522,
+   "lng": 20.2594,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.6522,
+     "lng": 20.2594
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AA",
+     "type": "Press",
+     "url": "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-43598845",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇳🇬",
+    "🇳🇪"
+   ],
+   "countryCodes": [
+    "NG",
+    "NE"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아, 니제르 국경 일부 폐쇄",
+   "brief": "국경 일부 폐쇄",
+   "place": "요베주",
+   "summary": "나이지리아 정부가 종교적 극단주의를 피해 난민들이 유입되자 니제르와의 국경 일부를 폐쇄했습니다.",
+   "details": "나이지리아 정부는 종교적 극단주의를 피해 마하미드 아랍 유목민 약 13,000명이 지난달 나이지리아 요베주로 피신한 후 니제르와의 일부 국경 통행지를 폐쇄했습니다.",
+   "originalText": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+   "impactScore": 62,
+   "locationName": "요베주",
+   "lat": 12,
+   "lng": 11.5,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 12,
+     "lng": 11.5
+    },
+    {
+     "code": "NE",
+     "name": "니제르",
+     "flag": "🇳🇪",
+     "lat": 17.5659,
+     "lng": 8.0994
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261222-43598845",
+     "startLat": 17.5659,
+     "startLng": 8.0994,
+     "endLat": 12,
+     "endLng": 11.5,
+     "sourceName": "니제르",
+     "targetName": "나이지리아",
+     "sourceFlag": "🇳🇪",
+     "targetFlag": "🇳🇬",
+     "label": "국경 통제",
+     "relationType": "국경 통제"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-ae168f88",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇮🇱",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IL",
+    "IR"
+   ],
+   "primaryCountry": "IL",
+   "title": "네타냐후, 이란 공습 지시 사실 확인 및 후임 비판",
+   "brief": "이란 공습 지시 공방",
+   "place": "이스라엘",
+   "summary": "베냐민 네타냐후 전 이스라엘 총리가 재임 말기 이란 공습을 지시했으나 후임자 등이 취소했다고 밝혔습니다. 리베르만은 해당 지시가 명백히 불법이었다고 반박했습니다.",
+   "details": "베냐민 네타냐후 전 이스라엘 총리는 정부 임기 마지막 날들에 이란에 대한 새로운 공습을 지시했다고 확인했으며, 자신의 후임자인 가디 아이젠코트와 아비그도르 리베르만 국방부 장관이 그 공습을 취소했다고 비난했습니다. 리베르만은 그 명령이 명백히 불법이었으며, 그대로 진행되었다면 수천 명의 민간인과 이스라엘 방위군 병사의 죽음을 초래했을 것이라고 말했습니다.",
+   "originalText": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike. Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+   "impactScore": 62,
+   "locationName": "이스라엘",
+   "lat": 32.0753,
+   "lng": 34.7902,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 32.0753,
+     "lng": 34.7902
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261222-ae168f88",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 32.0753,
+     "endLng": 34.7902,
+     "sourceName": "이란",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇮🇱",
+     "label": "정치 공방",
+     "relationType": "정치 공방"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "International Business Times",
+     "type": "Press",
+     "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "type": "Press",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-df28cd2b",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇺🇸",
+    "🇸🇳"
+   ],
+   "countryCodes": [
+    "US",
+    "SN"
+   ],
+   "primaryCountry": "US",
+   "title": "국제 통화 기금, 세네갈에 20억 달러 대출 승인",
+   "brief": "세네갈 대출 승인",
+   "place": "세네갈",
+   "summary": "국제 통화 기금은 세네갈의 경제 및 재정난 해결을 위해 3년간 20억 달러의 대출 프로그램을 승인하고 3억 6,560만 달러를 우선 지급하기로 했습니다.",
+   "details": "국제 통화 기금은 세네갈의 경제 및 재정적 어려움을 해결하기 위해 20억 달러 규모의 3년 대출 프로그램을 승인했으며, 3억 6,560만 달러의 초기 지급을 허가했습니다.",
+   "originalText": "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
+   "impactScore": 58,
+   "locationName": "세네갈",
+   "lat": 38.8989,
+   "lng": -77.0442,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8989,
+     "lng": -77.0442
+    },
+    {
+     "code": "SN",
+     "name": "세네갈",
+     "flag": "🇸🇳",
+     "lat": 14.4652,
+     "lng": -14.5465
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261222-df28cd2b",
+     "startLat": 14.4652,
+     "startLng": -14.5465,
+     "endLat": 38.8989,
+     "endLng": -77.0442,
+     "sourceName": "세네갈",
+     "targetName": "미국",
+     "sourceFlag": "🇸🇳",
+     "targetFlag": "🇺🇸",
+     "label": "금융 지원",
+     "relationType": "금융 지원"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261222-senegal-president-welcomes-2-billion-imf-bailout-loan"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-7c239244",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "space",
+   "type": "space",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "스페이스X 스타십, 발사체 최초 회수 성공",
+   "brief": "스타십 발사체 회수",
+   "place": "텍사스주",
+   "summary": "스타십이 텍사스주 우주기지에서 추진식 착륙탑 포획으로 비행 16 착륙에 성공했습니다.",
+   "details": "스페이스X 스타십은 미국 텍사스주의 Boca Chica 우주기지에서 추진식 착륙탑 포획 방식으로 Flight 16 착륙을 성공적으로 마쳤으며, 이는 최초로 완전히 회수된 슈퍼헤비 로켓 임무를 기록했습니다.",
+   "originalText": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first ever fully recovered superheavy rocket mission.",
+   "impactScore": 55,
+   "locationName": "텍사스주",
+   "lat": 25.9969,
+   "lng": -97.1517,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 25.9969,
+     "lng": -97.1517
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "Space.com",
+     "type": "Press",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
     }
    ],
    "tags": [],
@@ -166,7 +705,103 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-3101568e",
+   "id": "wiki-20261222-a120bb5b",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇹🇭"
+   ],
+   "countryCodes": [
+    "TH"
+   ],
+   "primaryCountry": "TH",
+   "title": "태국 파타야 법원, 일가족 등 살해범 종신형 선고",
+   "brief": "파타야 법원 종신형 선고",
+   "place": "파타야",
+   "summary": "태국 파타야 지방법원은 촌부리주에서 태국인 일가족 3명과 러시아인 남매 2명을 살해한 타이인 남성 2명에게 종신형을 선고했다.",
+   "details": "태국 파타야의 지방법원은 7월 촌부리주에서 타이인 일가족 3명과 러시아인 남매 2명을 살해한 혐의로 타이인 남성 2명에게 종신형을 선고했다.",
+   "originalText": "The provincial court in Pattaya, Thailand, sentences two Thai men to life in prison for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
+   "impactScore": 45,
+   "locationName": "파타야",
+   "lat": 12.9357,
+   "lng": 100.889,
+   "parties": [
+    {
+     "code": "TH",
+     "name": "태국",
+     "flag": "🇹🇭",
+     "lat": 12.9357,
+     "lng": 100.889
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/crime-murder-russian-pattaya-thailand-79dc8f90e0014a5e4296b08aae693e6d"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-88f8a360",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아 베오그라드 시장 부패 혐의 체포",
+   "brief": "베오그라드 시장 체포",
+   "place": "베오그라드",
+   "summary": "세르비아 당국이 부패 및 직권 남용 혐의로 베오그라드 시장 알렉산다르 샤피치를 구금했습니다.",
+   "details": "세르비아 당국은 알렉산다르 샤피치 베오그라드 시장이 시장 취임 후 재산을 완전히 공개하지 않고 허위 정보를 제공한 부패 및 직권 남용 혐의로 그를 구금했습니다.",
+   "originalText": "Serbian authorities detain Belgrade mayor Aleksandar Sapic on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
+   "impactScore": 45,
+   "locationName": "베오그라드",
+   "lat": 44.2085,
+   "lng": 20.9079,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.2085,
+     "lng": 20.9079
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-182ee0a5",
    "date": "2026-12-22",
    "time": "",
    "category": "other",
@@ -178,12 +813,12 @@ window.LIVE_NEWS = {
     "KE"
    ],
    "primaryCountry": "KE",
-   "title": "케냐, 금품 도핑 처벌 강화 법안 서명",
-   "brief": "도핑 처벌 강화",
+   "title": "케냐, 도핑 금지 약물 공급 처벌 강화 법안 서명",
+   "brief": "반도핑법 개정안 서명",
    "place": "케냐",
-   "summary": "케냐 대통령이 금지 약물 공급자에 대한 처벌을 강화하는 반도핑법 개정안에 서명했습니다.",
-   "details": "케냐 대통령 윌리엄 루토가 국가 반도핑법 개정안에 서명했습니다. 이에 따라 선수들에게 금지 약물을 공급하는 자에 대한 처벌이 최소 500만 케냐 실링(38,300 미국 달러)의 벌금, 최소 5년의 징역, 또는 두 처벌 모두로 강화되었습니다.",
-   "originalText": "Kenyan president William Ruto signs amendments to the country's anti-doping law, increasing penalties for supplying prohibited substances to athletes to fines of at least K Sh5 million (US$38,300), imprisonment of at least five years, or both.",
+   "summary": "윌리엄 루토 케냐 대통령이 선수에게 금지 약물을 공급하는 처벌을 강화하는 반도핑법 개정안에 서명했습니다.",
+   "details": "윌리엄 루토 케냐 대통령은 선수에게 금지 약물을 공급하는 행위에 대한 처벌을 강화하기 위해, 최소 500만 케냐 실링(38,300 미국 달러) 이상의 벌금이나 최소 5년 이상의 징역, 또는 둘 다에 처하도록 하는 국가 반도핑법 개정안에 서명했습니다.",
+   "originalText": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
    "impactScore": 45,
    "locationName": "케냐",
    "lat": 0.4146,
@@ -208,6 +843,54 @@ window.LIVE_NEWS = {
      "name": "AFP via RFI",
      "type": "Press",
      "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-4f3ba6ce",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "라스베이거스 NBA 확장 구단 승인",
+   "brief": "라스베이거스 NBA 창단",
+   "place": "라스베이거스",
+   "summary": "전미 농구 협회 이사회가 라스베이거스의 신규 확장 구단을 승인했으며, 2029-30 시즌부터 경기를 시작한다.",
+   "details": "전미 농구 협회는 이사회 소속 경영진이 Nancy Walton Laurie와 그녀의 남편 Bill이 이끄는 소유주 그룹에 라스베이거스의 확장 구단을 승인했으며, 2029-30 시즌부터 경기를 시작할 것이라고 발표했다.",
+   "originalText": "The National Basketball Association announces that its Board of Governors approved an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+   "impactScore": 45,
+   "locationName": "라스베이거스",
+   "lat": 36.1692,
+   "lng": -115.1406,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 36.1692,
+     "lng": -115.1406
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "NBA.com",
+     "type": "Press",
+     "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie"
     }
    ],
    "tags": [],
@@ -267,7 +950,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-4afe18cf",
+   "id": "wiki-20261221-df8b9b9e",
    "date": "2026-12-21",
    "time": "",
    "category": "conflict",
@@ -281,12 +964,12 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "PS",
-   "title": "이스라엘 당국, 요르단강 서안 아나타 가옥 11채 철거 명령",
-   "brief": "가옥 11채 철거 명령",
+   "title": "이스라엘 당국, 서안 지구 'Anata 주택 11채 철거 명령",
+   "brief": "주택 철거 명령",
    "place": "Anata",
-   "summary": "이스라엘 당국이 요르단강 서안 지구의 아나타에서 11채의 가옥 철거를 명령했습니다.",
-   "details": "이스라엘 당국은 점령지인 요르단강 서안 지구의 마을 'Anata에서 가족들이 수년간 살았던 7채를 포함해 11채의 가옥을 철거하라고 팔레스타인인들에게 명령했습니다.",
-   "originalText": "Israeli authorities have ordered Palestinians in the occupied West Bank town of 'Anata to demolish 11 homes, including seven where families have lived for years.",
+   "summary": "이스라엘 당국이 점령지 서안 지구의 아나타에서 팔레스타인 주민들에게 주택 11채의 철거를 명령했습니다.",
+   "details": "이스라엘 당국은 점령된 서안 지구의 'Anata 마을에 거주하는 팔레스타인인들에게 가족들이 수년간 살아온 7채를 포함해 11채의 주택을 철거하라고 명령했다.",
+   "originalText": "Israeli authorities order Palestinians in the occupied town of 'Anata in the West Bank to demolish eleven homes, including seven where families have lived for years.",
    "impactScore": 72,
    "locationName": "Anata",
    "lat": 31.8128,
@@ -309,7 +992,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261221-4afe18cf",
+     "id": "arc-wiki-20261221-df8b9b9e",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.8128,
@@ -318,8 +1001,8 @@ window.LIVE_NEWS = {
      "targetName": "팔레스타인",
      "sourceFlag": "🇮🇱",
      "targetFlag": "🇵🇸",
-     "label": "가옥 철거",
-     "relationType": "가옥 철거"
+     "label": "주택 철거",
+     "relationType": "주택 철거"
     }
    ],
    "sources": [
@@ -386,6 +1069,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261221-6ab8c5f7",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "우크라이나 자포리자 러시아 드론 공격으로 2명 사망",
+   "brief": "자포리자 드론 공격",
+   "place": "자포리자",
+   "summary": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상했습니다.",
+   "details": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상당했습니다.",
+   "originalText": "Two people are killed and fourteen others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+   "impactScore": 72,
+   "locationName": "자포리자",
+   "lat": 47.85,
+   "lng": 35.1175,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 47.85,
+     "lng": 35.1175
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "type": "Press",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261221-604a96c1",
    "date": "2026-12-21",
    "time": "",
@@ -433,54 +1164,6 @@ window.LIVE_NEWS = {
      "name": "MEO",
      "type": "Press",
      "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-6ab8c5f7",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "우크라이나 자포리자 러시아 드론 공격으로 2명 사망",
-   "brief": "자포리자 드론 공격",
-   "place": "자포리자",
-   "summary": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상했습니다.",
-   "details": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상당했습니다.",
-   "originalText": "Two people are killed and fourteen others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
-   "impactScore": 72,
-   "locationName": "자포리자",
-   "lat": 47.85,
-   "lng": 35.1175,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 47.85,
-     "lng": 35.1175
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Ukrainska Pravda",
-     "type": "Press",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
     }
    ],
    "tags": [],
@@ -535,7 +1218,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-23d59e3f",
+   "id": "wiki-20261221-7b36e364",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 킨샤사 산사태로 20명 사망",
+   "brief": "킨샤사 산사태 사망",
+   "place": "킨샤사",
+   "summary": "콩고민주공화국 킨샤사 서부 지역의 폭우로 산사태가 발생해 어린이 8명을 포함해 20명이 숨졌습니다.",
+   "details": "콩고민주공화국 킨샤사 서부의 여러 지역에서 폭우가 내린 후 산사태가 발생하여 어린이 8명을 포함해 20명이 숨졌습니다.",
+   "originalText": "Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo.",
+   "impactScore": 68,
+   "locationName": "킨샤사",
+   "lat": -4.3219,
+   "lng": 15.3119,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.3219,
+     "lng": 15.3119
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Radio Okapi {{small|in French}}",
+     "type": "Press",
+     "url": "https://www.radiookapi.net/2026/12/22/actualite/societe/kinshasa-20-morts-dont-8-enfants-apres-des-eboulements-de-terre-mont"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-1cd04618",
    "date": "2026-12-21",
    "time": "",
    "category": "crisis",
@@ -548,13 +1279,13 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "EC",
    "title": "에콰도르 마나비주 주말 홍수로 19명 사망",
-   "brief": "에콰도르 홍수 사망",
-   "place": "마나비주",
-   "summary": "에콰도르 마나비주 산비센테에서 주말 동안 발생한 홍수로 어린이 5명을 포함해 19명이 사망했습니다.",
-   "details": "에콰도르 마나비주 산비센테에서 주말 동안 발생한 홍수로 어린이 5명을 포함해 총 19명이 사망했습니다.",
-   "originalText": "Nineteen people, including five children, are killed over the course of weekend floods in San Vicente, Manabí Province, Ecuador.",
+   "brief": "에콰도르 홍수 발생",
+   "place": "산비센테",
+   "summary": "에콰도르 마나비주 산비센테에서 주말 홍수로 어린이 5명을 포함해 19명이 사망했다.",
+   "details": "에콰도르 마나비주 산비센테에서 발생한 주말 홍수로 어린이 5명을 포함해 19명이 사망했다.",
+   "originalText": "Nineteen people, including five children, are killed in weekend floods in San Vicente, Manabí Province, Ecuador.",
    "impactScore": 68,
-   "locationName": "마나비주",
+   "locationName": "산비센테",
    "lat": -1.0522,
    "lng": -80.4506,
    "parties": [
@@ -583,7 +1314,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-70e5c2db",
+   "id": "wiki-20261221-21331997",
    "date": "2026-12-21",
    "time": "",
    "category": "crisis",
@@ -595,12 +1326,12 @@ window.LIVE_NEWS = {
     "ZA"
    ],
    "primaryCountry": "ZA",
-   "title": "남아공 림포포주 버스-트럭 충돌로 16명 사망",
+   "title": "남아공 림포포주 버스-트럭 충돌로 35명 사상",
    "brief": "버스 트럭 충돌 사고",
    "place": "림포포주",
-   "summary": "남아공 림포포주 R36 도로에서 버스와 트럭이 충돌해 16명이 사망하고 19명이 부상했습니다.",
-   "details": "남아공 림포포주 Tzaneen의 R36 도로에서 버스가 트럭과 충돌하여 16명이 숨지고 19명이 다쳤습니다.",
-   "originalText": "Sixteen people are killed and nineteen others are injured when a bus collides with a truck on R36 in Tzaneen, Limpopo, South Africa.",
+   "summary": "남아공 림포포주 R36 지방도로에서 버스와 트럭이 충돌해 16명이 사망하고 19명이 부상당했다.",
+   "details": "남아공 림포포주 Tzaneen의 R36 지방도로에서 버스가 트럭과 충돌하여 16명이 사망하고 19명이 부상당했다.",
+   "originalText": "Sixteen people are killed and nineteen others are injured when a bus collides with a truck on the R36 provincial route in Tzaneen, Limpopo, South Africa.",
    "impactScore": 68,
    "locationName": "림포포주",
    "lat": -23.8333,
@@ -727,35 +1458,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-fb93fc2f",
+   "id": "wiki-20261221-9b516d3a",
    "date": "2026-12-21",
    "time": "",
    "category": "crisis",
    "type": "crisis",
    "flags": [
-    "🇿🇦"
+    "🇮🇩"
    ],
    "countryCodes": [
-    "ZA"
+    "ID"
    ],
-   "primaryCountry": "ZA",
-   "title": "남아공 크룬스타트 버스 전복 사고로 5명 사망",
-   "brief": "버스 전복 사고",
-   "place": "크룬스타트",
-   "summary": "남아공 프리스테이트주 크룬스타트에서 버스가 전복되어 5명이 숨지고 22명이 부상했습니다.",
-   "details": "남아공 프리스테이트주 크룬스타트의 N1에서 버스가 전복되면서 5명이 사망하고 22명이 부상당했습니다.",
-   "originalText": "Five people are killed and 22 others are injured when a bus overturns on N1 in Kroonstad, Free State, South Africa.",
+   "primaryCountry": "ID",
+   "title": "인도네시아 서수마트라주 홍수로 5명 사망",
+   "brief": "인도네시아 홍수",
+   "place": "Lima Puluh Kota Regency",
+   "summary": "인도네시아 서수마트라주의 림파 풀루 코타 리젠시에서 홍수로 5명이 사망했습니다.",
+   "details": "인도네시아 서수마트라주의 Lima Puluh Kota Regency에서 발생한 홍수로 5명이 사망했습니다.",
+   "originalText": "Five people are killed in floods in Lima Puluh Kota Regency, West Sumatra, Indonesia.",
    "impactScore": 68,
-   "locationName": "크룬스타트",
-   "lat": -27.65,
-   "lng": 27.2333,
+   "locationName": "Lima Puluh Kota Regency",
+   "lat": -0.2333,
+   "lng": 100.633,
    "parties": [
     {
-     "code": "ZA",
-     "name": "남아공",
-     "flag": "🇿🇦",
-     "lat": -27.65,
-     "lng": 27.2333
+     "code": "ID",
+     "name": "인도네시아",
+     "flag": "🇮🇩",
+     "lat": -0.2333,
+     "lng": 100.633
     }
    ],
    "arcs": [],
@@ -766,9 +1497,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
     },
     {
-     "name": "SABC News",
+     "name": "Anadolu Agency",
      "type": "Press",
-     "url": "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/"
+     "url": "https://aa.com.tr/en/pg/photo-gallery/flooding-kills-5-in-indonesia-s-west-sumatra/171469"
     }
    ],
    "tags": [],
@@ -899,6 +1630,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261221-925c97c5",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇾"
+   ],
+   "countryCodes": [
+    "MY"
+   ],
+   "primaryCountry": "MY",
+   "title": "국민전선, 안와르 정부 지지 철회",
+   "brief": "국민전선 지지 철회",
+   "place": "말레이시아",
+   "summary": "말레이시아 국민전선이 안와르 이브라힘 정부에 대한 지지를 철회하고 내각 사퇴를 선언했습니다.",
+   "details": "말레이시아의 정치 연합인 국민전선(BN)은 안와르 이브라힘이 이끄는 거국정부에 대한 지지를 철회하고, 말레이시아 내각의 모든 국민전선 소속 장관과 차관들이 사임할 것이라고 발표했습니다. 국민전선은 지지 철회의 이유로 안와르가 국민전선 지도자 아맛 자힛 하미디를 말레이시아의 부총리직에서 해임하려는 의혹이 있는 계획 때문이라고 밝혔습니다.",
+   "originalText": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign. BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister.",
+   "impactScore": 62,
+   "locationName": "말레이시아",
+   "lat": 3.8506,
+   "lng": 114.4226,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 3.8506,
+     "lng": 114.4226
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "The Jakarta Post",
+     "type": "Press",
+     "url": "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261221-93895de7",
    "date": "2026-12-21",
    "time": "",
@@ -947,55 +1726,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-e10e0622",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇲🇾"
-   ],
-   "countryCodes": [
-    "MY"
-   ],
-   "primaryCountry": "MY",
-   "title": "말레이시아 국민전선, 안와르 내각 철수 선언",
-   "brief": "국민전선 연정 철수",
-   "place": "말레이시아",
-   "summary": "국민전선이 안와르 이브라힘 정부에 대한 지지를 철회하고 내각 사퇴를 발표했습니다.",
-   "details": "말레이시아의 정치 연합인 국민전선(BN)이 안와르 이브라힘이 이끄는 거국정부에 대한 지지를 철회하고, 말레이시아 내각의 모든 BN 장관과 부장관들이 사임할 것이라고 발표했다. BN은 지지 철회의 이유가 안와르가 BN 지도자 아맛 자힛 하미디를 말레이시아의 부총리직에서 해임하려는 계획을 세웠기 때문이라고 밝혔다.",
-   "originalText": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign. BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister of Malaysia.",
-   "impactScore": 62,
-   "locationName": "말레이시아",
-   "lat": 3.8506,
-   "lng": 114.4226,
-   "parties": [
-    {
-     "code": "MY",
-     "name": "말레이시아",
-     "flag": "🇲🇾",
-     "lat": 3.8506,
-     "lng": 114.4226
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "The Jakarta Post",
-     "type": "Press",
-     "url": "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-fb2422f9",
+   "id": "wiki-20261221-545c79ec",
    "date": "2026-12-21",
    "time": "",
    "category": "space",
@@ -1007,14 +1738,14 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미국 스페이스엑스, 스타십 16차 비행 발사 성공",
+   "title": "스페이스엑스 스타십 16차 비행 발사",
    "brief": "스타십 16차 비행 발사",
-   "place": "텍사스",
-   "summary": "미국 스타십이 16차 비행을 발사하고 추진체 회수에 성공했습니다.",
-   "details": "스페이스엑스 스타십이 텍사스주 보카치카 우주기지에서 플라이트 16을 발사했으며, 추진단 역추진 착륙 타워 포착을 통해 성공적으로 회수했고, 다음 날 스타십 포착이 계획되어 있다.",
-   "originalText": "SpaceX Starship launches Flight 16 from the Boca Chica, Texas spaceport and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
+   "place": "텍사스주",
+   "summary": "스페이스엑스는 미국 텍사스주에서 스타십 16차 비행을 발사하고 추진체 회수에 성공했습니다.",
+   "details": "스페이스엑스 스타십은 미국 United States 텍사스주 Boca Chica 우주기지에서 Flight 16을 발사하였으며, 추진체 역추진 착륙 타워 포획을 통해 부스터를 성공적으로 회수했고 다음 날 스타십 포획이 계획되어 있습니다.",
+   "originalText": "SpaceX Starship launches Flight 16 from the Boca Chica spaceport in Texas, United States, and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
    "impactScore": 55,
-   "locationName": "텍사스",
+   "locationName": "텍사스주",
    "lat": 25.9969,
    "lng": -97.1517,
    "parties": [
@@ -2428,6 +3159,59 @@ window.LIVE_NEWS = {
      "name": "Ynet News",
      "type": "Press",
      "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261219-5174aa15",
+   "date": "2026-12-19",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 코기주 로코자서 무장단체 습격으로 4명 사망",
+   "brief": "로코자 무장단체 습격",
+   "place": "로코자",
+   "summary": "나이지리아 코기주 로코자에서 발생한 두 차례의 무장단체 습격으로 4명이 사망하고 4명이 납치되었습니다.",
+   "details": "나이지리아 코기주 로코자에서 발생한 두 차례의 무장단체 습격으로 4명이 숨지고 다른 4명이 납치되었습니다.",
+   "originalText": "Four people are killed and four others are abducted in two bandit attacks in Lokoja, Kogi State, Nigeria.",
+   "impactScore": 72,
+   "locationName": "로코자",
+   "lat": 7.8019,
+   "lng": 6.7442,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 7.8019,
+     "lng": 6.7442
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
+    },
+    {
+     "name": "The Punch",
+     "type": "Press",
+     "url": "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/"
+    },
+    {
+     "name": "Daily Trust",
+     "type": "Press",
+     "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/"
     }
    ],
    "tags": [],
