@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-22T02:43:22+00:00",
+ "updatedAt": "2026-12-22T10:26:22+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,60 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261221-8debfc39",
+   "id": "wiki-20261222-121d738a",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 장관 및 고위 인사 자택 화염병 피습",
+   "brief": "화염병 피습 사건",
+   "place": "방글라데시",
+   "summary": "방글라데시에서 식품장관과 전직 고위 인사 자택이 화염병 공격을 받았습니다.",
+   "details": "방글라데시 마니크간지구 하리람푸르 우파질라의 아프로자 카남 리타 식품장관 자택과 다카의 리즈와나 하산 전 과도정부 자문관 자택에 화염병이 투척되었습니다.",
+   "originalText": "Petrol bombs are hurled at the residences of Food Minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.7333,
+   "lng": 89.9667,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7333,
+     "lng": 89.9667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-rizwana-hasans-residence-4366776"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-a11e3646",
    "date": "2026-12-21",
    "time": "",
    "category": "conflict",
@@ -24,12 +77,12 @@ window.LIVE_NEWS = {
     "IQ"
    ],
    "primaryCountry": "IQ",
-   "title": "이라크 고속도로 미군 드론 공습으로 4명 사망",
-   "brief": "이라크 드론 공습",
+   "title": "이라크 고속도로 미군 드론 공격으로 4명 사망",
+   "brief": "이라크 드론 공격 사망",
    "place": "이라크",
-   "summary": "이라크 고속도로에서 미군의 소행으로 추정되는 드론 공습으로 이란인 2명을 포함해 4명이 사망하고 1명이 부상당했습니다.",
-   "details": "이라크의 Highway 6에서 차량을 겨냥한 미군의 소행으로 추정되는 드론 공습으로 이란인 2명을 포함해 4명이 사망하고 1명이 부상당했습니다.",
-   "originalText": "Four people, including two Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
+   "summary": "이라크 고속도로에서 미군의 소형 드론 공습으로 추정되는 공격으로 이란인 3명을 포함해 4명이 사망하고 1명이 부상당했다.",
+   "details": "이라크의 Highway 6에서 미군의 드론 공습으로 추정되는 차량 공격으로 이란인 3명을 포함한 4명이 사망하고 1명이 부상당했다.",
+   "originalText": "Four people, including three Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
    "impactScore": 72,
    "locationName": "이라크",
    "lat": 33.2421,
@@ -49,6 +102,11 @@ window.LIVE_NEWS = {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261222-drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians"
     },
     {
      "name": "Al Jazeera",
@@ -386,7 +444,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-9cf90d2b",
+   "id": "wiki-20261221-f8e757fb",
    "date": "2026-12-21",
    "time": "",
    "category": "other",
@@ -398,14 +456,14 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "2022년 버펄로 총기 난사 범인 연방 증오범죄 유죄",
-   "brief": "버펄로 총기 난사 유죄",
-   "place": "미국",
-   "summary": "2022년 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드론이 연방 증오범죄 유죄를 선고받았다.",
-   "details": "2022년 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드론이 연방 증오범죄로 유죄 선고를 받았다.",
-   "originalText": "Far-right white supremacist Payton Gendron, the perpetrator of the 2022 Buffalo shooting, is convicted of federal hate crimes.",
+   "title": "버펄로 총기 난사범 페이턴 젠드론, 연방 증오범죄 유죄 선고",
+   "brief": "버펄로 총기 난사범 유죄",
+   "place": "버펄로",
+   "summary": "2022년 미국 뉴욕주 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드론이 연방 증오범죄 유죄를 선고받았다.",
+   "details": "미국 뉴욕주 버펄로에서 일어난 2022년 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드론이 연방 증오범죄로 유죄 선고를 받았다.",
+   "originalText": "Far-right white supremacist Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
    "impactScore": 45,
-   "locationName": "미국",
+   "locationName": "버펄로",
    "lat": 42.9097,
    "lng": -78.8528,
    "parties": [
@@ -892,7 +950,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-83c0d116",
+   "id": "wiki-20261220-35678b7e",
    "date": "2026-12-20",
    "time": "",
    "category": "other",
@@ -909,9 +967,9 @@ window.LIVE_NEWS = {
    "title": "이란, 그랜드 테프트 오토 VI 판매 금지",
    "brief": "GTA VI 판매 금지",
    "place": "이란",
-   "summary": "이란 컴퓨터 비디오게임 재단이 이라크에 이어 그랜드 테프트 오토 VI의 국내 판매를 금지한다고 발표했다.",
-   "details": "이란 컴퓨터 비디오게임 재단은 이라크에 이어 이란에서도 그랜드 테프트 오토 VI의 판매를 금지한다고 발표했다.",
-   "originalText": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of Grand Theft Auto VI in the country, joining Iraq in doing so.",
+   "summary": "이란 컴퓨터 비디오게임 재단이 이라크에 이어 미국 게임 GTA VI의 국내 판매를 금지한다고 발표했다.",
+   "details": "이란 컴퓨터 비디오게임 재단은 이란이 이라크에 이어 미국산 비디오게임 그랜드 테프트 오토 VI의 국내 판매를 금지한다고 발표했다.",
+   "originalText": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
    "impactScore": 45,
    "locationName": "이란",
    "lat": 32.3956,
@@ -934,7 +992,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261220-83c0d116",
+     "id": "arc-wiki-20261220-35678b7e",
      "startLat": 33.2421,
      "startLng": 43.6802,
      "endLat": 32.3956,
@@ -1522,7 +1580,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261219-c7bd7ae8",
+   "id": "wiki-20261219-244a7d33",
    "date": "2026-12-19",
    "time": "",
    "category": "conflict",
@@ -1534,12 +1592,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 충돌로 7명 사망",
+   "title": "방글라데시 충돌로 9명 사망",
    "brief": "방글라데시 충돌",
    "place": "방글라데시",
-   "summary": "방글라데시에서 아와미 연맹 지지자와 보안군 간 충돌로 최소 7명이 사망하고 62명 이상이 부상당했습니다.",
-   "details": "방글라데시의 목수드푸르우파질라(고팔간지구)와 라조이르우파질라(마다리푸르구)에서 아와미 연맹 지지자들과 보안군 간의 충돌로 최소 7명이 사망하고 62명 이상이 부상당했습니다.",
-   "originalText": "At least seven people are killed and at least 62 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
+   "summary": "방글라데시에서 아와미 연맹 지지자와 보안군 간의 충돌로 최소 9명이 사망하고 100명 이상이 부상당했다.",
+   "details": "방글라데시의 Muksudpur Upazila, Gopalganj District, Madaripur District의 Rajoir Upazila에서 아와미 연맹 지지자들과 보안군 간의 충돌로 최소 9명이 사망하고 100명 이상이 부상당했다.",
+   "originalText": "At least nine people are killed and over 100 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
    "impactScore": 72,
    "locationName": "방글라데시",
    "lat": 23.3167,
@@ -1569,6 +1627,11 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
+    },
+    {
+     "name": "The Hindu",
+     "type": "Press",
+     "url": "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece"
     }
    ],
    "tags": [],
@@ -4501,6 +4564,54 @@ window.LIVE_NEWS = {
      "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261216-10685e49",
+   "date": "2026-12-16",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇻🇪"
+   ],
+   "countryCodes": [
+    "VE"
+   ],
+   "primaryCountry": "VE",
+   "title": "아루바 각료회의, 법무장관을 차기 총리로 지명",
+   "brief": "아루바 차기 총리 지명",
+   "place": "아루바",
+   "summary": "각료회의가 법무장관을 아루바의 차기 총리로 지명했으며, 2027년 1월 1일에 취임할 예정이다.",
+   "details": "각료회의는 법무장관을 아루바의 차기 총리로 지명했다. 은퇴하는 Mike Eman 총리의 뒤를 이어 취임할 예정인 Dowers는 2027년 1월 1일에 임기를 시작한다.",
+   "originalText": "The Council of Ministers nominates justice minister to be the next prime minister of Aruba. Dowers, who will replace retiring Prime Minister Mike Eman, is scheduled to take office on 1 January 2027.",
+   "impactScore": 62,
+   "locationName": "아루바",
+   "lat": 12.515,
+   "lng": -69.975,
+   "parties": [
+    {
+     "code": "VE",
+     "name": "베네수엘라",
+     "flag": "🇻🇪",
+     "lat": 12.515,
+     "lng": -69.975
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
+    },
+    {
+     "name": "The People's Tribune",
+     "type": "Press",
+     "url": "https://www.thepeoplestribunesxm.com/articles/arthur-dowers-nominated-to-succeed-mike-eman-as-arubas-prime-minister?fbclid=IwY2xjawWWsohleHRuA2FlbQIxMABwZG9mBWJyaWQRMUY4eFRtOTVBV0dmVmZaV3RzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfolwJHG2ZIUSAS4n1VuNtP5DFG3itpavMysDin-Jp_OgT2ZM9_zfZSRVGwgk_aem_eOKXTCSSMKoo7JS-tbH93A"
     }
    ],
    "tags": [],
