@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-22T10:26:22+00:00",
+ "updatedAt": "2026-12-22T18:00:30+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,59 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261222-7b904944",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 고팔간지 정치 충돌로 2명 사망",
+   "brief": "방글라데시 충돌 사망",
+   "place": "고팔간지구",
+   "summary": "방글라데시 고팔간지구에서 방글라데시 민족주의당과 아와미 연맹 지지자 간 충돌로 2명이 사망하고 30명 이상이 부상당했습니다.",
+   "details": "방글라데시 고팔간지구 고팔간지 사다르 우파질라에서 방글라데시 민족주의당과 아와미 연맹 지지자들 사이에 충돌이 발생해 2명이 사망하고 최소 30명 이상이 부상당했습니다.",
+   "originalText": "Two people are killed and at least 30 others are injured in clashes between Bangladesh Nationalist Party and Awami League supporters in Gopalganj Sadar Upazila, Gopalganj District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "고팔간지구",
+   "lat": 23.0167,
+   "lng": 89.8333,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.0167,
+     "lng": 89.8333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961"
+    },
+    {
+     "name": "Dhaka Tribune {{small|in Bengali}}",
+     "type": "Press",
+     "url": "https://bangla.dhakatribune.com/bangladesh/115381/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261222-121d738a",
    "date": "2026-12-22",
@@ -59,6 +112,102 @@ window.LIVE_NEWS = {
      "name": "The Daily Star",
      "type": "Press",
      "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-rizwana-hasans-residence-4366776"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-72aa85a2",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇦🇺"
+   ],
+   "countryCodes": [
+    "AU"
+   ],
+   "primaryCountry": "AU",
+   "title": "호주 사이버 공격, 대부분 해외 범죄조직 소행",
+   "brief": "호주 사이버 공격",
+   "place": "호주",
+   "summary": "2026년 12월 호주 조직들을 강타한 사이버 공격의 대부분은 금전적 이익을 노린 해외 범죄 조직의 소행으로 나타났습니다.",
+   "details": "호주 신호국은 2026년 12월 호주 조직들에 영향을 미친 대부분의 사이버 공격이 외국 정부가 아니라 금전적 이익을 추구하는 해외 범죄 조직들에 의해 이루어졌다고 보고합니다.",
+   "originalText": "The Australian Signals Directorate reports that most cyberattacks affecting Australian organizations in December 2026 were done by overseas criminal groups seeking \"financial gain\" rather than foreign governments.",
+   "impactScore": 45,
+   "locationName": "호주",
+   "lat": -24.852,
+   "lng": 133.4542,
+   "parties": [
+    {
+     "code": "AU",
+     "name": "호주",
+     "flag": "🇦🇺",
+     "lat": -24.852,
+     "lng": 133.4542
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/australia-says-hacks-carried-out-opportunistic-criminals"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-3101568e",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇰🇪"
+   ],
+   "countryCodes": [
+    "KE"
+   ],
+   "primaryCountry": "KE",
+   "title": "케냐, 금품 도핑 처벌 강화 법안 서명",
+   "brief": "도핑 처벌 강화",
+   "place": "케냐",
+   "summary": "케냐 대통령이 금지 약물 공급자에 대한 처벌을 강화하는 반도핑법 개정안에 서명했습니다.",
+   "details": "케냐 대통령 윌리엄 루토가 국가 반도핑법 개정안에 서명했습니다. 이에 따라 선수들에게 금지 약물을 공급하는 자에 대한 처벌이 최소 500만 케냐 실링(38,300 미국 달러)의 벌금, 최소 5년의 징역, 또는 두 처벌 모두로 강화되었습니다.",
+   "originalText": "Kenyan president William Ruto signs amendments to the country's anti-doping law, increasing penalties for supplying prohibited substances to athletes to fines of at least K Sh5 million (US$38,300), imprisonment of at least five years, or both.",
+   "impactScore": 45,
+   "locationName": "케냐",
+   "lat": 0.4146,
+   "lng": 37.8743,
+   "parties": [
+    {
+     "code": "KE",
+     "name": "케냐",
+     "flag": "🇰🇪",
+     "lat": 0.4146,
+     "lng": 37.8743
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
     }
    ],
    "tags": [],
@@ -290,7 +439,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-62105c28",
+   "id": "wiki-20261221-6ab8c5f7",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "우크라이나 자포리자 러시아 드론 공격으로 2명 사망",
+   "brief": "자포리자 드론 공격",
+   "place": "자포리자",
+   "summary": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상했습니다.",
+   "details": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상당했습니다.",
+   "originalText": "Two people are killed and fourteen others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+   "impactScore": 72,
+   "locationName": "자포리자",
+   "lat": 47.85,
+   "lng": 35.1175,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 47.85,
+     "lng": 35.1175
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "type": "Press",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-6d5a077d",
    "date": "2026-12-21",
    "time": "",
    "category": "crisis",
@@ -302,23 +499,167 @@ window.LIVE_NEWS = {
     "SD"
    ],
    "primaryCountry": "SD",
-   "title": "수단 금광 붕괴 사고로 30여 명 사망",
+   "title": "수단 카살라주 금광 붕괴로 43명 사망",
    "brief": "수단 금광 붕괴",
-   "place": "수단",
-   "summary": "수단의 한 금광이 붕괴하여 정부 관료들에 따르면 30명이 넘는 사람들이 사망했습니다.",
-   "details": "수단의 한 금광이 붕괴하여 정부 관료들에 따르면 30명이 넘는 사람들이 사망했습니다.",
-   "originalText": "A gold mine collapses in Sudan, killing more than 30 people, according to government officials.",
+   "place": "카살라주",
+   "summary": "수단 카살라주의 나흐르 아트바라 지구에서 금광이 붕괴해 43명이 숨지고 47명이 부상당했습니다.",
+   "details": "수단 카살라주의 Nahr Atbara District에서 발생한 금광 붕괴 사고로 43명이 사망하고 47명이 부상했습니다.",
+   "originalText": "Forty-three people are killed and 47 others are injured in a gold mine collapse in Nahr Atbara District, Kassala State, Sudan.",
    "impactScore": 68,
-   "locationName": "수단",
-   "lat": 15.1146,
-   "lng": 30.1734,
+   "locationName": "카살라주",
+   "lat": 15.75,
+   "lng": 35.7167,
    "parties": [
     {
      "code": "SD",
      "name": "수단",
      "flag": "🇸🇩",
-     "lat": 15.1146,
-     "lng": 30.1734
+     "lat": 15.75,
+     "lng": 35.7167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Middle East Monitor",
+     "type": "Press",
+     "url": "https://www.middleeastmonitor.com/20261222-gold-mine-collapse-kills-43-injures-47-in-eastern-sudan/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-23d59e3f",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇨"
+   ],
+   "countryCodes": [
+    "EC"
+   ],
+   "primaryCountry": "EC",
+   "title": "에콰도르 마나비주 주말 홍수로 19명 사망",
+   "brief": "에콰도르 홍수 사망",
+   "place": "마나비주",
+   "summary": "에콰도르 마나비주 산비센테에서 주말 동안 발생한 홍수로 어린이 5명을 포함해 19명이 사망했습니다.",
+   "details": "에콰도르 마나비주 산비센테에서 주말 동안 발생한 홍수로 어린이 5명을 포함해 총 19명이 사망했습니다.",
+   "originalText": "Nineteen people, including five children, are killed over the course of weekend floods in San Vicente, Manabí Province, Ecuador.",
+   "impactScore": 68,
+   "locationName": "마나비주",
+   "lat": -1.0522,
+   "lng": -80.4506,
+   "parties": [
+    {
+     "code": "EC",
+     "name": "에콰도르",
+     "flag": "🇪🇨",
+     "lat": -1.0522,
+     "lng": -80.4506
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/c8y5542lpp35o"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-70e5c2db",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "ZA"
+   ],
+   "primaryCountry": "ZA",
+   "title": "남아공 림포포주 버스-트럭 충돌로 16명 사망",
+   "brief": "버스 트럭 충돌 사고",
+   "place": "림포포주",
+   "summary": "남아공 림포포주 R36 도로에서 버스와 트럭이 충돌해 16명이 사망하고 19명이 부상했습니다.",
+   "details": "남아공 림포포주 Tzaneen의 R36 도로에서 버스가 트럭과 충돌하여 16명이 숨지고 19명이 다쳤습니다.",
+   "originalText": "Sixteen people are killed and nineteen others are injured when a bus collides with a truck on R36 in Tzaneen, Limpopo, South Africa.",
+   "impactScore": 68,
+   "locationName": "림포포주",
+   "lat": -23.8333,
+   "lng": 30.1667,
+   "parties": [
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -23.8333,
+     "lng": 30.1667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "SABC News",
+     "type": "Press",
+     "url": "https://www.sabcnews.com/sabcnews/ten-of-16-people-killed-in-r36-crash-near-tzaneen-identified/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-71f87665",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇦🇪"
+   ],
+   "countryCodes": [
+    "AE"
+   ],
+   "primaryCountry": "AE",
+   "title": "아랍에미리트 샤르자서 버스-트럭 충돌... 12명 사망",
+   "brief": "샤르자 버스 사고",
+   "place": "샤르자",
+   "summary": "아랍에미리트 샤르자의 E 611 도로에서 버스와 트럭이 충돌해 12명이 사망하고 31명이 다쳤습니다.",
+   "details": "아랍에미리트 샤르자의 E 611 도로에서 버스와 트럭이 충돌하는 사고가 발생하여 12명이 숨지고 31명이 부상당했습니다.",
+   "originalText": "Twelve people are killed and 31 others are injured when a bus collides with a truck on E 611 road in Sharjah, United Arab Emirates.",
+   "impactScore": 68,
+   "locationName": "샤르자",
+   "lat": 25.3575,
+   "lng": 55.3908,
+   "parties": [
+    {
+     "code": "AE",
+     "name": "아랍에미리트",
+     "flag": "🇦🇪",
+     "lat": 25.3575,
+     "lng": 55.3908
     }
    ],
    "arcs": [],
@@ -331,12 +672,174 @@ window.LIVE_NEWS = {
     {
      "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
+     "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-e9d3b879",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 델리 버스 사고로 8명 사망",
+   "brief": "델리 버스 충돌 사고",
+   "place": "델리",
+   "summary": "인도 델리에서 버스가 다른 차량들과 보행자들을 들이받아 8명이 숨지고 35명이 다쳤습니다.",
+   "details": "인도 델리에서 버스가 여러 대의 다른 차량 및 보행자들과 충돌하여 8명이 사망하고 35명이 부상을 입었습니다.",
+   "originalText": "Eight people are killed and 35 others are injured when a bus crashes into several other vehicles and pedestrians in Delhi, India.",
+   "impactScore": 68,
+   "locationName": "델리",
+   "lat": 28.61,
+   "lng": 77.23,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 28.61,
+     "lng": 77.23
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
     },
     {
-     "name": "Reuters",
+     "name": "The Hindu",
      "type": "Press",
-     "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
+     "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-fb93fc2f",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "ZA"
+   ],
+   "primaryCountry": "ZA",
+   "title": "남아공 크룬스타트 버스 전복 사고로 5명 사망",
+   "brief": "버스 전복 사고",
+   "place": "크룬스타트",
+   "summary": "남아공 프리스테이트주 크룬스타트에서 버스가 전복되어 5명이 숨지고 22명이 부상했습니다.",
+   "details": "남아공 프리스테이트주 크룬스타트의 N1에서 버스가 전복되면서 5명이 사망하고 22명이 부상당했습니다.",
+   "originalText": "Five people are killed and 22 others are injured when a bus overturns on N1 in Kroonstad, Free State, South Africa.",
+   "impactScore": 68,
+   "locationName": "크룬스타트",
+   "lat": -27.65,
+   "lng": 27.2333,
+   "parties": [
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -27.65,
+     "lng": 27.2333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "SABC News",
+     "type": "Press",
+     "url": "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-bc0082a6",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇸",
+    "🇬🇱"
+   ],
+   "countryCodes": [
+    "IS",
+    "GL"
+   ],
+   "primaryCountry": "IS",
+   "title": "아이슬란드에서 북극곰 2마리 사살돼",
+   "brief": "북극곰 2마리 사살",
+   "place": "Skagi",
+   "summary": "아이슬란드에서 경찰과 해경의 수색 끝에 북극곰 2마리가 사살되었습니다.",
+   "details": "경찰과 해경의 수 시간 동안의 수색 끝에 아이슬란드에서 북극곰 2마리가 사살되었습니다. 아이슬란드 토종이 아닌 이 곰들은 스카기 반도에서 처음 목격되었으며, 그린란드에서 떨어져 나간 빙하 조각을 타고 이국에 도달한 것으로 추정됩니다.",
+   "originalText": "Two polar bears are shot dead in Iceland following an hours-long search by police and the coast guard. The bears, which are not native to Iceland, were first spotted on the Skagi peninsula and are believed to have reached the country on an ice floe that broke off from Greenland.",
+   "impactScore": 68,
+   "locationName": "Skagi",
+   "lat": 65.0116,
+   "lng": -18.968,
+   "parties": [
+    {
+     "code": "IS",
+     "name": "아이슬란드",
+     "flag": "🇮🇸",
+     "lat": 65.0116,
+     "lng": -18.968
+    },
+    {
+     "code": "GL",
+     "name": "그린란드",
+     "flag": "🇬🇱",
+     "lat": 71.8409,
+     "lng": -42.7528
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261221-bc0082a6",
+     "startLat": 71.8409,
+     "startLng": -42.7528,
+     "endLat": 65.0116,
+     "endLng": -18.968,
+     "sourceName": "그린란드",
+     "targetName": "아이슬란드",
+     "sourceFlag": "🇬🇱",
+     "targetFlag": "🇮🇸",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"
     }
    ],
    "tags": [],
@@ -444,7 +947,103 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-f8e757fb",
+   "id": "wiki-20261221-e10e0622",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇾"
+   ],
+   "countryCodes": [
+    "MY"
+   ],
+   "primaryCountry": "MY",
+   "title": "말레이시아 국민전선, 안와르 내각 철수 선언",
+   "brief": "국민전선 연정 철수",
+   "place": "말레이시아",
+   "summary": "국민전선이 안와르 이브라힘 정부에 대한 지지를 철회하고 내각 사퇴를 발표했습니다.",
+   "details": "말레이시아의 정치 연합인 국민전선(BN)이 안와르 이브라힘이 이끄는 거국정부에 대한 지지를 철회하고, 말레이시아 내각의 모든 BN 장관과 부장관들이 사임할 것이라고 발표했다. BN은 지지 철회의 이유가 안와르가 BN 지도자 아맛 자힛 하미디를 말레이시아의 부총리직에서 해임하려는 계획을 세웠기 때문이라고 밝혔다.",
+   "originalText": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign. BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister of Malaysia.",
+   "impactScore": 62,
+   "locationName": "말레이시아",
+   "lat": 3.8506,
+   "lng": 114.4226,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 3.8506,
+     "lng": 114.4226
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "The Jakarta Post",
+     "type": "Press",
+     "url": "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-fb2422f9",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "space",
+   "type": "space",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 스페이스엑스, 스타십 16차 비행 발사 성공",
+   "brief": "스타십 16차 비행 발사",
+   "place": "텍사스",
+   "summary": "미국 스타십이 16차 비행을 발사하고 추진체 회수에 성공했습니다.",
+   "details": "스페이스엑스 스타십이 텍사스주 보카치카 우주기지에서 플라이트 16을 발사했으며, 추진단 역추진 착륙 타워 포착을 통해 성공적으로 회수했고, 다음 날 스타십 포착이 계획되어 있다.",
+   "originalText": "SpaceX Starship launches Flight 16 from the Boca Chica, Texas spaceport and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
+   "impactScore": 55,
+   "locationName": "텍사스",
+   "lat": 25.9969,
+   "lng": -97.1517,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 25.9969,
+     "lng": -97.1517
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Space.com",
+     "type": "Press",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-4aad3359",
    "date": "2026-12-21",
    "time": "",
    "category": "other",
@@ -456,14 +1055,14 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "버펄로 총기 난사범 페이턴 젠드론, 연방 증오범죄 유죄 선고",
-   "brief": "버펄로 총기 난사범 유죄",
-   "place": "버펄로",
-   "summary": "2022년 미국 뉴욕주 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드론이 연방 증오범죄 유죄를 선고받았다.",
-   "details": "미국 뉴욕주 버펄로에서 일어난 2022년 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드론이 연방 증오범죄로 유죄 선고를 받았다.",
-   "originalText": "Far-right white supremacist Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
+   "title": "2022년 버펄로 총기 난사 범인, 연방 증오범죄 유죄 선고",
+   "brief": "증오범죄 유죄 선고",
+   "place": "미국",
+   "summary": "2022년 미국 뉴욕주 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드런이 연방 증오범죄 유죄를 선고받았다.",
+   "details": "미국 뉴욕주 버펄로에서 일어난 2022년 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자이자 네오나치인 페이턴 젠드런이 연방 증오범죄 유죄를 선고받았다.",
+   "originalText": "Far-right white supremacist and neo-Nazi Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
    "impactScore": 45,
-   "locationName": "버펄로",
+   "locationName": "미국",
    "lat": 42.9097,
    "lng": -78.8528,
    "parties": [
@@ -831,6 +1430,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261220-541faad8",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 남키부주 상제 마을 반군 점령",
+   "brief": "상제 마을 반군 점령",
+   "place": "상제",
+   "summary": "조제프 카빌라 전 대통령 동맹 반군이 정부군과의 교전 끝에 상제 마을을 점령했습니다.",
+   "details": "조제프 카빌라 전 대통령과 동맹을 맺은 반군 세력이 정부군 및 친정부 민병대와의 치열한 격전 끝에 콩고민주공화국 남키부주의 상제 마을을 장악했습니다.",
+   "originalText": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
+   "impactScore": 72,
+   "locationName": "상제",
+   "lat": -4.0006,
+   "lng": 21.6782,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.0006,
+     "lng": 21.6782
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261220-178b80bd",
    "date": "2026-12-20",
    "time": "",
@@ -896,54 +1543,6 @@ window.LIVE_NEWS = {
      "name": "AFP via France 24",
      "type": "Press",
      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-541faad8",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 남키부주 상제 장악",
-   "brief": "상제 반군 장악",
-   "place": "상제",
-   "summary": "조제프 카빌라 전 대통령 측 반군이 정부군과의 교전 끝에 상제를 장악했습니다.",
-   "details": "조제프 카빌라 전 대통령과 동맹을 맺은 반군 세력이 정부군 및 친정부 민병대와의 치열한 교전 끝에 콩고민주공화국의 남키부주에 위치한 상제 마을을 장악했습니다.",
-   "originalText": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
-   "impactScore": 72,
-   "locationName": "상제",
-   "lat": -4.0006,
-   "lng": 21.6782,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -4.0006,
-     "lng": 21.6782
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
     }
    ],
    "tags": [],
@@ -1063,6 +1662,54 @@ window.LIVE_NEWS = {
      "name": "The Tribune",
      "type": "Press",
      "url": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261220-a966ecb5",
+   "date": "2026-12-20",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "ZA"
+   ],
+   "primaryCountry": "ZA",
+   "title": "남아공 콰줄루나탈주 교통사고로 9명 사망",
+   "brief": "교통사고로 9명 사망",
+   "place": "콰줄루나탈주",
+   "summary": "남아공 콰줄루나탈주의 N2 도로에서 SUV와 트럭이 충돌해 9명이 사망했습니다.",
+   "details": "남아공 콰줄루나탈주 uPhongolo Local Municipality의 N2에서 SUV가 트럭과 충돌하여 9명이 사망했습니다.",
+   "originalText": "Nine people are killed when a SUV collides with a truck on N2 in uPhongolo Local Municipality, KwaZulu-Natal, South Africa.",
+   "impactScore": 45,
+   "locationName": "콰줄루나탈주",
+   "lat": -27.3833,
+   "lng": 31.6167,
+   "parties": [
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -27.3833,
+     "lng": 31.6167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
+    },
+    {
+     "name": "SA News",
+     "type": "Press",
+     "url": "https://www.sanews.gov.za/south-africa/nine-family-members-killed-horrific-n2-crash"
     }
    ],
    "tags": [],
