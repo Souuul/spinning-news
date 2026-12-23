@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-23T11:36:52+00:00",
+ "updatedAt": "2026-12-23T19:06:05+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,102 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261223-b4bfba30",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇫🇮"
+   ],
+   "countryCodes": [
+    "FI"
+   ],
+   "primaryCountry": "FI",
+   "title": "핀란드 공군, 피흐티푸다스 인근서 무인기 격추",
+   "brief": "무인 항공기 격추",
+   "place": "피흐티푸다스",
+   "summary": "핀란드 공군의 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 마을 인근에서 무인 항공기를 격추했습니다.",
+   "details": "핀란드 공군의 맥도널 더글러스 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 마을 인근에서 무인 항공기를 격추했습니다.",
+   "originalText": "A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland.",
+   "impactScore": 72,
+   "locationName": "피흐티푸다스",
+   "lat": 63.3667,
+   "lng": 25.575,
+   "parties": [
+    {
+     "code": "FI",
+     "name": "핀란드",
+     "flag": "🇫🇮",
+     "lat": 63.3667,
+     "lng": 25.575
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Yle",
+     "type": "Press",
+     "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-ca52bc2e",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "중국 산시성 신장현 화학공장 폭발",
+   "brief": "화학공장 폭발 사고",
+   "place": "신장현",
+   "summary": "중국 산시성 신장현의 한 화학공장에서 폭발이 발생해 최소 2명이 사망했습니다.",
+   "details": "중국 산시성 신장현에 위치한 한 화학공장에서 폭발 사고가 발생해 적어도 2명이 숨졌습니다.",
+   "originalText": "At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China.",
+   "impactScore": 68,
+   "locationName": "신장현",
+   "lat": 35.6164,
+   "lng": 111.225,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 35.6164,
+     "lng": 111.225
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Xinhua <small>in Chinese</small>",
+     "type": "Press",
+     "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261223-70f37783",
    "date": "2026-12-23",
@@ -920,6 +1016,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261222-67143fbb",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "북미 박스오피스, 2019년 이후 처음 100억 달러 돌파",
+   "brief": "박스오피스 100억 달러 돌파",
+   "place": "미국과 캐나다",
+   "summary": "Rentrak에 따르면 북미 박스오피스 수입이 코로나19 범유행 이전인 2019년 이후 처음으로 100억 달러를 넘어설 전망이다.",
+   "details": "Rentrak은 북미 박스오피스가 코로나19 범유행 직전인 2019년 이후 처음으로 100억 달러 수익 고지를 넘어설 것이라고 보도했다.",
+   "originalText": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic.",
+   "impactScore": 45,
+   "locationName": "미국과 캐나다",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "Axios",
+     "type": "Press",
+     "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261222-72aa85a2",
    "date": "2026-12-22",
    "time": "",
@@ -1332,7 +1476,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261221-82ec7a02",
+   "id": "wiki-20261221-c3f27cde",
    "date": "2026-12-21",
    "time": "",
    "category": "conflict",
@@ -1344,12 +1488,12 @@ window.LIVE_NEWS = {
     "UA"
    ],
    "primaryCountry": "UA",
-   "title": "우크라이나, 비발디 작전으로 3개 마을 탈환",
-   "brief": "우크라이나 마을 탈환",
+   "title": "우크라이나군, 도네츠크·루간스크서 3개 마을 탈환",
+   "brief": "우크라이나군 마을 탈환",
    "place": "우크라이나",
-   "summary": "우크라이나가 비발디 작전을 통해 도네츠크와 루간스크에서 3개 마을과 100㎢의 영토를 탈환했다고 밝혔다.",
-   "details": "우크라이나는 비발디 작전의 5단계의 일환으로 도네츠크 인민공화국과 루간스크 인민공화국의 러시아 점령 지역에서 3개의 마을과 100제곱킬로미터의 영토를 탈환했다고 발표했다. 우크라이나는 또한 이번 작전으로 5,000명이 넘는 러시아군이 제거되었다고 주장했다.",
-   "originalText": "Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
+   "summary": "우크라이나군이 도네츠크와 루간스크에서 3개 마을과 100제곱킬로미터의 영토를 탈환했습니다.",
+   "details": "우크라이나군은 '작전 비발디'의 5단계의 일환으로 도네츠크와 루간스크주의 러시아 점령 지역에서 3개의 마을과 100제곱킬로미터의 영토를 탈환했습니다. 또한 우크라이나는 이 작전으로 5,000명 이상의 러시아 군인이 제거되었다고 주장했습니다.",
+   "originalText": "Ukrainian forces recapture three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
    "impactScore": 72,
    "locationName": "우크라이나",
    "lat": 48.14,
