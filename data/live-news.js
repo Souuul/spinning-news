@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-22T23:16:01+00:00",
+ "updatedAt": "2026-12-23T03:25:33+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,7 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261222-8fff81b4",
+   "id": "wiki-20261222-d58b2863",
    "date": "2026-12-22",
    "time": "",
    "category": "crisis",
@@ -24,12 +24,12 @@ window.LIVE_NEWS = {
     "PE"
    ],
    "primaryCountry": "PE",
-   "title": "페루 푸노주 산사태로 23명 이상 사망",
+   "title": "페루 푸노주 산사태로 23명 사망",
    "brief": "푸노주 산사태 발생",
    "place": "푸노주",
-   "summary": "페루 푸노주에서 산사태가 발생해 최소 23명이 숨지고 여러 명이 실종되었습니다.",
-   "details": "페루의 푸노주에서 발생한 산사태로 인해 적어도 23명이 사망하고 여러 명이 여전히 실종 상태입니다. 이는 우앙카벨리카주에서 적어도 25명이 사망한 또 다른 진흙 사태가 발생한 지 5일 만에 일어난 일입니다.",
-   "originalText": "At least 23 people are killed and several others are still missing following a landslide in Puno Department of Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
+   "summary": "페루 푸노주에서 산사태가 발생해 최소 23명이 사망하고 여러 명이 실종되었습니다.",
+   "details": "페루 푸노주에서 발생한 산사태로 인해 적어도 23명이 사망하고 여러 명이 실종 상태입니다. 이는 우앙카벨리카주에서 적어도 25명이 사망한 다른 토사 붕괴 사고가 발생한 지 닷새 만에 일어난 일입니다.",
+   "originalText": "At least 23 people are killed and several others are still missing following a landslide in Puno Department, Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
    "impactScore": 82,
    "locationName": "푸노주",
    "lat": -15.07,
@@ -65,7 +65,126 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-84aea4c6",
+   "id": "wiki-20261222-88d38221",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪",
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "YE",
+    "SA"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 사나 공격으로 17명 사망",
+   "brief": "사나 공격 발생",
+   "place": "사나",
+   "summary": "예멘 사나의 후티 통제 지역에서 공격으로 최소 17명이 사망하고 30명이 부상당했습니다.",
+   "details": "예멘의 후티 통제 지역인 사나의 Bani Al Harith 지구에서 발생한 공격으로 적어도 17명이 사망하고 30명이 부상당했다. 후티는 사우디아라비아를 공격 주체로 비난했고, 예멘의 국제 승인 정부는 후티를 비난했다.",
+   "originalText": "At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa, in the Houthi-controlled territory of Yemen. The Houthis accuse Saudi Arabia of the attack; Yemen's internationally-recognized government accuses the Houthis.",
+   "impactScore": 78,
+   "locationName": "사나",
+   "lat": 15.5833,
+   "lng": 44.3,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.5833,
+     "lng": 44.3
+    },
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261222-88d38221",
+     "startLat": 24.2544,
+     "startLng": 45.1495,
+     "endLat": 15.5833,
+     "endLng": 44.3,
+     "sourceName": "사우디아라비아",
+     "targetName": "예멘",
+     "sourceFlag": "🇸🇦",
+     "targetFlag": "🇾🇪",
+     "label": "군사 대치",
+     "relationType": "군사 대치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-70a076bc",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇸🇸"
+   ],
+   "countryCodes": [
+    "SS"
+   ],
+   "primaryCountry": "SS",
+   "title": "남수단 와랍주 충돌로 약 20명 사망",
+   "brief": "남수단 와랍주 충돌",
+   "place": "와랍주",
+   "summary": "남수단 와랍주에서 발생한 충돌로 약 20명이 사망했습니다.",
+   "details": "남수단의 와랍주에서 발생한 충돌로 약 20명이 사망했습니다.",
+   "originalText": "Around 20 people have been killed in clashes in South Sudan's Warrap state.",
+   "impactScore": 76,
+   "locationName": "와랍주",
+   "lat": 8.1667,
+   "lng": 28.0667,
+   "parties": [
+    {
+     "code": "SS",
+     "name": "남수단",
+     "flag": "🇸🇸",
+     "lat": 8.1667,
+     "lng": 28.0667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "The New Arab",
+     "type": "Press",
+     "url": "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-0e5f0a7d",
    "date": "2026-12-22",
    "time": "",
    "category": "conflict",
@@ -79,14 +198,14 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "PS",
-   "title": "가자지구 이스라엘 공격으로 12명 사망",
-   "brief": "이스라엘 공습으로 사망",
-   "place": "가자",
-   "summary": "가자지구에서 이스라엘의 공격과 미사일 공습으로 팔레스타인인 12명이 사망했습니다.",
-   "details": "가자 보건부는 지난 24시간 동안 가자지구에서 이스라엘의 공격으로 팔레스타인인 9명이 사망하고 32명이 부상했다고 밝혔으며, 가자에서는 드론이 발사한 미사일이 차량을 타격하여 팔레스타인인 3명이 사망했습니다.",
-   "originalText": "The Gaza Health Ministry announced that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
+   "title": "가자지구 이스라엘 공습으로 팔레스타인인 12명 사망",
+   "brief": "가자지구 공습 사망",
+   "place": "가자지구",
+   "summary": "이스라엘의 가자지구 공격으로 12명의 팔레스타인인이 숨졌습니다.",
+   "details": "가자 보건부는 지난 24시간 동안 이스라엘의 공격으로 가자지구에서 팔레스타인인 9명이 사망하고 32명이 부상했다고 밝혔으며, 가자에서는 드론이 발사한 미사일이 차량을 타격하여 팔레스타인인 3명이 사망했습니다.",
+   "originalText": "The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
    "impactScore": 72,
-   "locationName": "가자",
+   "locationName": "가자지구",
    "lat": 31.5075,
    "lng": 34.4597,
    "parties": [
@@ -107,7 +226,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261222-84aea4c6",
+     "id": "arc-wiki-20261222-0e5f0a7d",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 31.5075,
@@ -153,11 +272,11 @@ window.LIVE_NEWS = {
     "PS"
    ],
    "primaryCountry": "PS",
-   "title": "이스라엘군, 서안 지구서 팔레스타인인 수십 명 구금",
-   "brief": "팔레스타인인 수십 명 구금",
+   "title": "이스라엘군, 팔레스타인 난민캠프 등서 수십 명 체포",
+   "brief": "팔레스타인인 대거 체포",
    "place": "나블루스",
-   "summary": "이스라엘군이 나블루스 인근 발라타 난민촌에서 팔레스타인인 수십 명을 구금하고 정착민 전초기지를 철거했습니다.",
-   "details": "이스라엘 방위군은 서안 지구 나블루스 인근의 발라타 난민촌에서 수십 명의 팔레스타인을 구금했으며, 별도로 무허가 정착민 전초기지를 해체하고 8명을 체포했습니다.",
+   "summary": "이스라엘군이 웨스트뱅크 나블루스 인근의 발라타 난민캠프 등에서 팔레스타인인 수십 명을 구금하고 정착민 전초기지를 철거했습니다.",
+   "details": "이스라엘 방위군은 웨스트뱅크 나블루스 인근 발라타 난민캠프에서 수십 명의 팔레스타인인을 구금했으며, 별도로 무단 정착민 전초기지를 해체하고 8명을 체포했습니다.",
    "originalText": "Israeli forces detain dozens of Palestinians at the Balata refugee camp near Nablus, West Bank, and separately dismantle an unauthorized settler outpost, arresting eight people.",
    "impactScore": 72,
    "locationName": "나블루스",
@@ -295,6 +414,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261222-12a1e286",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 충돌로 6명 부상 및 건물 방화",
+   "brief": "방글라데시 정치 충돌",
+   "place": "우지르푸르우파질라",
+   "summary": "방글라데시 바리살구 우지르푸르 우파질라에서 아와미 연맹과 방글라데시 민족주의당 지지자들의 충돌로 최소 6명이 부상당하고 여러 상점, 주택, 클리닉이 방화되었습니다.",
+   "details": "방글라데시 바리살구 우지르푸르 우파질라에서 아와미 연맹과 방글라데시 민족주의당 지지자들 간의 충돌이 발생하여 최소 6명이 부상당했으며, 여러 상점과 주택, 클리닉이 불에 타버렸습니다.",
+   "originalText": "At least six people are injured and multiple shops, houses, and a clinic are set on fire during clashes between Awami League and Bangladesh Nationalist Party supporters in Uzirpur Upazila, Barishal District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "우지르푸르우파질라",
+   "lat": 22.8117,
+   "lng": 90.245,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 22.8117,
+     "lng": 90.245
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/news/crowd-gopalganjs-kotalipara-attacks-shops-barishals-uzirpur-4367296"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261222-7b805691",
    "date": "2026-12-22",
    "time": "",
@@ -343,7 +510,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-99c8a6e1",
+   "id": "wiki-20261222-b5a543d1",
    "date": "2026-12-22",
    "time": "",
    "category": "crisis",
@@ -355,14 +522,14 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세르비아 베오그라드 폭발 사고 사망자 20명으로 증가",
-   "brief": "바리치 폭발 사망자 증가",
-   "place": "베오그라드",
-   "summary": "세르비아 베오그라드 바리치 폭발 사고로 부상자들이 병원에서 추가로 사망해 사망자가 20명으로 늘었다.",
-   "details": "이달 초 세르비아 베오그라드 바리치의 폭발물 제조 공장에서 발생한 폭발 사고로 부상자들이 병원에서 추가로 사망하면서 사망자 수가 20명으로 늘어났다.",
-   "originalText": "The death toll from the explosions at an explsoives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital.",
+   "title": "세르비아 폭발 사고 사망자 20명으로 증가",
+   "brief": "바리치 폭발 사망자",
+   "place": "바리치",
+   "summary": "세르비아 베오그라드 바리치의 폭발물 제조 공장에서 발생한 사고로 부상자들이 병원에서 사망해 사망자가 20명으로 늘었다.",
+   "details": "이달 초 세르비아 베오그라드 바리치의 폭발물 제조 공장에서 발생한 폭발 사고로 부상자들이 병원에서 추가로 사망하면서 사망자가 20명으로 증가했다.",
+   "originalText": "The death toll from the explosions at an explosives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital.",
    "impactScore": 68,
-   "locationName": "베오그라드",
+   "locationName": "바리치",
    "lat": 44.6522,
    "lng": 20.2594,
    "parties": [
@@ -609,7 +776,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-7c239244",
+   "id": "wiki-20261222-383d3938",
    "date": "2026-12-22",
    "time": "",
    "category": "space",
@@ -621,12 +788,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "스페이스X 스타십, 발사체 최초 회수 성공",
-   "brief": "스타십 발사체 회수",
+   "title": "스타십, 추진식 타워 착륙 성공",
+   "brief": "스타십 발사 성공",
    "place": "텍사스주",
-   "summary": "스타십이 텍사스주 우주기지에서 추진식 착륙탑 포획으로 비행 16 착륙에 성공했습니다.",
-   "details": "스페이스X 스타십은 미국 텍사스주의 Boca Chica 우주기지에서 추진식 착륙탑 포획 방식으로 Flight 16 착륙을 성공적으로 마쳤으며, 이는 최초로 완전히 회수된 슈퍼헤비 로켓 임무를 기록했습니다.",
-   "originalText": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first ever fully recovered superheavy rocket mission.",
+   "summary": "스페이스X의 스타십이 텍사스주 보카치카 우주기지에서 추진식 타워 착륙에 성공하며 최초로 완전 회수된 슈퍼헤비 로켓 임무를 완수했습니다.",
+   "details": "스페이스X의 스타십이 미국 텍사스주의 보카치카 우주기지에서 플라이트 16 비행을 추진식 타워 착륙 방식으로 성공적으로 마쳤으며, 이는 최초로 완전히 회수된 슈퍼헤비 로켓 임무를 기록했습니다.",
+   "originalText": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
    "impactScore": 55,
    "locationName": "텍사스주",
    "lat": 25.9969,
@@ -753,7 +920,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-88f8a360",
+   "id": "wiki-20261222-286773d4",
    "date": "2026-12-22",
    "time": "",
    "category": "other",
@@ -765,12 +932,12 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세르비아 베오그라드 시장 부패 혐의 체포",
+   "title": "세르비아 당국, 부패 혐의로 베오그라드 시장 체포",
    "brief": "베오그라드 시장 체포",
    "place": "베오그라드",
-   "summary": "세르비아 당국이 부패 및 직권 남용 혐의로 베오그라드 시장 알렉산다르 샤피치를 구금했습니다.",
-   "details": "세르비아 당국은 알렉산다르 샤피치 베오그라드 시장이 시장 취임 후 재산을 완전히 공개하지 않고 허위 정보를 제공한 부패 및 직권 남용 혐의로 그를 구금했습니다.",
-   "originalText": "Serbian authorities detain Belgrade mayor Aleksandar Sapic on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
+   "summary": "세르비아 당국이 재산 신고 누락과 허위 정보 제공 혐의로 알렉산다르 샤피치 베오그라드 시장을 구금했습니다.",
+   "details": "세르비아 당국은 알렉산다르 샤피치 베오그라드 시장이 시장 취임 후 재산을 완전히 신고하지 않고 허위 정보를 제공한 부패 및 직권 남용 혐의로 그를 구금했습니다.",
+   "originalText": "Serbian authorities detain Belgrade mayor Aleksandar Šapić on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
    "impactScore": 45,
    "locationName": "베오그라드",
    "lat": 44.2085,
@@ -795,6 +962,54 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-1a0d1dec",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 프로농구, 라스베이거스 확장 팀 승인",
+   "brief": "라스베이거스 농구 팀",
+   "place": "라스베이거스",
+   "summary": "미국 프로농구(NBA)가 2029-30시즌부터 라스베이거스에서 경기를 시작할 확장 팀을 승인했다.",
+   "details": "전미 농구 협회는 미국 네바다주 라스베이거스에 낸시 월턴 로리와 그녀의 남편 빌이 이끄는 소유주 그룹의 확장 팀을 승인하여, 2029-30 시즌부터 경기를 시작하도록 했다.",
+   "originalText": "The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+   "impactScore": 45,
+   "locationName": "라스베이거스",
+   "lat": 36.1692,
+   "lng": -115.1406,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 36.1692,
+     "lng": -115.1406
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029"
     }
    ],
    "tags": [],
@@ -843,54 +1058,6 @@ window.LIVE_NEWS = {
      "name": "AFP via RFI",
      "type": "Press",
      "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261222-4f3ba6ce",
-   "date": "2026-12-22",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "라스베이거스 NBA 확장 구단 승인",
-   "brief": "라스베이거스 NBA 창단",
-   "place": "라스베이거스",
-   "summary": "전미 농구 협회 이사회가 라스베이거스의 신규 확장 구단을 승인했으며, 2029-30 시즌부터 경기를 시작한다.",
-   "details": "전미 농구 협회는 이사회 소속 경영진이 Nancy Walton Laurie와 그녀의 남편 Bill이 이끄는 소유주 그룹에 라스베이거스의 확장 구단을 승인했으며, 2029-30 시즌부터 경기를 시작할 것이라고 발표했다.",
-   "originalText": "The National Basketball Association announces that its Board of Governors approved an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
-   "impactScore": 45,
-   "locationName": "라스베이거스",
-   "lat": 36.1692,
-   "lng": -115.1406,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 36.1692,
-     "lng": -115.1406
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
-    },
-    {
-     "name": "NBA.com",
-     "type": "Press",
-     "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie"
     }
    ],
    "tags": [],
@@ -1452,6 +1619,54 @@ window.LIVE_NEWS = {
      "name": "The Hindu",
      "type": "Press",
      "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-6c0858b6",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "ZA"
+   ],
+   "primaryCountry": "ZA",
+   "title": "남아공 크룬스타트 버스 전복 사고로 5명 사망",
+   "brief": "버스 전복 사고",
+   "place": "크룬스타트",
+   "summary": "남아공 프리스테이트주 크룬스타트의 N1 도로에서 버스가 전복되어 5명이 사망하고 22명이 부상했습니다.",
+   "details": "남아공 프리스테이트주 크룬스타트의 N1에서 버스가 전복되어 5명이 사망하고 22명이 부상당했습니다.",
+   "originalText": "Five people are killed and 22 others are injured when a bus overturns on the N1 in Kroonstad, Free State, South Africa.",
+   "impactScore": 68,
+   "locationName": "크룬스타트",
+   "lat": -27.65,
+   "lng": 27.2333,
+   "parties": [
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -27.65,
+     "lng": 27.2333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "SABC News",
+     "type": "Press",
+     "url": "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/"
     }
    ],
    "tags": [],
@@ -5294,1071 +5509,6 @@ window.LIVE_NEWS = {
      "name": "New Straits Times",
      "type": "Press",
      "url": "https://www.nst.com.my/amp/news/regional/2026/12/1601131/updated-seven-filipinos-jailed-illegal-entry-sabah-five-given-rotan"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-931f1b6f",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇴🇲",
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "OM",
-    "IR"
-   ],
-   "primaryCountry": "OM",
-   "title": "호르무즈 해협서 유조선 4척 기뢰 충돌",
-   "brief": "유조선 기뢰 충돌 폭발",
-   "place": "호르무즈 해협",
-   "summary": "이슬람 혁명 수비대 해군은 호르무즈 해협에서 유조선 4척이 기뢰와 충돌해 폭발을 겪었다고 밝혔다.",
-   "details": "이슬람 혁명 수비대 해군은 네 척의 유조선이 호르무즈 해협에서 해군 기뢰에 부딪힌 후 폭발을 겪었다고 밝혔다.",
-   "originalText": "Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines.",
-   "impactScore": 72,
-   "locationName": "호르무즈 해협",
-   "lat": 26.6,
-   "lng": 56.5,
-   "parties": [
-    {
-     "code": "OM",
-     "name": "오만",
-     "flag": "🇴🇲",
-     "lat": 26.6,
-     "lng": 56.5
-    },
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-931f1b6f",
-     "startLat": 32.3956,
-     "startLng": 53.7129,
-     "endLat": 26.6,
-     "endLng": 56.5,
-     "sourceName": "이란",
-     "targetName": "오만",
-     "sourceFlag": "🇮🇷",
-     "targetFlag": "🇴🇲",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://aje.news/5xvref?update=5252207"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-b0239309",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪",
-    "🇩🇯"
-   ],
-   "countryCodes": [
-    "YE",
-    "DJ"
-   ],
-   "primaryCountry": "YE",
-   "title": "지부티 해상서 후티 공격으로 유조선 침몰… 7명 실종",
-   "brief": "유조선 침몰·실종",
-   "place": "지부티",
-   "summary": "후티의 공격으로 지부티 인근 해상에서 도미니카 연방 국적 유조선이 침몰해 선원 7명이 실종되었습니다.",
-   "details": "후티의 소행으로 지목된 공격으로 바브엘만데브 해협 인근 지부티 앞바다에서 도미니카 연방 국적 유조선이 침몰하면서 선원 7명이 실종되었습니다. 지부티 해안경비대가 탐색 구조 작전을 조율하고 있습니다.",
-   "originalText": "Seven seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
-   "impactScore": 72,
-   "locationName": "지부티",
-   "lat": 12.5833,
-   "lng": 43.3333,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 12.5833,
-     "lng": 43.3333
-    },
-    {
-     "code": "DJ",
-     "name": "지부티",
-     "flag": "🇩🇯",
-     "lat": 11.8133,
-     "lng": 42.4898
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-b0239309",
-     "startLat": 11.8133,
-     "startLng": 42.4898,
-     "endLat": 12.5833,
-     "endLng": 43.3333,
-     "sourceName": "지부티",
-     "targetName": "예멘",
-     "sourceFlag": "🇩🇯",
-     "targetFlag": "🇾🇪",
-     "label": "피습 사건",
-     "relationType": "피습 사건"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://aje.news/5xvref?update=5252276"
-    },
-    {
-     "name": "Arab News",
-     "type": "Press",
-     "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-f2ec2c91",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧",
-    "🇳🇵"
-   ],
-   "countryCodes": [
-    "LB",
-    "NP"
-   ],
-   "primaryCountry": "LB",
-   "title": "이스라엘 포격으로 유엔 평화유지군 4명 사망",
-   "brief": "유엔 초소 포격 피격",
-   "place": "헤르몬산",
-   "summary": "헤르몬산 인근 유엔 초소가 이스라엘의 포격으로 피격되어 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다.",
-   "details": "이스라엘의 포탄이 헤르몬산 인근의 유엔 초소를 타격하여 네팔인 유엔 평화유지군 4명이 사망하고 15명이 부상당했습니다. 이스라엘 측은 포탄이 실수로 경로를 이탈했다고 주장했습니다.",
-   "originalText": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon, with Israel claiming the shell inadvertently veered off course.",
-   "impactScore": 72,
-   "locationName": "헤르몬산",
-   "lat": 33.4161,
-   "lng": 35.8575,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.4161,
-     "lng": 35.8575
-    },
-    {
-     "code": "NP",
-     "name": "네팔",
-     "flag": "🇳🇵",
-     "lat": 28.4103,
-     "lng": 84.1316
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-f2ec2c91",
-     "startLat": 28.4103,
-     "startLng": 84.1316,
-     "endLat": 33.4161,
-     "endLng": 35.8575,
-     "sourceName": "네팔",
-     "targetName": "레바논",
-     "sourceFlag": "🇳🇵",
-     "targetFlag": "🇱🇧",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Ynet News",
-     "type": "Press",
-     "url": "https://www.ynetnews.com/article/hyej11xez7g"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-dbee1871",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 공사장 무장대습격으로 15명 부상",
-   "brief": "방글라데시 공사장 습격",
-   "place": "반다르반구",
-   "summary": "방글라데시 반다르반구의 도로 건설 현장이 무장 집단의 공격을 받아 최소 15명의 노동자가 부상을 입었습니다.",
-   "details": "방글라데시 반다르반구 라마 우파질라의 도로 건설 현장을 무장 단체가 습격하여 최소 15명의 노동자가 부상을 입었습니다.",
-   "originalText": "At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "반다르반구",
-   "lat": 21.775,
-   "lng": 92.2,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 21.775,
-     "lng": 92.2
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/least-15-workers-injured-armed-attack-bandarbans-lama-1634976"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-a069d457",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇳",
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "IN",
-    "BD"
-   ],
-   "primaryCountry": "IN",
-   "title": "방글라데시 충돌로 경찰 5명 부상",
-   "brief": "방글라데시 충돌",
-   "place": "차파이나와브간지구",
-   "summary": "방글라데시 차파이나와브간지구에서 아와미 연맹 지지자와 보안군이 충돌하여 경찰 5명이 부상당했습니다.",
-   "details": "방글라데시 차파이나와브간지구 시브간지우파질라에서 아와미 연맹 지지자들과 보안군 간의 충돌로 최소 5명의 경찰 인력이 부상당하고 4대의 차량이 파손되었으며, 경찰은 이들을 해산하기 위해 최루제를 발사했습니다.",
-   "originalText": "At least five police personnel are injured and four vehicles are vandalized in clashes between Awami League supporters and security forces in Shibganj Upazila, Chapainawabganj District, Bangladesh, with police firing tear gas to disperse them.",
-   "impactScore": 72,
-   "locationName": "차파이나와브간지구",
-   "lat": 24.6833,
-   "lng": 88.1667,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 24.6833,
-     "lng": 88.1667
-    },
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-a069d457",
-     "startLat": 23.5587,
-     "startLng": 90.3786,
-     "endLat": 24.6833,
-     "endLng": 88.1667,
-     "sourceName": "방글라데시",
-     "targetName": "인도",
-     "sourceFlag": "🇧🇩",
-     "targetFlag": "🇮🇳",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "UNB",
-     "type": "Press",
-     "url": "https://unb.com.bd/category/Bangladesh/five-joint-force-members-injured-in-attack-by-al-activists-in-chapainawabganj/202967"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-28d73147",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 페니구서 민족주의당 파벌 충돌로 10명 부상",
-   "brief": "방글라데시 파벌 충돌",
-   "place": "페니구",
-   "summary": "방글라데시 페니구에서 방글라데시 민족주의당의 두 라이벌 파벌 간 충돌로 최소 10명이 부상당했습니다.",
-   "details": "페니구 페니 사다르 우파질라에서 방글라데시 민족주의당의 두 라이벌 파벌 간의 충돌로 적어도 10명이 부상을 입었습니다.",
-   "originalText": "At least 10 people are injured in a clash between two rival factions of the Bangladesh Nationalist Party in Feni Sadar Upazila, Feni District.",
-   "impactScore": 72,
-   "locationName": "페니구",
-   "lat": 23.0167,
-   "lng": 91.3917,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.0167,
-     "lng": 91.3917
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Jago News 24",
-     "type": "Press",
-     "url": "https://www.jagonews24.com/en/politics/news/99641"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-a22fe3fa",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 승전 기념일 충돌로 3명 부상",
-   "brief": "방글라데시 충돌",
-   "place": "가우로나디",
-   "summary": "방글라데시 바리살구 가우로나디 파시라에서 승전 기념일 행사 중 방글라데시 민족주의당 두 파벌 간 충돌로 최소 3명이 부상당했다.",
-   "details": "바리살구 가우로나디 파시라에서 열린 승전 기념일 행사 도중 방글라데시 민족주의당의 두 라이벌 파벌 간에 충돌이 발생해 최소 3명이 부상당했다.",
-   "originalText": "At least three people are injured in clashes between two rival factions of the Bangladesh Jatiotabadi Mohila Dal during Victory Day observances in Gournadi Upazila, Barishal District.",
-   "impactScore": 72,
-   "locationName": "가우로나디",
-   "lat": 22.9733,
-   "lng": 90.23,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 22.9733,
-     "lng": 90.23
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-1406fd3b",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "PK"
-   ],
-   "primaryCountry": "PK",
-   "title": "파스니 인근서 무장세력 공격으로 11명 사망",
-   "brief": "발루치스탄 무장세력 공격",
-   "place": "파스니",
-   "summary": "파키스탄 발루치스탄주 파스니 인근에서 무장세력의 공격과 충돌로 민간인과 군인 등 11명이 사망했습니다.",
-   "details": "파키스탄 발루치스탄주 과다르군 파스니 인근의 마크란 해안 고속도로에서 발루치스탄 해방전선 무장세력이 보안군을 공격하고 차량에 총격을 가해 적어도 10명의 민간인과 1명의 군인이 사망하고 3명이 부상했으며, 이어진 충돌로 무장세력 6명이 사망했습니다.",
-   "originalText": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes.",
-   "impactScore": 72,
-   "locationName": "파스니",
-   "lat": 25.6761,
-   "lng": 66.6092,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 25.6761,
-     "lng": 66.6092
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-43e8455b",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 아산솔 탄광 폭발 사고 사망자 18명으로 증가",
-   "brief": "인도 탄광 폭발 사망자 18명",
-   "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 지나쿠리 탄광에서 시신 10구가 추가로 발견되어 일요일 폭발 사고의 사망자가 18명으로 늘었습니다.",
-   "details": "구조대원들이 인도 서벵골주 아산솔에 있는 지나쿠리 탄광 내에서 시신 10구를 수색해 찾아냈으며, 이로써 일요일 발생한 폭발 사고의 사망자는 18명으로 증가했습니다.",
-   "originalText": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
-   "impactScore": 68,
-   "locationName": "아산솔",
-   "lat": 23.68,
-   "lng": 86.99,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.68,
-     "lng": 86.99
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-9b3edd50",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇬🇭"
-   ],
-   "countryCodes": [
-    "GH"
-   ],
-   "primaryCountry": "GH",
-   "title": "가나 이스턴주 트럭 계곡 추락, 18명 사망",
-   "brief": "가나 트럭 추락 사고",
-   "place": "이스턴주",
-   "summary": "가나 이스턴주에서 트럭이 계곡으로 추락해 최소 18명이 사망하고 10여 명이 부상했습니다.",
-   "details": "가나의 이스턴주에서 트럭이 계곡으로 추락하여 적어도 18명이 사망하고 10명이 넘는 부상자가 발생했습니다.",
-   "originalText": "At least eighteen people are killed and more than ten others are injured after a truck plunged into a valley in the Eastern Region, Ghana.",
-   "impactScore": 68,
-   "locationName": "이스턴주",
-   "lat": 6.5,
-   "lng": -0.5,
-   "parties": [
-    {
-     "code": "GH",
-     "name": "가나공화국",
-     "flag": "🇬🇭",
-     "lat": 6.5,
-     "lng": -0.5
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261218/a04744a70dad4462b8a4c9bb96398468/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-c55aa0bb",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇲🇿",
-    "🇿🇼"
-   ],
-   "countryCodes": [
-    "MZ",
-    "ZW"
-   ],
-   "primaryCountry": "MZ",
-   "title": "짐바브웨 광산 붕괴 사고 사망자 9명으로 증가",
-   "brief": "광산 붕괴 사고",
-   "place": "펜할롱가",
-   "summary": "짐바브웨 마니칼랜드주 펜할롱가 광산 붕괴 사고의 일주일간 수색 끝에 사망자가 9명으로 늘어났다.",
-   "details": "일주일간의 수색 작업 끝에 짐바브웨 마니칼랜드주 펜할롱가의 광산 붕괴 사고 사망자가 9명으로 증가했다.",
-   "originalText": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
-   "impactScore": 68,
-   "locationName": "펜할롱가",
-   "lat": -18.8833,
-   "lng": 32.6833,
-   "parties": [
-    {
-     "code": "MZ",
-     "name": "모잠비크",
-     "flag": "🇲🇿",
-     "lat": -18.8833,
-     "lng": 32.6833
-    },
-    {
-     "code": "ZW",
-     "name": "짐바브웨",
-     "flag": "🇿🇼",
-     "lat": -18.8897,
-     "lng": 29.057
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-c55aa0bb",
-     "startLat": -18.8897,
-     "startLng": 29.057,
-     "endLat": -18.8833,
-     "endLng": 32.6833,
-     "sourceName": "짐바브웨",
-     "targetName": "모잠비크",
-     "sourceFlag": "🇿🇼",
-     "targetFlag": "🇲🇿",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/zimbabwe-mine-collapse-death-toll-rises-8d445854dc8bd03bdad37d6d7dcca7f1"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-85622502",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇰🇪"
-   ],
-   "countryCodes": [
-    "KE"
-   ],
-   "primaryCountry": "KE",
-   "title": "케냐 하마 고기 섭취로 탄저병 발생, 5명 사망",
-   "brief": "케냐 탄저병 발생",
-   "place": "케냐",
-   "summary": "케냐에서 오염된 하마 고기를 먹고 5명이 숨지고 23명이 입원했으며 약 1,456명이 노출되었습니다.",
-   "details": "케냐 보건 당국은 동물탄저에 오염된 하마 고기를 섭취한 후 최소 5명이 사망하고 23명이 입원했으며, 약 1,456명이 이 질병에 노출되었다고 보고했습니다.",
-   "originalText": "Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming anthrax-contaminated hippopotamus meat, with approximately 1,456 people exposed to the disease.",
-   "impactScore": 68,
-   "locationName": "케냐",
-   "lat": 0.4146,
-   "lng": 37.8743,
-   "parties": [
-    {
-     "code": "KE",
-     "name": "케냐",
-     "flag": "🇰🇪",
-     "lat": 0.4146,
-     "lng": 37.8743
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-10685e49",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇻🇪"
-   ],
-   "countryCodes": [
-    "VE"
-   ],
-   "primaryCountry": "VE",
-   "title": "아루바 각료회의, 법무장관을 차기 총리로 지명",
-   "brief": "아루바 차기 총리 지명",
-   "place": "아루바",
-   "summary": "각료회의가 법무장관을 아루바의 차기 총리로 지명했으며, 2027년 1월 1일에 취임할 예정이다.",
-   "details": "각료회의는 법무장관을 아루바의 차기 총리로 지명했다. 은퇴하는 Mike Eman 총리의 뒤를 이어 취임할 예정인 Dowers는 2027년 1월 1일에 임기를 시작한다.",
-   "originalText": "The Council of Ministers nominates justice minister to be the next prime minister of Aruba. Dowers, who will replace retiring Prime Minister Mike Eman, is scheduled to take office on 1 January 2027.",
-   "impactScore": 62,
-   "locationName": "아루바",
-   "lat": 12.515,
-   "lng": -69.975,
-   "parties": [
-    {
-     "code": "VE",
-     "name": "베네수엘라",
-     "flag": "🇻🇪",
-     "lat": 12.515,
-     "lng": -69.975
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "The People's Tribune",
-     "type": "Press",
-     "url": "https://www.thepeoplestribunesxm.com/articles/arthur-dowers-nominated-to-succeed-mike-eman-as-arubas-prime-minister?fbclid=IwY2xjawWWsohleHRuA2FlbQIxMABwZG9mBWJyaWQRMUY4eFRtOTVBV0dmVmZaV3RzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfolwJHG2ZIUSAS4n1VuNtP5DFG3itpavMysDin-Jp_OgT2ZM9_zfZSRVGwgk_aem_eOKXTCSSMKoo7JS-tbH93A"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-e77fa69b",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇧🇦"
-   ],
-   "countryCodes": [
-    "BA"
-   ],
-   "primaryCountry": "BA",
-   "title": "스릅스카 공화국, 이고르 도딕 총리 선출",
-   "brief": "이고르 도딕 총리 선출",
-   "place": "스릅스카 공화국",
-   "summary": "보스니아 헤르체고비나의 스릅스카 공화국 의회가 이고르 도딕을 새 총리로 선출했습니다.",
-   "details": "보스니아 헤르체고비나의 세르브계 자치 지역인 스릅스카 공화국의 국민의회가 찬성 56표, 반대 13표, 기권 3표로 사보 미니치의 뒤를 이어 이고르 도딕을 새 총리로 선출했습니다. 사보 미니치는 일반 선거 이후 대통령이 되었습니다.",
-   "originalText": "The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three abstensions to elect Igor Dodik as the new prime minister to succeed Savo Minić, who became President following the general election.",
-   "impactScore": 62,
-   "locationName": "스릅스카 공화국",
-   "lat": 44.75,
-   "lng": 17.3167,
-   "parties": [
-    {
-     "code": "BA",
-     "name": "보스니아 헤르체고비나",
-     "flag": "🇧🇦",
-     "lat": 44.75,
-     "lng": 17.3167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/bosnia-elect-prime-minister-dodik-serb-entity-487a6e6e78e87d1f121db618170d1aac"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-122ca034",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇧🇪",
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "BE",
-    "IN"
-   ],
-   "primaryCountry": "BE",
-   "title": "인도와 유럽 연합, 자유무역협정 체결",
-   "brief": "인도-EU FTA 체결",
-   "place": "브뤼셀",
-   "summary": "인도와 유럽 연합이 벨기에 브뤼셀에서 약 20년의 협상 끝에 자유무역협정을 체결했습니다.",
-   "details": "인도와 유럽 연합이 거의 20년에 걸친 협상 끝에 벨기에 브뤼셀에서 자유무역협정을 체결했다.",
-   "originalText": "India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
-   "impactScore": 58,
-   "locationName": "브뤼셀",
-   "lat": 50.8467,
-   "lng": 4.3525,
-   "parties": [
-    {
-     "code": "BE",
-     "name": "벨기에",
-     "flag": "🇧🇪",
-     "lat": 50.8467,
-     "lng": 4.3525
-    },
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261216-122ca034",
-     "startLat": 21.7298,
-     "startLng": 82.7896,
-     "endLat": 50.8467,
-     "endLng": 4.3525,
-     "sourceName": "인도",
-     "targetName": "벨기에",
-     "sourceFlag": "🇮🇳",
-     "targetFlag": "🇧🇪",
-     "label": "자유무역",
-     "relationType": "자유무역"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-a4c016d6",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇬🇧"
-   ],
-   "countryCodes": [
-    "GB"
-   ],
-   "primaryCountry": "GB",
-   "title": "영국, 2028년부터 TV 수신료 폐지 및 150파운드 부과",
-   "brief": "수신료 개편",
-   "place": "영국",
-   "summary": "영국 정부는 2028년부터 기존 TV 수신료를 폐지하고 모든 가구에 150파운드의 수수료를 부과할 예정입니다.",
-   "details": "영국 정부는 180파운드의 텔레비전 수신료 징수제가 텔레비전 소유 여부와 관계없이 모든 가구에 부과되는 150파운드의 보편적 부담금으로 대체될 것이라고 발표했습니다. 문화부 장관 리사 낸디에 따르면 2028년부터 도입되는 이 새로운 수수료는 \"국립 미디어 라이선스\"로 알려질 것입니다.",
-   "originalText": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
-   "impactScore": 58,
-   "locationName": "영국",
-   "lat": 54.2975,
-   "lng": -2.2342,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 54.2975,
-     "lng": -2.2342
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-0346c8d2",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇹"
-   ],
-   "countryCodes": [
-    "IT"
-   ],
-   "primaryCountry": "IT",
-   "title": "이탈리아, 13세 미만 소셜 미디어 금지",
-   "brief": "이탈리아 소셜 미디어 규제",
-   "place": "이탈리아",
-   "summary": "이탈리아는 13세 미만의 소셜 미디어 계정을 금지하고 9개월 내 연령 인증을 의무화했다.",
-   "details": "이탈리아는 13세 미만의 소셜 미디어 계정을 금지하며, 13세와 14세 이용자는 부모와 연동된 계정을 사용해야 한다. 소셜 미디어 기업들은 이탈리아에서 계속 운영하기 위해 9개월 이내에 연령 인증 시스템을 도입해야 한다.",
-   "originalText": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement age verification to continue operating in Italy.",
-   "impactScore": 45,
-   "locationName": "이탈리아",
-   "lat": 42.5121,
-   "lng": 12.6151,
-   "parties": [
-    {
-     "code": "IT",
-     "name": "이탈리아",
-     "flag": "🇮🇹",
-     "lat": 42.5121,
-     "lng": 12.6151
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "Reuters via The Straits Times",
-     "type": "Press",
-     "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-a63e3d37",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇬"
-   ],
-   "countryCodes": [
-    "UG"
-   ],
-   "primaryCountry": "UG",
-   "title": "우간다군, 야당 지도자 무기샤 문투 체포",
-   "brief": "무기샤 문투 체포",
-   "place": "우간다",
-   "summary": "우간다 군부는 국가 안보 위협 혐의로 무기샤 문투를 체포했으며, 그는 군사법원에서 재판을 받을 예정이다.",
-   "details": "우간다 군부는 국가 안보를 위협하는 활동 혐의로 전 사령관이자 Alliance for National Transformation 지도자인 Mugisha Muntu를 체포했습니다. 그는 군사법원 앞에서 재판을 받을 것으로 예상됩니다.",
-   "originalText": "The Ugandan military arrests former commander and Alliance for National Transformation leader Mugisha Muntu over alleged activities threatening national security. He is expected to face trial before a military court.",
-   "impactScore": 45,
-   "locationName": "우간다",
-   "lat": 1.4033,
-   "lng": 32.3077,
-   "parties": [
-    {
-     "code": "UG",
-     "name": "우간다",
-     "flag": "🇺🇬",
-     "lat": 1.4033,
-     "lng": 32.3077
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261219-uganda-ex-army-chief-s-arrest-exposes-succession-tensions"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/c6zxvj0npl0go"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261216-70080a5a",
-   "date": "2026-12-16",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇶🇦"
-   ],
-   "countryCodes": [
-    "QA"
-   ],
-   "primaryCountry": "QA",
-   "title": "파리 생제르맹, FIFA 인터콘티넨털컵 우승",
-   "brief": "인터콘티넨털컵 우승",
-   "place": "알라이얀",
-   "summary": "파리 생제르맹 FC가 마멜로디 선다운스 FC를 2-0으로 꺾고 FIFA 인터콘티넨털컵에서 2년 연속 우승했다.",
-   "details": "축구에서 프랑스 클럽 파리 생제르맹 FC는 카타르 알라이얀의 아흐마드 빈 알리 스타디움에서 열린 결승전에서 남아프리카공화국 클럽 마멜로디 선다운스 FC를 2-0으로 꺾고 2년 연속 FIFA 인터콘티넨털컵에서 우승했다.",
-   "originalText": "In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar.",
-   "impactScore": 45,
-   "locationName": "알라이얀",
-   "lat": 25.3296,
-   "lng": 51.3423,
-   "parties": [
-    {
-     "code": "QA",
-     "name": "카타르",
-     "flag": "🇶🇦",
-     "lat": 25.3296,
-     "lng": 51.3423
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_16"
-    },
-    {
-     "name": "BBC",
-     "type": "Press",
-     "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
     }
    ],
    "tags": [],
