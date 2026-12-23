@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-23T03:25:33+00:00",
+ "updatedAt": "2026-12-23T11:36:52+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,103 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261222-d58b2863",
+   "id": "wiki-20261223-70f37783",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀 의회, 티토 소토 상원의원을 부통령으로 인준",
+   "brief": "부통령 인준",
+   "place": "필리핀",
+   "summary": "탄핵으로 파면된 사라 두테르테의 뒤를 이어 티토 소토 상원의원이 부통령으로 인준되었습니다.",
+   "details": "필리핀 의회는 탄핵으로 유죄 판결을 받고 직위에서 해제된 사라 두테르테의 뒤를 이어, 티토 소토 상원의원을 부통령으로 확정했습니다.",
+   "originalText": "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
+   "impactScore": 62,
+   "locationName": "필리핀",
+   "lat": 15.521,
+   "lng": 122.0325,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.521,
+     "lng": 122.0325
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-5734eafc",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇸"
+   ],
+   "countryCodes": [
+    "SS"
+   ],
+   "primaryCountry": "SS",
+   "title": "남수단 와랍주 충돌로 20명 사망",
+   "brief": "와랍주 충돌 사망",
+   "place": "와랍주",
+   "summary": "남수단 와랍주에서 발생한 충돌로 약 20명이 사망했습니다.",
+   "details": "남수단의 와랍주에서 발생한 충돌로 약 20명이 사망했습니다.",
+   "originalText": "Around 20 people are killed in clashes in South Sudan's Warrap state.",
+   "impactScore": 86,
+   "locationName": "와랍주",
+   "lat": 8.1667,
+   "lng": 28.0667,
+   "parties": [
+    {
+     "code": "SS",
+     "name": "남수단",
+     "flag": "🇸🇸",
+     "lat": 8.1667,
+     "lng": 28.0667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "The New Arab",
+     "type": "Press",
+     "url": "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-922f2156",
    "date": "2026-12-22",
    "time": "",
    "category": "crisis",
@@ -25,11 +121,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "PE",
    "title": "페루 푸노주 산사태로 23명 사망",
-   "brief": "푸노주 산사태 발생",
+   "brief": "페루 산사태 발생",
    "place": "푸노주",
-   "summary": "페루 푸노주에서 산사태가 발생해 최소 23명이 사망하고 여러 명이 실종되었습니다.",
-   "details": "페루 푸노주에서 발생한 산사태로 인해 적어도 23명이 사망하고 여러 명이 실종 상태입니다. 이는 우앙카벨리카주에서 적어도 25명이 사망한 다른 토사 붕괴 사고가 발생한 지 닷새 만에 일어난 일입니다.",
-   "originalText": "At least 23 people are killed and several others are still missing following a landslide in Puno Department, Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
+   "summary": "페루 푸노주에서 산사태가 발생해 최소 23명이 숨지고 여러 명이 실종되었습니다.",
+   "details": "페루 푸노주에서 발생한 산사태로 인해 적어도 23명이 사망하고 여러 명이 실종되었습니다. 이는 우앙카벨리카주에서 적어도 25명이 사망한 또 다른 산사태가 발생한 지 5일 만에 일어난 사건입니다.",
+   "originalText": "At least 23 people are killed and several others are missing following a landslide in Puno Department, Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
    "impactScore": 82,
    "locationName": "푸노주",
    "lat": -15.07,
@@ -130,54 +226,6 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261222-70a076bc",
-   "date": "2026-12-22",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇸🇸"
-   ],
-   "countryCodes": [
-    "SS"
-   ],
-   "primaryCountry": "SS",
-   "title": "남수단 와랍주 충돌로 약 20명 사망",
-   "brief": "남수단 와랍주 충돌",
-   "place": "와랍주",
-   "summary": "남수단 와랍주에서 발생한 충돌로 약 20명이 사망했습니다.",
-   "details": "남수단의 와랍주에서 발생한 충돌로 약 20명이 사망했습니다.",
-   "originalText": "Around 20 people have been killed in clashes in South Sudan's Warrap state.",
-   "impactScore": 76,
-   "locationName": "와랍주",
-   "lat": 8.1667,
-   "lng": 28.0667,
-   "parties": [
-    {
-     "code": "SS",
-     "name": "남수단",
-     "flag": "🇸🇸",
-     "lat": 8.1667,
-     "lng": 28.0667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
-    },
-    {
-     "name": "The New Arab",
-     "type": "Press",
-     "url": "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"
     }
    ],
    "tags": [],
@@ -462,35 +510,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-7b805691",
+   "id": "wiki-20261222-c74e00fa",
    "date": "2026-12-22",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇳🇪"
+    "🇳🇬"
    ],
    "countryCodes": [
-    "NE"
+    "NG"
    ],
-   "primaryCountry": "NE",
-   "title": "니제르 틸라베리 사남 초소 피습으로 13명 사망",
-   "brief": "사남 초소 피습",
-   "place": "틸라베리",
-   "summary": "니제르 틸라베리의 사남에서 무장 괴한들의 공격으로 니제르 국가경비대원 13명이 사망하고 20명이 부상했습니다.",
-   "details": "신원 미상의 무장 괴한들이 틸라베리 사남에 있는 니제르 국가경비대 초소를 공격하여 13명의 대원이 사망하고 20명이 부상당했습니다.",
-   "originalText": "Unidentified armed men attack a Nigerien National Guard outpost in Sanam, Tillabéri, killing 13 members and wounding 20 others.",
+   "primaryCountry": "NG",
+   "title": "나이지리아 아다마와주 공습으로 반군 14명 사망",
+   "brief": "나이지리아 공습",
+   "place": "아다마와주",
+   "summary": "나이지리아군이 아다마와주에서 하딘 카이 대테러 작전의 일환으로 공습을 감행해 반군 14명이 사망했습니다.",
+   "details": "나이지리아의 하딘 카이 대테러 작전의 일환으로 나이지리아군이 아다마와주에서 공습을 실시하여 14명의 반군이 사망했습니다.",
+   "originalText": "Fourteen insurgents are killed in an airstrike in Adamawa State, Nigeria conducted by state forces as part of the Hadin Kai counterterrorism operation.",
    "impactScore": 72,
-   "locationName": "틸라베리",
-   "lat": 14.8333,
-   "lng": 3.9167,
+   "locationName": "아다마와주",
+   "lat": 9.3333,
+   "lng": 12.5,
    "parties": [
     {
-     "code": "NE",
-     "name": "니제르",
-     "flag": "🇳🇪",
-     "lat": 14.8333,
-     "lng": 3.9167
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 9.3333,
+     "lng": 12.5
     }
    ],
    "arcs": [],
@@ -501,9 +549,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
     },
     {
-     "name": "AP",
+     "name": "PunchNG",
      "type": "Press",
-     "url": "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03"
+     "url": "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/"
     }
    ],
    "tags": [],
@@ -552,6 +600,54 @@ window.LIVE_NEWS = {
      "name": "AA",
      "type": "Press",
      "url": "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261222-d249ffe0",
+   "date": "2026-12-22",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇱"
+   ],
+   "countryCodes": [
+    "ML"
+   ],
+   "primaryCountry": "ML",
+   "title": "말리 파나 인근 국도서 버스 화재… 18명 사망",
+   "brief": "말리 버스 화재 사고",
+   "place": "파나",
+   "summary": "말리의 국도에서 승객 버스가 화재를 일으켜 18명이 숨지고 22명이 부상당했습니다.",
+   "details": "말리 파나 인근 국도 제6호선을 달리던 승객 버스에 화재가 발생해 18명이 숨지고 22명이 부상했습니다.",
+   "originalText": "Eighteen people are killed and 22 others are injured after a passenger bus catches fire along National Route 6, near Fana, Mali.",
+   "impactScore": 68,
+   "locationName": "파나",
+   "lat": 12.7667,
+   "lng": -6.5667,
+   "parties": [
+    {
+     "code": "ML",
+     "name": "말리공화국",
+     "flag": "🇲🇱",
+     "lat": 12.7667,
+     "lng": -6.5667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
+    },
+    {
+     "name": "AMAP",
+     "type": "Press",
+     "url": "https://amap.ml/2026/12/22/dioila-18-morts-et-22-blesses-dans-un-accident-de-la-circulation-a-fana/"
     }
    ],
    "tags": [],
@@ -1230,6 +1326,54 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-82ec7a02",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "우크라이나, 비발디 작전으로 3개 마을 탈환",
+   "brief": "우크라이나 마을 탈환",
+   "place": "우크라이나",
+   "summary": "우크라이나가 비발디 작전을 통해 도네츠크와 루간스크에서 3개 마을과 100㎢의 영토를 탈환했다고 밝혔다.",
+   "details": "우크라이나는 비발디 작전의 5단계의 일환으로 도네츠크 인민공화국과 루간스크 인민공화국의 러시아 점령 지역에서 3개의 마을과 100제곱킬로미터의 영토를 탈환했다고 발표했다. 우크라이나는 또한 이번 작전으로 5,000명이 넘는 러시아군이 제거되었다고 주장했다.",
+   "originalText": "Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
+   "impactScore": 72,
+   "locationName": "우크라이나",
+   "lat": 48.14,
+   "lng": 37.74,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 48.14,
+     "lng": 37.74
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Kyiv Independent",
+     "type": "Press",
+     "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/"
     }
    ],
    "tags": [],
@@ -2710,7 +2854,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261220-4777f2fc",
+   "id": "wiki-20261220-0b1cd482",
    "date": "2026-12-20",
    "time": "",
    "category": "other",
@@ -2722,12 +2866,12 @@ window.LIVE_NEWS = {
     "JO"
    ],
    "primaryCountry": "JO",
-   "title": "요르단, 테러 범죄자 9명 사형 집행",
-   "brief": "테러범 9명 사형 집행",
+   "title": "요르단, 테러 혐의로 사형수 9명 처형",
+   "brief": "요르단 테러범 사형 집행",
    "place": "요르단",
-   "summary": "요르단이 테러 혐의로 유죄 판결을 받은 사형수 9명에 대한 형을 집행했습니다.",
-   "details": "요르단은 11월 암만 스리랑카의 재외공관 목록에서 보안관 1명을 살해한 흉기 난동범, 10월 10명을 살해한 Hamoud 교회 총기 난동범 3명, 2016년 10명을 살해한 카라크 공격범 2명을 포함하여 테러 범죄로 유죄 판결을 받은 수감자 9명을 처형했습니다.",
-   "originalText": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
+   "summary": "요르단이 암만 스리랑카 대사관 테러범 등 테러 혐의로 유죄 판결을 받은 사형수 9명을 처형했습니다.",
+   "details": "요르단은 테러 범죄로 유죄 판결을 받은 사형수 9명을 처형했다. 여기에는 11월 암만의 스리랑카의 재외공관 목록에서 보안관 1명을 살해한 흉기 난동범, 10월 하무드의 교회 총기 난동으로 10명을 살해한 범인 3명, 2016년 14명을 살해한 알아라크 공격의 범인 2명이 포함된다.",
+   "originalText": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
    "impactScore": 45,
    "locationName": "요르단",
    "lat": 31.9497,
