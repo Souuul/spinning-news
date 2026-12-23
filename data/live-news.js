@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-23T19:06:05+00:00",
+ "updatedAt": "2026-12-23T23:45:20+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,497 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261223-9be5c3ad",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇴🇲"
+   ],
+   "countryCodes": [
+    "OM"
+   ],
+   "primaryCountry": "OM",
+   "title": "호르무즈 해협 인근 기뢰 폭발로 유조선 4척 화재",
+   "brief": "유조선 기뢰 폭발 화재",
+   "place": "호르무즈 해협",
+   "summary": "이슬람 혁명 수비대 해군은 호르무즈 해협 근처에서 기뢰에 부딪힌 유조선 4척에 불이 탔다고 밝혔다.",
+   "details": "이슬람 혁명 수비대 해군은 호르무즈 해협 근처에서 유조선 4척이 기뢰와 충돌한 후 화재가 발생했다고 밝혔다.",
+   "originalText": "The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
+   "impactScore": 72,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
+   "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271828"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-31b59b08",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷",
+    "🇮🇶"
+   ],
+   "countryCodes": [
+    "IR",
+    "IQ"
+   ],
+   "primaryCountry": "IR",
+   "title": "이라크 바스라 인근 영해서 유조선 3척 피격",
+   "brief": "유조선 피격 사건",
+   "place": "이라크",
+   "summary": "이라크 바스라주 인근 영해에서 유조선 3척이 피격당했습니다. 바스라주 의회는 공격이 이라크 영토에서 비롯되지 않았다고 밝혔습니다.",
+   "details": "바스라 오일 터미널 인근의 이라크 영해에서 유조선 3척이 발사체 공격을 받았습니다. 바스라주는 이번 공격이 이라크 영토 내에서 시작되지 않았다고 보고했습니다.",
+   "originalText": "Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal. The Basra Provincial Council reports that the attacks did not originate in Iraqi territory.",
+   "impactScore": 72,
+   "locationName": "이라크",
+   "lat": 29.7833,
+   "lng": 48.8069,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 29.7833,
+     "lng": 48.8069
+    },
+    {
+     "code": "IQ",
+     "name": "이라크",
+     "flag": "🇮🇶",
+     "lat": 33.2421,
+     "lng": 43.6802
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261223-31b59b08",
+     "startLat": 33.2421,
+     "startLng": 43.6802,
+     "endLat": 29.7833,
+     "endLng": 48.8069,
+     "sourceName": "이라크",
+     "targetName": "이란",
+     "sourceFlag": "🇮🇶",
+     "targetFlag": "🇮🇷",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271730"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271904"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271402"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-90075195",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈 포격으로 민간인 5명 부상",
+   "brief": "타이즈 포격 부상",
+   "place": "타이즈",
+   "summary": "예멘 타이즈에서 발생한 포격으로 민간인 5명이 부상당했습니다.",
+   "details": "예멘의 타이즈에서 포격으로 인해 5명의 민간인이 부상을 입었습니다.",
+   "originalText": "Five civilians are injured by shelling in Taiz, Yemen.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271627"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-c7dc2bba",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디, 예멘 사나 등 156차례 공습 및 미사일 공격",
+   "brief": "사우디의 사나 공습",
+   "place": "사나",
+   "summary": "사우디 왕립 공군이 사나를 포함한 예멘에 156차례 공습과 미사일 공격을 감행해 수십 명의 사상자가 발생했습니다.",
+   "details": "최고 정치 위원회 대변인 야히야 사리에 따르면 사우디 왕립 공군은 지난 24시간 동안 사나를 포함해 156차례의 공습과 미사일 공격을 감행했으며, 이로 인해 수십 명의 사상자가 발생했습니다.",
+   "originalText": "Houthi-led government spokesman Yahya Saree says that Saudi warplanes have launched 156 airstrikes and missile attacks in the past 24 hours, including at Sanaa, causing \"dozens\" of casualties.",
+   "impactScore": 72,
+   "locationName": "사나",
+   "lat": 15.3483,
+   "lng": 44.2064,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.3483,
+     "lng": 44.2064
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5272045"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271944"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-ee1f2b2c",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "사우디, 리야드 향한 후티 드론 4대 요격",
+   "brief": "후티 드론 요격",
+   "place": "리야드",
+   "summary": "사우디아라비아가 리야드 주를 향해 발사된 후티의 드론 4대를 요격했습니다.",
+   "details": "사우디아라비아는 리야드 주를 향해 후티 반군이 발사한 드론 4대를 요격했습니다.",
+   "originalText": "Saudi Arabia intercepts four drones launched by the Houthis towards the Riyadh Governorate.",
+   "impactScore": 72,
+   "locationName": "리야드",
+   "lat": 24.6964,
+   "lng": 46.7786,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.6964,
+     "lng": 46.7786
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261223-ee1f2b2c",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 24.6964,
+     "endLng": 46.7786,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5272238"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-b70f2bf1",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 정부, 후티 조직원 649명 제거 발표",
+   "brief": "후티 사상자 발생",
+   "place": "예멘",
+   "summary": "예멘 정부는 최근 작전으로 후티 반군 649명이 제거되고 장비 116점이 파괴되었다고 밝혔습니다.",
+   "details": "예멘의 국제 승인 정부는 최근 작전에서 649명의 후티 반군이 제거되었고 116점의 장비가 파괴되었다고 밝혔습니다.",
+   "originalText": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations.",
+   "impactScore": 72,
+   "locationName": "예멘",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Middle East Eye",
+     "type": "Press",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-cb600d8d",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱",
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "IL",
+    "PS"
+   ],
+   "primaryCountry": "IL",
+   "title": "가자지구 이스라엘 공습으로 6명 사망",
+   "brief": "이스라엘 공습 사망",
+   "place": "가자지구",
+   "summary": "가자지구 보건부에 따르면 지난 24시간 동안 이스라엘의 공습으로 최소 6명의 팔레스타인인이 사망했습니다.",
+   "details": "가자지구 보건부에 따르면 지난 24시간 동안 이스라엘의 공습으로 최소 6명의 팔레스타인인이 사망했습니다.",
+   "originalText": "At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry.",
+   "impactScore": 72,
+   "locationName": "가자지구",
+   "lat": 31.3894,
+   "lng": 35.0509,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261223-cb600d8d",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271436"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-5c0ab49c",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇰",
+    "🇦🇫"
+   ],
+   "countryCodes": [
+    "PK",
+    "AF"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 아프간 공습으로 민간인 8명 사망",
+   "brief": "파키스탄 아프간 공습",
+   "place": "아프가니스탄",
+   "summary": "유엔에 따르면 파키스탄의 아프가니스탄 공습으로 민간인 8명이 숨지고 19명이 부상당했습니다.",
+   "details": "유엔에 따르면 파키스탄의 아프가니스탄 공습으로 최소 8명의 민간인이 사망하고 19명이 부상당했습니다. 파키스탄은 무장 세력을 겨냥했다고 밝혔으며, 아프간 탈레반 정부는 희생자의 대부분이 여성과 아동이라고 밝혔습니다.",
+   "originalText": "At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants. The Afghan Taliban government says that most of the victims were women and children.",
+   "impactScore": 72,
+   "locationName": "아프가니스탄",
+   "lat": 30.4125,
+   "lng": 69.3558,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 30.4125,
+     "lng": 69.3558
+    },
+    {
+     "code": "AF",
+     "name": "아프가니스탄",
+     "flag": "🇦🇫",
+     "lat": 33.9024,
+     "lng": 67.8432
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261223-5c0ab49c",
+     "startLat": 33.9024,
+     "startLng": 67.8432,
+     "endLat": 30.4125,
+     "endLng": 69.3558,
+     "sourceName": "아프가니스탄",
+     "targetName": "파키스탄",
+     "sourceFlag": "🇦🇫",
+     "targetFlag": "🇵🇰",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261223-b4bfba30",
    "date": "2026-12-23",
@@ -102,6 +593,140 @@ window.LIVE_NEWS = {
      "name": "Xinhua <small>in Chinese</small>",
      "type": "Press",
      "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-870052dd",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇰🇪"
+   ],
+   "countryCodes": [
+    "KE"
+   ],
+   "primaryCountry": "KE",
+   "title": "케냐, 신규 감염 없어 에볼라 청정국 선언",
+   "brief": "케냐 에볼라 청정국 선언",
+   "place": "케냐",
+   "summary": "케냐 보건부가 42일간 신규 감염이 발생하지 않아 에볼라 청정국을 선언했다.",
+   "details": "케냐 보건부는 42일 동안 새로운 감염이 발생하지 않음에 따라 국가의 에볼라 청정국을 선언했다.",
+   "originalText": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+   "impactScore": 68,
+   "locationName": "케냐",
+   "lat": 0.4146,
+   "lng": 37.8743,
+   "parties": [
+    {
+     "code": "KE",
+     "name": "케냐",
+     "flag": "🇰🇪",
+     "lat": 0.4146,
+     "lng": 37.8743
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "BBC",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
+    },
+    {
+     "name": "Deutsche Welle",
+     "type": "Press",
+     "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-dded2bf3",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "사우디, 예멘 정부에 5960만 달러 자금 지원",
+   "brief": "사우디, 예멘 정부에 자금 지원",
+   "place": "예멘",
+   "summary": "사우디아라비아가 예멘의 경제 안정과 개발을 위해 5960만 미국 달러를 지원했습니다.",
+   "details": "라샤드 알알리미 예멘 대통령에 따르면, 사우디아라비아는 예멘의 경제 안정과 개발, 그리고 국가 기관 강화를 위해 국제적으로 승인된 예멘 정부에 5960만 미국 달러(2억 2400만 사우디아라비아 리얄)의 자금을 지원합니다.",
+   "originalText": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+   "impactScore": 62,
+   "locationName": "예멘",
+   "lat": 24.2544,
+   "lng": 45.1495,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261223-dded2bf3",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 24.2544,
+     "endLng": 45.1495,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "경제 지원",
+     "relationType": "경제 지원"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Arabiya",
+     "type": "Press",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/uocksi?update=5271398"
     }
    ],
    "tags": [],
@@ -322,82 +947,6 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261222-0e5f0a7d",
-   "date": "2026-12-22",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "가자지구 이스라엘 공습으로 팔레스타인인 12명 사망",
-   "brief": "가자지구 공습 사망",
-   "place": "가자지구",
-   "summary": "이스라엘의 가자지구 공격으로 12명의 팔레스타인인이 숨졌습니다.",
-   "details": "가자 보건부는 지난 24시간 동안 이스라엘의 공격으로 가자지구에서 팔레스타인인 9명이 사망하고 32명이 부상했다고 밝혔으며, 가자에서는 드론이 발사한 미사일이 차량을 타격하여 팔레스타인인 3명이 사망했습니다.",
-   "originalText": "The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
-   "impactScore": 72,
-   "locationName": "가자지구",
-   "lat": 31.5075,
-   "lng": 34.4597,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.5075,
-     "lng": 34.4597
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261222-0e5f0a7d",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.5075,
-     "endLng": 34.4597,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_22"
-    },
-    {
-     "name": "AA",
-     "type": "Press",
-     "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
     }
    ],
    "tags": [],
