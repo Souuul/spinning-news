@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-24T06:19:53+00:00",
+ "updatedAt": "2026-12-24T14:54:41+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,125 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261224-156c391a",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 장례식장 자폭 테러로 79명 사상",
+   "brief": "장례식장 자폭 테러 발생",
+   "place": "파키스탄",
+   "summary": "파키스탄 카이베르파크툰크와주의 장례식장에서 자폭 테러가 발생해 27명이 숨지고 52명이 다쳤다.",
+   "details": "파키스탄 카이베르파크툰크와주 캄바르 켈의 한 장례식장에서 자폭 테러범이 자폭하여 27명이 사망하고 52명이 부상당했다.",
+   "originalText": "A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
+   "impactScore": 72,
+   "locationName": "파키스탄",
+   "lat": 34,
+   "lng": 71.32,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 34,
+     "lng": 71.32
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-d925d901",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇯🇵",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "JP",
+    "CN"
+   ],
+   "primaryCountry": "JP",
+   "title": "일본 도쿄 재판소, 중국대사관 침입 전 군인에 유죄",
+   "brief": "주도쿄 중국대사관 침입",
+   "place": "도쿄도",
+   "summary": "일본 도쿄 지방재판소가 중국대사관에 불법 침입해 외교관들을 협박한 전 군인에게 징역 18개월에 집행유예 4년을 선고했다.",
+   "details": "일본의 도쿄 지방재판소는 도쿄도의 중국대사관에 불법으로 침입하여 외교관들을 협박한 전직 육군 장교에게 징역 18개월에 4년간의 집행유예를 선고했다.",
+   "originalText": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
+   "impactScore": 45,
+   "locationName": "도쿄도",
+   "lat": 35.675,
+   "lng": 139.7531,
+   "parties": [
+    {
+     "code": "JP",
+     "name": "일본",
+     "flag": "🇯🇵",
+     "lat": 35.675,
+     "lng": 139.7531
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261224-d925d901",
+     "startLat": 36.8706,
+     "startLng": 104.3508,
+     "endLat": 35.675,
+     "endLng": 139.7531,
+     "sourceName": "중국",
+     "targetName": "일본",
+     "sourceFlag": "🇨🇳",
+     "targetFlag": "🇯🇵",
+     "label": "외교 갈등",
+     "relationType": "외교 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261224-83e29405",
    "date": "2026-12-24",
@@ -636,6 +755,54 @@ window.LIVE_NEWS = {
      "name": "Xinhua <small>in Chinese</small>",
      "type": "Press",
      "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-fd2f3e7e",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇾"
+   ],
+   "countryCodes": [
+    "MY"
+   ],
+   "primaryCountry": "MY",
+   "title": "싱가포르 버스 사고로 20명 부상",
+   "brief": "싱가포르 버스 사고",
+   "place": "싱가포르",
+   "summary": "싱가포르에서 폭주하는 버스로 인해 45대 이상의 차량이 파손되고 20명 이상이 부상당했습니다.",
+   "details": "싱가포르의 Central Expressway와 Bukit Timah Expressway 전역에서 폭주하는 버스와 연루된 교통사고로 최소 45대의 차량이 파손되고 최소 20명의 부상자가 발생했습니다. 사고를 낸 버스 운전자는 약 2시간 뒤 경찰에 의해 사살되었습니다.",
+   "originalText": "A road accident involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
+   "impactScore": 68,
+   "locationName": "싱가포르",
+   "lat": 1.34,
+   "lng": 103.86,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 1.34,
+     "lng": 103.86
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "The Straits Times",
+     "type": "Press",
+     "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
     }
    ],
    "tags": [],
@@ -1914,7 +2081,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261222-a120bb5b",
+   "id": "wiki-20261222-24fc0d53",
    "date": "2026-12-22",
    "time": "",
    "category": "other",
@@ -1926,12 +2093,12 @@ window.LIVE_NEWS = {
     "TH"
    ],
    "primaryCountry": "TH",
-   "title": "태국 파타야 법원, 일가족 등 살해범 종신형 선고",
-   "brief": "파타야 법원 종신형 선고",
+   "title": "파타야 법원, 일가족 등 5명 살해범 2명에 사형 선고",
+   "brief": "태국 살해범 사형 선고",
    "place": "파타야",
-   "summary": "태국 파타야 지방법원은 촌부리주에서 태국인 일가족 3명과 러시아인 남매 2명을 살해한 타이인 남성 2명에게 종신형을 선고했다.",
-   "details": "태국 파타야의 지방법원은 7월 촌부리주에서 타이인 일가족 3명과 러시아인 남매 2명을 살해한 혐의로 타이인 남성 2명에게 종신형을 선고했다.",
-   "originalText": "The provincial court in Pattaya, Thailand, sentences two Thai men to life in prison for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
+   "summary": "태국 파타야 지방법원이 7월 촌부리주에서 5명을 살해한 타이인 남성 2명에게 사형을 선고했습니다.",
+   "details": "태국 파타야의 지방법원은 7월 촌부리주에서 타이인 일가족 3명과 러시아인 남매 2명을 살해한 타이인 남성 2명에게 사형을 선고했다.",
+   "originalText": "The provincial court in Pattaya, Thailand, sentences two Thai men to death for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
    "impactScore": 45,
    "locationName": "파타야",
    "lat": 12.9357,
