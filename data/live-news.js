@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-23T23:45:20+00:00",
+ "updatedAt": "2026-12-24T06:19:53+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261224-83e29405",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "홍콩 종심법원, 민주주의 인사 11명 상고 허가",
+   "brief": "민주 인사 상고 허가",
+   "place": "홍콩",
+   "summary": "홍콩 종심법원이 2020년 비공식 경선 관련 2024년 유죄 판결에 대해 11명의 상고를 허가했다.",
+   "details": "홍콩 종심법원은 2020년 비공식 예비선거 연루와 관련해 2024년 국가정권전복 공모 혐의로 유죄 판결을 받은 11명의 친민주주의 활동가들에게 상고를 허가했다.",
+   "originalText": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an unofficial primary election in 2020.",
+   "impactScore": 45,
+   "locationName": "홍콩",
+   "lat": 22.3,
+   "lng": 114.2,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 22.3,
+     "lng": 114.2
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261223-9be5c3ad",
    "date": "2026-12-23",
@@ -124,17 +172,60 @@ window.LIVE_NEWS = {
     {
      "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://aje.news/uocksi?update=5271730"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://aje.news/uocksi?update=5271904"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
      "url": "https://aje.news/uocksi?update=5271402"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-d46a79aa",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 정부",
+   "brief": "후티 649명 제거",
+   "place": "타이즈",
+   "summary": "예멘 정부는 최근 작전으로 후티 반군 649명이 제거되고 장비 116개가 파괴되었다고 밝혔습니다.",
+   "details": "예멘의 국제 승인 정부는 예멘 전역의 최근 작전을 통해 649명의 후티 반군이 제거되었고 116점의 장비가 파괴되었으며, 그중 다수는 타이즈에서 발생했다고 밝혔습니다.",
+   "originalText": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations across Yemen, the majority of which were in Taiz.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Arab News",
+     "type": "Press",
+     "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
+    },
+    {
+     "name": "Middle East Eye",
+     "type": "Press",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
     }
    ],
    "tags": [],
@@ -156,20 +247,20 @@ window.LIVE_NEWS = {
    "title": "예멘 타이즈 포격으로 민간인 5명 부상",
    "brief": "타이즈 포격 부상",
    "place": "타이즈",
-   "summary": "예멘 타이즈에서 발생한 포격으로 민간인 5명이 부상당했습니다.",
-   "details": "예멘의 타이즈에서 포격으로 인해 5명의 민간인이 부상을 입었습니다.",
+   "summary": "예멘 타이즈에서 발생한 포격으로 민간인 5명이 부상을 입었다.",
+   "details": "예멘 타이즈에서 포격으로 인해 민간인 5명이 부상을 입는 사건이 발생했다.",
    "originalText": "Five civilians are injured by shelling in Taiz, Yemen.",
    "impactScore": 72,
    "locationName": "타이즈",
-   "lat": 15.793,
-   "lng": 47.8567,
+   "lat": 13.58,
+   "lng": 44.02,
    "parties": [
     {
      "code": "YE",
      "name": "예멘",
      "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
+     "lat": 13.58,
+     "lng": 44.02
     }
    ],
    "arcs": [],
@@ -313,54 +404,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261223-b70f2bf1",
-   "date": "2026-12-23",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "예멘 정부, 후티 조직원 649명 제거 발표",
-   "brief": "후티 사상자 발생",
-   "place": "예멘",
-   "summary": "예멘 정부는 최근 작전으로 후티 반군 649명이 제거되고 장비 116점이 파괴되었다고 밝혔습니다.",
-   "details": "예멘의 국제 승인 정부는 최근 작전에서 649명의 후티 반군이 제거되었고 116점의 장비가 파괴되었다고 밝혔습니다.",
-   "originalText": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations.",
-   "impactScore": 72,
-   "locationName": "예멘",
-   "lat": 15.793,
-   "lng": 47.8567,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
-    },
-    {
-     "name": "Middle East Eye",
-     "type": "Press",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261223-cb600d8d",
    "date": "2026-12-23",
    "time": "",
@@ -446,11 +489,11 @@ window.LIVE_NEWS = {
     "AF"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 아프간 공습으로 민간인 8명 사망",
-   "brief": "파키스탄 아프간 공습",
+   "title": "파키스탄 공습으로 아프간 민간인 사상자 발생",
+   "brief": "파키스탄 공습 사상자",
    "place": "아프가니스탄",
-   "summary": "유엔에 따르면 파키스탄의 아프가니스탄 공습으로 민간인 8명이 숨지고 19명이 부상당했습니다.",
-   "details": "유엔에 따르면 파키스탄의 아프가니스탄 공습으로 최소 8명의 민간인이 사망하고 19명이 부상당했습니다. 파키스탄은 무장 세력을 겨냥했다고 밝혔으며, 아프간 탈레반 정부는 희생자의 대부분이 여성과 아동이라고 밝혔습니다.",
+   "summary": "유엔에 따르면 파키스탄의 아프가니스탄 공습으로 민간인 8명 이상이 사망하고 19명이 부상당했습니다.",
+   "details": "유엔에 따르면 아프가니스탄에서 파키스탄의 공습으로 적어도 8명의 민간인이 사망하고 19명이 부상당했으며, 파키스탄은 무장 세력을 겨냥했다고 밝혔습니다. 아프간 탈레반 정부는 희생자의 대부분이 여성과 아동이라고 밝혔습니다.",
    "originalText": "At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants. The Afghan Taliban government says that most of the victims were women and children.",
    "impactScore": 72,
    "locationName": "아프가니스탄",
@@ -638,12 +681,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
     },
     {
-     "name": "BBC",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
-    },
-    {
-     "name": "Deutsche Welle",
+     "name": "DW",
      "type": "Press",
      "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
     },
@@ -651,6 +689,102 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-39c4ee24",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇱"
+   ],
+   "countryCodes": [
+    "CL"
+   ],
+   "primaryCountry": "CL",
+   "title": "칠레 광업부, 로스 브론세스 광장 폐쇄 유지 명령",
+   "brief": "로스 브론세스 광산 폐쇄",
+   "place": "산티아고",
+   "summary": "칠레 광업부는 마포초강 지류 오염을 유발한 로스 브론세스 광산에 대해 안전 요건 충족까지 폐쇄 유지를 명령했다.",
+   "details": "칠레 광업부는 산티아고의 식수를 오염시킨 마포초강 지류로의 반복적인 산성 용액 유출에 따라 네 가지 안전 요건을 준수할 때까지 로스 브론세스 광산의 폐쇄를 유지하도록 명령했다.",
+   "originalText": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the Mapocho River, contaminating Santiago's drinking water.",
+   "impactScore": 68,
+   "locationName": "산티아고",
+   "lat": -33.145,
+   "lng": -70.2711,
+   "parties": [
+    {
+     "code": "CL",
+     "name": "칠레",
+     "flag": "🇨🇱",
+     "lat": -33.145,
+     "lng": -70.2711
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-538ec9bc",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇬🇾"
+   ],
+   "countryCodes": [
+    "GY"
+   ],
+   "primaryCountry": "GY",
+   "title": "가이아나의 캐서린 폴라드, 유엔 사무총장 권한대행 취임",
+   "brief": "유엔 사무총장 대행 취임",
+   "place": "유엔",
+   "summary": "가이아나의 캐서린 폴라드가 2개월 임기의 유엔 사무총장 권한대행으로 취임했다.",
+   "details": "가이아나의 캐서린 폴라드가 2개월 임기의 유엔 사무총장 권한대행으로 취임했다.",
+   "originalText": "Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General.",
+   "impactScore": 62,
+   "locationName": "유엔",
+   "lat": 4.8176,
+   "lng": -58.9748,
+   "parties": [
+    {
+     "code": "GY",
+     "name": "가이아나",
+     "flag": "🇬🇾",
+     "lat": 4.8176,
+     "lng": -58.9748
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Euronews",
+     "type": "Press",
+     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
     }
    ],
    "tags": [],
@@ -775,6 +909,125 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-56730072",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 항소법원, 아티쿠 아부바카르 후보 지명 무효 판결 유지",
+   "brief": "대선 후보 지명 무효",
+   "place": "나이지리아",
+   "summary": "나이지리아 항소법원이 당 지도부 분쟁으로 아티쿠 아부바카르의 2027년 대선 후보 지명을 무효화한 판결을 유지했습니다.",
+   "details": "나이지리아 항소법원은 당 지도부 분쟁을 이유로 2027년 대통령 선거에서 아프리카 민주콩그레스가 전 부통령 아티쿠 아부바카르의 지명을 무효화한 판결을 지지합니다. 당은 그가 여전히 후보라고 주장합니다.",
+   "originalText": "The Nigerian Court of Appeal upholds a ruling invalidating the African Democratic Congress's nomination of former vice president Atiku Abubakar for the 2027 presidential election over a party leadership dispute. The party maintains that he remains its candidate.",
+   "impactScore": 62,
+   "locationName": "나이지리아",
+   "lat": 9.0533,
+   "lng": 8.6344,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 9.0533,
+     "lng": 8.6344
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-285b77db",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇺🇸",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "US",
+    "CN"
+   ],
+   "primaryCountry": "US",
+   "title": "미-중, 부산 협정에 따라 무역 휴전 6개월 연장",
+   "brief": "무역 휴전 6개월 연장",
+   "place": "부산",
+   "summary": "도널드 트럼프 미국 대통령은 중국과 미국이 부산 협정에 따른 무역 휴전을 6개월 연장하기로 합의했다고 밝혔습니다.",
+   "details": "미국의 도널드 트럼프 대통령은 중국과 미국이 부산 협정에 따라 무역 휴전을 6개월 연장하기로 합의하여 2027년 7월 10일까지 기존 관세율을 유지한다고 발표했습니다.",
+   "originalText": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
+   "impactScore": 58,
+   "locationName": "부산",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261223-285b77db",
+     "startLat": 36.8706,
+     "startLng": 104.3508,
+     "endLat": 37.2345,
+     "endLng": -95.8259,
+     "sourceName": "중국",
+     "targetName": "미국",
+     "sourceFlag": "🇨🇳",
+     "targetFlag": "🇺🇸",
+     "label": "무역 협상",
+     "relationType": "무역 협상"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
     }
    ],
    "tags": [],
@@ -5152,1200 +5405,6 @@ window.LIVE_NEWS = {
      "name": "The Guardian",
      "type": "Press",
      "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-1be9d180",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇴🇲",
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "OM",
-    "IR"
-   ],
-   "primaryCountry": "OM",
-   "title": "이란, 호르무즈 해협 유조선 8척 이상 공격",
-   "brief": "유조선 공격",
-   "place": "호르무즈 해협",
-   "summary": "이란이 지난 24시간 동안 호르무즈 해협을 통과하던 유조선 최소 8척을 공격했습니다.",
-   "details": "이란은 지난 24시간 동안 호르무즈 해협을 통과하는 유조선 최소 8척을 공격했으며, 이는 전쟁 발발 이후 단일 기준 최다 기록입니다.",
-   "originalText": "Iran attacks at least eight tankers transiting the Strait of Hormuz in the past 24 hours, the most in a single day since the start of the war.",
-   "impactScore": 72,
-   "locationName": "호르무즈 해협",
-   "lat": 26.6,
-   "lng": 56.5,
-   "parties": [
-    {
-     "code": "OM",
-     "name": "오만",
-     "flag": "🇴🇲",
-     "lat": 26.6,
-     "lng": 56.5
-    },
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261217-1be9d180",
-     "startLat": 32.3956,
-     "startLng": 53.7129,
-     "endLat": 26.6,
-     "endLng": 56.5,
-     "sourceName": "이란",
-     "targetName": "오만",
-     "sourceFlag": "🇮🇷",
-     "targetFlag": "🇴🇲",
-     "label": "군사 공격",
-     "relationType": "군사 공격"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "Al Jazeera and AFP",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-a1e05464",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "예멘 타이즈에서 아덴 정부 규탄 시위 개최",
-   "brief": "타이즈 주민 시위",
-   "place": "타이즈",
-   "summary": "예멘 타이즈 주민들이 후티의 도시 포위망을 해제하지 못한 아덴 정부에 항의하는 시위를 벌였다.",
-   "details": "예멘 타이즈의 주민들이 후티의 도시 포위망을 깨뜨리지 못한 아덴 정부의 무능에 항의하며 시위를 개최했다.",
-   "originalText": "Protests are held by residents in Taiz, Yemen, against the Aden government's failure to break the siege of the city by the Houthis.",
-   "impactScore": 72,
-   "locationName": "타이즈",
-   "lat": 13.58,
-   "lng": 44.02,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 13.58,
-     "lng": 44.02
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "The National",
-     "type": "Press",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-8c70a8a0",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇩🇯"
-   ],
-   "countryCodes": [
-    "DJ"
-   ],
-   "primaryCountry": "DJ",
-   "title": "지부티 유조선 피습 후 실종자 수색",
-   "brief": "유조선 피습 실종자 수색",
-   "place": "지부티",
-   "summary": "유조선 라일락호 피습으로 7명이 실종되어 지부티와 프랑스군이 수색 작전을 벌이고 있습니다.",
-   "details": "지부티의 이스마일 오마르 겔레 대통령은 전날 유조선 라일락호에 대한 공격 이후 7명이 실종되었다고 발표했으며, 해군과 해경이 국내 프랑스군의 지원을 받아 탐색 구조 작전을 벌이고 있다고 밝혔다.",
-   "originalText": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that the navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
-   "impactScore": 72,
-   "locationName": "지부티",
-   "lat": 11.8133,
-   "lng": 42.4898,
-   "parties": [
-    {
-     "code": "DJ",
-     "name": "지부티",
-     "flag": "🇩🇯",
-     "lat": 11.8133,
-     "lng": 42.4898
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-9924e522",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 샤리아트푸르구 충돌로 30여 명 부상",
-   "brief": "샤리아트푸르구 충돌",
-   "place": "자지라",
-   "summary": "방글라데시 샤리아트푸르구에서 아와미 연맹 지지자들이 보안군과 충돌해 총상 환자 7명을 포함해 최소 30명이 부상당했습니다.",
-   "details": "방글라데시 샤리아트푸르구의 Zajira Upazila에서 아와미 연맹 지지자들이 경찰서를 향해 행진하던 중 보안군과 충돌하여 총상 환자 7명을 포함해 최소 30명이 부상당했습니다. 이 과정에서 총격전과 100발이 넘는 사제 폭탄 폭발이 있었습니다.",
-   "originalText": "At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur District, Bangladesh, amid exchanges of gunfire and more than 100 crude bomb explosions.",
-   "impactScore": 72,
-   "locationName": "자지라",
-   "lat": 23.35,
-   "lng": 90.3333,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.35,
-     "lng": 90.3333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "National Herald",
-     "type": "Press",
-     "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-549d6f82",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇴"
-   ],
-   "countryCodes": [
-    "CO"
-   ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 바예델카우카주 군 초소 드론 공격",
-   "brief": "드론 공격으로 사상자 발생",
-   "place": "바예델카우카주",
-   "summary": "콜롬비아 바예델카우카주의 군 초소가 드론 공격을 받아 군인 1명이 숨지고 3명이 부상했습니다.",
-   "details": "콜롬비아 바예델카우카주의 한 군 초소에 대한 드론 공격으로 군인 1명이 사망하고 3명이 부상당했습니다.",
-   "originalText": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, kills one soldier and wounds three.",
-   "impactScore": 72,
-   "locationName": "바예델카우카주",
-   "lat": 3.585,
-   "lng": -76.4958,
-   "parties": [
-    {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 3.585,
-     "lng": -76.4958
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "Semana {{small|in Spanish}}",
-     "type": "Press",
-     "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-53462376",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇲🇱",
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "ML",
-    "CN"
-   ],
-   "primaryCountry": "ML",
-   "title": "말리군, 납치된 중국인 광산 노동자 18명 구조",
-   "brief": "중국인 노동자 18명 구조",
-   "place": "부구니",
-   "summary": "말리 군경이 부구니 지역에서 무장단체에 납치된 중국인 광산 노동자 18명을 구조했다고 밝혔습니다.",
-   "details": "말리 군 당국은 부구니 지역의 중국계 광산 두 곳에서 신원 미상의 무장단체에 의해 납치되었던 중국인 광산 노동자 18명을 구조했다고 발표했습니다.",
-   "originalText": "The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region.",
-   "impactScore": 72,
-   "locationName": "부구니",
-   "lat": 11.4167,
-   "lng": -7.4833,
-   "parties": [
-    {
-     "code": "ML",
-     "name": "말리공화국",
-     "flag": "🇲🇱",
-     "lat": 11.4167,
-     "lng": -7.4833
-    },
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 36.8706,
-     "lng": 104.3508
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261217-53462376",
-     "startLat": 36.8706,
-     "startLng": 104.3508,
-     "endLat": 11.4167,
-     "endLng": -7.4833,
-     "sourceName": "중국",
-     "targetName": "말리공화국",
-     "sourceFlag": "🇨🇳",
-     "targetFlag": "🇲🇱",
-     "label": "인질 구조",
-     "relationType": "인질 구조"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-4a67c8aa",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇪"
-   ],
-   "countryCodes": [
-    "PE"
-   ],
-   "primaryCountry": "PE",
-   "title": "페루 우앙카벨리카주 폭우 산사태로 19명 사망",
-   "brief": "페루 산사태 사망",
-   "place": "우앙카벨리카주",
-   "summary": "페루 우앙카벨리카주에서 폭우로 인한 산사태가 발생해 어린이 8명을 포함해 19명이 사망하고 12명이 부상했습니다.",
-   "details": "페루의 우앙카벨리카주에서 폭우로 인한 산사태가 발생하여 어린이를 포함해 8명이 사망하고, 총 19명이 숨졌으며 12명이 부상했습니다.",
-   "originalText": "Nineteen people are killed, including eight children, and 12 more injured during a landslide caused by heavy rain in Huancavelica, Peru.",
-   "impactScore": 68,
-   "locationName": "우앙카벨리카주",
-   "lat": -13.02,
-   "lng": -75.09,
-   "parties": [
-    {
-     "code": "PE",
-     "name": "페루",
-     "flag": "🇵🇪",
-     "lat": -13.02,
-     "lng": -75.09
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-261e9934",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 아산솔 탄광 폭발 사고 사망자 33명으로 증가",
-   "brief": "탄광 폭발 사망자 증가",
-   "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 한 탄광에서 추가로 15구의 시신이 발견되어 일요일 폭발 사고의 사망자가 33명으로 늘어났다.",
-   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 한 탄광 내부에서 15구의 시신을 추가로 수색해 찾아냈으며, 이로 인해 일요일 발생한 폭발 사고의 사망자 수는 33명으로 늘어났다.",
-   "originalText": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
-   "impactScore": 68,
-   "locationName": "아산솔",
-   "lat": 23.68,
-   "lng": 86.99,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.68,
-     "lng": 86.99
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-833f47d2",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "PS"
-   ],
-   "primaryCountry": "PS",
-   "title": "가자지구 겨울 폭풍으로 18명 사망",
-   "brief": "가자지구 폭풍 피해",
-   "place": "가자지구",
-   "summary": "가자지구에서 겨울 폭풍으로 인한 홍수로 팔레스타인인 최소 18명이 사망하고 난민 텐트 16만여 개가 파손되었습니다.",
-   "details": "가자지구에서 겨울 폭풍으로 발생한 홍수로 인해 최소 18명의 팔레스타인인이 사망하고 16만 개가 넘는 난민 텐트가 파손되었습니다.",
-   "originalText": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
-   "impactScore": 68,
-   "locationName": "가자지구",
-   "lat": 31.943,
-   "lng": 35.2365,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AA",
-     "type": "Press",
-     "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-b9e07439",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇲🇿"
-   ],
-   "countryCodes": [
-    "MZ"
-   ],
-   "primaryCountry": "MZ",
-   "title": "모잠비크 콜레라 확산으로 150명 입원",
-   "brief": "모잠비크 콜레라 발병",
-   "place": "모잠비크",
-   "summary": "모잠비크에서 콜레라가 발생하여 약 150명이 병원에 입원했습니다.",
-   "details": "모잠비크에서 콜레라 발병이 보고된 후 약 150명이 병원에 입원했습니다.",
-   "originalText": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
-   "impactScore": 68,
-   "locationName": "모잠비크",
-   "lat": -18.5296,
-   "lng": 35.4775,
-   "parties": [
-    {
-     "code": "MZ",
-     "name": "모잠비크",
-     "flag": "🇲🇿",
-     "lat": -18.5296,
-     "lng": 35.4775
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-1958687c",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇨🇺",
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "CU",
-    "US"
-   ],
-   "primaryCountry": "CU",
-   "title": "쿠바 지도부, 미국에 망명 지원 요청",
-   "brief": "쿠바 지도부 미국 망명 요청",
-   "place": "쿠바",
-   "summary": "경제 위기와 미국의 침공 위협 속에서 일부 쿠바 지도부가 미국에 출국 지원을 요청했습니다.",
-   "details": "미국 연방정부 관리에 따르면, 계속되는 봉쇄, 심화되는 경제 위기, 전국적인 정전, 그리고 미국 정부의 군사 침공 위협 속에서 일부 쿠바 지도부가 미국 측에 쿠바를 떠나는 것을 도와달라고 요청했습니다.",
-   "originalText": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
-   "impactScore": 62,
-   "locationName": "쿠바",
-   "lat": 21.522,
-   "lng": -79.5765,
-   "parties": [
-    {
-     "code": "CU",
-     "name": "쿠바",
-     "flag": "🇨🇺",
-     "lat": 21.522,
-     "lng": -79.5765
-    },
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261217-1958687c",
-     "startLat": 37.2345,
-     "startLng": -95.8259,
-     "endLat": 21.522,
-     "endLng": -79.5765,
-     "sourceName": "미국",
-     "targetName": "쿠바",
-     "sourceFlag": "🇺🇸",
-     "targetFlag": "🇨🇺",
-     "label": "미국-쿠바 관계",
-     "relationType": "미국-쿠바 관계"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-e3435756",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇬🇧"
-   ],
-   "countryCodes": [
-    "GB"
-   ],
-   "primaryCountry": "GB",
-   "title": "영국 총리 앤디 버넘, 상원 폐지 및 선출직 원로원 제안",
-   "brief": "상원 개편안 발표",
-   "place": "영국",
-   "summary": "영국 총리 앤디 버넘이 700년 역사의 비선출 영국 상원을 선출직 원로원으로 교체하는 안을 발표했습니다.",
-   "details": "영국 총리 앤디 버넘이 700년 된 비선출 영국 상원을 선출직 원로원으로 교체하는 제안을 발표했습니다.",
-   "originalText": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
-   "impactScore": 62,
-   "locationName": "영국",
-   "lat": 51.4988,
-   "lng": -0.1249,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 51.4988,
-     "lng": -0.1249
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-8a940d02",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 상원, 사라 두테르테 부통령 탄핵",
-   "brief": "사라 두테르테 탄핵",
-   "place": "필리핀",
-   "summary": "필리핀 상원이 사라 두테르테 부통령을 탄핵하여 직위에서 해임하고 공직 진출을 영구 박탈했다.",
-   "details": "필리핀 상원은 찬성 15표, 반대 4표, 기권 1표로 사라 두테르테 부통령에 대해 공신력 배신 및 헌법 유죄 위반 혐의로 유죄를 선고하고, 직위에서 해임하며 공직 취임을 영구적으로 금지했습니다.",
-   "originalText": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
-   "impactScore": 62,
-   "locationName": "필리핀",
-   "lat": 15.521,
-   "lng": 122.0325,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 15.521,
-     "lng": 122.0325
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
-    },
-    {
-     "name": "Rappler",
-     "type": "Press",
-     "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-6646f10e",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇪🇸"
-   ],
-   "countryCodes": [
-    "ES"
-   ],
-   "primaryCountry": "ES",
-   "title": "지브롤터 첫 여성 수석장관 탄생",
-   "brief": "첫 여성 수석장관 취임",
-   "place": "지브롤터",
-   "summary": "파비안 피카르도의 사임에 따라 젬마 아리아스바스케스가 지브롤터의 첫 여성 수석장관이 되었습니다.",
-   "details": "파비안 피카르도의 사임 이후 젬마 아리아스바스케스가 지브롤터의 첫 여성 수석장관이 되었습니다.",
-   "originalText": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
-   "impactScore": 62,
-   "locationName": "지브롤터",
-   "lat": 36.14,
-   "lng": -5.35,
-   "parties": [
-    {
-     "code": "ES",
-     "name": "스페인",
-     "flag": "🇪🇸",
-     "lat": 36.14,
-     "lng": -5.35
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "Euronews",
-     "type": "Press",
-     "url": "https://www.euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-8b48a3ab",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇰🇷"
-   ],
-   "countryCodes": [
-    "KR"
-   ],
-   "primaryCountry": "KR",
-   "title": "아시아나항공, 마지막 운항 후 대한항공과 합병",
-   "brief": "아시아나항공 합병",
-   "place": "한국",
-   "summary": "아시아나항공이 마지막 운항을 마친 뒤 대한항공과 합병합니다.",
-   "details": "한국의 아시아나항공이 마지막 비행을 마친 후 대한항공과 합병한다.",
-   "originalText": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
-   "impactScore": 58,
-   "locationName": "한국",
-   "lat": 36.5011,
-   "lng": 127.7929,
-   "parties": [
-    {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 36.5011,
-     "lng": 127.7929
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "NHK",
-     "type": "Press",
-     "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
-    },
-    {
-     "name": "Yonhap",
-     "type": "Press",
-     "url": "https://en.yna.co.kr/view/AEN20261216002551320"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-e92bd684",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇮🇪",
-    "🇬🇧"
-   ],
-   "countryCodes": [
-    "IE",
-    "GB"
-   ],
-   "primaryCountry": "IE",
-   "title": "파운드랜드, 마지막 거래로 폐쇄 위기 모면",
-   "brief": "파운드랜드 폐쇄 위기 모면",
-   "place": "영국",
-   "summary": "영국과 아일랜드의 파운드랜드가 마지막 극적 거래로 전면 폐쇄와 1만 500개의 일자리 소실 위기를 모면했습니다.",
-   "details": "영국과 아일랜드의 파운드랜드가 마지막 극적 거래로 전면 폐쇄와 1만 500개의 일자리 소실 위기를 모면했습니다.",
-   "originalText": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
-   "impactScore": 58,
-   "locationName": "영국",
-   "lat": 53,
-   "lng": -8,
-   "parties": [
-    {
-     "code": "IE",
-     "name": "아일랜드",
-     "flag": "🇮🇪",
-     "lat": 53,
-     "lng": -8
-    },
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 54.2975,
-     "lng": -2.2342
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261217-e92bd684",
-     "startLat": 54.2975,
-     "startLng": -2.2342,
-     "endLat": 53,
-     "endLng": -8,
-     "sourceName": "영국",
-     "targetName": "아일랜드",
-     "sourceFlag": "🇬🇧",
-     "targetFlag": "🇮🇪",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-a36d4785",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇳🇬"
-   ],
-   "countryCodes": [
-    "NG"
-   ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 전력망 붕괴로 전국적 대정전 발생",
-   "brief": "전국적 대정전 발생",
-   "place": "나이지리아",
-   "summary": "나이지리아의 국가 전력망이 실패하면서 전국에 걸쳐 대규모 정전이 발생했습니다.",
-   "details": "나이지리아는 국가 전력망의 실패로 인해 전국에 걸쳐 주요하고 광범위한 정전 사태를 겪었습니다.",
-   "originalText": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
-   "impactScore": 58,
-   "locationName": "나이지리아",
-   "lat": 9.0533,
-   "lng": 8.6344,
-   "parties": [
-    {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 9.0533,
-     "lng": 8.6344
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-edbec3a8",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇬🇧",
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "GB",
-    "IR"
-   ],
-   "primaryCountry": "GB",
-   "title": "영국 법원, 이슬람 혁명 수비대 도운 이란 간첩 2명 실형 선고",
-   "brief": "이란 간첩 2명 실형 선고",
-   "place": "런던",
-   "summary": "영국 울리치 형사법원이 이란 국제방송 기자들을 감시한 이란인 2명에게 각각 징역 4년과 9년을 선고했습니다.",
-   "details": "영국의 울리치 형사법원은 이슬람 혁명 수비대를 돕기 위해 런던에서 Iran International 기자들을 감시한 혐의로 유죄 판결을 받은 두 명의 이란 남성에게 각각 징역 4년과 9년을 선고했다.",
-   "originalText": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
-   "impactScore": 45,
-   "locationName": "런던",
-   "lat": 51.4967,
-   "lng": 0.09,
-   "parties": [
-    {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 51.4967,
-     "lng": 0.09
-    },
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261217-edbec3a8",
-     "startLat": 32.3956,
-     "startLng": 53.7129,
-     "endLat": 51.4967,
-     "endLng": 0.09,
-     "sourceName": "이란",
-     "targetName": "영국",
-     "sourceFlag": "🇮🇷",
-     "targetFlag": "🇬🇧",
-     "label": "영국-이란 관계",
-     "relationType": "영국-이란 관계"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-f8c42f59",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미 의회, 트럼프의 법안 거부권 무력화",
-   "brief": "거부권 무력화 투표",
-   "place": "미국",
-   "summary": "미국 의회가 도널드 트럼프 대통령의 엡스타인 파일 투명성법 2 거부권을 무력화하는 투표를 진행했다.",
-   "details": "미국 의회가 도널드 트럼프 대통령의 엡스타인 파일 투명성법 2 거부권을 무력화하기 위한 투표를 가결했다.",
-   "originalText": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 38.8897,
-   "lng": -77.0089,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8897,
-     "lng": -77.0089
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-160b9a06",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇶",
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IQ",
-    "IR"
-   ],
-   "primaryCountry": "IQ",
-   "title": "이라크 대테러부대, 바그다드 창고서 드론 181대 압수",
-   "brief": "드론 압수",
-   "place": "바그다드",
-   "summary": "이라크 대테러부대가 바그다드의 한 창고에서 친이란 민병대 단속 중 드론 181대 등 군사 장비를 압수했다.",
-   "details": "이라크 대테러부대가 카타이브 헤즈볼라 및 기타 이란 지원을 받는 이라크 민병대에 대한 단속 중에 바그다드의 한 창고에서 181대의 드론과 기타 군사 장비를 압수했다.",
-   "originalText": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias.",
-   "impactScore": 45,
-   "locationName": "바그다드",
-   "lat": 33.3153,
-   "lng": 44.3661,
-   "parties": [
-    {
-     "code": "IQ",
-     "name": "이라크",
-     "flag": "🇮🇶",
-     "lat": 33.3153,
-     "lng": 44.3661
-    },
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261217-160b9a06",
-     "startLat": 32.3956,
-     "startLng": 53.7129,
-     "endLat": 33.3153,
-     "endLng": 44.3661,
-     "sourceName": "이란",
-     "targetName": "이라크",
-     "sourceFlag": "🇮🇷",
-     "targetFlag": "🇮🇶",
-     "label": "민병대 단속",
-     "relationType": "민병대 단속"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "AFP via Iran International",
-     "type": "Press",
-     "url": "https://www.iranintl.com/en/202612178860"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261217-32f8bfb9",
-   "date": "2026-12-17",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇲🇾",
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "MY",
-    "PH"
-   ],
-   "primaryCountry": "MY",
-   "title": "말레이시아 법원, 필리핀인 7명에 징역 15년 선고",
-   "brief": "필리핀인 7명 징역형",
-   "place": "라하드 다투",
-   "summary": "말레이시아 사바주 라하드 다투 법원은 총기 및 이민법 위반 혐의로 필리핀인 7명에게 각각 징역 15년을 선고했다.",
-   "details": "말레이시아 사바주 라하드 다투의 세션스 법원은 총기, 탄약, 이민법 위반 혐의를 인정한 경찰관 2명을 포함한 필리핀인 7명에게 각각 징역 15년을 선고했다. 이들은 12월 8일 필리핀 타위타위주의 시탕카이에서 팡리마 수갈라로 이동하던 중 라하드 다투 지구의 한 마을 인근 해상에서 보트가 차단된 이후 구금되어 있었다.",
-   "originalText": "A Sessions Court in Lahad Datu, Sabah, Malaysia, sentences seven Filipinos, including two policemen, to 15 years in prison each after pleading guilty to firearms, ammunition, and immigration offenses. They have been detained since their boat was intercepted off a village in the Lahad Datu District on December 8 while reportedly travelling from Sitangkai to Panglima Sugala in Tawi-Tawi, Philippines.",
-   "impactScore": 45,
-   "locationName": "라하드 다투",
-   "lat": 5.03,
-   "lng": 118.34,
-   "parties": [
-    {
-     "code": "MY",
-     "name": "말레이시아",
-     "flag": "🇲🇾",
-     "lat": 5.03,
-     "lng": 118.34
-    },
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 15.521,
-     "lng": 122.0325
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261217-32f8bfb9",
-     "startLat": 15.521,
-     "startLng": 122.0325,
-     "endLat": 5.03,
-     "endLng": 118.34,
-     "sourceName": "필리핀",
-     "targetName": "말레이시아",
-     "sourceFlag": "🇵🇭",
-     "targetFlag": "🇲🇾",
-     "label": "사법 처리",
-     "relationType": "사법 처리"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_17"
-    },
-    {
-     "name": "The Manila Times",
-     "type": "Press",
-     "url": "https://www.manilatimes.net/2026/12/19/regions/7-filipinos-sentenced-to-15-years-in-sabah/2494445/"
-    },
-    {
-     "name": "New Straits Times",
-     "type": "Press",
-     "url": "https://www.nst.com.my/amp/news/regional/2026/12/1601131/updated-seven-filipinos-jailed-illegal-entry-sabah-five-given-rotan"
     }
    ],
    "tags": [],
