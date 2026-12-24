@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-24T14:54:41+00:00",
+ "updatedAt": "2026-12-24T20:42:16+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,102 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261224-c3b20ca4",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇴🇲"
+   ],
+   "countryCodes": [
+    "OM"
+   ],
+   "primaryCountry": "OM",
+   "title": "이란 해군, 호르무즈 해협서 미 해군 무인정 파괴",
+   "brief": "미 해군 무인정 파괴",
+   "place": "호르무즈 해협",
+   "summary": "이슬람 혁명 수비대 해군은 호르무즈 해협에서 미국 해군의 무인 수상함을 파괴했다고 밝혔다.",
+   "details": "이슬람 혁명 수비대 해군은 호르무즈 해협에서 미국 해군의 자율형 무인 수상함을 파괴했다고 밝혔다.",
+   "originalText": "The Islamic Revolutionary Guard Corps Navy says it destroyed a United States Navy autonomous unmanned surface vessel in the Strait of Hormuz.",
+   "impactScore": 72,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
+   "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Asharq al-Awsat",
+     "type": "Press",
+     "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-c55cb409",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "후티, 타이즈 진격 시도… 교전으로 117명 사망",
+   "brief": "타이즈 공방전",
+   "place": "타이즈",
+   "summary": "후티가 타이즈 진격을 시도하여 예멘 정부군과 후티 대원 등 최소 117명이 사망했습니다.",
+   "details": "후티가 타이즈 인근 최고점을 점령한 뒤 타이즈를 습격하려 시도하면서, 예멘의 국제적으로 승인된 정부군 최소 25명과 후티 대원 92명이 사망했습니다. 후티 대원 사망자의 대부분은 사우디아라비아 주도 연합군의 공습으로 발생했습니다.",
+   "originalText": "The Houthis attempt to storm Taiz after capturing the highest point near the city, resulting in the deaths of at least 25 troops of Yemen's internationally-recognized government and 92 Houthi fighters, the latter mostly from Saudi-led coalition airstrikes.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Times of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261224-156c391a",
    "date": "2026-12-24",
@@ -24,14 +120,14 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 장례식장 자폭 테러로 79명 사상",
-   "brief": "장례식장 자폭 테러 발생",
-   "place": "파키스탄",
-   "summary": "파키스탄 카이베르파크툰크와주의 장례식장에서 자폭 테러가 발생해 27명이 숨지고 52명이 다쳤다.",
-   "details": "파키스탄 카이베르파크툰크와주 캄바르 켈의 한 장례식장에서 자폭 테러범이 자폭하여 27명이 사망하고 52명이 부상당했다.",
+   "title": "파키스탄 장례식장 자살폭탄 테러로 79명 사상",
+   "brief": "파키스탄 장례식장 테러",
+   "place": "캄바르 헬",
+   "summary": "파키스탄 카이베르파크툰크와주의 캄바르 헬에서 자살폭탄 테러가 발생해 27명이 사망하고 52명이 부상했습니다.",
+   "details": "파키스탄 카이베르파크툰크와주 캄바르 헬의 장례식장에서 자살폭탄 테러범이 자폭하여 27명이 사망하고 52명이 부상했습니다.",
    "originalText": "A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
    "impactScore": 72,
-   "locationName": "파키스탄",
+   "locationName": "캄바르 헬",
    "lat": 34,
    "lng": 71.32,
    "parties": [
@@ -60,6 +156,102 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261224-4418fc73",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇾"
+   ],
+   "countryCodes": [
+    "SY"
+   ],
+   "primaryCountry": "SY",
+   "title": "시리아 다마스쿠스 차량 폭탄 테러",
+   "brief": "차량 폭탄 테러",
+   "place": "메제",
+   "summary": "시리아 다마스쿠스의 메제에서 차량 폭탄 테러로 최소 3명이 사망하고 7명이 부상했습니다.",
+   "details": "시리아 다마스쿠스 메제에서 발생한 차량 폭탄 테러로 적어도 3명이 사망하고 다른 7명이 부상당했습니다.",
+   "originalText": "At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
+   "impactScore": 72,
+   "locationName": "메제",
+   "lat": 33.5031,
+   "lng": 36.2583,
+   "parties": [
+    {
+     "code": "SY",
+     "name": "시리아",
+     "flag": "🇸🇾",
+     "lat": 33.5031,
+     "lng": 36.2583
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-472bad86",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 킨샤사 홍수로 115명 사망",
+   "brief": "킨샤사 홍수 사망",
+   "place": "킨샤사",
+   "summary": "콩고민주공화국 킨샤사에서 발생한 홍수로 사망자가 115명으로 늘었고 12명이 실종되었습니다.",
+   "details": "최근 콩고민주공화국 킨샤사 전역에서 발생한 심각한 홍수로 인한 사망자 수가 115명으로 증가했으며, 12명이 실종된 것으로 보고되었습니다.",
+   "originalText": "The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing.",
+   "impactScore": 68,
+   "locationName": "킨샤사",
+   "lat": -4.3219,
+   "lng": 15.3119,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.3219,
+     "lng": 15.3119
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261224-d925d901",
    "date": "2026-12-24",
    "time": "",
@@ -74,11 +266,11 @@ window.LIVE_NEWS = {
     "CN"
    ],
    "primaryCountry": "JP",
-   "title": "일본 도쿄 재판소, 중국대사관 침입 전 군인에 유죄",
-   "brief": "주도쿄 중국대사관 침입",
+   "title": "중국 대사관 무단 침입 전직 군인 유죄",
+   "brief": "중국 대사관 침입 유죄",
    "place": "도쿄도",
-   "summary": "일본 도쿄 지방재판소가 중국대사관에 불법 침입해 외교관들을 협박한 전 군인에게 징역 18개월에 집행유예 4년을 선고했다.",
-   "details": "일본의 도쿄 지방재판소는 도쿄도의 중국대사관에 불법으로 침입하여 외교관들을 협박한 전직 육군 장교에게 징역 18개월에 4년간의 집행유예를 선고했다.",
+   "summary": "일본 도쿄 지방재판소가 중국 대사관에 무단 침입해 외교관을 협박한 전직 군인에게 징역 1년 6개월에 집행유예 4년을 선고했다.",
+   "details": "일본의 도쿄 지방재판소는 도쿄에 있는 중국 대사관에 불법으로 침입해 외교관들을 위협한 전직 육군 장교에게 징역 18개월에 4년간 집행유예를 선고했다.",
    "originalText": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
    "impactScore": 45,
    "locationName": "도쿄도",
@@ -131,6 +323,102 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261224-35ea29fb",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 치나쿠리 탄광 폭발 사고 관련 임원 2명 추가 체포",
+   "brief": "탄광 폭발 임원 체포",
+   "place": "서벵골주",
+   "summary": "인도 서벵골주 치나쿠리 탄광 폭발 사고와 관련해 경찰이 임원 2명을 추가로 체포했습니다.",
+   "details": "인도 경찰은 서벵골주 쿨티의 치나쿠리 탄광에서 42명 이상의 근로자를 숨지게 한 12월 13일 폭발 사고와 관련해 Innovative Mining Projects의 임원 2명을 체포했으며, 이로써 총 체포 인원은 10명이 되었습니다.",
+   "originalText": "Indian police arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri coal mine in Kulti, West Bengal, which killed at least 42 workers, bringing total arrests to ten.",
+   "impactScore": 45,
+   "locationName": "서벵골주",
+   "lat": 23.73,
+   "lng": 86.85,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 23.73,
+     "lng": 86.85
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "AFP via RNZ",
+     "type": "Press",
+     "url": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-4c9aa030",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇳🇱"
+   ],
+   "countryCodes": [
+    "NL"
+   ],
+   "primaryCountry": "NL",
+   "title": "네덜란드 법원, 메타 스마트안경 판매 금지",
+   "brief": "메타 스마트안경 판매 금지",
+   "place": "암스테르담",
+   "summary": "네덜란드 암스테르담 지방법원은 프라이버시 우려로 메타 스마트안경 판매와 AI 모델 학습용 녹음 사용을 금지했습니다.",
+   "details": "네덜란드 암스테르담의 지방법원은 프라이버시 우려를 이유로 네덜란드 내에서 메타 스마트안경의 판매를 금지하고, 인공지능 모델 학습에 네덜란드 거주자의 녹음 파일을 사용하는 것을 금지했습니다.",
+   "originalText": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence models.",
+   "impactScore": 45,
+   "locationName": "암스테르담",
+   "lat": 52.3728,
+   "lng": 4.8936,
+   "parties": [
+    {
+     "code": "NL",
+     "name": "네덜란드",
+     "flag": "🇳🇱",
+     "lat": 52.3728,
+     "lng": 4.8936
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261224-83e29405",
    "date": "2026-12-24",
    "time": "",
@@ -173,6 +461,54 @@ window.LIVE_NEWS = {
      "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-68d71da7",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇲🇾"
+   ],
+   "countryCodes": [
+    "MY"
+   ],
+   "primaryCountry": "MY",
+   "title": "싱가포르 NHG Health 고객 정보 유출",
+   "brief": "고객 정보 유출",
+   "place": "싱가포르",
+   "summary": "싱가포르에서 NHG Health 고객 110만 명의 개인정보가 무단으로 유출되었습니다.",
+   "details": "싱가포르에서 NHG Health 고객 110만 명의 개인정보가 무단으로 액세스되었으며, 이름, 연락처 세부 정보, 주민등록증 번호 등이 포함되었습니다.",
+   "originalText": "In Singapore, the personal information of 1.1 million NHG Health customers was accessed without authorisation, including their names, contact details, and National Registration Identity Card numbers.",
+   "impactScore": 45,
+   "locationName": "싱가포르",
+   "lat": 1.2833,
+   "lng": 103.8333,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 1.2833,
+     "lng": 103.8333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "CNA",
+     "type": "Press",
+     "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
     }
    ],
    "tags": [],
@@ -713,55 +1049,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261223-ca52bc2e",
-   "date": "2026-12-23",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "중국 산시성 신장현 화학공장 폭발",
-   "brief": "화학공장 폭발 사고",
-   "place": "신장현",
-   "summary": "중국 산시성 신장현의 한 화학공장에서 폭발이 발생해 최소 2명이 사망했습니다.",
-   "details": "중국 산시성 신장현에 위치한 한 화학공장에서 폭발 사고가 발생해 적어도 2명이 숨졌습니다.",
-   "originalText": "At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China.",
-   "impactScore": 68,
-   "locationName": "신장현",
-   "lat": 35.6164,
-   "lng": 111.225,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 35.6164,
-     "lng": 111.225
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
-    },
-    {
-     "name": "Xinhua <small>in Chinese</small>",
-     "type": "Press",
-     "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261223-fd2f3e7e",
+   "id": "wiki-20261223-ea6921f8",
    "date": "2026-12-23",
    "time": "",
    "category": "crisis",
@@ -773,12 +1061,12 @@ window.LIVE_NEWS = {
     "MY"
    ],
    "primaryCountry": "MY",
-   "title": "싱가포르 버스 사고로 20명 부상",
-   "brief": "싱가포르 버스 사고",
+   "title": "싱가포르 버스 돌진 사고로 21명 부상",
+   "brief": "싱가포르 버스 돌진",
    "place": "싱가포르",
-   "summary": "싱가포르에서 폭주하는 버스로 인해 45대 이상의 차량이 파손되고 20명 이상이 부상당했습니다.",
-   "details": "싱가포르의 Central Expressway와 Bukit Timah Expressway 전역에서 폭주하는 버스와 연루된 교통사고로 최소 45대의 차량이 파손되고 최소 20명의 부상자가 발생했습니다. 사고를 낸 버스 운전자는 약 2시간 뒤 경찰에 의해 사살되었습니다.",
-   "originalText": "A road accident involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
+   "summary": "싱가포르에서 폭주하는 버스의 돌진으로 차량 45대가 파손되고 21명이 부상당했습니다.",
+   "details": "싱가포르의 Central Expressway와 Bukit Timah Expressway 전역에서 폭주 버스와 연관된 차량 돌진 공격으로 최소 45대의 차량이 파손되고 21명의 부상자가 발생했습니다. 이번 충돌과 관련된 버스 운전사는 약 2시간 뒤 경찰에 의해 사살되었습니다.",
+   "originalText": "A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
    "impactScore": 68,
    "locationName": "싱가포르",
    "lat": 1.34,
@@ -803,6 +1091,102 @@ window.LIVE_NEWS = {
      "name": "The Straits Times",
      "type": "Press",
      "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-ea346905",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 헬기 추락 사고",
+   "brief": "콩고민주공화국 헬기 추락",
+   "place": "Inoni Falaise",
+   "summary": "콩고민주공화국 이노니 팔레즈 인근에서 헬기가 추락해 3명이 숨지고 여러 명이 중상을 입었다.",
+   "details": "콩고민주공화국의 Inoni Falaise 인근에서 헬기가 추락하여 3명이 사망하고 여러 명이 심각한 부상을 입었다.",
+   "originalText": "Three people are killed and several others are seriously injured when a helicopter crashes near Inoni Falaise, Democratic Republic of the Congo.",
+   "impactScore": 68,
+   "locationName": "Inoni Falaise",
+   "lat": -4.0006,
+   "lng": 21.6782,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.0006,
+     "lng": 21.6782
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261224/d00086806a5445a99a83320bd7f7fba0/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-977beb68",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "중국 산시성 화학공장 폭발로 사상자 발생",
+   "brief": "화학공장 폭발",
+   "place": "신장현",
+   "summary": "중국 산시성 신장현의 한 화학공장에서 대규모 폭발이 발생해 최소 2명이 사망하고 1명이 부상당했으며 5명이 실종되었습니다.",
+   "details": "중국 산시성 신장현에 위치한 한 화학공장에서 대규모 폭발이 일어나 최소 2명이 사망하고, 다른 1명이 부상당했으며, 5명이 실종된 것으로 보고되었습니다.",
+   "originalText": "At least two people are killed, another is injured and five are reported missing in a massive explosion at a chemical plant in Xinjiang County, Shanxi, China.",
+   "impactScore": 68,
+   "locationName": "신장현",
+   "lat": 35.6164,
+   "lng": 111.225,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 35.6164,
+     "lng": 111.225
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/china-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca"
     }
    ],
    "tags": [],
@@ -2588,6 +2972,54 @@ window.LIVE_NEWS = {
      "name": "MEO",
      "type": "Press",
      "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261221-b3972024",
+   "date": "2026-12-21",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇫"
+   ],
+   "countryCodes": [
+    "BF"
+   ],
+   "primaryCountry": "BF",
+   "title": "부르키나파소 동부 무장세력 공격으로 30여 명 사망",
+   "brief": "부르키나파소 피습",
+   "place": "부르키나파소",
+   "summary": "부르키나파소 동부에서 미상의 무장세력 공격으로 어린이를 포함해 최소 30명의 민간인이 사망했습니다.",
+   "details": "부르키나파소 동부 지역에서 정체불명의 무장세력의 공격으로 어린이를 포함해 최소 30명의 민간인이 사망했습니다.",
+   "originalText": "At least 30 civilians, including children, are killed in an attack by unidentified gunmen in eastern Burkina Faso.",
+   "impactScore": 72,
+   "locationName": "부르키나파소",
+   "lat": 12.3635,
+   "lng": -1.6467,
+   "parties": [
+    {
+     "code": "BF",
+     "name": "부르키나파소",
+     "flag": "🇧🇫",
+     "lat": 12.3635,
+     "lng": -1.6467
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261224/a8f8f97ca33f4bb4a4a1a6b2529fca4d/c.html"
     }
    ],
    "tags": [],
