@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-25T16:40:10+00:00",
+ "updatedAt": "2026-12-25T21:58:57+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -60,6 +60,107 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261225-134cf8aa",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇪🇹"
+   ],
+   "countryCodes": [
+    "ET"
+   ],
+   "primaryCountry": "ET",
+   "title": "수단군, 에티오피아 국경 넘은 신속지원군 격퇴",
+   "brief": "수단군, 국경 침공 격퇴",
+   "place": "에티오피아",
+   "summary": "수단군은 에티오피아에서 국경을 넘어온 신속지원군의 공격을 격퇴하고 수십 명의 사상자를 냈다고 주장했다.",
+   "details": "수단군은 에티오피아로부터의 Rapid Support Forces의 국경을 넘은 공격을 격퇴했으며 수십 명의 무장대원을 사살하고 부상을 입혔다고 주장했다.",
+   "originalText": "The Sudanese People's Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
+   "impactScore": 72,
+   "locationName": "에티오피아",
+   "lat": 9.1907,
+   "lng": 40.3718,
+   "parties": [
+    {
+     "code": "ET",
+     "name": "에티오피아",
+     "flag": "🇪🇹",
+     "lat": 9.1907,
+     "lng": 40.3718
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-fa6fe29c",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 모스크 재개 갈등으로 1명 사망",
+   "brief": "모스크 재개 갈등 충돌",
+   "place": "치타공구",
+   "summary": "방글라데시 치타공구에서 모스크 재개방을 둘러싼 충돌로 방글라데시 민족주의당 지역 지도자가 사망하고 50여 명이 부상당했습니다.",
+   "details": "방글라데시 치타공구 파틱차리 우파질라에서 모스크 재개방을 둘러싼 충돌로 방글라데시 민족주의당 지역 지도자가 사망하고 Sarowar Alamgir 국회의원, Upazila Nirbahi Officer, 경찰 7명을 포함한 50여 명이 부상당했으며, 당국은 144조를 발령했습니다.",
+   "originalText": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, Bangladesh, leading authorities to impose Section 144.",
+   "impactScore": 72,
+   "locationName": "치타공구",
+   "lat": 22.684,
+   "lng": 91.7893,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 22.684,
+     "lng": 91.7893
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/bnp-leader-killed-ctg-2-mp-among-over-50-hurt-fatikchhari-mosque-clash-section-144"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261225-08480438",
    "date": "2026-12-25",
    "time": "",
@@ -108,7 +209,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-d83ec2cb",
+   "id": "wiki-20261225-6f8ee6b9",
    "date": "2026-12-25",
    "time": "",
    "category": "crisis",
@@ -120,12 +221,12 @@ window.LIVE_NEWS = {
     "NG"
    ],
    "primaryCountry": "NG",
-   "title": "나이지리아 칼라바르서 압사 사고로 19명 사망",
+   "title": "나이지리아 칼라바르 압사 사고로 19명 사망",
    "brief": "칼라바르 압사 사고",
    "place": "칼라바르",
-   "summary": "나이지리아 칼라바르에서 쌀 배포 관련 허위 정보로 인해 압사 사고가 발생해 19명이 사망하고 12명이 다쳤습니다.",
-   "details": "나이지리아 칼라바르에서 쌀 배포에 관한 잘못된 정보가 퍼진 가운데 군중 압사 사고가 발생하여 19명이 숨지고 12명이 부상을 입었습니다.",
-   "originalText": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid an erroneous information circulated about a rice distribution.",
+   "summary": "나이지리아 칼라바르에서 쌀 배급 관련 오보로 인파가 몰려 압사 사고가 발생해 19명이 사망하고 12명이 부상했습니다.",
+   "details": "나이지리아 칼라바르에서 쌀 배급에 관한 잘못된 정보가 퍼진 가운데 군중 압사 사고가 발생하여 19명이 숨지고 12명이 다쳤습니다.",
+   "originalText": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid erroneous information circulated about a rice distribution.",
    "impactScore": 68,
    "locationName": "칼라바르",
    "lat": 4.9767,
@@ -409,13 +510,13 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "PK",
    "title": "파키스탄 장례식 자살폭탄 테러로 27명 사망",
-   "brief": "파키스탄 테러",
-   "place": "파키스탄",
-   "summary": "파키스탄 카이베르파크툰크와주 캄바르 켈의 장례식장에서 자살폭탄 테러가 발생해 27명이 사망했다.",
-   "details": "파키스탄 카이베르파크툰크와주 캄바르 켈의 한 장례식장에서 신원 미상의 자살폭탄 테러범이 자폭하여 27명이 사망하고 여러 명이 부상을 입었다.",
+   "brief": "파키스탄 장례식 테러",
+   "place": "카이베르파크툰크와주",
+   "summary": "파키스탄 카이베르파크툰크와주 캄바르 헬의 장례식장에서 자살폭탄 테러가 발생해 27명이 숨지고 여러 명이 다쳤다.",
+   "details": "파키스탄 카이베르파크툰크와주 캄바르 헬의 한 장례식장에서 신원 미상의 자살폭탄 테러범이 자폭하여 27명이 사망하고 여러 명이 부상을 입었다.",
    "originalText": "An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.",
    "impactScore": 72,
-   "locationName": "파키스탄",
+   "locationName": "카이베르파크툰크와주",
    "lat": 34,
    "lng": 71.32,
    "parties": [
@@ -486,6 +587,59 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-f288c30b",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 바르구나 충돌로 100여 명 부상",
+   "brief": "바르구나 충돌",
+   "place": "바르구나",
+   "summary": "방글라데시 바르구나에서 정당 지지자와 경찰 간 충돌로 경찰관 17명을 포함해 100여 명이 부상당했습니다.",
+   "details": "방글라데시 바르구나에서 아와미 연맹과 방글라데시 민족주의당 지지자들, 그리고 경찰 간의 충돌 중에 적어도 17명의 경찰관을 포함하여 100명이 넘는 사람이 부상당했습니다. 이 과정에서 100개 이상의 사제 폭탄이 폭발하고 지역 방글라데시 민족주의당 사무실이 방화로 불탔습니다.",
+   "originalText": "Over 100 people, including at least 17 police officers, are injured during clashes between Awami League and Bangladesh Nationalist Party supporters, and police in Barguna, Bangladesh, during which over 100 crude bombs are detonated and a district BNP office is set on fire.",
+   "impactScore": 72,
+   "locationName": "바르구나",
+   "lat": 22.15,
+   "lng": 90.1267,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 22.15,
+     "lng": 90.1267
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "New Age",
+     "type": "Press",
+     "url": "https://www.newagebd.net/post/law-order/328395/17-cops-among-over-100-hurt-as-al-police-bnp-clash-in-barguna"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-clash-bnp-police-barguna-bnp-office-set-fire-4368631"
     }
    ],
    "tags": [],
@@ -1402,11 +1556,11 @@ window.LIVE_NEWS = {
     "MY"
    ],
    "primaryCountry": "MY",
-   "title": "싱가포르 버스 돌진 사고로 21명 부상",
+   "title": "싱가포르 버스 돌진 참사로 21명 부상",
    "brief": "싱가포르 버스 돌진",
    "place": "싱가포르",
-   "summary": "싱가포르에서 폭주하는 버스의 돌진으로 차량 45대가 파손되고 21명이 부상당했습니다.",
-   "details": "싱가포르의 Central Expressway와 Bukit Timah Expressway 전역에서 폭주 버스와 연관된 차량 돌진 공격으로 최소 45대의 차량이 파손되고 21명의 부상자가 발생했습니다. 이번 충돌과 관련된 버스 운전사는 약 2시간 뒤 경찰에 의해 사살되었습니다.",
+   "summary": "싱가포르 고속도로에서 폭주한 버스로 45대가 파손되고 21명이 부상당했습니다.",
+   "details": "싱가포르의 Central Expressway와 Bukit Timah Expressway 전역에서 폭주 버스와 연관된 차량 돌진 공격으로 최소 45대의 차량이 파손되고 21명의 부상자가 발생했습니다. 사건 관련 버스 운전사는 약 2시간 뒤 경찰에 의해 사살되었습니다.",
    "originalText": "A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
    "impactScore": 68,
    "locationName": "싱가포르",
