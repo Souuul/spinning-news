@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-25T09:09:13+00:00",
+ "updatedAt": "2026-12-25T16:40:10+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261225-7a5a9d73",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디 연합군 공습으로 예멘 항구서 2명 사망",
+   "brief": "사우디 연합군 예멘 항구 공습",
+   "place": "예멘",
+   "summary": "사우디 주도 연합군의 공습이 예멘의 항구를 타격하여 2명이 사망하고 10명이 부상당했습니다.",
+   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역에 있는 한 항구에서 연료를 하역하던 선박을 타격하여, 2명이 사망하고 10명이 부상당했습니다.",
+   "originalText": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring 10.",
+   "impactScore": 72,
+   "locationName": "예멘",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "The New Arab",
+     "type": "Press",
+     "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261225-08480438",
    "date": "2026-12-25",
@@ -28,7 +76,7 @@ window.LIVE_NEWS = {
    "brief": "뉴질랜드 산불 비상사태",
    "place": "크라이스트처치",
    "summary": "뉴질랜드 크라이스트처치와 셀윈구에 산불로 비상사태가 선포되었습니다.",
-   "details": "산불이 웨스트 멜턴 마을을 위협하고 2,300헥타르를 태우며 주택들을 파괴함에 따라 뉴질랜드의 크라이스트처치와 인접한 셀윈구에 비상사태가 선포되었습니다.",
+   "details": "뉴질랜드의 크라이스트처치와 인접한 셀윈구에 산불이 웨스트 멜턴 마을을 위협하며 2,300헥타르를 태우고 주택들을 파괴함에 따라 비상사태가 선포되었습니다.",
    "originalText": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.",
    "impactScore": 68,
    "locationName": "크라이스트처치",
@@ -54,6 +102,150 @@ window.LIVE_NEWS = {
      "name": "One News New Zealand",
      "type": "Press",
      "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-d83ec2cb",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 칼라바르서 압사 사고로 19명 사망",
+   "brief": "칼라바르 압사 사고",
+   "place": "칼라바르",
+   "summary": "나이지리아 칼라바르에서 쌀 배포 관련 허위 정보로 인해 압사 사고가 발생해 19명이 사망하고 12명이 다쳤습니다.",
+   "details": "나이지리아 칼라바르에서 쌀 배포에 관한 잘못된 정보가 퍼진 가운데 군중 압사 사고가 발생하여 19명이 숨지고 12명이 부상을 입었습니다.",
+   "originalText": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid an erroneous information circulated about a rice distribution.",
+   "impactScore": 68,
+   "locationName": "칼라바르",
+   "lat": 4.9767,
+   "lng": 8.3383,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 4.9767,
+     "lng": 8.3383
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-70b2c834",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇬"
+   ],
+   "countryCodes": [
+    "EG"
+   ],
+   "primaryCountry": "EG",
+   "title": "이집트 아시우트 주거용 건물 붕괴",
+   "brief": "건물 붕괴로 사상자 발생",
+   "place": "아시우트",
+   "summary": "이집트 아시우트에서 주거용 건물이 붕괴하여 2명이 사망하고 6명이 부상했습니다.",
+   "details": "이집트 아시우트에서 주거용 건물이 붕괴하여 2명이 사망하고 6명이 부상했습니다.",
+   "originalText": "A residential building collapses in Asyut, Egypt, killing two people and wounding six more.",
+   "impactScore": 68,
+   "locationName": "아시우트",
+   "lat": 27.1833,
+   "lng": 31.1667,
+   "parties": [
+    {
+     "code": "EG",
+     "name": "이집트",
+     "flag": "🇪🇬",
+     "lat": 27.1833,
+     "lng": 31.1667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-a042b46d",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 킨샤사 홍수로 115명 사망",
+   "brief": "킨샤사 홍수 사망",
+   "place": "킨샤사",
+   "summary": "콩고민주공화국 킨샤사에서 발생한 홍수로 115명이 사망하고 12명이 실종되었습니다.",
+   "details": "콩고민주공화국 킨샤사 전역에서 최근 발생한 대규모 홍수로 인한 사망자 수가 115명으로 늘어났으며 12명이 실종되었습니다.",
+   "originalText": "The toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115 people killed and 12 others are missing.",
+   "impactScore": 90,
+   "locationName": "킨샤사",
+   "lat": -4.3219,
+   "lng": 15.3119,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.3219,
+     "lng": 15.3119
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
     }
    ],
    "tags": [],
@@ -124,7 +316,7 @@ window.LIVE_NEWS = {
    "brief": "이라크 공습 사망",
    "place": "주르프알사카르",
    "summary": "이라크 주르프알사카르에서 카타이브 헤즈볼라 대원을 겨냥한 공습으로 5명이 사망했습니다.",
-   "details": "이라크 주르프알사카르에서 카타이브 헤즈볼라 무장 세력을 겨냥한 차량 두 대에 대한 공습으로 5명이 사망했습니다.",
+   "details": "이라크 주르프알사카르에서 카타이브 헤즈볼라 무장 세력을 겨냥한 두 대의 차량에 대한 공습으로 5명이 사망했습니다.",
    "originalText": "Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq.",
    "impactScore": 72,
    "locationName": "주르프알사카르",
@@ -204,7 +396,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261224-156c391a",
+   "id": "wiki-20261224-cb0d7ace",
    "date": "2026-12-24",
    "time": "",
    "category": "conflict",
@@ -216,14 +408,14 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "PK",
-   "title": "파키스탄 장례식장 자살폭탄 테러로 79명 사상",
-   "brief": "파키스탄 장례식장 테러",
-   "place": "캄바르 헬",
-   "summary": "파키스탄 카이베르파크툰크와주의 캄바르 헬에서 자살폭탄 테러가 발생해 27명이 사망하고 52명이 부상했습니다.",
-   "details": "파키스탄 카이베르파크툰크와주 캄바르 헬의 장례식장에서 자살폭탄 테러범이 자폭하여 27명이 사망하고 52명이 부상했습니다.",
-   "originalText": "A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
+   "title": "파키스탄 장례식 자살폭탄 테러로 27명 사망",
+   "brief": "파키스탄 테러",
+   "place": "파키스탄",
+   "summary": "파키스탄 카이베르파크툰크와주 캄바르 켈의 장례식장에서 자살폭탄 테러가 발생해 27명이 사망했다.",
+   "details": "파키스탄 카이베르파크툰크와주 캄바르 켈의 한 장례식장에서 신원 미상의 자살폭탄 테러범이 자폭하여 27명이 사망하고 여러 명이 부상을 입었다.",
+   "originalText": "An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.",
    "impactScore": 72,
-   "locationName": "캄바르 헬",
+   "locationName": "파키스탄",
    "lat": 34,
    "lng": 71.32,
    "parties": [
@@ -252,7 +444,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261224-4418fc73",
+   "id": "wiki-20261224-f1dfb1fd",
    "date": "2026-12-24",
    "time": "",
    "category": "conflict",
@@ -264,14 +456,14 @@ window.LIVE_NEWS = {
     "SY"
    ],
    "primaryCountry": "SY",
-   "title": "시리아 다마스쿠스 차량 폭탄 테러",
-   "brief": "차량 폭탄 테러",
-   "place": "메제",
-   "summary": "시리아 다마스쿠스의 메제에서 차량 폭탄 테러로 최소 3명이 사망하고 7명이 부상했습니다.",
-   "details": "시리아 다마스쿠스 메제에서 발생한 차량 폭탄 테러로 적어도 3명이 사망하고 다른 7명이 부상당했습니다.",
-   "originalText": "At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
+   "title": "다마스쿠스 차량 폭탄 테러로 3명 사망",
+   "brief": "다마스쿠스 폭탄 테러",
+   "place": "다마스쿠스",
+   "summary": "시리아 다마스쿠스의 메제에서 차량 폭탄 테러가 발생해 3명이 숨지고 7명이 부상당했습니다.",
+   "details": "시리아 다마스쿠스의 메제에서 발생한 차량 폭탄 테러로 인해 3명이 사망하고 다른 7명이 부상당했습니다.",
+   "originalText": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
    "impactScore": 72,
-   "locationName": "메제",
+   "locationName": "다마스쿠스",
    "lat": 33.5031,
    "lng": 36.2583,
    "parties": [
@@ -300,35 +492,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261224-472bad86",
+   "id": "wiki-20261224-6ae1091f",
    "date": "2026-12-24",
    "time": "",
    "category": "crisis",
    "type": "crisis",
    "flags": [
-    "🇨🇩"
+    "🇵🇪"
    ],
    "countryCodes": [
-    "CD"
+    "PE"
    ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 킨샤사 홍수로 115명 사망",
-   "brief": "킨샤사 홍수 사망",
-   "place": "킨샤사",
-   "summary": "콩고민주공화국 킨샤사에서 발생한 심각한 홍수로 사망자가 115명으로 늘었고 12명이 실종되었습니다.",
-   "details": "최근 콩고민주공화국 킨샤사 전역에서 발생한 심각한 홍수로 인한 사망자 수가 115명으로 증가했으며, 다른 12명은 실종된 것으로 보고되었습니다.",
-   "originalText": "The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing.",
+   "primaryCountry": "PE",
+   "title": "페루 산사태 사망자 64명으로 증가",
+   "brief": "페루 산사태 사망",
+   "place": "San Gaban District",
+   "summary": "페루 산사태 발생 이틀 만에 사망자가 64명으로 늘어났습니다.",
+   "details": "페루 San Gaban District에서 이틀 전 발생한 산사태로 인한 사망자가 64명으로 증가했습니다.",
+   "originalText": "The death toll from a landslide two days ago in San Gaban District, Peru, increases to 64 people.",
    "impactScore": 68,
-   "locationName": "킨샤사",
-   "lat": -4.3219,
-   "lng": 15.3119,
+   "locationName": "San Gaban District",
+   "lat": -13.4333,
+   "lng": -70.3894,
    "parties": [
     {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -4.3219,
-     "lng": 15.3119
+     "code": "PE",
+     "name": "페루",
+     "flag": "🇵🇪",
+     "lat": -13.4333,
+     "lng": -70.3894
     }
    ],
    "arcs": [],
@@ -339,9 +531,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
     },
     {
-     "name": "Xinhua",
+     "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
     }
    ],
    "tags": [],
@@ -461,6 +653,54 @@ window.LIVE_NEWS = {
      "name": "AFP via RNZ",
      "type": "Press",
      "url": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-94d5d023",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "ZA"
+   ],
+   "primaryCountry": "ZA",
+   "title": "남아공 요하네스버그서 불법 광부 9명 피살",
+   "brief": "불법 광부 9명 피살",
+   "place": "요하네스버그",
+   "summary": "남아공 요하네스버그에서 불법 광부 9명이 총에 맞아 숨진 채 발견되었습니다.",
+   "details": "남아공의 요하네스버그에서 9명의 불법 광부가 총에 맞아 숨진 채 발견되었으며, 경찰과의 총격전이 있었다는 보고가 있습니다.",
+   "originalText": "Nine illegal miners are found shot and killed in Johannesburg, South Africa, with reports of a shootout with police.",
+   "impactScore": 45,
+   "locationName": "요하네스버그",
+   "lat": -26.2044,
+   "lng": 28.0456,
+   "parties": [
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -26.2044,
+     "lng": 28.0456
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e"
     }
    ],
    "tags": [],
@@ -1097,7 +1337,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261223-b4bfba30",
+   "id": "wiki-20261223-e396fde1",
    "date": "2026-12-23",
    "time": "",
    "category": "conflict",
@@ -1109,12 +1349,12 @@ window.LIVE_NEWS = {
     "FI"
    ],
    "primaryCountry": "FI",
-   "title": "핀란드 공군, 피흐티푸다스 인근서 무인기 격추",
-   "brief": "무인 항공기 격추",
+   "title": "핀란드 공군, 러시아 순항미사일 격추",
+   "brief": "미사일 격추",
    "place": "피흐티푸다스",
-   "summary": "핀란드 공군의 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 마을 인근에서 무인 항공기를 격추했습니다.",
-   "details": "핀란드 공군의 맥도널 더글러스 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 마을 인근에서 무인 항공기를 격추했습니다.",
-   "originalText": "A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland.",
+   "summary": "핀란드 공군의 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 인근에서 러시아의 Kh-101 순항미사일을 격추했다.",
+   "details": "핀란드 공군의 맥도널 더글러스 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 마을 인근에서 러시아의 Kh-101 순항미사일을 격추했다.",
+   "originalText": "A Finnish Air Force F/A-18 Hornet fighter jet shoots down a Russian Kh-101 cruise missile near the town of Pihtipudas in Central Finland.",
    "impactScore": 72,
    "locationName": "피흐티푸다스",
    "lat": 63.3667,
@@ -1138,7 +1378,12 @@ window.LIVE_NEWS = {
     {
      "name": "Yle",
      "type": "Press",
-     "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
+     "url": "https://yle.fi/a/74-20263893"
+    },
+    {
+     "name": "Yle",
+     "type": "Press",
+     "url": "https://yle.fi/a/74-20264001"
     }
    ],
    "tags": [],
@@ -1187,6 +1432,54 @@ window.LIVE_NEWS = {
      "name": "The Straits Times",
      "type": "Press",
      "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-690a1886",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "ZA"
+   ],
+   "primaryCountry": "ZA",
+   "title": "남아공 림포포주 낙뢰 사고로 6명 사망",
+   "brief": "림포포주 낙뢰 사고",
+   "place": "림포포주",
+   "summary": "남아공 림포포주 스포츠 경기장에서 낙뢰로 6명이 숨지고 11명이 부상당했습니다.",
+   "details": "남아공 림포포주 Raphahlelo의 한 스포츠 경기장에서 발생한 낙뢰 사고로 6명이 숨지고 11명이 부상당했습니다.",
+   "originalText": "Six people are killed and eleven more injured during a lightning strike at a sports field in Raphahlelo, Limpopo, South Africa.",
+   "impactScore": 68,
+   "locationName": "림포포주",
+   "lat": -24,
+   "lng": 29,
+   "parties": [
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -24,
+     "lng": 29
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/south-africa-lightning-deaths-soccer-tournament-301551d5a367b71904a35561d833d2c3"
     }
    ],
    "tags": [],
