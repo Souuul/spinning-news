@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-25T01:25:32+00:00",
+ "updatedAt": "2026-12-25T09:09:13+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261225-08480438",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇿"
+   ],
+   "countryCodes": [
+    "NZ"
+   ],
+   "primaryCountry": "NZ",
+   "title": "뉴질랜드 크라이스트처치 등에 비상사태 선포",
+   "brief": "뉴질랜드 산불 비상사태",
+   "place": "크라이스트처치",
+   "summary": "뉴질랜드 크라이스트처치와 셀윈구에 산불로 비상사태가 선포되었습니다.",
+   "details": "산불이 웨스트 멜턴 마을을 위협하고 2,300헥타르를 태우며 주택들을 파괴함에 따라 뉴질랜드의 크라이스트처치와 인접한 셀윈구에 비상사태가 선포되었습니다.",
+   "originalText": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.",
+   "impactScore": 68,
+   "locationName": "크라이스트처치",
+   "lat": -43.5311,
+   "lng": 172.6361,
+   "parties": [
+    {
+     "code": "NZ",
+     "name": "뉴질랜드",
+     "flag": "🇳🇿",
+     "lat": -43.5311,
+     "lng": 172.6361
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "One News New Zealand",
+     "type": "Press",
+     "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261224-c3b20ca4",
    "date": "2026-12-24",
@@ -419,7 +467,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261224-9b9cbaac",
+   "id": "wiki-20261224-4c9aa030",
    "date": "2026-12-24",
    "time": "",
    "category": "other",
@@ -434,9 +482,9 @@ window.LIVE_NEWS = {
    "title": "네덜란드 법원, 메타 스마트안경 판매 금지",
    "brief": "메타 스마트안경 판매 금지",
    "place": "암스테르담",
-   "summary": "네덜란드 암스테르담 지방법원은 사생활 우려로 메타 스마트안경 판매와 AI 모델 학습용 녹음 사용을 금지했다.",
-   "details": "네덜란드 암스테르담의 지방법원은 사생활 우려를 이유로 네덜란드 내에서 메타 스마트안경의 판매를 금지하고, 네덜란드 주민들의 녹음 파일을 인공지능(AI) 모델 훈련에 사용하는 것을 금지했습니다.",
-   "originalText": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence (AI) models.",
+   "summary": "네덜란드 암스테르담 지방법원은 프라이버시 우려로 메타 스마트안경 판매와 AI 모델 학습용 녹음 사용을 금지했습니다.",
+   "details": "네덜란드 암스테르담의 지방법원은 프라이버시 우려를 이유로 네덜란드 내에서 메타 스마트안경의 판매를 금지하고, 인공지능 모델 학습에 네덜란드 거주자의 녹음 파일을 사용하는 것을 금지했습니다.",
+   "originalText": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence models.",
    "impactScore": 45,
    "locationName": "암스테르담",
    "lat": 52.3728,
