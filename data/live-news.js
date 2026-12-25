@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-24T20:42:16+00:00",
+ "updatedAt": "2026-12-25T01:25:32+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -54,6 +54,54 @@ window.LIVE_NEWS = {
      "name": "Asharq al-Awsat",
      "type": "Press",
      "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-0cc117e2",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇶"
+   ],
+   "countryCodes": [
+    "IQ"
+   ],
+   "primaryCountry": "IQ",
+   "title": "이라크 주르프알사카르 공습으로 5명 사망",
+   "brief": "이라크 공습 사망",
+   "place": "주르프알사카르",
+   "summary": "이라크 주르프알사카르에서 카타이브 헤즈볼라 대원을 겨냥한 공습으로 5명이 사망했습니다.",
+   "details": "이라크 주르프알사카르에서 카타이브 헤즈볼라 무장 세력을 겨냥한 차량 두 대에 대한 공습으로 5명이 사망했습니다.",
+   "originalText": "Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq.",
+   "impactScore": 72,
+   "locationName": "주르프알사카르",
+   "lat": 32.8667,
+   "lng": 44.2139,
+   "parties": [
+    {
+     "code": "IQ",
+     "name": "이라크",
+     "flag": "🇮🇶",
+     "lat": 32.8667,
+     "lng": 44.2139
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
     }
    ],
    "tags": [],
@@ -219,8 +267,8 @@ window.LIVE_NEWS = {
    "title": "콩고민주공화국 킨샤사 홍수로 115명 사망",
    "brief": "킨샤사 홍수 사망",
    "place": "킨샤사",
-   "summary": "콩고민주공화국 킨샤사에서 발생한 홍수로 사망자가 115명으로 늘었고 12명이 실종되었습니다.",
-   "details": "최근 콩고민주공화국 킨샤사 전역에서 발생한 심각한 홍수로 인한 사망자 수가 115명으로 증가했으며, 12명이 실종된 것으로 보고되었습니다.",
+   "summary": "콩고민주공화국 킨샤사에서 발생한 심각한 홍수로 사망자가 115명으로 늘었고 12명이 실종되었습니다.",
+   "details": "최근 콩고민주공화국 킨샤사 전역에서 발생한 심각한 홍수로 인한 사망자 수가 115명으로 증가했으며, 다른 12명은 실종된 것으로 보고되었습니다.",
    "originalText": "The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing.",
    "impactScore": 68,
    "locationName": "킨샤사",
@@ -371,7 +419,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261224-4c9aa030",
+   "id": "wiki-20261224-9b9cbaac",
    "date": "2026-12-24",
    "time": "",
    "category": "other",
@@ -386,9 +434,9 @@ window.LIVE_NEWS = {
    "title": "네덜란드 법원, 메타 스마트안경 판매 금지",
    "brief": "메타 스마트안경 판매 금지",
    "place": "암스테르담",
-   "summary": "네덜란드 암스테르담 지방법원은 프라이버시 우려로 메타 스마트안경 판매와 AI 모델 학습용 녹음 사용을 금지했습니다.",
-   "details": "네덜란드 암스테르담의 지방법원은 프라이버시 우려를 이유로 네덜란드 내에서 메타 스마트안경의 판매를 금지하고, 인공지능 모델 학습에 네덜란드 거주자의 녹음 파일을 사용하는 것을 금지했습니다.",
-   "originalText": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence models.",
+   "summary": "네덜란드 암스테르담 지방법원은 사생활 우려로 메타 스마트안경 판매와 AI 모델 학습용 녹음 사용을 금지했다.",
+   "details": "네덜란드 암스테르담의 지방법원은 사생활 우려를 이유로 네덜란드 내에서 메타 스마트안경의 판매를 금지하고, 네덜란드 주민들의 녹음 파일을 인공지능(AI) 모델 훈련에 사용하는 것을 금지했습니다.",
+   "originalText": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence (AI) models.",
    "impactScore": 45,
    "locationName": "암스테르담",
    "lat": 52.3728,
@@ -3087,10 +3135,10 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "CD",
    "title": "콩고민주공화국 킨샤사 산사태로 20명 사망",
-   "brief": "킨샤사 산사태 사망",
+   "brief": "킨샤사 산사태",
    "place": "킨샤사",
-   "summary": "콩고민주공화국 킨샤사 서부 지역의 폭우로 산사태가 발생해 어린이 8명을 포함해 20명이 숨졌습니다.",
-   "details": "콩고민주공화국 킨샤사 서부의 여러 지역에서 폭우가 내린 후 산사태가 발생하여 어린이 8명을 포함해 20명이 숨졌습니다.",
+   "summary": "콩고민주공화국 킨샤사 서부 지역에서 폭우로 산사태가 발생해 어린이 8명을 포함해 20명이 사망했습니다.",
+   "details": "콩고민주공화국 킨샤사 서부의 여러 지역에서 내린 폭우로 산사태가 발생하여 어린이를 포함한 20명이 사망했습니다.",
    "originalText": "Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo.",
    "impactScore": 68,
    "locationName": "킨샤사",
@@ -5270,740 +5318,6 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-d82d55f7",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "SA",
-   "title": "후티, 사우디아라비아 지잔주 발전소 공격",
-   "brief": "후티의 발전소 공격",
-   "place": "지잔주",
-   "summary": "후티 반군이 사우디아라비아 지잔주의 한 발전소를 공격했습니다.",
-   "details": "후티가 사우디아라비아 지잔주에 있는 발전소를 공격했다.",
-   "originalText": "The Houthis attack a power station in Jazan Province, Saudi Arabia.",
-   "impactScore": 72,
-   "locationName": "지잔주",
-   "lat": 17.5,
-   "lng": 42.5,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 17.5,
-     "lng": 42.5
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261218-d82d55f7",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 17.5,
-     "endLng": 42.5,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Al Arabiya",
-     "type": "Press",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-fd3dee1f",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧"
-   ],
-   "countryCodes": [
-    "LB"
-   ],
-   "primaryCountry": "LB",
-   "title": "유엔 안보리, 2027년 유엔 레바논 임시군 철수 승인",
-   "brief": "임시군 철수 승인",
-   "place": "레바논",
-   "summary": "유엔 안전 보장 이사회는 2027년 동안 유엔 레바논 임시군의 점진적 철수 계획을 승인했습니다.",
-   "details": "유엔 안전 보장 이사회는 2027년 동안 유엔 레바논 임시군의 점진적인 철수를 위한 계획을 승인했으며, 그동안 평화 유지군이 레바논 군대를 계속 지원할 수 있도록 허용했습니다.",
-   "originalText": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime.",
-   "impactScore": 72,
-   "locationName": "레바논",
-   "lat": 33.1667,
-   "lng": 35.3833,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.1667,
-     "lng": 35.3833
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-f919ab82",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇷🇺",
-    "🇷🇴",
-    "🇹🇷"
-   ],
-   "countryCodes": [
-    "RU",
-    "RO",
-    "TR"
-   ],
-   "primaryCountry": "RU",
-   "title": "루마니아 술리나 해역서 상선 피습",
-   "brief": "상선 드론 피습",
-   "place": "술리나",
-   "summary": "루마니아 술리나 해역에서 미확인 드론이 상선 3척을 공격해 1척이 화재에 휩싸이고 선장이 실종되었습니다.",
-   "details": "루마니아 술리나 해역의 흑해에서 미확인 드론들이 3척의 상선을 공격하여 1척이 화재 피해를 입고 선장이 실종되었습니다. 이 상선들은 튀르키예에서 출항하여 다뉴브강의 항구들로 향하고 있었습니다.",
-   "originalText": "Unidentified drones attack three merchant ships in the Black Sea off the coast of Sulina, Romania, leaving one ship on fire and its captain still missing. The ships departed from Turkey and were headed to ports on the Danube river.",
-   "impactScore": 72,
-   "locationName": "술리나",
-   "lat": 44,
-   "lng": 35,
-   "parties": [
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 44,
-     "lng": 35
-    },
-    {
-     "code": "RO",
-     "name": "루마니아",
-     "flag": "🇷🇴",
-     "lat": 45.9547,
-     "lng": 24.9234
-    },
-    {
-     "code": "TR",
-     "name": "튀르키예",
-     "flag": "🇹🇷",
-     "lat": 38.9309,
-     "lng": 35.4824
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261218-f919ab82",
-     "startLat": 45.9547,
-     "startLng": 24.9234,
-     "endLat": 44,
-     "endLng": 35,
-     "sourceName": "루마니아",
-     "targetName": "러시아",
-     "sourceFlag": "🇷🇴",
-     "targetFlag": "🇷🇺",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-a6fc1e88",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 아산솔 탄광 폭발 사고 사망자 42명으로 증가",
-   "brief": "탄광 폭발 사망자 증가",
-   "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 한 탄광에서 시신 6구가 추가로 수습되어 일요일 폭발 사고의 사망자가 42명으로 늘어났습니다.",
-   "details": "구조대원들은 인도 서벵골주 아산솔에 있는 한 탄광 내부에서 시신 6구를 추가로 발견했으며, 이에 따라 일요일 폭발 사고로 인한 사망자 수는 42명으로 증가했습니다.",
-   "originalText": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
-   "impactScore": 68,
-   "locationName": "아산솔",
-   "lat": 23.68,
-   "lng": 86.99,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.68,
-     "lng": 86.99
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-910388c5",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇹🇳",
-    "🇱🇾",
-    "🇮🇹"
-   ],
-   "countryCodes": [
-    "TN",
-    "LY",
-    "IT"
-   ],
-   "primaryCountry": "TN",
-   "title": "이탈리아 람페두사섬 앞바다 난민선 좌초로 15명 사망",
-   "brief": "난민선 좌초",
-   "place": "람페두사섬",
-   "summary": "리비아에서 출발한 아프리카 난민선이 람페두사섬 인근에서 좌초되어 어린이 7명을 포함해 15명이 숨졌다.",
-   "details": "리비아에서 온 아프리카 이민자 49명을 태운 보트가 이탈리아 람페두사섬 앞바다에서 암초에 부딪혀 어린이 7명을 포함해 15명이 사망했습니다. 32명이 생존했으며 이 중 4명은 입원 치료가 필요하고 2명은 실종 상태입니다.",
-   "originalText": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
-   "impactScore": 68,
-   "locationName": "람페두사섬",
-   "lat": 35.515,
-   "lng": 12.58,
-   "parties": [
-    {
-     "code": "TN",
-     "name": "튀니지",
-     "flag": "🇹🇳",
-     "lat": 35.515,
-     "lng": 12.58
-    },
-    {
-     "code": "LY",
-     "name": "리비아",
-     "flag": "🇱🇾",
-     "lat": 26.3587,
-     "lng": 17.2421
-    },
-    {
-     "code": "IT",
-     "name": "이탈리아",
-     "flag": "🇮🇹",
-     "lat": 42.5121,
-     "lng": 12.6151
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261218-910388c5",
-     "startLat": 26.3587,
-     "startLng": 17.2421,
-     "endLat": 35.515,
-     "endLng": 12.58,
-     "sourceName": "리비아",
-     "targetName": "튀니지",
-     "sourceFlag": "🇱🇾",
-     "targetFlag": "🇹🇳",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-aade0226",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇪"
-   ],
-   "countryCodes": [
-    "PE"
-   ],
-   "primaryCountry": "PE",
-   "title": "페루 우앙카벨리카주 산사태 사망자 21명으로 증가",
-   "brief": "산사태 사망자 21명",
-   "place": "우앙카벨리카주",
-   "summary": "페루 우앙카벨리카주에서 발생한 산사태로 사망자가 21명으로 늘었고 11명이 실종 상태입니다.",
-   "details": "이틀 전 페루 우앙카벨리카주에서 발생한 산사태로 인한 사망자 수가 21명으로 증가했으며, 여전히 11명이 실종 상태이다.",
-   "originalText": "The death toll from a mudslide in Huancavelica, Peru, two days ago increases to 21, with eleven people still missing.",
-   "impactScore": 68,
-   "locationName": "우앙카벨리카주",
-   "lat": -13.02,
-   "lng": -75.09,
-   "parties": [
-    {
-     "code": "PE",
-     "name": "페루",
-     "flag": "🇵🇪",
-     "lat": -13.02,
-     "lng": -75.09
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-e996af75",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "중국, 11년 만에 첫 중동호흡기증후군 사례 보고",
-   "brief": "중국 중동호흡기증후군 발생",
-   "place": "중국",
-   "summary": "중국에서 11년 만에 첫 중동호흡기증후군 사례가 보고되었으며 사망자 1명이 포함되었습니다.",
-   "details": "중국이 11년 만에 사망자 1명을 포함한 첫 중동호흡기증후군 사례들을 보고했습니다.",
-   "originalText": "China reports its first cases of MERS in 11 years, including one death.",
-   "impactScore": 68,
-   "locationName": "중국",
-   "lat": 36.8706,
-   "lng": 104.3508,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 36.8706,
-     "lng": 104.3508
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "CNA",
-     "type": "Press",
-     "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-74283a48",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇱"
-   ],
-   "countryCodes": [
-    "CL"
-   ],
-   "primaryCountry": "CL",
-   "title": "칠레 법원, 대형 산불 방화범들에 중형 선고",
-   "brief": "산불 방화범 징역형 선고",
-   "place": "비냐델마르",
-   "summary": "2024년 비냐델마르 인근에서 138명을 숨지게 한 방화범들에게 법원이 21년에서 38년의 징역형을 선고했다.",
-   "details": "칠레의 한 법원이 2024년 비냐델마르 인근에서 138명의 사망자를 낸 산불을 일으킨 혐의 등으로 소방관과 임업 노동자 7명에게 방화 및 공모죄로 21년에서 38년 사이의 징역형을 선고했다.",
-   "originalText": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
-   "impactScore": 45,
-   "locationName": "비냐델마르",
-   "lat": -33.0244,
-   "lng": -71.5517,
-   "parties": [
-    {
-     "code": "CL",
-     "name": "칠레",
-     "flag": "🇨🇱",
-     "lat": -33.0244,
-     "lng": -71.5517
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-190039c9",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸",
-    "🇻🇪"
-   ],
-   "countryCodes": [
-    "US",
-    "VE"
-   ],
-   "primaryCountry": "US",
-   "title": "미군 병사, 베네수엘라 관련 내부 정보로 배팅해 유죄",
-   "brief": "미군 병사 내부정보 배팅 유죄",
-   "place": "맨해튼",
-   "summary": "맨해튼 연방법원 배심원단이 내부 정보를 이용해 폴리마켓에서 베네수엘라 전 대통령 축출에 배팅해 40만 달러 이상을 벌어들인 미군 병사 개넌 켄 밴 다이크에게 통신 사기 혐의로 유죄를 선고했습니다.",
-   "details": "맨해튼 연방법원 배심원단은 미군 병사 Gannon Ken Van Dyke가 내부 정보를 이용해 니콜라스 마두로 전 베네수엘라 대통령의 축출에 배팅하고 Polymarket에서 40만 달러 이상을 획득한 혐의에 대해 통신 사기로 유죄를 선고했습니다. Van Dyke는 다른 4건의 사기 관련 혐의에 대해서는 무죄를 선고받았습니다.",
-   "originalText": "A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket. Van Dyke was acquitted of charges of four other charges related to fraud.",
-   "impactScore": 45,
-   "locationName": "맨해튼",
-   "lat": 40.7136,
-   "lng": -74.0008,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 40.7136,
-     "lng": -74.0008
-    },
-    {
-     "code": "VE",
-     "name": "베네수엘라",
-     "flag": "🇻🇪",
-     "lat": 6.4434,
-     "lng": -66.5316
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261218-190039c9",
-     "startLat": 6.4434,
-     "startLng": -66.5316,
-     "endLat": 40.7136,
-     "endLng": -74.0008,
-     "sourceName": "베네수엘라",
-     "targetName": "미국",
-     "sourceFlag": "🇻🇪",
-     "targetFlag": "🇺🇸",
-     "label": "정치 개입",
-     "relationType": "정치 개입"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-90a5af7e",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "루이지 망기오네, 징역 35년 이상 선고 받아",
-   "brief": "망기오네 징역형 선고",
-   "place": "미국",
-   "summary": "루이지 망기오네가 2024년 유나이티드헬스그룹 CEO 브라이언 톰슨 살해 및 스토킹 혐의로 미국 연방 교도소에서 징역 35년 이상을 선고받았다.",
-   "details": "루이지 망기오네는 2024년 유나이티드헬스그룹 CEO 브라이언 톰슨의 스토킹과 살해 혐의로 미국 연방 교도소에서 35년 이상의 징역형을 선고받았다. 망기오네는 뉴욕주가 제기한 총격 관련 추가 혐의에 대해서도 계속 재판을 받게 된다.",
-   "originalText": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 43,
-   "lng": -76,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 43,
-     "lng": -76
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-78238d72",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 국무부, Maniac Murder Cult 테러 조직 지정",
-   "brief": "테러 조직 지정",
-   "place": "미국",
-   "summary": "미국 국무부가 네오나치 집단인 Maniac Murder Cult를 외국 테러 조직으로 지정했습니다.",
-   "details": "신나치주의 성향의 Maniac Murder Cult가 미국 국무부에 의해 외국 테러 조직으로 지정되었습니다.",
-   "originalText": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 38.8942,
-   "lng": -77.0483,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8942,
-     "lng": -77.0483
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-3b1846a4",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IR"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란 모스크 인근 총기 난사로 4명 사망",
-   "brief": "이란 모스크 총기 난사",
-   "place": "Zirkuh County",
-   "summary": "이란 지르쿠 카운티의 한 모스크 인근에서 총기 난사 사건이 발생해 4명이 사망하고 9명이 부상했으며 범인은 체포되었습니다.",
-   "details": "이란 지르쿠 카운티의 한 모스크 인근에서 발생한 총기 난사 사건으로 4명이 사망하고 9명이 부상을 입었습니다. 범인은 체포되었습니다.",
-   "originalText": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
-   "impactScore": 45,
-   "locationName": "Zirkuh County",
-   "lat": 33.5333,
-   "lng": 60.1667,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 33.5333,
-     "lng": 60.1667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261218-1064a682",
-   "date": "2026-12-18",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇦"
-   ],
-   "countryCodes": [
-    "CA"
-   ],
-   "primaryCountry": "CA",
-   "title": "밴쿠버 화이트캡스 FC, 첫 MLS 챔피언십 우승",
-   "brief": "밴쿠버 우승",
-   "place": "밴쿠버",
-   "summary": "밴쿠버 화이트캡스 FC가 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 첫 메이저 리그 사커 챔피언십에서 우승했습니다.",
-   "details": "축구에서 밴쿠버 화이트캡스 FC는 캐나다 밴쿠버의 BC 플레이스에서 뉴잉글랜드 레벌루션을 1대 0으로 꺾고 사상 첫 메이저 리그 사커 챔피언십 우승을 차지했습니다.",
-   "originalText": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
-   "impactScore": 45,
-   "locationName": "밴쿠버",
-   "lat": 49.2767,
-   "lng": -123.1119,
-   "parties": [
-    {
-     "code": "CA",
-     "name": "캐나다",
-     "flag": "🇨🇦",
-     "lat": 49.2767,
-     "lng": -123.1119
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_18"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
     }
    ],
    "tags": [],
