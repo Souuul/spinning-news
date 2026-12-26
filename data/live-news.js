@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-26T16:30:00+00:00",
+ "updatedAt": "2026-12-26T20:57:23+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,182 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261226-3afccefb",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈 학교 후티 드론 공격으로 7명 사망",
+   "brief": "후티 학교 드론 공격",
+   "place": "타이즈",
+   "summary": "예멘 타이즈의 한 학교가 후티의 드론 공격을 받아 7명이 숨지고 60명이 부상했습니다.",
+   "details": "예멘 타이즈에 있는 한 학교가 후티의 드론 공격을 받아 7명이 사망하고 60명이 부상했습니다.",
+   "originalText": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-f9547b91",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "이스라엘 공군, 베이루트 공습",
+   "brief": "베이루트 공습",
+   "place": "베이루트",
+   "summary": "이스라엘 공군이 베이루트를 공습하여 저명한 헤즈볼라 인물이 사망했습니다.",
+   "details": "이스라엘 공군이 베이루트에서 공습을 감행했습니다. 이로 인해 저명한 헤즈볼라 인물이 사망했습니다.",
+   "originalText": "The Israeli Air Force carries out a strike in Beirut. A prominent Hezbollah figure is killed.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.867,
+   "lng": 35.8689,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.867,
+     "lng": 35.8689
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-e3bf6f7e",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪",
+    "🇪🇬"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE",
+    "EG"
+   ],
+   "primaryCountry": "SA",
+   "title": "사우디 리야드, 후티 미사일 파편에 2명 사망",
+   "brief": "후티 미사일 파편 피격",
+   "place": "리야드",
+   "summary": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 인해 2명이 사망하고 24명이 부상당했다.",
+   "details": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 인해 이집트인과 시리아인 여성 2명이 사망하고, 다른 24명이 부상당했다.",
+   "originalText": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
+   "impactScore": 72,
+   "locationName": "리야드",
+   "lat": 24.6383,
+   "lng": 46.715,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.6383,
+     "lng": 46.715
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    },
+    {
+     "code": "EG",
+     "name": "이집트",
+     "flag": "🇪🇬",
+     "lat": 26.7928,
+     "lng": 30.7831
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-e3bf6f7e",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 24.6383,
+     "endLng": 46.715,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261226-3e843656",
    "date": "2026-12-26",
@@ -191,11 +367,11 @@ window.LIVE_NEWS = {
     "NG"
    ],
    "primaryCountry": "NG",
-   "title": "나이지리아 바우치주 식품 배분 중 압사 사고",
-   "brief": "식품 배분 압사 사고",
+   "title": "나이지리아 바우치주 식품 유통 중 압사 사고",
+   "brief": "식품 유통 압사",
    "place": "바우치주",
    "summary": "나이지리아 바우치주에서 식품 유통 중 군중 압사 사고로 여성 20명이 사망했습니다.",
-   "details": "나이지리아 바우치주에서 식품 유통 도중 발생한 군중 압사 사고로 20명의 여성이 사망했습니다. 이는 이틀 동안 이 국가에서 발생한 두 번째 유사한 사건입니다.",
+   "details": "나이지리아 바우치주에서 식품 유통 과정 중 발생한 군중 압사 사고로 20명의 여성이 사망했습니다. 이는 이틀 동안 나이지리아에서 발생한 두 번째 유사한 사건입니다.",
    "originalText": "Twenty women are killed in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
    "impactScore": 68,
    "locationName": "바우치주",
@@ -221,6 +397,196 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-a01cdf25",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇦🇷",
+    "🇵🇾"
+   ],
+   "countryCodes": [
+    "AR",
+    "PY"
+   ],
+   "primaryCountry": "AR",
+   "title": "파라과이, 알베르디 주민 7500명 자발적 대피령",
+   "brief": "알베르디 주민 대피",
+   "place": "알베르디",
+   "summary": "파라과이 정부는 엘니뇨로 인한 파라과이강 수위 상승으로 알베르디 주민 7,500명에게 자발적 대피를 발표했다.",
+   "details": "파라과이 정부는 엘니뇨와 연관된 강수량으로 인해 파라과이강 수위가 상승하여 마을의 유일한 도로 연결을 위협함에 따라 녬부쿠주 알베르디의 전체 주민 7,500명에 대한 자발적인 대피를 발표했다.",
+   "originalText": "The Paraguayan government announces the voluntary evacuation of all 7,500 residents of Alberdi, Ñeembucú Department, as rising Paraguay River levels, caused by rainfall associated with El Niño, threaten to flood the town's only road connection.",
+   "impactScore": 68,
+   "locationName": "알베르디",
+   "lat": -26.19,
+   "lng": -58.13,
+   "parties": [
+    {
+     "code": "AR",
+     "name": "아르헨티나",
+     "flag": "🇦🇷",
+     "lat": -26.19,
+     "lng": -58.13
+    },
+    {
+     "code": "PY",
+     "name": "파라과이",
+     "flag": "🇵🇾",
+     "lat": -23.4456,
+     "lng": -58.489
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-a01cdf25",
+     "startLat": -23.4456,
+     "startLng": -58.489,
+     "endLat": -26.19,
+     "endLng": -58.13,
+     "sourceName": "파라과이",
+     "targetName": "아르헨티나",
+     "sourceFlag": "🇵🇾",
+     "targetFlag": "🇦🇷",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-37d1e107",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 카슈미르서 눈사태 등으로 7명 사망",
+   "brief": "카슈미르 눈사태",
+   "place": "카슈미르",
+   "summary": "인도 카슈미르에서 눈사태와 낙석으로 인해 7명이 사망했습니다.",
+   "details": "인도 카슈미르에서 눈사태와 낙석으로 인해 7명이 사망했습니다.",
+   "originalText": "Seven people are killed in an avalanche and by a falling boulder in Kashmir, India.",
+   "impactScore": 68,
+   "locationName": "카슈미르",
+   "lat": 34.5,
+   "lng": 76.5,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 34.5,
+     "lng": 76.5
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "The Standard",
+     "type": "Press",
+     "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-9ff04d0f",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳",
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "IN",
+    "PK"
+   ],
+   "primaryCountry": "IN",
+   "title": "파키스탄 닐룸강 철교 붕괴로 2명 구조",
+   "brief": "철교 붕괴로 2명 구조",
+   "place": "아자드 카슈미르",
+   "summary": "파키스탄 아자드 카슈미르 닐룸강의 철교가 붕괴하여 2명이 구조되고 실종자가 보고되었습니다.",
+   "details": "파키스탄 아자드 카슈미르의 닐룸강에 있는 철교가 붕괴하면서 2명이 구조되었고 다른 사람들은 실종된 것으로 보고되었습니다.",
+   "originalText": "Two people are rescued and others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
+   "impactScore": 68,
+   "locationName": "아자드 카슈미르",
+   "lat": 34.3896,
+   "lng": 75.1218,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 34.3896,
+     "lng": 75.1218
+    },
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 30.4125,
+     "lng": 69.3558
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-9ff04d0f",
+     "startLat": 30.4125,
+     "startLng": 69.3558,
+     "endLat": 34.3896,
+     "endLng": 75.1218,
+     "sourceName": "파키스탄",
+     "targetName": "인도",
+     "sourceFlag": "🇵🇰",
+     "targetFlag": "🇮🇳",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "UrduPoint",
+     "type": "Press",
+     "url": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html"
     }
    ],
    "tags": [],
@@ -274,6 +640,54 @@ window.LIVE_NEWS = {
      "name": "The New York Times",
      "type": "Press",
      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-cf26bb36",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 플로리다주 세인트피터즈버그 흉기 피습으로 4명 사망",
+   "brief": "세인트피터즈버그 흉기 피습",
+   "place": "세인트피터즈버그",
+   "summary": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 흉기 피습으로 어린이 3명과 여성 1명 등 총 4명이 사망했습니다.",
+   "details": "미국 플로리다주 세인트피터즈버그에 위치한 한 아파트에서 발생한 흉기 피습 사건으로 어린이 3명과 여성 1명 등 총 4명이 숨졌습니다.",
+   "originalText": "Four people, three children and a woman, are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+   "impactScore": 45,
+   "locationName": "세인트피터즈버그",
+   "lat": 27.8222,
+   "lng": -82.6706,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 27.8222,
+     "lng": -82.6706
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
     }
    ],
    "tags": [],
@@ -971,6 +1385,54 @@ window.LIVE_NEWS = {
      "name": "Merkur",
      "type": "Press",
      "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-f2053edf",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇲🇽"
+   ],
+   "countryCodes": [
+    "MX"
+   ],
+   "primaryCountry": "MX",
+   "title": "멕시코 푸에블라주 불꽃놀이 폭발로 부상자 발생",
+   "brief": "불꽃놀이 폭발",
+   "place": "케촐라크",
+   "summary": "멕시코 푸에블라주 케촐라크에서 큰 불꽃놀이 폭발 사고가 발생해 여러 명이 부상당했습니다.",
+   "details": "멕시코 푸에블라주 케촐라크에서 발생한 대규모 불꽃놀이 폭발 사고로 인해 여러 사람이 부상을 입었습니다.",
+   "originalText": "Several people are injured in a large fireworks explosion in Quecholac, Puebla, Mexico.",
+   "impactScore": 68,
+   "locationName": "케촐라크",
+   "lat": 18.9554,
+   "lng": -97.6575,
+   "parties": [
+    {
+     "code": "MX",
+     "name": "멕시코",
+     "flag": "🇲🇽",
+     "lat": 18.9554,
+     "lng": -97.6575
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "CGTN",
+     "type": "Press",
+     "url": "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html"
     }
    ],
    "tags": [],
