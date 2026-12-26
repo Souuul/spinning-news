@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-26T02:24:18+00:00",
+ "updatedAt": "2026-12-26T10:15:13+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -51,57 +51,14 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
     },
     {
-     "name": "The New Arab",
+     "name": "Al Jazeera",
      "type": "Press",
-     "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-134cf8aa",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇪🇹"
-   ],
-   "countryCodes": [
-    "ET"
-   ],
-   "primaryCountry": "ET",
-   "title": "수단군, 에티오피아 국경 넘은 신속지원군 격퇴",
-   "brief": "수단군, 국경 침공 격퇴",
-   "place": "에티오피아",
-   "summary": "수단군은 에티오피아에서 국경을 넘어온 신속지원군의 공격을 격퇴하고 수십 명의 사상자를 냈다고 주장했다.",
-   "details": "수단군은 에티오피아로부터의 Rapid Support Forces의 국경을 넘은 공격을 격퇴했으며 수십 명의 무장대원을 사살하고 부상을 입혔다고 주장했다.",
-   "originalText": "The Sudanese People's Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
-   "impactScore": 72,
-   "locationName": "에티오피아",
-   "lat": 9.1907,
-   "lng": 40.3718,
-   "parties": [
-    {
-     "code": "ET",
-     "name": "에티오피아",
-     "flag": "🇪🇹",
-     "lat": 9.1907,
-     "lng": 40.3718
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
     },
     {
-     "name": "Reuters",
+     "name": "AFP via The New Arab",
      "type": "Press",
-     "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
+     "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
     }
    ],
    "tags": [],
@@ -214,7 +171,204 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-08480438",
+   "id": "wiki-20261225-b5915609",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇪🇹"
+   ],
+   "countryCodes": [
+    "ET"
+   ],
+   "primaryCountry": "ET",
+   "title": "수단군, 에티오피아발 신속지원군 국경 침공 격퇴",
+   "brief": "수단군 국경 침공 격퇴",
+   "place": "수단",
+   "summary": "수단군은 에티오피아로부터의 신속지원군 국경 공격을 격퇴하고 수십 명의 사상자를 냈다고 주장했다.",
+   "details": "수단군은 에티오피아로부터의 신속지원군 국경 공격을 격퇴하였으며, 수십 명의 무장대원이 사망하거나 부상을 입었다고 주장했다.",
+   "originalText": "The Sudanese Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
+   "impactScore": 72,
+   "locationName": "수단",
+   "lat": 9.1907,
+   "lng": 40.3718,
+   "parties": [
+    {
+     "code": "ET",
+     "name": "에티오피아",
+     "flag": "🇪🇹",
+     "lat": 9.1907,
+     "lng": 40.3718
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-c533120c",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇨"
+   ],
+   "countryCodes": [
+    "EC"
+   ],
+   "primaryCountry": "EC",
+   "title": "에콰도르 폭우·산사태로 최소 17명 사망",
+   "brief": "에콰도르 산사태 사망",
+   "place": "에스메랄다스",
+   "summary": "엘니뇨 관련 폭우로 에콰도르 아타카메스와 에스메랄다스에서 산사태가 발생해 최소 17명이 사망했다.",
+   "details": "엘니뇨 남방진동과 관련된 폭우로 발생한 산사태로 에콰도르의 아타카메스와 에스메랄다스에서 최소 17명이 사망했다.",
+   "originalText": "Landslides caused by heavy rainfall associated with El Niño kill at least 17 people in Atacames and Esmeraldas, Ecuador.",
+   "impactScore": 68,
+   "locationName": "에스메랄다스",
+   "lat": 0.8667,
+   "lng": -79.8333,
+   "parties": [
+    {
+     "code": "EC",
+     "name": "에콰도르",
+     "flag": "🇪🇨",
+     "lat": 0.8667,
+     "lng": -79.8333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-3827bf9b",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇾"
+   ],
+   "countryCodes": [
+    "PY"
+   ],
+   "primaryCountry": "PY",
+   "title": "파라과이 폭우와 홍수로 28명 사망",
+   "brief": "파라과이 폭우 사망",
+   "place": "아순시온",
+   "summary": "엘니뇨로 인한 폭우와 홍수로 12월 8일 이후 파라과이전역에서 최소 28명이 사망했습니다.",
+   "details": "파라과이 육군 관계자에 따르면 12월 8일 이후 엘니뇨와 연관된 폭우와 홍수로 전국에서 최소 28명이 사망했으며, 아순시온의 파라과이강은 최고 기록에 도달했습니다.",
+   "originalText": "A Paraguayan Army official reports that storms and floods associated with El Niño have killed at least 28 people nationwide since December 8, while the Paraguay River reaches a record level of in Asunción.",
+   "impactScore": 68,
+   "locationName": "아순시온",
+   "lat": -25.28,
+   "lng": -57.6344,
+   "parties": [
+    {
+     "code": "PY",
+     "name": "파라과이",
+     "flag": "🇵🇾",
+     "lat": -25.28,
+     "lng": -57.6344
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-c5b510e7",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 칼라바르 군중 압사 사고로 19명 사망",
+   "brief": "칼라바르 압사 사고",
+   "place": "칼라바르",
+   "summary": "나이지리아 크로스리버주 칼라바르에서 쌀 배포 관련 허위 정보로 군중 압사 사고가 발생해 19명이 숨지고 12명이 다쳤습니다.",
+   "details": "나이지리아 크로스리버주 칼라바르에서 쌀 배포에 관한 잘못된 정보가 퍼진 가운데 군중 압사 사고가 발생하여 19명이 숨지고 12명이 부상을 입었습니다.",
+   "originalText": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Cross River State, Nigeria, amid erroneous information circulated about a rice distribution.",
+   "impactScore": 68,
+   "locationName": "칼라바르",
+   "lat": 4.9767,
+   "lng": 8.3383,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 4.9767,
+     "lng": 8.3383
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-bac6c6e2",
    "date": "2026-12-25",
    "time": "",
    "category": "crisis",
@@ -230,8 +384,8 @@ window.LIVE_NEWS = {
    "brief": "뉴질랜드 산불 비상사태",
    "place": "크라이스트처치",
    "summary": "뉴질랜드 크라이스트처치와 셀윈구에 산불로 비상사태가 선포되었습니다.",
-   "details": "뉴질랜드의 크라이스트처치와 인접한 셀윈구에 산불이 웨스트 멜턴 마을을 위협하며 2,300헥타르를 태우고 주택들을 파괴함에 따라 비상사태가 선포되었습니다.",
-   "originalText": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.",
+   "details": "산불이 West Melton을 위협하고 2,300헥타르를 태우며 주택들을 파괴함에 따라 뉴질랜드의 크라이스트처치와 인근 셀윈구에 비상사태가 선포되었습니다.",
+   "originalText": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens West Melton, burning through 2,300 hectares and destroying homes.",
    "impactScore": 68,
    "locationName": "크라이스트처치",
    "lat": -43.5311,
@@ -262,35 +416,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-6f8ee6b9",
+   "id": "wiki-20261225-546db0a6",
    "date": "2026-12-25",
    "time": "",
    "category": "crisis",
    "type": "crisis",
    "flags": [
-    "🇳🇬"
+    "🇧🇷"
    ],
    "countryCodes": [
-    "NG"
+    "BR"
    ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 칼라바르 압사 사고로 19명 사망",
-   "brief": "칼라바르 압사 사고",
-   "place": "칼라바르",
-   "summary": "나이지리아 칼라바르에서 쌀 배급 관련 오보로 인파가 몰려 압사 사고가 발생해 19명이 사망하고 12명이 부상했습니다.",
-   "details": "나이지리아 칼라바르에서 쌀 배급에 관한 잘못된 정보가 퍼진 가운데 군중 압사 사고가 발생하여 19명이 숨지고 12명이 다쳤습니다.",
-   "originalText": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid erroneous information circulated about a rice distribution.",
+   "primaryCountry": "BR",
+   "title": "브라질 산타카타리나주 양로원 화재로 13명 사망",
+   "brief": "양로원 화재 사망",
+   "place": "포르투벨루",
+   "summary": "브라질 산타카타리나주 포르투벨루의 한 양로원에서 화재가 발생해 최소 13명이 숨지고 7명이 다쳤습니다.",
+   "details": "브라질 산타카타리나주 포르투벨루의 한 양로원에서 발생한 화재로 적어도 13명이 사망하고 7명이 부상을 입었습니다.",
+   "originalText": "A fire at a retirement home in Porto Belo, Santa Catarina, Brazil, kills at least 13 people and injures seven others.",
    "impactScore": 68,
-   "locationName": "칼라바르",
-   "lat": 4.9767,
-   "lng": 8.3383,
+   "locationName": "포르투벨루",
+   "lat": -27.15,
+   "lng": -48.5333,
    "parties": [
     {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 4.9767,
-     "lng": 8.3383
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -27.15,
+     "lng": -48.5333
     }
    ],
    "arcs": [],
@@ -303,7 +457,60 @@ window.LIVE_NEWS = {
     {
      "name": "Reuters",
      "type": "Press",
-     "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+     "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-8a7dc2ff",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 메갈라야주 불법 석탄광폭발로 8명 사망",
+   "brief": "석탄광 폭발로 8명 사망",
+   "place": "메갈라야주",
+   "summary": "인도 메갈라야주의 불법 석탄광에서 폭발이 일어나 최소 8명이 숨지고 여러 명이 매몰된 것으로 우려됩니다.",
+   "details": "인도 메갈라야주의 불법 석탄광에서 폭발이 일어나 최소 8명이 숨지고 여러 명이 매몰된 것으로 우려됩니다.",
+   "originalText": "At least eight workers are killed and several others are feared trapped following an explosion at an illicit rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
+   "impactScore": 68,
+   "locationName": "메갈라야주",
+   "lat": 25.57,
+   "lng": 91.88,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 25.57,
+     "lng": 91.88
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "The New Indian Express",
+     "type": "Press",
+     "url": "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006"
     }
    ],
    "tags": [],
@@ -358,35 +565,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-a637d800",
+   "id": "wiki-20261225-2c60cb66",
    "date": "2026-12-25",
    "time": "",
-   "category": "crisis",
-   "type": "crisis",
+   "category": "other",
+   "type": "other",
    "flags": [
-    "🇮🇳"
+    "🇰🇷"
    ],
    "countryCodes": [
-    "IN"
+    "KR"
    ],
-   "primaryCountry": "IN",
-   "title": "인도 메갈라야주 석탄광산 폭발로 8명 사망",
-   "brief": "석탄광산 폭발 사고",
-   "place": "메갈라야주",
-   "summary": "인도 메갈라야주 동자인티아힐스구의 불법 쥐구멍 석탄광산에서 폭발이 일어나 최소 8명의 노동자가 숨졌습니다.",
-   "details": "인도 메갈라야주 동자인티아힐스구의 불법 쥐구멍 석탄광산에서 폭발이 일어나 최소 8명의 노동자가 숨졌습니다.",
-   "originalText": "At least eight workers are killed and several others are feared trapped following an explosion at an illegal rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
-   "impactScore": 68,
-   "locationName": "메갈라야주",
-   "lat": 25.57,
-   "lng": 91.88,
+   "primaryCountry": "KR",
+   "title": "한국, AI 사이버 공격으로 개인정보 유출 우려",
+   "brief": "세관 개인정보 유출",
+   "place": "한국",
+   "summary": "한국 관세청의 온라인 세관신고서 시스템에 대한 인공지능 사이버 공격으로 여행객 약 86만 명의 개인정보가 유출되었을 수 있습니다.",
+   "details": "한국 관세청은 온라인 세관신고서 시스템에 대한 인공지능(AI)을 활용한 것으로 의심되는 사이버 공격으로 인해 약 86만 명의 여행객 개인정보가 노출되었을 수 있다고 보고했습니다.",
+   "originalText": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers.",
+   "impactScore": 45,
+   "locationName": "한국",
+   "lat": 36.5011,
+   "lng": 127.7929,
    "parties": [
     {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 25.57,
-     "lng": 91.88
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 36.5011,
+     "lng": 127.7929
     }
    ],
    "arcs": [],
@@ -397,14 +604,57 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
     },
     {
-     "name": "The New Indian Express",
+     "name": "Reuters",
      "type": "Press",
-     "url": "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast"
+     "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-3a9c75b4",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇬"
+   ],
+   "countryCodes": [
+    "UG"
+   ],
+   "primaryCountry": "UG",
+   "title": "우간다군, 무기샤 문투 전 사령관 석방",
+   "brief": "무기샤 문투 석방",
+   "place": "우간다",
+   "summary": "우간다 군대가 국가 안보 위협 혐의로 체포했던 무기샤 문투 전 사령관을 기소 없이 석방했습니다.",
+   "details": "우간다 군대는 국가 안보를 위협하는 혐의로 12월 15일에 체포했던 전 사령관이자 Alliance for National Transformation의 지도자인 Mugisha Muntu를 기소 없이 석방했습니다.",
+   "originalText": "The Ugandan military releases former commander and Alliance for National Transformation leader Mugisha Muntu without charge following his December 15 arrest over alleged activities threatening national security.",
+   "impactScore": 45,
+   "locationName": "우간다",
+   "lat": 1.4033,
+   "lng": 32.3077,
+   "parties": [
+    {
+     "code": "UG",
+     "name": "우간다",
+     "flag": "🇺🇬",
+     "lat": 1.4033,
+     "lng": 32.3077
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
     },
     {
-     "name": "The Business Standard",
+     "name": "Reuters",
      "type": "Press",
-     "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006"
+     "url": "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/"
     }
    ],
    "tags": [],
@@ -1597,7 +1847,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261223-e396fde1",
+   "id": "wiki-20261223-0ba60078",
    "date": "2026-12-23",
    "time": "",
    "category": "conflict",
@@ -1609,14 +1859,14 @@ window.LIVE_NEWS = {
     "FI"
    ],
    "primaryCountry": "FI",
-   "title": "핀란드 공군, 러시아 순항미사일 격추",
+   "title": "핀란드 공군, 러시아 순항 미사일 격추",
    "brief": "미사일 격추",
-   "place": "피흐티푸다스",
-   "summary": "핀란드 공군의 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 인근에서 러시아의 Kh-101 순항미사일을 격추했다.",
-   "details": "핀란드 공군의 맥도널 더글러스 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 마을 인근에서 러시아의 Kh-101 순항미사일을 격추했다.",
-   "originalText": "A Finnish Air Force F/A-18 Hornet fighter jet shoots down a Russian Kh-101 cruise missile near the town of Pihtipudas in Central Finland.",
+   "place": "Pihtipudas",
+   "summary": "핀란드 공군의 F/A-18 호넷 전투기가 중앙수오미 지역의 피흐티푸다스 인근에서 러시아의 Kh-101 순항 미사일을 격추했습니다.",
+   "details": "핀란드 공군의 맥도널 더글러스 F/A-18 호넷 전투기가 핀란드 중앙수오미 지역의 Pihtipudas 인근에서 러시아 연방군의 Kh-101 순항 미사일을 격추했습니다.",
+   "originalText": "A Finnish Air Force F/A-18 Hornet fighter jet shoots down a Russian Kh-101 cruise missile near Pihtipudas, Central Finland.",
    "impactScore": 72,
-   "locationName": "피흐티푸다스",
+   "locationName": "Pihtipudas",
    "lat": 63.3667,
    "lng": 25.575,
    "parties": [
@@ -1634,6 +1884,11 @@ window.LIVE_NEWS = {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
     },
     {
      "name": "Yle",
@@ -1689,9 +1944,62 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
     },
     {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/"
+    },
+    {
      "name": "The Straits Times",
      "type": "Press",
      "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261223-a05ce0c9",
+   "date": "2026-12-23",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇾"
+   ],
+   "countryCodes": [
+    "PY"
+   ],
+   "primaryCountry": "PY",
+   "title": "파라과이, 엘니뇨 폭우로 기후 재난 선포",
+   "brief": "파라과이 기후 재난 선포",
+   "place": "파라과이",
+   "summary": "파라과이 대통령 페드로 알리아나가 엘니뇨 폭우와 홍수 이후 기후 재난을 선포하고 군을 파견했습니다.",
+   "details": "파라과이 대통령 페드로 알리아나는 엘니뇨와 연관된 폭우와 홍수 이후 대피 노력을 돕기 위해 \"기후 재난\" 비상사태를 선포하고 군대를 배치했습니다.",
+   "originalText": "Paraguayan president Pedro Alliana declares a state of \"climate catastrophe\" and deploys the military to assist evacuation efforts following storms and floods associated with El Niño.",
+   "impactScore": 68,
+   "locationName": "파라과이",
+   "lat": -23.4456,
+   "lng": -58.489,
+   "parties": [
+    {
+     "code": "PY",
+     "name": "파라과이",
+     "flag": "🇵🇾",
+     "lat": -23.4456,
+     "lng": -58.489
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_23"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
     }
    ],
    "tags": [],
