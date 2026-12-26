@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-25T21:58:57+00:00",
+ "updatedAt": "2026-12-26T02:24:18+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -108,7 +108,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-fa6fe29c",
+   "id": "wiki-20261225-bdb6f612",
    "date": "2026-12-25",
    "time": "",
    "category": "conflict",
@@ -120,12 +120,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 모스크 재개 갈등으로 1명 사망",
-   "brief": "모스크 재개 갈등 충돌",
+   "title": "치타공구 모스크 재개방 충돌로 1명 사망",
+   "brief": "모스크 재개방 충돌",
    "place": "치타공구",
-   "summary": "방글라데시 치타공구에서 모스크 재개방을 둘러싼 충돌로 방글라데시 민족주의당 지역 지도자가 사망하고 50여 명이 부상당했습니다.",
-   "details": "방글라데시 치타공구 파틱차리 우파질라에서 모스크 재개방을 둘러싼 충돌로 방글라데시 민족주의당 지역 지도자가 사망하고 Sarowar Alamgir 국회의원, Upazila Nirbahi Officer, 경찰 7명을 포함한 50여 명이 부상당했으며, 당국은 144조를 발령했습니다.",
-   "originalText": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, Bangladesh, leading authorities to impose Section 144.",
+   "summary": "방글라데시 치타공구에서 모스크 재개방을 둘러싼 충돌로 1명이 사망하고 50여 명이 부상당해 당국이 144조를 발령했다.",
+   "details": "치타공구 파틱차리 우파질라에서 모스크 재개방을 둘러싼 충돌로 방글라데시 민족주의당 지역 지도자가 사망하고 Sarowar Alamgir 국회의원, 우파질라 니르바히 오피서, 경찰 7명을 포함한 50명 이상이 부상당했으며, 당국은 144조를 발령했다.",
+   "originalText": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, leading authorities to impose Section 144.",
    "impactScore": 72,
    "locationName": "치타공구",
    "lat": 22.684,
@@ -155,6 +155,59 @@ window.LIVE_NEWS = {
      "name": "The Daily Star",
      "type": "Press",
      "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-d31f5a70",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 하비간지구서 경찰 충돌로 5명 부상",
+   "brief": "아와미 연맹 충돌",
+   "place": "하비간지구",
+   "summary": "방글라데시 하비간지구에서 체포된 지도자 석방을 요구하는 아와미 연맹 지지자들과 경찰이 충돌해 5명이 부상당했습니다.",
+   "details": "방글라데시 하비간지구의 샤예스타간지우파질라에서 체포된 당 지도자를 석방하려는 아와미 연맹 지지자들과 경찰 간의 충돌로 최소 5명의 경찰관이 부상당했습니다.",
+   "originalText": "At least five police officers are injured during clashes with Awami League supporters attempting to free a detained party leader in Shayestaganj Upazila, Habiganj District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "하비간지구",
+   "lat": 24.1644,
+   "lng": 91.263,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 24.1644,
+     "lng": 91.263
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/politics/news/awami-league-activists-clash-police-over-leaders-detention-habiganj-5-cops-injured-4369426"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/oc-among-5-policemen-injured-attack-free-arrested-al-leader-habiganj-1642986"
     }
    ],
    "tags": [],
@@ -299,6 +352,59 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-a637d800",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 메갈라야주 석탄광산 폭발로 8명 사망",
+   "brief": "석탄광산 폭발 사고",
+   "place": "메갈라야주",
+   "summary": "인도 메갈라야주 동자인티아힐스구의 불법 쥐구멍 석탄광산에서 폭발이 일어나 최소 8명의 노동자가 숨졌습니다.",
+   "details": "인도 메갈라야주 동자인티아힐스구의 불법 쥐구멍 석탄광산에서 폭발이 일어나 최소 8명의 노동자가 숨졌습니다.",
+   "originalText": "At least eight workers are killed and several others are feared trapped following an explosion at an illegal rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
+   "impactScore": 68,
+   "locationName": "메갈라야주",
+   "lat": 25.57,
+   "lng": 91.88,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 25.57,
+     "lng": 91.88
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "The New Indian Express",
+     "type": "Press",
+     "url": "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006"
     }
    ],
    "tags": [],
@@ -646,7 +752,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261224-6ae1091f",
+   "id": "wiki-20261224-8b834352",
    "date": "2026-12-24",
    "time": "",
    "category": "crisis",
@@ -658,14 +764,14 @@ window.LIVE_NEWS = {
     "PE"
    ],
    "primaryCountry": "PE",
-   "title": "페루 산사태 사망자 64명으로 증가",
+   "title": "페루 푸노주 산사태 사망자 64명으로 증가",
    "brief": "페루 산사태 사망",
-   "place": "San Gaban District",
-   "summary": "페루 산사태 발생 이틀 만에 사망자가 64명으로 늘어났습니다.",
-   "details": "페루 San Gaban District에서 이틀 전 발생한 산사태로 인한 사망자가 64명으로 증가했습니다.",
-   "originalText": "The death toll from a landslide two days ago in San Gaban District, Peru, increases to 64 people.",
+   "place": "페루",
+   "summary": "페루 푸노주 산사태 발생 이틀 만에 사망자가 64명으로 늘어났다.",
+   "details": "페루 푸노주 산사태 발생 이틀 만에 사망자가 64명으로 증가했다.",
+   "originalText": "The death toll from a landslide two days ago in San Gaban District, Puno, Peru, increases to 64 people.",
    "impactScore": 68,
-   "locationName": "San Gaban District",
+   "locationName": "페루",
    "lat": -13.4333,
    "lng": -70.3894,
    "parties": [
@@ -5037,782 +5143,6 @@ window.LIVE_NEWS = {
      "name": "The Daily Star",
      "type": "Press",
      "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-1fd737f8",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "SA",
-   "title": "후티, 사우디 지잔주 발전소 3곳 공격",
-   "brief": "후티, 발전소 공격",
-   "place": "지잔주",
-   "summary": "후티 반군이 사우디아라비아 지잔주의 발전소 3곳을 공격했습니다.",
-   "details": "후티가 사우디아라비아 지잔주의 알 마다야를 포함해 발전소 3곳을 공격했습니다.",
-   "originalText": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
-   "impactScore": 72,
-   "locationName": "지잔주",
-   "lat": 17.5,
-   "lng": 42.5,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 17.5,
-     "lng": 42.5
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261219-1fd737f8",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 17.5,
-     "endLng": 42.5,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-e6145285",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "사우디 공습으로 예멘 사나서 7명 사망",
-   "brief": "사우디 공습으로 사나서 사상자…",
-   "place": "사나",
-   "summary": "예멘 사나에서 사우디아라비아 주도 연합군의 공습으로 7명이 사망하고 20명이 부상당했습니다.",
-   "details": "후티 통제하의 예멘 사나에서 사우디아라비아 주도 연합군의 공습으로 7명이 사망하고 다른 20명이 부상당했습니다.",
-   "originalText": "Seven people are killed and 20 others are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
-   "impactScore": 72,
-   "locationName": "사나",
-   "lat": 15.3483,
-   "lng": 44.2064,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.3483,
-     "lng": 44.2064
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-512b914f",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "SA",
-   "title": "사우디, 예멘 해역서 후티 무기 밀수 선박 조치",
-   "brief": "사우디, 무기 밀수 선박 조치",
-   "place": "예멘",
-   "summary": "사우디아라비아가 후티에 대한 무기 밀수 혐의로 예멘 해역의 선박 3척에 조치를 취했다.",
-   "details": "사우디아라비아는 후티에 대한 무기 밀수 혐의로 예멘 해역에 있던 3척의 선박에 대해 조치를 취했다.",
-   "originalText": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling weapons to the Houthis.",
-   "impactScore": 72,
-   "locationName": "예멘",
-   "lat": 24.2544,
-   "lng": 45.1495,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.2544,
-     "lng": 45.1495
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261219-512b914f",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 24.2544,
-     "endLng": 45.1495,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무기 밀수",
-     "relationType": "무기 밀수"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-77a36299",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "이스라엘 가자지구 공격으로 8명 사망",
-   "brief": "이스라엘 공습 사망",
-   "place": "가자지구",
-   "summary": "이스라엘의 가자지구 공격으로 소녀와 부상자를 포함해 팔레스타인인 8명이 사망했습니다.",
-   "details": "이스라엘의 가자지구 공격으로 전날 밤 부상으로 사망한 소녀와 남성을 포함해 팔레스타인인 8명이 사망했습니다. 칸유니스의 경찰서에 대한 이스라엘의 공습으로 다른 3명도 사망했습니다.",
-   "originalText": "Israeli attacks kill eight Palestinians in the Gaza Strip, including a girl and a man who died from wounds sustained the previous night. Three other people are killed in an Israeli strike on a police station in Khan Younis.",
-   "impactScore": 72,
-   "locationName": "가자지구",
-   "lat": 31.3444,
-   "lng": 34.3031,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.3444,
-     "lng": 34.3031
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261219-77a36299",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.3444,
-     "endLng": 34.3031,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "AFP via Anadolu Agency",
-     "type": "Press",
-     "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-56027ca9",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IR"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란 시스탄오발루체스탄주에서 파키스탄인 피습",
-   "brief": "파키스탄인 피격",
-   "place": "시스탄오발루체스탄주",
-   "summary": "이란 시스탄오발루체스탄주 다르카스에서 공격으로 파키스탄 국적자 4명이 사망하고 2명이 부상을 입었습니다.",
-   "details": "이란 시스탄오발루체스탄주 다르카스에서 발생한 공격으로 파키스탄 국적자 4명이 사망하고 다른 2명이 부상을 입었습니다.",
-   "originalText": "Four Pakistani nationals are killed and two others are injured in an attack in Darkas, Sistan and Baluchestan province, Iran.",
-   "impactScore": 72,
-   "locationName": "시스탄오발루체스탄주",
-   "lat": 25.845,
-   "lng": 61.5053,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 25.845,
-     "lng": 61.5053
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "Dawn",
-     "type": "Press",
-     "url": "https://www.dawn.com/news/2052591"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-968a10f9",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇷🇺"
-   ],
-   "countryCodes": [
-    "RU"
-   ],
-   "primaryCountry": "RU",
-   "title": "우크라이나 드론, 러시아 로스토프나도누 공장 타격",
-   "brief": "로스토프나도누 공장 타격",
-   "place": "로스토프나도누",
-   "summary": "우크라이나 드론이 러시아 로스토프나도누의 로스트베르톨 군사 헬리콥터 제조 공장을 공격했습니다.",
-   "details": "우크라이나 드론이 러시아 로스토프나도누에 위치한 로스트베르톨 군사 헬리콥터 제조 공장을 공격했습니다.",
-   "originalText": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
-   "impactScore": 72,
-   "locationName": "로스토프나도누",
-   "lat": 47.2562,
-   "lng": 39.7343,
-   "parties": [
-    {
-     "code": "RU",
-     "name": "러시아",
-     "flag": "🇷🇺",
-     "lat": 47.2562,
-     "lng": 39.7343
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "Kyiv Post",
-     "type": "Press",
-     "url": "https://www.kyivpost.com/post/93429"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-244a7d33",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 충돌로 9명 사망",
-   "brief": "방글라데시 충돌",
-   "place": "방글라데시",
-   "summary": "방글라데시에서 아와미 연맹 지지자와 보안군 간의 충돌로 최소 9명이 사망하고 100명 이상이 부상당했다.",
-   "details": "방글라데시의 Muksudpur Upazila, Gopalganj District, Madaripur District의 Rajoir Upazila에서 아와미 연맹 지지자들과 보안군 간의 충돌로 최소 9명이 사망하고 100명 이상이 부상당했다.",
-   "originalText": "At least nine people are killed and over 100 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 23.3167,
-   "lng": 89.8667,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.3167,
-     "lng": 89.8667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
-    },
-    {
-     "name": "The Hindu",
-     "type": "Press",
-     "url": "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-633296dd",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 충돌로 15명 부상",
-   "brief": "방글라데시 충돌 부상",
-   "place": "사트키라 지구",
-   "summary": "방글라데시 사트키라 지구에서 방글라데시 민족주의당과 학생 조직원 간의 충돌로 최소 15명이 부상당했습니다.",
-   "details": "방글라데시 사트키라 지구에서 방글라데시 민족주의당원들과 그 학생 조직인 Chhatra Dal 회원들 간의 충돌로 적어도 15명이 부상당했습니다.",
-   "originalText": "At least 15 people are injured in clashes between members of the Bangladesh Nationalist Party and its student wing, Chhatra Dal, in Satkhira District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "사트키라 지구",
-   "lat": 22.35,
-   "lng": 89.08,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 22.35,
-     "lng": 89.08
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-e43fcde6",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇷🇸"
-   ],
-   "countryCodes": [
-    "RS"
-   ],
-   "primaryCountry": "RS",
-   "title": "세르비아 공장 폭발에 러시아 정보총국 연루",
-   "brief": "바리치 폭발 사고",
-   "place": "바리치",
-   "summary": "미국 정보당국은 세르비아 바리치 폭발 사고의 배후로 러시아 정보총국을 지목했습니다.",
-   "details": "뉴욕 타임스 보도에 따르면 미국 정보당국은 세르비아 바리치의 폭발물 공장에서 발생한 치명적인 폭발 사고의 배후에 러시아의 군사 정보 조직인 러시아 정보총국이 있었다고 믿고 있다.",
-   "originalText": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
-   "impactScore": 72,
-   "locationName": "바리치",
-   "lat": 44.6522,
-   "lng": 20.2594,
-   "parties": [
-    {
-     "code": "RS",
-     "name": "세르비아",
-     "flag": "🇷🇸",
-     "lat": 44.6522,
-     "lng": 20.2594
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "The New York Times",
-     "type": "Press",
-     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-f25e6969",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "IL"
-   ],
-   "primaryCountry": "IL",
-   "title": "이스라엘 텔아비브서 반정부 시위 충돌",
-   "brief": "텔아비브 반정부 시위",
-   "place": "텔아비브",
-   "summary": "이스라엘 텔아비브에서 가디 아이젠코트 총리 정부에 반대하는 시위가 일어나 경찰과 충돌했습니다.",
-   "details": "가디 아이젠코트 현 총리의 새 정부에 반대하는 시위 도중 텔아비브에서 베냐민 네타냐후 전 총리의 지지자 수천 명이 경찰과 충돌하여 최소 43명의 경찰관과 24명의 시위대가 부상을 입었습니다. 이들은 아얄론 고속도로를 봉쇄하고 경찰 차량에 불을 지르며 돌과 파이로테크닉스를 던졌습니다.",
-   "originalText": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
-   "impactScore": 72,
-   "locationName": "텔아비브",
-   "lat": 32.08,
-   "lng": 34.78,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 32.08,
-     "lng": 34.78
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
-    },
-    {
-     "name": "Ynet News",
-     "type": "Press",
-     "url": "https://www.ynetnews.com/article/r1m3z2ezql"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-5174aa15",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇳🇬"
-   ],
-   "countryCodes": [
-    "NG"
-   ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 코기주 로코자서 무장단체 습격으로 4명 사망",
-   "brief": "로코자 무장단체 습격",
-   "place": "로코자",
-   "summary": "나이지리아 코기주 로코자에서 발생한 두 차례의 무장단체 습격으로 4명이 사망하고 4명이 납치되었습니다.",
-   "details": "나이지리아 코기주 로코자에서 발생한 두 차례의 무장단체 습격으로 4명이 숨지고 다른 4명이 납치되었습니다.",
-   "originalText": "Four people are killed and four others are abducted in two bandit attacks in Lokoja, Kogi State, Nigeria.",
-   "impactScore": 72,
-   "locationName": "로코자",
-   "lat": 7.8019,
-   "lng": 6.7442,
-   "parties": [
-    {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 7.8019,
-     "lng": 6.7442
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "The Punch",
-     "type": "Press",
-     "url": "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/"
-    },
-    {
-     "name": "Daily Trust",
-     "type": "Press",
-     "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-3c5d04aa",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 아산솔 탄광 폭발 사고 사망자 50명으로 증가",
-   "brief": "인도 탄광 폭발",
-   "place": "아산솔",
-   "summary": "인도 서벵골주 아산솔의 탄광 폭발 사고 사망자가 50명으로 늘었고 8명이 실종되었습니다.",
-   "details": "인도 서벵골주 아산솔의 한 탄광에서 발생한 폭발 사고로 인한 사망자가 50명으로 늘어났으며, 약 8명이 실종 상태이다. 주인도 Suvendu Adhikari 수석장관은 광산을 운영하는 민간 기업의 대표이사를 포함해 기소된 10명 중 6명이 체포되었다고 발표했다.",
-   "originalText": "The death toll from the explosion in a coal mine in Asansol, West Bengal, India, rises to 50, while around eight others are ‌missing. State chief minister Suvendu Adhikari announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested.",
-   "impactScore": 68,
-   "locationName": "아산솔",
-   "lat": 23.68,
-   "lng": 86.99,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.68,
-     "lng": 86.99
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
-    },
-    {
-     "name": "The Times of India",
-     "type": "Press",
-     "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-5b403171",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 기마라스주에서 차량 사고로 5명 사망",
-   "brief": "기마라스주 교통사고",
-   "place": "기마라스주",
-   "summary": "필리핀 기마라스주 산로렌소에서 픽업 트럭이 나무와 충돌해 5명이 사망했습니다.",
-   "details": "필리핀 기마라스주 산로렌소에서 조르단으로 향하던 픽업 트럭이 나무와 충돌하는 사고가 발생하여 5명이 사망했습니다.",
-   "originalText": "Five people are killed after a pickup truck crashes into a tree in San Lorenzo, Guimaras, Philippines, while heading to Jordan.",
-   "impactScore": 68,
-   "locationName": "기마라스주",
-   "lat": 10.588,
-   "lng": 122.702,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 10.588,
-     "lng": 122.702
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "Manila Bulletin",
-     "type": "Press",
-     "url": "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261219-069a5ec1",
-   "date": "2026-12-19",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇫🇷"
-   ],
-   "countryCodes": [
-    "FR"
-   ],
-   "primaryCountry": "FR",
-   "title": "프랑스 물가 시위 격화로 662명 체포",
-   "brief": "프랑스 시위 체포",
-   "place": "파리",
-   "summary": "프랑스에서 물가 상승 항의 시위가 격화되어 662명이 체포되고 최루제가 사용되었습니다.",
-   "details": "프랑스 내무장관 로랑 누녜스는 파리와 리옹, 마르세유 등에서 열린 약 7만 3천 명 규모의 물가 상승 항의 시위 및 폭동을 진압하기 위해 662명이 체포되었으며 최루제 사용을 승인했다고 밝혔습니다. 이번 조치는 7만 명의 보안 인력이 배치된 가운데 이루어졌습니다.",
-   "originalText": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
-   "impactScore": 45,
-   "locationName": "파리",
-   "lat": 48.8567,
-   "lng": 2.3522,
-   "parties": [
-    {
-     "code": "FR",
-     "name": "프랑스",
-     "flag": "🇫🇷",
-     "lat": 48.8567,
-     "lng": 2.3522
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_19"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
     }
    ],
    "tags": [],
