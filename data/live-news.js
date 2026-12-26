@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-26T10:15:13+00:00",
+ "updatedAt": "2026-12-26T16:30:00+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,275 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261225-7a5a9d73",
+   "id": "wiki-20261226-3e843656",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BD",
+    "IN"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 아와미 연맹 지지자 시위",
+   "brief": "아와미 연맹 시위",
+   "place": "방글라데시",
+   "summary": "방글라데시에서 아와미 연맹 지지자들이 하시나의 귀환을 앞두고 시위를 벌였습니다.",
+   "details": "인도에서의 망명 생활을 마치고 귀환하려는 셰이크 하시나 방글라데시 총리의 계획을 앞두고, 아와미 연맹 지지자 약 15,000명이 방글라데시 남서부 및 중남부 전역에서 집회를 열고 주요 고속도로를 차단했으며, 보안군은 베나폴-페트라폴 국경 검문소 인근에 배치되었습니다.",
+   "originalText": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted Prime Minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 22.9167,
+   "lng": 89.25,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 22.9167,
+     "lng": 89.25
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-3e843656",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 22.9167,
+     "endLng": 89.25,
+     "sourceName": "인도",
+     "targetName": "방글라데시",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇩",
+     "label": "정치 갈등",
+     "relationType": "정치 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-0be44d6f",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 파리드푸르구에서 충돌 발생",
+   "brief": "방글라데시 충돌",
+   "place": "파리드푸르구",
+   "summary": "방글라데시 파리드푸르구 방가우파질라에서 봉쇄를 집행하던 아와미 연맹 지지자들과의 충돌로 국경수비대원 등이 부상당했습니다.",
+   "details": "파리드푸르구 방가우파질라에서 봉쇄를 집행하는 아와미 연맹 지지자들과의 충돌 중에 최소 4명의 방글라데시 국경수비대원과 1명의 안사르 구성원이 부상당하고 3대의 BGB 차량이 불탔습니다.",
+   "originalText": "At least four Border Guard Bangladesh personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
+   "impactScore": 72,
+   "locationName": "파리드푸르구",
+   "lat": 23.3833,
+   "lng": 89.9833,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.3833,
+     "lng": 89.9833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/crime/faridpur-violence-4-bgb-members-injured-attack-al-activists-bhanga-1643356"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-a42bfacc",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 민족주의당원 피습",
+   "brief": "방글라데시 당원 피습",
+   "place": "마니크간지구",
+   "summary": "파드마강에서 방글라데시 민족주의당원들이 탄 트롤러가 괴한들의 습격을 받아 7명이 부상당했습니다.",
+   "details": "마니크간지구 하리람푸르우파질라의 파드마강에서 마스크를 쓴 괴한들이 스피드보트를 타고 방글라데시 민족주의당원들의 트롤러를 공격하여 7명이 부상당했습니다.",
+   "originalText": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River in Harirampur Upazila, Manikganj District.",
+   "impactScore": 72,
+   "locationName": "마니크간지구",
+   "lat": 23.2667,
+   "lng": 90.6,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.2667,
+     "lng": 90.6
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-c32d128e",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 바우치주 식품 배분 중 압사 사고",
+   "brief": "식품 배분 압사 사고",
+   "place": "바우치주",
+   "summary": "나이지리아 바우치주에서 식품 유통 중 군중 압사 사고로 여성 20명이 사망했습니다.",
+   "details": "나이지리아 바우치주에서 식품 유통 도중 발생한 군중 압사 사고로 20명의 여성이 사망했습니다. 이는 이틀 동안 이 국가에서 발생한 두 번째 유사한 사건입니다.",
+   "originalText": "Twenty women are killed in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
+   "impactScore": 68,
+   "locationName": "바우치주",
+   "lat": 10.3067,
+   "lng": 9.8125,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 10.3067,
+     "lng": 9.8125
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-d4395345",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 당국, 이슬라마바드 알자지라 사무소 폐쇄",
+   "brief": "알자지라 사무소 폐쇄",
+   "place": "이슬라마바드",
+   "summary": "파키스탄 보안 요원들이 정부의 운영 금지 명령에 따라 이슬라마바드의 알자지라 사무소를 폐쇄했습니다.",
+   "details": "발루치스탄주의 광산 프로젝트에 대한 무장세력의 공격 보도를 둘러싼 분쟁 속에서 정부가 자국 내 알자지라 운영을 금지하는 명령을 내린 지 이틀 만에, 파키스탄 보안 인력이 이슬라마바드의 알자지라 사무소를 폐쇄했다.",
+   "originalText": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
+   "impactScore": 62,
+   "locationName": "이슬라마바드",
+   "lat": 33.6931,
+   "lng": 73.0639,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 33.6931,
+     "lng": 73.0639
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Reuters via Al-Monitor",
+     "type": "Press",
+     "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"
+    },
+    {
+     "name": "The New York Times",
+     "type": "Press",
+     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-9062dec8",
    "date": "2026-12-25",
    "time": "",
    "category": "conflict",
@@ -25,11 +293,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "YE",
    "title": "사우디 연합군 공습으로 예멘 항구서 2명 사망",
-   "brief": "사우디 연합군 예멘 항구 공습",
+   "brief": "사우디 연합군 공습",
    "place": "예멘",
-   "summary": "사우디 주도 연합군의 공습이 예멘의 항구를 타격하여 2명이 사망하고 10명이 부상당했습니다.",
-   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역에 있는 한 항구에서 연료를 하역하던 선박을 타격하여, 2명이 사망하고 10명이 부상당했습니다.",
-   "originalText": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring 10.",
+   "summary": "사우디 주도 연합군의 공습이 예멘 항구의 선박을 타격해 2명이 사망하고 10명이 부상했습니다.",
+   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 구역에 있는 항구에서 연료를 하역하던 선박을 타격하여, 2명이 사망하고 10명이 부상했습니다.",
+   "originalText": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
    "impactScore": 72,
    "locationName": "예멘",
    "lat": 15.793,
@@ -416,7 +684,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-546db0a6",
+   "id": "wiki-20261225-e5d3fb8c",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇸🇸"
+   ],
+   "countryCodes": [
+    "SS"
+   ],
+   "primaryCountry": "SS",
+   "title": "남수단 와랍주에서 헬기 추락으로 15명 사망",
+   "brief": "남수단 헬기 추락",
+   "place": "남수단",
+   "summary": "남수단 와랍주 톤지 이스트 카운티에서 공군 항공 의료 헬기가 추락해 15명이 사망했습니다.",
+   "details": "남수단 남수단 공군의 항공 의료 서비스 헬리콥터가 남수단 와랍주 톤지 이스트 카운티에서 추락하여 15명이 사망했습니다.",
+   "originalText": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County, Warrap State, South Sudan.",
+   "impactScore": 68,
+   "locationName": "남수단",
+   "lat": 8.1667,
+   "lng": 28.0667,
+   "parties": [
+    {
+     "code": "SS",
+     "name": "남수단",
+     "flag": "🇸🇸",
+     "lat": 8.1667,
+     "lng": 28.0667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "ASN",
+     "type": "Press",
+     "url": "https://aviation-safety.net/wikibase/589119"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-ae33785b",
    "date": "2026-12-25",
    "time": "",
    "category": "crisis",
@@ -428,12 +744,12 @@ window.LIVE_NEWS = {
     "BR"
    ],
    "primaryCountry": "BR",
-   "title": "브라질 산타카타리나주 양로원 화재로 13명 사망",
-   "brief": "양로원 화재 사망",
+   "title": "브라질 산타카타리나주 양로원 화재로 14명 사망",
+   "brief": "양로원 화재 참사",
    "place": "포르투벨루",
-   "summary": "브라질 산타카타리나주 포르투벨루의 한 양로원에서 화재가 발생해 최소 13명이 숨지고 7명이 다쳤습니다.",
-   "details": "브라질 산타카타리나주 포르투벨루의 한 양로원에서 발생한 화재로 적어도 13명이 사망하고 7명이 부상을 입었습니다.",
-   "originalText": "A fire at a retirement home in Porto Belo, Santa Catarina, Brazil, kills at least 13 people and injures seven others.",
+   "summary": "브라질 산타카타리나주 포르투벨루의 한 양로원에서 화재가 발생해 14명이 사망하고 7명이 부상당했습니다.",
+   "details": "브라질 산타카타리나주 포르투벨루의 양로원에서 화재가 발생하여 14명이 사망하고 다른 7명이 부상을 입었습니다.",
+   "originalText": "A fire at a retirement home in Porto Belo, Santa Catarina, Brazil, kills 14 people and injures seven others.",
    "impactScore": 68,
    "locationName": "포르투벨루",
    "lat": -27.15,
@@ -559,6 +875,102 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-a555ecb5",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇧🇦"
+   ],
+   "countryCodes": [
+    "BA"
+   ],
+   "primaryCountry": "BA",
+   "title": "사라예보 식당 화재로 3명 사망",
+   "brief": "사라예보 식당 화재",
+   "place": "사라예보",
+   "summary": "보스니아 헤르체고비나의 사라예보의 한 식당에서 화재가 발생하여 3명이 사망했습니다.",
+   "details": "보스니아 헤르체고비나 사라예보의 한 식당에서 발생한 화재로 인해 3명이 사망했습니다.",
+   "originalText": "Three people are killed in a restaurant fire in Sarajevo, Bosnia and Herzegovina.",
+   "impactScore": 68,
+   "locationName": "사라예보",
+   "lat": 43.8564,
+   "lng": 18.4131,
+   "parties": [
+    {
+     "code": "BA",
+     "name": "보스니아 헤르체고비나",
+     "flag": "🇧🇦",
+     "lat": 43.8564,
+     "lng": 18.4131
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Türkiye Today",
+     "type": "Press",
+     "url": "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261225-acbe1f36",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇩🇪"
+   ],
+   "countryCodes": [
+    "DE"
+   ],
+   "primaryCountry": "DE",
+   "title": "독일 작센주 주택가 폭발로 10명 부상",
+   "brief": "작센주 주택 폭발",
+   "place": "작센주",
+   "summary": "독일 작센주 보카우의 한 주택에서 폭발 사고가 발생해 10명이 부상당했습니다.",
+   "details": "독일 작센주 Bockau의 주택가에서 발생한 폭발 사고로 10명이 부상을 입었습니다.",
+   "originalText": "Ten people are injured in a residential house explosion in Bockau, Saxony, Germany.",
+   "impactScore": 68,
+   "locationName": "작센주",
+   "lat": 50.55,
+   "lng": 12.7,
+   "parties": [
+    {
+     "code": "DE",
+     "name": "독일",
+     "flag": "🇩🇪",
+     "lat": 50.55,
+     "lng": 12.7
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "Merkur",
+     "type": "Press",
+     "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
     }
    ],
    "tags": [],
@@ -844,7 +1256,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
     },
     {
-     "name": "Times of Israel",
+     "name": "The Times of Israel",
      "type": "Press",
      "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
     }
@@ -895,54 +1307,6 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-f1dfb1fd",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇾"
-   ],
-   "countryCodes": [
-    "SY"
-   ],
-   "primaryCountry": "SY",
-   "title": "다마스쿠스 차량 폭탄 테러로 3명 사망",
-   "brief": "다마스쿠스 폭탄 테러",
-   "place": "다마스쿠스",
-   "summary": "시리아 다마스쿠스의 메제에서 차량 폭탄 테러가 발생해 3명이 숨지고 7명이 부상당했습니다.",
-   "details": "시리아 다마스쿠스의 메제에서 발생한 차량 폭탄 테러로 인해 3명이 사망하고 다른 7명이 부상당했습니다.",
-   "originalText": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
-   "impactScore": 72,
-   "locationName": "다마스쿠스",
-   "lat": 33.5031,
-   "lng": 36.2583,
-   "parties": [
-    {
-     "code": "SY",
-     "name": "시리아",
-     "flag": "🇸🇾",
-     "lat": 33.5031,
-     "lng": 36.2583
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
     }
    ],
    "tags": [],
@@ -1002,6 +1366,125 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261224-f1dfb1fd",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇾"
+   ],
+   "countryCodes": [
+    "SY"
+   ],
+   "primaryCountry": "SY",
+   "title": "다마스쿠스 차량 폭탄 테러로 3명 사망",
+   "brief": "다마스쿠스 폭탄 테러",
+   "place": "다마스쿠스",
+   "summary": "시리아 다마스쿠스의 메제에서 차량 폭탄 테러가 발생해 3명이 숨지고 7명이 부상당했습니다.",
+   "details": "시리아 다마스쿠스의 메제에서 발생한 차량 폭탄 테러로 인해 3명이 사망하고 다른 7명이 부상당했습니다.",
+   "originalText": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
+   "impactScore": 72,
+   "locationName": "다마스쿠스",
+   "lat": 33.5031,
+   "lng": 36.2583,
+   "parties": [
+    {
+     "code": "SY",
+     "name": "시리아",
+     "flag": "🇸🇾",
+     "lat": 33.5031,
+     "lng": 36.2583
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-90573b26",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇳🇪",
+    "🇹🇩"
+   ],
+   "countryCodes": [
+    "NE",
+    "TD"
+   ],
+   "primaryCountry": "NE",
+   "title": "차드호서 보코 하람 공격으로 차드군 56명 사망",
+   "brief": "보코 하람 공격",
+   "place": "차드호",
+   "summary": "차드호 지역에서 보코 하람의 공격으로 차드 군인 56명이 사망하고 145명이 부상당했습니다.",
+   "details": "차드호 지역에서 보코 하람의 공격으로 최소 56명의 차드 군인이 사망하고 145명이 부상당했습니다. 군은 또한 교전 중 200명이 넘는 보코 하람 대원이 사망하고 79명이 부상당했다고 밝혔습니다.",
+   "originalText": "At least 56 Chadian soldiers are killed and 145 others are injured in an attack by Boko Haram in the Lake Chad region. The military also reports that more than 200 Boko Haram fighters died and 79 others sustained injuries during the fighting.",
+   "impactScore": 72,
+   "locationName": "차드호",
+   "lat": 13.099,
+   "lng": 14.533,
+   "parties": [
+    {
+     "code": "NE",
+     "name": "니제르",
+     "flag": "🇳🇪",
+     "lat": 13.099,
+     "lng": 14.533
+    },
+    {
+     "code": "TD",
+     "name": "차드",
+     "flag": "🇹🇩",
+     "lat": 15.4158,
+     "lng": 18.7136
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261224-90573b26",
+     "startLat": 15.4158,
+     "startLng": 18.7136,
+     "endLat": 13.099,
+     "endLng": 14.533,
+     "sourceName": "차드",
+     "targetName": "니제르",
+     "sourceFlag": "🇹🇩",
+     "targetFlag": "🇳🇪",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "AFP via The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261224-8b834352",
    "date": "2026-12-24",
    "time": "",
@@ -1044,6 +1527,54 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-33ea82a3",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇱🇾"
+   ],
+   "countryCodes": [
+    "LY"
+   ],
+   "primaryCountry": "LY",
+   "title": "리비아, 트리폴리 공항 상업 항공 재개",
+   "brief": "트리폴리 공항 재개",
+   "place": "트리폴리 국제공항",
+   "summary": "리비아가 내전으로 파괴되었던 트리폴리 국제공항의 상업 항공을 12년 만에 재개했습니다.",
+   "details": "리비아가 국가의 내전 중 전투로 시설이 심각하게 파괴된 지 12년 만에 트리폴리 국제공항을 상업 항공을 위해 재개장했습니다. 압둘 하미드 드베이베 총리는 또한 두 번째 공항 터미널 건설을 발표했습니다.",
+   "originalText": "Libya reopens Tripoli International Airport to commercial aviation 12 years after fighting during the country's civil war severely damaged the facility. Prime minister Abdul Hamid Dbeibeh also announces construction of a second airport terminal.",
+   "impactScore": 58,
+   "locationName": "트리폴리 국제공항",
+   "lat": 32.6636,
+   "lng": 13.1592,
+   "parties": [
+    {
+     "code": "LY",
+     "name": "리비아",
+     "flag": "🇱🇾",
+     "lat": 32.6636,
+     "lng": 13.1592
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "DW",
+     "type": "Press",
+     "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705"
     }
    ],
    "tags": [],
@@ -1163,6 +1694,54 @@ window.LIVE_NEWS = {
      "name": "AFP via RNZ",
      "type": "Press",
      "url": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261224-db816c74",
+   "date": "2026-12-24",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇰🇷"
+   ],
+   "countryCodes": [
+    "KR"
+   ],
+   "primaryCountry": "KR",
+   "title": "서울고등법원, 한학자 총재 형량 28개월로 징역형 늘려",
+   "brief": "한학자 총재 징역형 증가",
+   "place": "서울고등법원",
+   "summary": "서울고등법원은 세계평화통일가정연합 한학자 총재의 뇌물, 횡령, 불법 정치자금 제공 관련 형량을 28개월로 늘렸습니다.",
+   "details": "한국의 서울고등법원은 윤석열 전 대통령 정부와 관련된 뇌물, 횡령죄, 불법 정치자금 제공 혐의로 세계평화통일가정연합 지도자 한학자의 징역형을 2년에서 28개월로 늘렸다.",
+   "originalText": "The Seoul High Court in South Korea increases Unification Church leader Hak Ja Han's prison sentence from two years to 28 months for bribery, embezzlement, and illegal political contributions involving former president Yoon Suk Yeol's administration.",
+   "impactScore": 45,
+   "locationName": "서울고등법원",
+   "lat": 36.5011,
+   "lng": 127.7929,
+   "parties": [
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 36.5011,
+     "lng": 127.7929
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/seoul-appeals-court-gives-2-years-4-months-jail-term-unification-church-leader-2026-12-24/"
     }
    ],
    "tags": [],
@@ -1313,7 +1892,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261224-68d71da7",
+   "id": "wiki-20261224-f6d8c286",
    "date": "2026-12-24",
    "time": "",
    "category": "other",
@@ -1325,12 +1904,12 @@ window.LIVE_NEWS = {
     "MY"
    ],
    "primaryCountry": "MY",
-   "title": "싱가포르 NHG Health 고객 정보 유출",
-   "brief": "고객 정보 유출",
+   "title": "싱가포르 NHG 헬스 고객 110만 명 개인정보 유출",
+   "brief": "개인정보 유출",
    "place": "싱가포르",
-   "summary": "싱가포르에서 NHG Health 고객 110만 명의 개인정보가 무단으로 유출되었습니다.",
-   "details": "싱가포르에서 NHG Health 고객 110만 명의 개인정보가 무단으로 액세스되었으며, 이름, 연락처 세부 정보, 주민등록증 번호 등이 포함되었습니다.",
-   "originalText": "In Singapore, the personal information of 1.1 million NHG Health customers was accessed without authorisation, including their names, contact details, and National Registration Identity Card numbers.",
+   "summary": "싱가포르에서 110만 명의 NHG 헬스 고객 개인정보가 무단으로 접속되어 유출되었습니다.",
+   "details": "싱가포르에서 NHG 헬스의 110만 명 고객 개인정보가 주민등록번호를 포함하여 무단으로 접속되었습니다.",
+   "originalText": "In Singapore, the personal data of 1.1 million NHG Health customers is accessed without authorisation, including their National Registration Identity Card numbers.",
    "impactScore": 45,
    "locationName": "싱가포르",
    "lat": 1.2833,
