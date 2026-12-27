@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-27T07:21:38+00:00",
+ "updatedAt": "2026-12-27T15:25:41+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,7 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261227-c0a54a6e",
+   "id": "wiki-20261227-761ffe99",
    "date": "2026-12-27",
    "time": "",
    "category": "treaty",
@@ -27,9 +27,9 @@ window.LIVE_NEWS = {
    "title": "세르비아 대선 투표 실시",
    "brief": "세르비아 대선 투표",
    "place": "세르비아",
-   "summary": "2026년 바리치 폭발 사고 이후 2주 이상 지나 세르비아 대통령 선거 투표가 시작되었습니다.",
-   "details": "2026년 바리치 폭발 사고 이후 2주가 지난 시점에서 세르비아인들이 대통령 선거 투표를 진행하고 있습니다. 투표용지에는 3명의 후보가 올랐으며, 학생 명부 소속 라도미르 사이치치 후보가 세르비아 사회당 지도자 이비차 다치치 및 세르비아 힘당 지도자 보고류브 카리치와 맞붙습니다.",
-   "originalText": "Serbians vote to elect a president more than two weeks after the Barič explosions. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+   "summary": "세르비아에서 세 명의 후보가 출마한 대통령 선거 투표가 진행되었습니다.",
+   "details": "세르비아인들이 대통령을 선출하기 위해 투표를 하고 있다. 투표용지에는 3명의 후보가 올랐으며, 학생 명부 후보 라도미르 사이치치가 세르비아 사회당 지도자 이비차 다치치 및 세르비아의 힘 지도자 Bogoljub Karić 모두와 맞붙고 있다.",
+   "originalText": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
    "impactScore": 62,
    "locationName": "세르비아",
    "lat": 44.2085,
@@ -54,6 +54,54 @@ window.LIVE_NEWS = {
      "name": "AFP via RTÉ",
      "type": "Press",
      "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-b157e2bd",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇾"
+   ],
+   "countryCodes": [
+    "MY"
+   ],
+   "primaryCountry": "MY",
+   "title": "말레이시아 국민전선, 장관 사임 철회",
+   "brief": "장관 사임 철회",
+   "place": "말레이시아",
+   "summary": "국민전선이 말레이시아 국왕의 지시에 따라 장관들의 사임을 철회하기로 했다.",
+   "details": "말레이시아의 국왕 양 디페르투안 아공 이브라힘 이스칸다르와의 면담 후, 국민전선(BN) 지도자 아맛 자힛 하미디는 국민전선이 말레이시아 내각에서 국민전선 장관들의 사임을 철회하라는 국왕의 지시를 따를 것이라고 발표했다. 또한 자힛은 다음 말레이시아 총선이 2027년 6월 늦지 않게 치러져야 한다고 국왕이 발표했다고 주장했다.",
+   "originalText": "After a meeting with the King of Malaysia, Ibrahim Iskandar of Johor, Barisan Nasional (BN) leader Ahmad Zahid Hamidi announces that BN will comply with the King's order to reverse the resignations of BN ministers from the Cabinet of Malaysia. Additionally, Zahid claims the King announced that the next Malaysian general election should be held no later than June 2027.",
+   "impactScore": 62,
+   "locationName": "말레이시아",
+   "lat": 3.8506,
+   "lng": 114.4226,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 3.8506,
+     "lng": 114.4226
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Free Malaysia Today",
+     "type": "Press",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
     }
    ],
    "tags": [],
@@ -307,7 +355,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-2d27b374",
+   "id": "wiki-20261226-3c9ef9e9",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -319,12 +367,12 @@ window.LIVE_NEWS = {
     "LB"
    ],
    "primaryCountry": "LB",
-   "title": "이스라엘 공군, 베이루트 남부 공습",
+   "title": "이스라엘 공군, 베이루트 남부 공습으로 헤즈볼라 참모장 살해",
    "brief": "헤즈볼라 참모장 사망",
    "place": "베이루트",
-   "summary": "이스라엘 공군의 레바논 베이루트 남부 공습으로 헤즈볼라의 참모장이 사망했습니다.",
-   "details": "레바논 베이루트 남부 지역에 대한 이스라엘 공군의 공습으로 헤즈볼라의 참모장이 사망했습니다.",
-   "originalText": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Hezbollah's chief of staff.",
+   "summary": "이스라엘 공군의 레바논 베이루트 남부 공습으로 헤즈볼라 참모장 모하마드 알리 샤르프가 사망했습니다.",
+   "details": "레바논 베이루트 남부 직전에 감행된 이스라엘 공군의 공습으로 헤즈볼라의 참모장인 모하마드 알리 샤르프가 사망했습니다.",
+   "originalText": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
    "impactScore": 72,
    "locationName": "베이루트",
    "lat": 33.8981,
