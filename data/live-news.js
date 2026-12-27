@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-27T00:55:05+00:00",
+ "updatedAt": "2026-12-27T07:21:38+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,125 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261227-c0a54a6e",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세르비아 대선 투표 실시",
+   "brief": "세르비아 대선 투표",
+   "place": "세르비아",
+   "summary": "2026년 바리치 폭발 사고 이후 2주 이상 지나 세르비아 대통령 선거 투표가 시작되었습니다.",
+   "details": "2026년 바리치 폭발 사고 이후 2주가 지난 시점에서 세르비아인들이 대통령 선거 투표를 진행하고 있습니다. 투표용지에는 3명의 후보가 올랐으며, 학생 명부 소속 라도미르 사이치치 후보가 세르비아 사회당 지도자 이비차 다치치 및 세르비아 힘당 지도자 보고류브 카리치와 맞붙습니다.",
+   "originalText": "Serbians vote to elect a president more than two weeks after the Barič explosions. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+   "impactScore": 62,
+   "locationName": "세르비아",
+   "lat": 44.2085,
+   "lng": 20.9079,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.2085,
+     "lng": 20.9079
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "AFP via RTÉ",
+     "type": "Press",
+     "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-f5e3783e",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BD",
+    "IN"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시, 인도 체류 셰이크 하시나 체포 방침",
+   "brief": "하시나 체포 방침",
+   "place": "방글라데시",
+   "summary": "방글라데시는 인도에서 귀국하는 셰이크 하시나 전 총리를 체포할 것이라고 밝혔습니다.",
+   "details": "방글라데시 수석검사장 아미눌 이슬람은 당국이 인도 망명 생활에서 귀국할 경우 셰이크 하시나 전 총리를 체포할 것이라고 밝혔습니다. 셰이크 하시나는 2025년 인도에 반한 죄로 궐석 재판에서 사형 선고를 받았습니다.",
+   "originalText": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
+   "impactScore": 45,
+   "locationName": "방글라데시",
+   "lat": 23.5587,
+   "lng": 90.3786,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.5587,
+     "lng": 90.3786
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261227-f5e3783e",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 23.5587,
+     "endLng": 90.3786,
+     "sourceName": "인도",
+     "targetName": "방글라데시",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇩",
+     "label": "사법 공조",
+     "relationType": "사법 공조"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261226-98010578",
    "date": "2026-12-26",
@@ -241,7 +360,78 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-3e843656",
+   "id": "wiki-20261226-d99d637c",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦",
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "UA",
+    "US"
+   ],
+   "primaryCountry": "UA",
+   "title": "러시아 공격으로 우크라이나서 5명 사망",
+   "brief": "러시아 우크라이나 공격",
+   "place": "우크라이나",
+   "summary": "미국 중재의 크리스마스 휴전 만료 후 러시아의 공격으로 우크라이나에서 5명이 사망하고 20여 명이 부상했습니다.",
+   "details": "미국이 중재한 크리스마스 휴전이 만료된 후 키이우, 슬로우얀스크, 자포리자 등 우크라이나 도시들에 대한 러시아 연방군의 재개된 공격으로 5명이 사망하고 20명이 넘는 부상자가 발생했습니다.",
+   "originalText": "Five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv, Sloviansk, and Zaporizhzhia, following the expiration of a United States-mediated Christmas ceasefire.",
+   "impactScore": 72,
+   "locationName": "우크라이나",
+   "lat": 50.45,
+   "lng": 30.5233,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 50.45,
+     "lng": 30.5233
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-d99d637c",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 50.45,
+     "endLng": 30.5233,
+     "sourceName": "미국",
+     "targetName": "우크라이나",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇺🇦",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "ABC News",
+     "type": "Press",
+     "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-2054da0f",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -255,12 +445,12 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 아와미 연맹 지지자 시위",
+   "title": "방글라데시 아와미 연맹 지지자들 시위",
    "brief": "아와미 연맹 시위",
    "place": "방글라데시",
-   "summary": "방글라데시에서 아와미 연맹 지지자들이 하시나의 귀환을 앞두고 시위를 벌였습니다.",
-   "details": "인도에서의 망명 생활을 마치고 귀환하려는 셰이크 하시나 방글라데시 총리의 계획을 앞두고, 아와미 연맹 지지자 약 15,000명이 방글라데시 남서부 및 중남부 전역에서 집회를 열고 주요 고속도로를 차단했으며, 보안군은 베나폴-페트라폴 국경 검문소 인근에 배치되었습니다.",
-   "originalText": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted Prime Minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
+   "summary": "방글라데시에서 아와미 연맹 지지자 약 15,000명이 고속도로를 차단하며 시위를 벌였습니다.",
+   "details": "인도에서의 망명 생활을 마치고 귀환할 예정인 셰이크 하시나 전 총리를 앞두고, 방글라데시 남서부와 남중부 전역에서 아와미 연맹 지지자 약 15,000명이 집회를 열고 주요 고속도로를 차단했으며, 보안군은 베나폴-페트라폴 국경 검문소 인근에 배치되었습니다.",
+   "originalText": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
    "impactScore": 72,
    "locationName": "방글라데시",
    "lat": 22.9167,
@@ -283,7 +473,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261226-3e843656",
+     "id": "arc-wiki-20261226-2054da0f",
      "startLat": 21.7298,
      "startLng": 82.7896,
      "endLat": 22.9167,
@@ -292,8 +482,8 @@ window.LIVE_NEWS = {
      "targetName": "방글라데시",
      "sourceFlag": "🇮🇳",
      "targetFlag": "🇧🇩",
-     "label": "정치 갈등",
-     "relationType": "정치 갈등"
+     "label": "",
+     "relationType": ""
     }
    ],
    "sources": [
@@ -312,7 +502,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-0be44d6f",
+   "id": "wiki-20261226-a904ff43",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -324,12 +514,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 파리드푸르구에서 충돌 발생",
+   "title": "방글라데시 파리드푸르구 충돌로 부상 및 차량 방화",
    "brief": "방글라데시 충돌",
    "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구 방가우파질라에서 봉쇄를 집행하던 아와미 연맹 지지자들과의 충돌로 국경수비대원 등이 부상당했습니다.",
-   "details": "파리드푸르구 방가우파질라에서 봉쇄를 집행하는 아와미 연맹 지지자들과의 충돌 중에 최소 4명의 방글라데시 국경수비대원과 1명의 안사르 구성원이 부상당하고 3대의 BGB 차량이 불탔습니다.",
-   "originalText": "At least four Border Guard Bangladesh personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
+   "summary": "방글라데시 파리드푸르구에서 봉쇄를 시행하던 아와미 연맹 지지자들과의 충돌로 국경수비대원 등이 부상당하고 차량이 불에 탔습니다.",
+   "details": "파리드푸르구 방가 우파질라에서 봉쇄를 시행하던 아와미 연맹 지지자들과의 충돌 중에 적어도 4명의 방글라데시 국경수비대(BGB) 인원과 1명의 안사르 구성원이 부상당하고 3대의 BGB 차량이 불에 탔습니다.",
+   "originalText": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
    "impactScore": 72,
    "locationName": "파리드푸르구",
    "lat": 23.3833,
@@ -408,7 +598,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-0e56715f",
+   "id": "wiki-20261226-2300a133",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -422,14 +612,14 @@ window.LIVE_NEWS = {
     "CU"
    ],
    "primaryCountry": "DO",
-   "title": "도미니카, 쿠바행 의심 코모로 선박 연료 압류",
-   "brief": "연료 압류",
-   "place": "하이 나",
-   "summary": "도미니카 정부가 쿠바행으로 의심되는 코모로 선적 상선에서 7만 갤런의 연료를 압류했다.",
-   "details": "도미니카 공화국 정부는 도미니카 공화국 하이나에 정박해 있던 코모로 제도 국적의 상선 그레이스 호에서 쿠바행으로 의심된다는 이유로 7만 갤런의 연료를 압류했다.",
-   "originalText": "The Dominican government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Haina, Dominican Republic, on the suspicion that it was bound for Cuba.",
+   "title": "도미니카 공화국, 쿠바행 의심 상선서 연료 압수",
+   "brief": "연료 7만 갤런 압수",
+   "place": "Bajos de Haina",
+   "summary": "도미니카 공화국 정부가 쿠바행으로 의심되는 코모로 제도 국적 상선 그레이스 호의 연료 7만 갤런을 압수했습니다.",
+   "details": "도미니카 공화국 정부는 쿠바행으로 의심된다는 이유로 Bajos de Haina에 정선 중인 코모로 제도 국적 상선 그레이스 호로부터 7만 갤런의 연료를 압수했다.",
+   "originalText": "The Dominican Republic government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Bajos de Haina, on the suspicion that it was bound for Cuba.",
    "impactScore": 72,
-   "locationName": "하이 나",
+   "locationName": "Bajos de Haina",
    "lat": 18.4167,
    "lng": -70.0333,
    "parties": [
@@ -450,7 +640,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261226-0e56715f",
+     "id": "arc-wiki-20261226-2300a133",
      "startLat": 21.522,
      "startLng": -79.5765,
      "endLat": 18.4167,
@@ -459,8 +649,8 @@ window.LIVE_NEWS = {
      "targetName": "도미니카 공화국",
      "sourceFlag": "🇨🇺",
      "targetFlag": "🇩🇴",
-     "label": "연료 압류",
-     "relationType": "연료 압류"
+     "label": "연료 압수",
+     "relationType": "연료 압수"
     }
    ],
    "sources": [
@@ -550,7 +740,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-37d1e107",
+   "id": "wiki-20261226-205d6ff5",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 에볼라 사망자 7천 명 초과",
+   "brief": "에볼라 사망자 7천명",
+   "place": "콩고민주공화국",
+   "summary": "콩고민주공화국 보건부는 에볼라 사망자가 7,021명을 기록하며 7천 명을 넘어섰다고 밝혔습니다.",
+   "details": "콩고민주공화국의 보건부는 사망자 수가 7,000명을 넘어섰으며, 13,946건의 확진 사례 중 7,021명이 사망했다고 확인했습니다.",
+   "originalText": "The Democratic Republic of the Congo's health ministry reports that the death toll has surpassed 7,000 people, confirming 7,021 deaths among the 13,946 confirmed cases.",
+   "impactScore": 68,
+   "locationName": "콩고민주공화국",
+   "lat": -4.0006,
+   "lng": 21.6782,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.0006,
+     "lng": 21.6782
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-04a5e22c",
    "date": "2026-12-26",
    "time": "",
    "category": "crisis",
@@ -562,23 +800,23 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "IN",
-   "title": "인도 카슈미르서 눈사태 등으로 7명 사망",
-   "brief": "카슈미르 눈사태",
-   "place": "카슈미르",
-   "summary": "인도 카슈미르에서 눈사태와 낙석으로 인해 7명이 사망했습니다.",
-   "details": "인도 카슈미르에서 눈사태와 낙석으로 인해 7명이 사망했습니다.",
-   "originalText": "Seven people are killed in an avalanche and by a falling boulder in Kashmir, India.",
+   "title": "인도 잠무 카슈미르 눈사태·낙석으로 7명 사망",
+   "brief": "눈사태·낙석 참사",
+   "place": "잠무 카슈미르",
+   "summary": "인도 잠무 카슈미르에서 눈사태와 떨어지는 바위로 인해 7명이 숨졌습니다.",
+   "details": "인도 잠무 카슈미르에서 눈사태와 떨어지는 바위로 인해 7명이 사망했습니다.",
+   "originalText": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India.",
    "impactScore": 68,
-   "locationName": "카슈미르",
-   "lat": 34.5,
-   "lng": 76.5,
+   "locationName": "잠무 카슈미르",
+   "lat": 33.09,
+   "lng": 74.79,
    "parties": [
     {
      "code": "IN",
      "name": "인도",
      "flag": "🇮🇳",
-     "lat": 34.5,
-     "lng": 76.5
+     "lat": 33.09,
+     "lng": 74.79
     }
    ],
    "arcs": [],
@@ -587,6 +825,11 @@ window.LIVE_NEWS = {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "The Hindu",
+     "type": "Press",
+     "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
     },
     {
      "name": "The Standard",
@@ -708,14 +951,90 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
     },
     {
-     "name": "Reuters via Al-Monitor",
+     "name": "The Guardian",
      "type": "Press",
-     "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"
+     "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
     },
     {
      "name": "The New York Times",
      "type": "Press",
      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-8d05324d",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇱🇧",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "LB",
+    "IL"
+   ],
+   "primaryCountry": "LB",
+   "title": "베이루트 공항 항공편 30편 이상 결항",
+   "brief": "베이루트 공항 결항",
+   "place": "베이루트",
+   "summary": "헤즈볼라 지지자들의 농성과 도로 봉쇄로 베이루트 공항에서 30편 이상의 항공편이 결항되었습니다.",
+   "details": "헤즈볼라 지지자들이 이스라엘의 공습으로 파괴된 남베이루트의 잔해로 도로를 봉쇄하고 최장기 농성을 벌이면서, 베이루트 라피크 하리리 국제공항에서 30편이 넘는 항공편이 결항되었습니다.",
+   "originalText": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and blockade roads with rubble from South Beirut caused by Israeli airstrikes.",
+   "impactScore": 58,
+   "locationName": "베이루트",
+   "lat": 33.8211,
+   "lng": 35.4883,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.8211,
+     "lng": 35.4883
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-8d05324d",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 33.8211,
+     "endLng": 35.4883,
+     "sourceName": "이스라엘",
+     "targetName": "레바논",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇱🇧",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
     }
    ],
    "tags": [],
@@ -734,11 +1053,11 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미국 플로리다주 아파트 흉기 난동으로 4명 사망",
+   "title": "플로리다주 세인트피터즈버그 아파트 흉기 난동으로 4명 사망",
    "brief": "세인트피터즈버그 흉기 난동",
    "place": "세인트피터즈버그",
    "summary": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 흉기 난동으로 어린이 3명과 여성 1명이 숨졌습니다.",
-   "details": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 발생한 흉기 난동 사건으로 어린이 3명과 여성 1명이 사망했습니다.",
+   "details": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 발생한 흉기 난동 사건으로 어린이 세 명과 여성 한 명이 살해되었습니다.",
    "originalText": "Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
    "impactScore": 45,
    "locationName": "세인트피터즈버그",
@@ -759,6 +1078,11 @@ window.LIVE_NEWS = {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/florida-st-petersburg-stabbing-murder-family-4bed26151c7526eab594d798db4621fc"
     },
     {
      "name": "Reuters",
