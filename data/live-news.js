@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-26T20:57:23+00:00",
+ "updatedAt": "2026-12-27T00:55:05+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,35 +12,35 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261226-3afccefb",
+   "id": "wiki-20261226-98010578",
    "date": "2026-12-26",
    "time": "",
-   "category": "conflict",
-   "type": "conflict",
+   "category": "crisis",
+   "type": "crisis",
    "flags": [
-    "🇾🇪"
+    "🇳🇬"
    ],
    "countryCodes": [
-    "YE"
+    "NG"
    ],
-   "primaryCountry": "YE",
-   "title": "예멘 타이즈 학교 후티 드론 공격으로 7명 사망",
-   "brief": "후티 학교 드론 공격",
-   "place": "타이즈",
-   "summary": "예멘 타이즈의 한 학교가 후티의 드론 공격을 받아 7명이 숨지고 60명이 부상했습니다.",
-   "details": "예멘 타이즈에 있는 한 학교가 후티의 드론 공격을 받아 7명이 사망하고 60명이 부상했습니다.",
-   "originalText": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
-   "impactScore": 72,
-   "locationName": "타이즈",
-   "lat": 15.793,
-   "lng": 47.8567,
+   "primaryCountry": "NG",
+   "title": "나이지리아 바우치주서 식품 배급 중 압사 사고",
+   "brief": "바우치주 압사 사고",
+   "place": "바우치주",
+   "summary": "나이지리아 바우치주에서 식품 배급 중 압사 사고가 발생해 최소 21명이 사망하고 여러 명이 부상했습니다.",
+   "details": "나이지리아 바우치주에서 식품 배급 중 발생한 군중 압사 사고로 최소 21명이 사망하고 여러 명이 부상당했습니다. 이는 이틀 동안 이 국가에서 발생한 두 번째 유사한 사건입니다.",
+   "originalText": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
+   "impactScore": 82,
+   "locationName": "바우치주",
+   "lat": 10.3067,
+   "lng": 9.8125,
    "parties": [
     {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 10.3067,
+     "lng": 9.8125
     }
    ],
    "arcs": [],
@@ -51,57 +51,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
     },
     {
-     "name": "The Guardian",
+     "name": "AP",
      "type": "Press",
-     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-f9547b91",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧"
-   ],
-   "countryCodes": [
-    "LB"
-   ],
-   "primaryCountry": "LB",
-   "title": "이스라엘 공군, 베이루트 공습",
-   "brief": "베이루트 공습",
-   "place": "베이루트",
-   "summary": "이스라엘 공군이 베이루트를 공습하여 저명한 헤즈볼라 인물이 사망했습니다.",
-   "details": "이스라엘 공군이 베이루트에서 공습을 감행했습니다. 이로 인해 저명한 헤즈볼라 인물이 사망했습니다.",
-   "originalText": "The Israeli Air Force carries out a strike in Beirut. A prominent Hezbollah figure is killed.",
-   "impactScore": 72,
-   "locationName": "베이루트",
-   "lat": 33.867,
-   "lng": 35.8689,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.867,
-     "lng": 35.8689
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+     "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
     }
    ],
    "tags": [],
@@ -124,11 +76,11 @@ window.LIVE_NEWS = {
     "EG"
    ],
    "primaryCountry": "SA",
-   "title": "사우디 리야드, 후티 미사일 파편에 2명 사망",
-   "brief": "후티 미사일 파편 피격",
+   "title": "사우디아라비아 리야드에서 후티 미사일 파편으로 사상자 발생",
+   "brief": "리야드 미사일 파편 사상",
    "place": "리야드",
-   "summary": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 인해 2명이 사망하고 24명이 부상당했다.",
-   "details": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 인해 이집트인과 시리아인 여성 2명이 사망하고, 다른 24명이 부상당했다.",
+   "summary": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 2명이 사망하고 24명이 부상당했습니다.",
+   "details": "요격된 후티 미사일의 파편이 사우디아라비아 리야드에 떨어져 이집트인과 시리아인 여성 2명이 숨지고 다른 24명이 부상을 입었습니다.",
    "originalText": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
    "impactScore": 72,
    "locationName": "리야드",
@@ -168,8 +120,8 @@ window.LIVE_NEWS = {
      "targetName": "사우디아라비아",
      "sourceFlag": "🇾🇪",
      "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
+     "label": "미사일 공격",
+     "relationType": "미사일 공격"
     }
    ],
    "sources": [
@@ -182,6 +134,107 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-3afccefb",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈 학교 후티 드론 공습으로 7명 사망",
+   "brief": "타이즈 학교 드론 공습",
+   "place": "타이즈",
+   "summary": "예멘 타이즈의 한 학교가 후티의 드론 공습을 받아 7명이 사망하고 60명이 부상했습니다.",
+   "details": "예멘 타이즈에 있는 학교에 대한 후티의 드론 공습으로 7명이 사망하고 60명이 부상당했습니다.",
+   "originalText": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-2d27b374",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "이스라엘 공군, 베이루트 남부 공습",
+   "brief": "헤즈볼라 참모장 사망",
+   "place": "베이루트",
+   "summary": "이스라엘 공군의 레바논 베이루트 남부 공습으로 헤즈볼라의 참모장이 사망했습니다.",
+   "details": "레바논 베이루트 남부 지역에 대한 이스라엘 공군의 공습으로 헤즈볼라의 참모장이 사망했습니다.",
+   "originalText": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Hezbollah's chief of staff.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.8981,
+   "lng": 35.5058,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.8981,
+     "lng": 35.5058
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+    },
+    {
+     "name": "The Times of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
     }
    ],
    "tags": [],
@@ -355,38 +408,61 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-c32d128e",
+   "id": "wiki-20261226-0e56715f",
    "date": "2026-12-26",
    "time": "",
-   "category": "crisis",
-   "type": "crisis",
+   "category": "conflict",
+   "type": "conflict",
    "flags": [
-    "🇳🇬"
+    "🇩🇴",
+    "🇨🇺"
    ],
    "countryCodes": [
-    "NG"
+    "DO",
+    "CU"
    ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 바우치주 식품 유통 중 압사 사고",
-   "brief": "식품 유통 압사",
-   "place": "바우치주",
-   "summary": "나이지리아 바우치주에서 식품 유통 중 군중 압사 사고로 여성 20명이 사망했습니다.",
-   "details": "나이지리아 바우치주에서 식품 유통 과정 중 발생한 군중 압사 사고로 20명의 여성이 사망했습니다. 이는 이틀 동안 나이지리아에서 발생한 두 번째 유사한 사건입니다.",
-   "originalText": "Twenty women are killed in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
-   "impactScore": 68,
-   "locationName": "바우치주",
-   "lat": 10.3067,
-   "lng": 9.8125,
+   "primaryCountry": "DO",
+   "title": "도미니카, 쿠바행 의심 코모로 선박 연료 압류",
+   "brief": "연료 압류",
+   "place": "하이 나",
+   "summary": "도미니카 정부가 쿠바행으로 의심되는 코모로 선적 상선에서 7만 갤런의 연료를 압류했다.",
+   "details": "도미니카 공화국 정부는 도미니카 공화국 하이나에 정박해 있던 코모로 제도 국적의 상선 그레이스 호에서 쿠바행으로 의심된다는 이유로 7만 갤런의 연료를 압류했다.",
+   "originalText": "The Dominican government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Haina, Dominican Republic, on the suspicion that it was bound for Cuba.",
+   "impactScore": 72,
+   "locationName": "하이 나",
+   "lat": 18.4167,
+   "lng": -70.0333,
    "parties": [
     {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 10.3067,
-     "lng": 9.8125
+     "code": "DO",
+     "name": "도미니카 공화국",
+     "flag": "🇩🇴",
+     "lat": 18.4167,
+     "lng": -70.0333
+    },
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 21.522,
+     "lng": -79.5765
     }
    ],
-   "arcs": [],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-0e56715f",
+     "startLat": 21.522,
+     "startLng": -79.5765,
+     "endLat": 18.4167,
+     "endLng": -70.0333,
+     "sourceName": "쿠바",
+     "targetName": "도미니카 공화국",
+     "sourceFlag": "🇨🇺",
+     "targetFlag": "🇩🇴",
+     "label": "연료 압류",
+     "relationType": "연료 압류"
+    }
+   ],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -396,7 +472,7 @@ window.LIVE_NEWS = {
     {
      "name": "AP",
      "type": "Press",
-     "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+     "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
     }
    ],
    "tags": [],
@@ -646,7 +722,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-cf26bb36",
+   "id": "wiki-20261226-3edb8f11",
    "date": "2026-12-26",
    "time": "",
    "category": "other",
@@ -658,12 +734,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미국 플로리다주 세인트피터즈버그 흉기 피습으로 4명 사망",
-   "brief": "세인트피터즈버그 흉기 피습",
+   "title": "미국 플로리다주 아파트 흉기 난동으로 4명 사망",
+   "brief": "세인트피터즈버그 흉기 난동",
    "place": "세인트피터즈버그",
-   "summary": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 흉기 피습으로 어린이 3명과 여성 1명 등 총 4명이 사망했습니다.",
-   "details": "미국 플로리다주 세인트피터즈버그에 위치한 한 아파트에서 발생한 흉기 피습 사건으로 어린이 3명과 여성 1명 등 총 4명이 숨졌습니다.",
-   "originalText": "Four people, three children and a woman, are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+   "summary": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 흉기 난동으로 어린이 3명과 여성 1명이 숨졌습니다.",
+   "details": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 발생한 흉기 난동 사건으로 어린이 3명과 여성 1명이 사망했습니다.",
+   "originalText": "Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
    "impactScore": 45,
    "locationName": "세인트피터즈버그",
    "lat": 27.8222,
@@ -5718,780 +5794,6 @@ window.LIVE_NEWS = {
      "name": "The Guardian",
      "type": "Press",
      "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-9378ee54",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇱",
-    "🇵🇸"
-   ],
-   "countryCodes": [
-    "IL",
-    "PS"
-   ],
-   "primaryCountry": "IL",
-   "title": "이스라엘의 가자지구 포격으로 팔레스타인인 5명 사망",
-   "brief": "이스라엘 포격",
-   "place": "가자지구",
-   "summary": "이스라엘의 가자지구 포격으로 2025년 10월 휴전 합의를 위반하며 팔레스타인인 5명이 사망했다.",
-   "details": "2025년 10월에 서명된 휴전 합의를 위반하여 가자지구 지역에 대한 이스라엘의 포격으로 팔레스타인인 5명이 사망했다.",
-   "originalText": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
-   "impactScore": 72,
-   "locationName": "가자지구",
-   "lat": 31.3894,
-   "lng": 35.0509,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    },
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261220-9378ee54",
-     "startLat": 31.943,
-     "startLng": 35.2365,
-     "endLat": 31.3894,
-     "endLng": 35.0509,
-     "sourceName": "팔레스타인",
-     "targetName": "이스라엘",
-     "sourceFlag": "🇵🇸",
-     "targetFlag": "🇮🇱",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-e99e6f98",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE"
-   ],
-   "primaryCountry": "SA",
-   "title": "후티, 사우디 지다 액화석유가스 회사 공격",
-   "brief": "후티의 지다 공습",
-   "place": "지다",
-   "summary": "후티가 사우디아라비아 지다의 한 액화석유가스 회사를 공격했습니다.",
-   "details": "후티가 사우디아라비아 지다에 있는 액화석유가스 회사를 공격했습니다.",
-   "originalText": "The Houthis attack a liquefied petroleum gas company in Jeddah, Saudi Arabia.",
-   "impactScore": 72,
-   "locationName": "지다",
-   "lat": 21.5433,
-   "lng": 39.1728,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 21.5433,
-     "lng": 39.1728
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261220-e99e6f98",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 21.5433,
-     "endLng": 39.1728,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "The New Arab",
-     "type": "Press",
-     "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-2edf7014",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "사우디 공습으로 예멘서 5명 사망",
-   "brief": "사우디 공습으로 5명 사망",
-   "place": "예멘",
-   "summary": "사우디아라비아의 공습으로 호데이다주에서 4명, 사나에서 1명이 사망했습니다.",
-   "details": "사우디아라비아의 공습으로 후티 통제하의 예멘 호데이다주에서 4명이 사망하고 사나에서 1명이 사망했습니다.",
-   "originalText": "Saudi airstrikes kill four people in Hodeidah Governorate and one person in Sanaa, Houthi-controlled Yemen.",
-   "impactScore": 72,
-   "locationName": "예멘",
-   "lat": 14.7667,
-   "lng": 43.25,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 14.7667,
-     "lng": 43.25
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "The New Arab",
-     "type": "Press",
-     "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-79d422a4",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇷"
-   ],
-   "countryCodes": [
-    "IR"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란 테헤란주 차량 폭탄 테러로 2명 사망",
-   "brief": "테헤란주 차량 폭탄 테러",
-   "place": "사파다슈트",
-   "summary": "이란 테헤란주 사파다슈트에서 차량 폭탄 테러로 2명이 사망했습니다.",
-   "details": "이란 테헤란주 사파다슈트에서 발생한 차량 폭탄 테러로 2명이 사망했습니다. 이란과 이스라엘 언론은 이번 폭탄 테러를 이란의 핵 프로그램과 관련된 연구원들을 겨냥한 표적 암살로 보도했습니다.",
-   "originalText": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media describe the bombing as a targeted assassination of researchers related to the Iranian nuclear program.",
-   "impactScore": 72,
-   "locationName": "사파다슈트",
-   "lat": 35.6919,
-   "lng": 50.8481,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 35.6919,
-     "lng": 50.8481
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "AFP via L'Orient Today",
-     "type": "Press",
-     "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
-    },
-    {
-     "name": "The Jerusalem Post",
-     "type": "Press",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-7341b1df",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧"
-   ],
-   "countryCodes": [
-    "LB"
-   ],
-   "primaryCountry": "LB",
-   "title": "베이루트 반정부 시위 중 총격으로 1명 사망",
-   "brief": "베이루트 시위 총격",
-   "place": "베이루트",
-   "summary": "레바논 베이루트에서 헤즈볼라 반대 시위 후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다.",
-   "details": "레바논 베이루트에서 헤즈볼라의 무장 해제 계획에 반대하는 헤즈볼라 주최 반정부 시위 직후 총격이 발생해 1명이 사망하고 23명이 부상당했습니다. 용의자는 레바논군에 의해 체포되었습니다.",
-   "originalText": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
-   "impactScore": 72,
-   "locationName": "베이루트",
-   "lat": 33.8981,
-   "lng": 35.5058,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.8981,
-     "lng": 35.5058
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-6d9359d4",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "우크라이나 자포리자 러시아 드론 공격으로 5명 사망",
-   "brief": "자포리자 드론 공격",
-   "place": "자포리자",
-   "summary": "우크라이나 자포리자에서 러시아의 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
-   "details": "우크라이나 자포리자에서 벌어진 여러 차례의 러시아 드론 공격으로 5명이 사망하고 12명이 부상했습니다.",
-   "originalText": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
-   "impactScore": 72,
-   "locationName": "자포리자",
-   "lat": 47.85,
-   "lng": 35.1175,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 47.85,
-     "lng": 35.1175
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "Ukrainska Pravda",
-     "type": "Press",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-541faad8",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 남키부주 상제 마을 반군 점령",
-   "brief": "상제 마을 반군 점령",
-   "place": "상제",
-   "summary": "조제프 카빌라 전 대통령 동맹 반군이 정부군과의 교전 끝에 상제 마을을 점령했습니다.",
-   "details": "조제프 카빌라 전 대통령과 동맹을 맺은 반군 세력이 정부군 및 친정부 민병대와의 치열한 격전 끝에 콩고민주공화국 남키부주의 상제 마을을 장악했습니다.",
-   "originalText": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
-   "impactScore": 72,
-   "locationName": "상제",
-   "lat": -4.0006,
-   "lng": 21.6782,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -4.0006,
-     "lng": 21.6782
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-178b80bd",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩",
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "BD",
-    "IN"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시, 시위 대응해 132개 소대 배치",
-   "brief": "국경수비대 배치",
-   "place": "방글라데시",
-   "summary": "방글라데시는 전 총리 지지 시위 대응을 위해 9개 구에 132개 소대를 배치했다.",
-   "details": "방글라데시 국경수비대는 인도에서 귀환하려는 셰이크 하시나 전 총리를 지지하는 치명적인 시위 속에 9개 구에 걸쳐 132개 소대를 배치했다.",
-   "originalText": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    },
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261220-178b80bd",
-     "startLat": 21.7298,
-     "startLng": 82.7896,
-     "endLat": 23.5587,
-     "endLng": 90.3786,
-     "sourceName": "인도",
-     "targetName": "방글라데시",
-     "sourceFlag": "🇮🇳",
-     "targetFlag": "🇧🇩",
-     "label": "정치 갈등",
-     "relationType": "정치 갈등"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-35678b7e",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇷",
-    "🇮🇶"
-   ],
-   "countryCodes": [
-    "IR",
-    "IQ"
-   ],
-   "primaryCountry": "IR",
-   "title": "이란, 그랜드 테프트 오토 VI 판매 금지",
-   "brief": "GTA VI 판매 금지",
-   "place": "이란",
-   "summary": "이란 컴퓨터 비디오게임 재단이 이라크에 이어 미국 게임 GTA VI의 국내 판매를 금지한다고 발표했다.",
-   "details": "이란 컴퓨터 비디오게임 재단은 이란이 이라크에 이어 미국산 비디오게임 그랜드 테프트 오토 VI의 국내 판매를 금지한다고 발표했다.",
-   "originalText": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
-   "impactScore": 45,
-   "locationName": "이란",
-   "lat": 32.3956,
-   "lng": 53.7129,
-   "parties": [
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
-    },
-    {
-     "code": "IQ",
-     "name": "이라크",
-     "flag": "🇮🇶",
-     "lat": 33.2421,
-     "lng": 43.6802
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261220-35678b7e",
-     "startLat": 33.2421,
-     "startLng": 43.6802,
-     "endLat": 32.3956,
-     "endLng": 53.7129,
-     "sourceName": "이라크",
-     "targetName": "이란",
-     "sourceFlag": "🇮🇶",
-     "targetFlag": "🇮🇷",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-7b25aefd",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 구자라트주 창고 화재로 9명 사망",
-   "brief": "인도 창고 화재",
-   "place": "수라트",
-   "summary": "인도 구자라트주 수라트의 한 창고에서 화재가 발생해 9명이 숨지고 소방관 1명이 부상했습니다.",
-   "details": "인도 구자라트주 수라트의 한 창고에서 발생한 화재로 9명이 사망하고 소방관 1명이 부상했습니다.",
-   "originalText": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
-   "impactScore": 45,
-   "locationName": "수라트",
-   "lat": 21.205,
-   "lng": 72.84,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.205,
-     "lng": 72.84
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "The Tribune",
-     "type": "Press",
-     "url": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-a966ecb5",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇿🇦"
-   ],
-   "countryCodes": [
-    "ZA"
-   ],
-   "primaryCountry": "ZA",
-   "title": "남아공 콰줄루나탈주 교통사고로 9명 사망",
-   "brief": "교통사고로 9명 사망",
-   "place": "콰줄루나탈주",
-   "summary": "남아공 콰줄루나탈주의 N2 도로에서 SUV와 트럭이 충돌해 9명이 사망했습니다.",
-   "details": "남아공 콰줄루나탈주 uPhongolo Local Municipality의 N2에서 SUV가 트럭과 충돌하여 9명이 사망했습니다.",
-   "originalText": "Nine people are killed when a SUV collides with a truck on N2 in uPhongolo Local Municipality, KwaZulu-Natal, South Africa.",
-   "impactScore": 45,
-   "locationName": "콰줄루나탈주",
-   "lat": -27.3833,
-   "lng": 31.6167,
-   "parties": [
-    {
-     "code": "ZA",
-     "name": "남아공",
-     "flag": "🇿🇦",
-     "lat": -27.3833,
-     "lng": 31.6167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "SA News",
-     "type": "Press",
-     "url": "https://www.sanews.gov.za/south-africa/nine-family-members-killed-horrific-n2-crash"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-abe69d80",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇹"
-   ],
-   "countryCodes": [
-    "IT"
-   ],
-   "primaryCountry": "IT",
-   "title": "이탈리아 롬바르디아주 고속도로서 3중 추돌사고",
-   "brief": "이탈리아 교통사고",
-   "place": "브레시아",
-   "summary": "이탈리아 브레시아 인근 아우토스트라다 A4 고속도로에서 3중 추돌사고가 발생해 3명이 사망하고 9명이 부상했다.",
-   "details": "이탈리아 롬바르디아주 브레시아 인근 아우토스트라다 A4 고속도로에서 차량 3대가 충돌하는 사고가 발생하여 3명이 숨지고 9명이 부상을 입었다.",
-   "originalText": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
-   "impactScore": 45,
-   "locationName": "브레시아",
-   "lat": 45.5417,
-   "lng": 10.2167,
-   "parties": [
-    {
-     "code": "IT",
-     "name": "이탈리아",
-     "flag": "🇮🇹",
-     "lat": 45.5417,
-     "lng": 10.2167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "La Repubblica",
-     "type": "Press",
-     "url": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-0b1cd482",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇯🇴"
-   ],
-   "countryCodes": [
-    "JO"
-   ],
-   "primaryCountry": "JO",
-   "title": "요르단, 테러 혐의로 사형수 9명 처형",
-   "brief": "요르단 테러범 사형 집행",
-   "place": "요르단",
-   "summary": "요르단이 암만 스리랑카 대사관 테러범 등 테러 혐의로 유죄 판결을 받은 사형수 9명을 처형했습니다.",
-   "details": "요르단은 테러 범죄로 유죄 판결을 받은 사형수 9명을 처형했다. 여기에는 11월 암만의 스리랑카의 재외공관 목록에서 보안관 1명을 살해한 흉기 난동범, 10월 하무드의 교회 총기 난동으로 10명을 살해한 범인 3명, 2016년 14명을 살해한 알아라크 공격의 범인 2명이 포함된다.",
-   "originalText": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
-   "impactScore": 45,
-   "locationName": "요르단",
-   "lat": 31.9497,
-   "lng": 35.9328,
-   "parties": [
-    {
-     "code": "JO",
-     "name": "요르단",
-     "flag": "🇯🇴",
-     "lat": 31.9497,
-     "lng": 35.9328
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "Asharq Al-Awsat",
-     "type": "Press",
-     "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261220-382dee67",
-   "date": "2026-12-20",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 은행 17곳, 사이버 공격 우려로 디지털 금융 중단",
-   "brief": "방글라데시 은행 디지털 금융 중단",
-   "place": "방글라데시",
-   "summary": "사이버 공격 우려로 방글라데시 은행 최소 17곳이 디지털 금융 서비스를 중단했습니다.",
-   "details": "사이버 공격에 대한 우려로 적어도 17개의 방글라데시 은행들이 디지털 금융 서비스를 중단했습니다. 이는 3개 은행이 공격을 받은 뒤에 일어난 일이며, 그중 한 은행은 130만 방글라데시 타카(10,400 미국 달러)를 잃었습니다. BGD e-Gov CIRT는 국가 데이터 센터와 기타 시스템을 공격하는 데 AI 에이전트가 사용되었다고 보고했습니다.",
-   "originalText": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million (US$10,400). BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
-   "impactScore": 45,
-   "locationName": "방글라데시",
-   "lat": 23.5587,
-   "lng": 90.3786,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_20"
-    },
-    {
-     "name": "The Financial Express",
-     "type": "Press",
-     "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
     }
    ],
    "tags": [],
