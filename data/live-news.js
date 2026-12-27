@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-27T15:25:41+00:00",
+ "updatedAt": "2026-12-27T20:44:24+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -51,16 +51,69 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
     },
     {
-     "name": "AFP via RTÉ",
+     "name": "AFP via France 24",
      "type": "Press",
-     "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-b157e2bd",
+   "id": "wiki-20261227-b08d99e0",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇭🇹"
+   ],
+   "countryCodes": [
+    "HT"
+   ],
+   "primaryCountry": "HT",
+   "title": "아이티 선관위, 2027 대선 후보 19명 승인",
+   "brief": "아이티 대선 후보 승인",
+   "place": "아이티",
+   "summary": "아이티 선거관리위원회가 2027년 대선 예비 후보 33명 중 19명을 승인하고 전직 대통령 등을 제외했습니다.",
+   "details": "아이티 선거관리위원회가 2027년 대선 출마 신청자 33명 중 19명을 승인했으며, 예비 명단에서 미셀 마르텔리, 조슬레름 프리베르 전 대통령과 마르틴 모이즈 전 영부인, 클로드 조제프 전 임시 총리를 제외했습니다.",
+   "originalText": "The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse, and former acting prime minister Claude Joseph from its preliminary list.",
+   "impactScore": 62,
+   "locationName": "아이티",
+   "lat": 18.9733,
+   "lng": -73.0415,
+   "parties": [
+    {
+     "code": "HT",
+     "name": "아이티",
+     "flag": "🇭🇹",
+     "lat": 18.9733,
+     "lng": -73.0415
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-6666eb5a",
    "date": "2026-12-27",
    "time": "",
    "category": "treaty",
@@ -72,12 +125,12 @@ window.LIVE_NEWS = {
     "MY"
    ],
    "primaryCountry": "MY",
-   "title": "말레이시아 국민전선, 장관 사임 철회",
-   "brief": "장관 사임 철회",
+   "title": "말레이시아 국민전선 장관들 잔류",
+   "brief": "국민전선 장관 잔류",
    "place": "말레이시아",
-   "summary": "국민전선이 말레이시아 국왕의 지시에 따라 장관들의 사임을 철회하기로 했다.",
-   "details": "말레이시아의 국왕 양 디페르투안 아공 이브라힘 이스칸다르와의 면담 후, 국민전선(BN) 지도자 아맛 자힛 하미디는 국민전선이 말레이시아 내각에서 국민전선 장관들의 사임을 철회하라는 국왕의 지시를 따를 것이라고 발표했다. 또한 자힛은 다음 말레이시아 총선이 2027년 6월 늦지 않게 치러져야 한다고 국왕이 발표했다고 주장했다.",
-   "originalText": "After a meeting with the King of Malaysia, Ibrahim Iskandar of Johor, Barisan Nasional (BN) leader Ahmad Zahid Hamidi announces that BN will comply with the King's order to reverse the resignations of BN ministers from the Cabinet of Malaysia. Additionally, Zahid claims the King announced that the next Malaysian general election should be held no later than June 2027.",
+   "summary": "국민전선(BN)은 국왕의 지시에 따라 안와르 이브라힘 총리의 내각에 잔류하기로 결정했습니다.",
+   "details": "국민전선(BN) 의장 아맛 자힛 하미디는 12월 21일 지지 철회 이후 국왕 이브라힘 이스칸다르의 지시에 따라 BN의 장관들과 부장관들이 안와르 이브라힘 말레이시아 총리의 내각에 잔류할 것이라고 발표했습니다.",
+   "originalText": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
    "impactScore": 62,
    "locationName": "말레이시아",
    "lat": 3.8506,
@@ -99,9 +152,62 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
     },
     {
+     "name": "AFP via The Manila Times",
+     "type": "Press",
+     "url": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880"
+    },
+    {
      "name": "Free Malaysia Today",
      "type": "Press",
      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-4d3a422e",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇻"
+   ],
+   "countryCodes": [
+    "MV"
+   ],
+   "primaryCountry": "MV",
+   "title": "몰디브, 크리스마스 제한 조치 철회",
+   "brief": "축제 제한 철회",
+   "place": "몰디브",
+   "summary": "몰디브 정부가 국제사회의 비판에 따라 관광 리조트의 크리스마스 및 새해 축하 행사 제한 조치를 철회했습니다.",
+   "details": "몰디브 정부는 국제사회의 비판에 따라 관광 리조트에서의 크리스마스 및 새해 축하 행사 제한 조치를 철회했습니다.",
+   "originalText": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following international criticism.",
+   "impactScore": 62,
+   "locationName": "몰디브",
+   "lat": 3.2,
+   "lng": 73.2,
+   "parties": [
+    {
+     "code": "MV",
+     "name": "몰디브",
+     "flag": "🇲🇻",
+     "lat": 3.2,
+     "lng": 73.2
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "AFP via Malay Mail",
+     "type": "Press",
+     "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
     }
    ],
    "tags": [],
@@ -179,6 +285,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261226-b60441fc",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇲"
+   ],
+   "countryCodes": [
+    "CM"
+   ],
+   "primaryCountry": "CM",
+   "title": "카메룬 야운데 콘서트 압사 사고로 21명 사망",
+   "brief": "야운데 콘서트 압사 사고",
+   "place": "야운데",
+   "summary": "카메룬 야운데에서 랩 가수 티아콜라의 콘서트 중 군중 압사 사고가 발생해 최소 21명이 숨지고 31명이 다쳤습니다.",
+   "details": "카메룬 야운데에서 랩 가수 Tiakola의 팬 수천 명이 참석한 콘서트 도중 군중 압사 사고가 발생하여 적어도 21명이 사망하고 31명이 부상을 입었습니다.",
+   "originalText": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
+   "impactScore": 82,
+   "locationName": "야운데",
+   "lat": 3.8667,
+   "lng": 11.5167,
+   "parties": [
+    {
+     "code": "CM",
+     "name": "카메룬",
+     "flag": "🇨🇲",
+     "lat": 3.8667,
+     "lng": 11.5167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261226-98010578",
    "date": "2026-12-26",
    "time": "",
@@ -220,7 +374,55 @@ window.LIVE_NEWS = {
     {
      "name": "AP",
      "type": "Press",
-     "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+     "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-a2416d8f",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 에보니주 군중 압사 사고로 12명 이상 사망",
+   "brief": "나이지리아 압사 사고",
+   "place": "에보니주",
+   "summary": "나이지리아 에보니주에서 군중 압사 사고가 발생하여 최소 12명이 사망하고 수십 명이 부상당했습니다.",
+   "details": "나이지리아 에보니주에서 발생한 군중 압사 사고로 적어도 12명이 숨지고 수십 명이 부상을 입었습니다.",
+   "originalText": "At least 12 people are killed and scores are injured in a crowd crush in Ebonyi State, Nigeria.",
+   "impactScore": 74,
+   "locationName": "에보니주",
+   "lat": 6.25,
+   "lng": 8.0833,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 6.25,
+     "lng": 8.0833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Premium Times",
+     "type": "Press",
+     "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
     }
    ],
    "tags": [],
@@ -243,11 +445,11 @@ window.LIVE_NEWS = {
     "EG"
    ],
    "primaryCountry": "SA",
-   "title": "사우디아라비아 리야드에서 후티 미사일 파편으로 사상자 발생",
-   "brief": "리야드 미사일 파편 사상",
+   "title": "사우디 리야드서 후티 미사일 파편으로 2명 사망",
+   "brief": "미사일 파편 사망",
    "place": "리야드",
-   "summary": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 2명이 사망하고 24명이 부상당했습니다.",
-   "details": "요격된 후티 미사일의 파편이 사우디아라비아 리야드에 떨어져 이집트인과 시리아인 여성 2명이 숨지고 다른 24명이 부상을 입었습니다.",
+   "summary": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 이집트인과 시리아인 여성 2명이 숨지고 24명이 부상했습니다.",
+   "details": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 인해 이집트인과 시리아인 여성 2명이 사망하고, 다른 24명이 부상하는 사건이 발생했습니다.",
    "originalText": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
    "impactScore": 72,
    "locationName": "리야드",
@@ -287,8 +489,8 @@ window.LIVE_NEWS = {
      "targetName": "사우디아라비아",
      "sourceFlag": "🇾🇪",
      "targetFlag": "🇸🇦",
-     "label": "미사일 공격",
-     "relationType": "미사일 공격"
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
     }
    ],
    "sources": [
@@ -319,11 +521,11 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "예멘 타이즈 학교 후티 드론 공습으로 7명 사망",
-   "brief": "타이즈 학교 드론 공습",
+   "title": "예멘 타이즈 학교에 후티 드론 공격, 7명 사망",
+   "brief": "타이즈 학교 드론 공격",
    "place": "타이즈",
-   "summary": "예멘 타이즈의 한 학교가 후티의 드론 공습을 받아 7명이 사망하고 60명이 부상했습니다.",
-   "details": "예멘 타이즈에 있는 학교에 대한 후티의 드론 공습으로 7명이 사망하고 60명이 부상당했습니다.",
+   "summary": "예멘 타이즈의 한 학교가 후티의 드론 공격을 받아 7명이 사망하고 60명이 부상당했습니다.",
+   "details": "예멘 타이즈의 한 학교에 가해진 후티의 드론 공격으로 인해 7명이 사망하고 60명이 부상당했습니다.",
    "originalText": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
    "impactScore": 72,
    "locationName": "타이즈",
@@ -355,6 +557,77 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261226-864e20da",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "하마스 고위 간부 샤킵 바헤르 알아웨이위 사망",
+   "brief": "하마스 간부 사망",
+   "place": "가자",
+   "summary": "요르단강 서안 지구 하마스 지도부 소속 샤킵 바헤르 알아웨이위가 가자시티에서 이스라엘 공습으로 사망했다.",
+   "details": "점령지 요르단강 서안 지구 사령부의 그룹 지도부국 일원으로 활동한 하마스의 고위 무장대원 샤킵 바헤르 알아웨이위가 가자시티에서 이스라엘의 공습으로 암살당했다.",
+   "originalText": "Shakib Baher al-Aweiwi, a senior Hamas militant who served as a member of the group's leadership bureau in the occupied West Bank command, is assassinated in an Israeli airstrike in Gaza City.",
+   "impactScore": 72,
+   "locationName": "가자",
+   "lat": 31.5075,
+   "lng": 34.4597,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.5075,
+     "lng": 34.4597
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261226-864e20da",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.5075,
+     "endLng": 34.4597,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Palestine Chronicle",
+     "type": "Press",
+     "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261226-3c9ef9e9",
    "date": "2026-12-26",
    "time": "",
@@ -367,11 +640,11 @@ window.LIVE_NEWS = {
     "LB"
    ],
    "primaryCountry": "LB",
-   "title": "이스라엘 공군, 베이루트 남부 공습으로 헤즈볼라 참모장 살해",
+   "title": "이스라엘 공군 공습으로 헤즈볼라 참모장 사망",
    "brief": "헤즈볼라 참모장 사망",
    "place": "베이루트",
-   "summary": "이스라엘 공군의 레바논 베이루트 남부 공습으로 헤즈볼라 참모장 모하마드 알리 샤르프가 사망했습니다.",
-   "details": "레바논 베이루트 남부 직전에 감행된 이스라엘 공군의 공습으로 헤즈볼라의 참모장인 모하마드 알리 샤르프가 사망했습니다.",
+   "summary": "이스라엘 공군의 베이루트 남부 공습으로 헤즈볼라 참모장 모하마드 알리 샤르프가 사망했다.",
+   "details": "레바논 베이루트 바로 남부에서 감행된 이스라엘 공군의 공습으로 헤즈볼라의 참모장인 모하마드 알리 샤르프가 사망했다.",
    "originalText": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
    "impactScore": 72,
    "locationName": "베이루트",
@@ -550,7 +823,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-a904ff43",
+   "id": "wiki-20261226-d609f429",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -562,23 +835,23 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 파리드푸르구 충돌로 부상 및 차량 방화",
-   "brief": "방글라데시 충돌",
+   "title": "방글라데시 파리드푸르구 충돌로 다수 부상",
+   "brief": "파리드푸르구 충돌",
    "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구에서 봉쇄를 시행하던 아와미 연맹 지지자들과의 충돌로 국경수비대원 등이 부상당하고 차량이 불에 탔습니다.",
-   "details": "파리드푸르구 방가 우파질라에서 봉쇄를 시행하던 아와미 연맹 지지자들과의 충돌 중에 적어도 4명의 방글라데시 국경수비대(BGB) 인원과 1명의 안사르 구성원이 부상당하고 3대의 BGB 차량이 불에 탔습니다.",
-   "originalText": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
+   "summary": "방글라데시 파리드푸르구에서 봉쇄를 집행하던 아와미 연맹 지지자와의 충돌로 국경수비대원 등 다수가 다쳤습니다.",
+   "details": "방글라데시 파리드푸르구에서 봉쇄를 집행하는 아와미 연맹 지지자들과의 충돌으로 적어도 4명의 방글라데시 국경수비대원과 1명의 안사르 멤버가 부상당하고 3대의 방글라데시 국경수비대 차량이 불탔습니다.",
+   "originalText": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Faridpur District, Bangladesh.",
    "impactScore": 72,
    "locationName": "파리드푸르구",
-   "lat": 23.3833,
-   "lng": 89.9833,
+   "lat": 23.5,
+   "lng": 89.83,
    "parties": [
     {
      "code": "BD",
      "name": "방글라데시",
      "flag": "🇧🇩",
-     "lat": 23.3833,
-     "lng": 89.9833
+     "lat": 23.5,
+     "lng": 89.83
     }
    ],
    "arcs": [],
@@ -598,7 +871,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-a42bfacc",
+   "id": "wiki-20261226-efe66298",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -610,14 +883,14 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 민족주의당원 피습",
+   "title": "파드마강에서 방글라데시 민족주의당원 피습",
    "brief": "방글라데시 당원 피습",
-   "place": "마니크간지구",
+   "place": "파드마강",
    "summary": "파드마강에서 방글라데시 민족주의당원들이 탄 트롤러가 괴한들의 습격을 받아 7명이 부상당했습니다.",
-   "details": "마니크간지구 하리람푸르우파질라의 파드마강에서 마스크를 쓴 괴한들이 스피드보트를 타고 방글라데시 민족주의당원들의 트롤러를 공격하여 7명이 부상당했습니다.",
-   "originalText": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River in Harirampur Upazila, Manikganj District.",
+   "details": "방글라데시 민족주의당원 7명이 파드마강에서 스피드보트를 탄 복면 괴한들의 트롤러 공격으로 부상을 입었습니다.",
+   "originalText": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River.",
    "impactScore": 72,
-   "locationName": "마니크간지구",
+   "locationName": "파드마강",
    "lat": 23.2667,
    "lng": 90.6,
    "parties": [
@@ -1089,7 +1362,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-3edb8f11",
+   "id": "wiki-20261226-abafd8bb",
    "date": "2026-12-26",
    "time": "",
    "category": "other",
@@ -1101,12 +1374,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "플로리다주 세인트피터즈버그 아파트 흉기 난동으로 4명 사망",
+   "title": "미국 플로리다주 아파트 흉기 난동으로 4명 사망",
    "brief": "세인트피터즈버그 흉기 난동",
    "place": "세인트피터즈버그",
-   "summary": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 흉기 난동으로 어린이 3명과 여성 1명이 숨졌습니다.",
-   "details": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 발생한 흉기 난동 사건으로 어린이 세 명과 여성 한 명이 살해되었습니다.",
-   "originalText": "Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+   "summary": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 흉기 난동이 발생해 어린이 3명과 여성 1명이 숨졌습니다.",
+   "details": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 발생한 흉기 난동으로 어린이 3명과 여성 1명이 숨지고 어린이 2명이 부상을 입었습니다. 가해자는 체포되었습니다.",
+   "originalText": "Three children and a woman are killed, and two more children are injured, in a mass stabbing at an apartment in St. Petersburg, Florida, United States. The perpetrator is arrested.",
    "impactScore": 45,
    "locationName": "세인트피터즈버그",
    "lat": 27.8222,
@@ -1142,6 +1415,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261225-abaaae6a",
+   "date": "2026-12-25",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "IL"
+   ],
+   "primaryCountry": "IL",
+   "title": "이스라엘 국방장관, 하마스에 4월 15일까지 무기 해제 최후통첩",
+   "brief": "하마스 무기 해제 시한",
+   "place": "이스라엘",
+   "summary": "이스라엘 아비그도르 리베르만 국방장관이 하마스에 4월 15일까지 무기를 해제할 것을 요구하는 시한을 설정했습니다.",
+   "details": "이스라엘 국방장관 아비그도르 리베르만은 하마스에게 4월 15일까지 무기를 해제할 것을 요구하는 시한을 설정했다.",
+   "originalText": "Israeli Defense Minister Avigdor Lieberman sets a April 15 deadline for Hamas to disarm.",
+   "impactScore": 78,
+   "locationName": "이스라엘",
+   "lat": 32.0753,
+   "lng": 34.7902,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 32.0753,
+     "lng": 34.7902
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
+    },
+    {
+     "name": "JNS",
+     "type": "Press",
+     "url": "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261225-9062dec8",
    "date": "2026-12-25",
    "time": "",
@@ -1154,11 +1475,11 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "사우디 연합군 공습으로 예멘 항구서 2명 사망",
-   "brief": "사우디 연합군 공습",
+   "title": "사우디 연합군 예멘 항구 공습으로 12명 사상",
+   "brief": "사우디 연합군 예멘 항구 공습",
    "place": "예멘",
-   "summary": "사우디 주도 연합군의 공습이 예멘 항구의 선박을 타격해 2명이 사망하고 10명이 부상했습니다.",
-   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 구역에 있는 항구에서 연료를 하역하던 선박을 타격하여, 2명이 사망하고 10명이 부상했습니다.",
+   "summary": "사우디 주도 연합군의 예멘 항구 공습으로 2명이 사망하고 10명이 부상당했습니다.",
+   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역에 있는 한 항구에서 연료를 하역하던 선박을 타격하여 2명이 사망하고 10명이 부상당했습니다.",
    "originalText": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
    "impactScore": 72,
    "locationName": "예멘",
