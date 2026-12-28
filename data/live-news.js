@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-28T01:18:57+00:00",
+ "updatedAt": "2026-12-28T09:56:06+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,474 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261228-2c1ae590",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 충돌로 3명 사망",
+   "brief": "방글라데시 충돌 사망",
+   "place": "방글라데시",
+   "summary": "방글라데시에서 정치 세력과 법 집행관 간의 충돌로 3명이 사망하고 50여 명이 부상했습니다.",
+   "details": "방글라데시의 고팔간지구 카시아니우파질라의 칼나 다리 인근과 나라일구 로하가라우파질라에서 아와미 연맹 지지자, 방글라데시 민족주의당 지지자, 법 집행관 간의 충돌이 발생해 주로 총격으로 인해 3명이 사망하고 최소 50명 이상이 부상했습니다. 이들은 베나폴 국경 검문소로 이동하려고 시도 중이었습니다.",
+   "originalText": "Three people are killed and at least 50 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party supporters, and law enforcement near the Kalna Bridge in Kashiani Upazila, Gopalganj District, and in Lohagara Upazila, Narail District, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
+   "impactScore": 72,
+   "locationName": "방글라데시",
+   "lat": 23.2167,
+   "lng": 89.7,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.2167,
+     "lng": 89.7
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "Prothom Alo",
+     "type": "Press",
+     "url": "https://en.prothomalo.com/bangladesh/local-news/324vqctjrb"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-d41cf65a",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇩🇪"
+   ],
+   "countryCodes": [
+    "DE"
+   ],
+   "primaryCountry": "DE",
+   "title": "독일 레버쿠젠 주거용 건물 붕괴 사고 발생",
+   "brief": "레버쿠젠 건물 붕괴",
+   "place": "레버쿠젠",
+   "summary": "독일 레버쿠젠에서 주거용 건물이 붕괴하여 여러 명이 실종되었습니다.",
+   "details": "독일 레버쿠젠에서 주거용 건물이 붕괴했습니다. 이 사고로 여러 명이 실종되었습니다.",
+   "originalText": "A residential building collapses in Leverkusen, Germany. Several people are missing.",
+   "impactScore": 68,
+   "locationName": "레버쿠젠",
+   "lat": 51.0333,
+   "lng": 6.9833,
+   "parties": [
+    {
+     "code": "DE",
+     "name": "독일",
+     "flag": "🇩🇪",
+     "lat": 51.0333,
+     "lng": 6.9833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "RP Online",
+     "type": "Press",
+     "url": "https://rp-online.de/nrw/staedte/leverkusen/liveblog-wohnhaus-in-leverkusen-eingestuerzt-menschen-gerettet_aid-160658973"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-6aca7c36",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BD",
+    "IN"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 축출 총리 인도서 입장 거부",
+   "brief": "하시나 입국 거부",
+   "place": "서벵골주",
+   "summary": "축출된 방글라데시 총리가 인도 국경에서 입국을 거부당하고 뉴델리로 복귀를 발표했습니다.",
+   "details": "방글라데시의 축출된 총리 셰이크 하시나가 인도 서벵골주의 페트라폴레 국경 검문소에 도착하여 2024년 실권 이후 처음으로 언론에 연설했습니다. 그녀는 7월 학살 가담 혐의로 사형 선고를 직면하고 있음에도 불구하고 이민 출입국 검문소에서 대기한 끝에 방글라데시 입국을 거부당했으며, 뉴델리로 돌아갈 것이라고 발표했습니다.",
+   "originalText": "Ousted Prime Minister of Bangladesh Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ouster, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
+   "impactScore": 45,
+   "locationName": "서벵골주",
+   "lat": 23,
+   "lng": 88.83,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23,
+     "lng": 88.83
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261228-6aca7c36",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 23,
+     "endLng": 88.83,
+     "sourceName": "인도",
+     "targetName": "방글라데시",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇩",
+     "label": "외교 갈등",
+     "relationType": "외교 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "The Hindu",
+     "type": "Press",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+    },
+    {
+     "name": "The New York Times",
+     "type": "Press",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-c4065c47",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇯🇵"
+   ],
+   "countryCodes": [
+    "JP"
+   ],
+   "primaryCountry": "JP",
+   "title": "일본, 사형수 우에마쓰 사토시 등 2명 사형 집행",
+   "brief": "일본 사형 집행",
+   "place": "일본",
+   "summary": "일본이 2016년 장애인 시설 살상 사건의 우에마쓰 사토시 등 사형수 2명의 형을 집행했다.",
+   "details": "일본은 2016년 가나가와현 사가미하라시의 한 장애인 요양 시설에서 19명의 거주자를 살해한 혐의로 유죄 판결을 받은 우에마쓰 사토시와 1992년 강도 사건 중 여성을 살해한 혐의로 유죄 판결을 받은 니시야마 쇼조의 사형을 집행했다.",
+   "originalText": "Japan executes Satoshi Uematsu, convicted of murdering 19 residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, in 2016, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992.",
+   "impactScore": 45,
+   "locationName": "일본",
+   "lat": 35.5667,
+   "lng": 139.3667,
+   "parties": [
+    {
+     "code": "JP",
+     "name": "일본",
+     "flag": "🇯🇵",
+     "lat": 35.5667,
+     "lng": 139.3667
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-0e0e094a",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪",
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "YE",
+    "SA"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈 인근 탄도 미사일 공격으로 18명 사망",
+   "brief": "타이즈 미사일 공격",
+   "place": "타이즈",
+   "summary": "예멘 타이즈 인근에서 탄도 미사일 공격으로 최소 18명이 사망했습니다.",
+   "details": "예멘 타이즈 인근에서 탄도 미사일에 의해 적어도 18명이 사망했다. 후티는 사우디아라비아를 공격의 배후로 비난했고, 예멘의 국제적으로 승인된 정부는 후티를 비난했다.",
+   "originalText": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack; Yemen's internationally-recognized government accuses the Houthis.",
+   "impactScore": 78,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    },
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261227-0e0e094a",
+     "startLat": 24.2544,
+     "startLng": 45.1495,
+     "endLat": 15.793,
+     "endLng": 47.8567,
+     "sourceName": "사우디아라비아",
+     "targetName": "예멘",
+     "sourceFlag": "🇸🇦",
+     "targetFlag": "🇾🇪",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-f7e9a144",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "SA"
+   ],
+   "primaryCountry": "SA",
+   "title": "후티 미사일, 사우디 지다 발전소 변압기 타격",
+   "brief": "지다 발전소 타격",
+   "place": "지다",
+   "summary": "후티의 미사일이 사우디아라비아 지다의 발전소 변압기를 타격했습니다.",
+   "details": "후티의 미사일이 사우디아라비아 지다에 있는 발전소의 변압기를 타격했습니다.",
+   "originalText": "A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia.",
+   "impactScore": 72,
+   "locationName": "지다",
+   "lat": 21.5433,
+   "lng": 39.1728,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 21.5433,
+     "lng": 39.1728
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Middle East Eye",
+     "type": "Press",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-cae2bfb6",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "LB",
+    "IL"
+   ],
+   "primaryCountry": "LB",
+   "title": "레바논 베이루트 건물 공습 발생",
+   "brief": "베이루트 건물 공습",
+   "place": "베이루트",
+   "summary": "레바논 베이루트의 한 건물이 세 차례 공습을 받았으나 이스라엘 매체는 책임을 부인했습니다.",
+   "details": "레바논 베이루트의 다히에에 있는 한 건물을 상대로 세 차례의 공습이 감행되었습니다. 이스라엘 언론 매체들은 이에 대한 책임을 부인했습니다.",
+   "originalText": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli media sources deny responsibility.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.85,
+   "lng": 35.51,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.85,
+     "lng": 35.51
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261227-cae2bfb6",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 33.85,
+     "endLng": 35.51,
+     "sourceName": "이스라엘",
+     "targetName": "레바논",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇱🇧",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/9cu07l?update=5282349"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-50694c8a",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "이스라엘, 레바논 베카 계곡 헤즈볼라 시설 공습",
+   "brief": "베카 계곡 공습",
+   "place": "베카 계곡",
+   "summary": "이스라엘이 레바논 베카 계곡의 헤즈볼라 기반시설을 공습했습니다.",
+   "details": "이스라엘이 레바논의 베카 계곡에 있는 나비 치트의 건물을 포함하여 헤즈볼라의 기반시설에 대한 공습을 감행했습니다.",
+   "originalText": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Nabi Chit.",
+   "impactScore": 72,
+   "locationName": "베카 계곡",
+   "lat": 34.0089,
+   "lng": 36.1453,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 34.0089,
+     "lng": 36.1453
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261227-2d16a94e",
    "date": "2026-12-27",
@@ -93,61 +561,38 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-0c7ad89b",
+   "id": "wiki-20261227-c161b5c3",
    "date": "2026-12-27",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇱🇧",
-    "🇮🇱"
+    "🇧🇩"
    ],
    "countryCodes": [
-    "LB",
-    "IL"
+    "BD"
    ],
-   "primaryCountry": "LB",
-   "title": "레바논 베이루트 다히예 공습",
-   "brief": "베이루트 다히예 공습",
-   "place": "베이루트",
-   "summary": "레바논 베이루트 다히예의 한 건물을 향해 세 차례 공습이 감행되었습니다.",
-   "details": "레바논 베이루트 다히예의 한 건물을 상대로 세 차례의 공습이 가해졌습니다. 이스라엘 언론들은 이에 대한 책임을 부인하고 있습니다.",
-   "originalText": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli medias denies responsibility.",
+   "primaryCountry": "BD",
+   "title": "조쇼르서 아와미 연맹 총격으로 경찰관 사망",
+   "brief": "조쇼르 경찰 피습",
+   "place": "조쇼르",
+   "summary": "방글라데시 조쇼르에서 아와미 연맹 활동가들의 총격과 폭탄 테러로 경찰관 1명이 숨지고 5명이 다쳤습니다.",
+   "details": "방글라데시 조쇼르에서 아와미 연맹 활동가들이 경찰 순찰대에 총을 발포하고 폭탄을 폭발시켜 탐사반 경위 1명이 사망하고 경찰관 4명을 포함한 5명이 중상을 입었습니다.",
+   "originalText": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League activists open fire and detonate bombs at a police patrol in Jessore.",
    "impactScore": 72,
-   "locationName": "베이루트",
-   "lat": 33.85,
-   "lng": 35.51,
+   "locationName": "조쇼르",
+   "lat": 23.167,
+   "lng": 89.209,
    "parties": [
     {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.85,
-     "lng": 35.51
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.167,
+     "lng": 89.209
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261227-0c7ad89b",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 33.85,
-     "endLng": 35.51,
-     "sourceName": "이스라엘",
-     "targetName": "레바논",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇱🇧",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -155,9 +600,153 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
     },
     {
-     "name": "Al Jazeera",
+     "name": "The Daily Star",
      "type": "Press",
-     "url": "https://aje.news/9cu07l?update=5282349"
+     "url": "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-e206454f",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 라지바리구 정치 폭력으로 1명 사망",
+   "brief": "방글라데시 정치 폭력 발생",
+   "place": "라지바리구",
+   "summary": "방글라데시 라지바리구에서 아와미 연맹 지지자들의 습격으로 방글라데시 민족주의당 지역 지도자가 사망하고 2명이 부상했습니다.",
+   "details": "방글라데시 라지바리구 팡샤 우파질라에서 200명이 넘는 무장한 아와미 연맹 지지자들이 농성 시위를 공격하여 현지 방글라데시 민족주의당 지도자 1명이 사망하고 다른 2명이 부상당했습니다.",
+   "originalText": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed Awami League supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "라지바리구",
+   "lat": 23.7917,
+   "lng": 89.4167,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7917,
+     "lng": 89.4167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "bdnews24",
+     "type": "Press",
+     "url": "https://bdnews24.com/bangladesh/0nl28ak37u"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-0bc18159",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 파리드푸르구서 경찰 공격 부상",
+   "brief": "경찰 공격 부상",
+   "place": "방가우파질라",
+   "summary": "방글라데시 파리드푸르구 방가우파질라에서 아와미 연맹 지지자들의 공격으로 경찰관 최소 12명이 부상당했습니다.",
+   "details": "방글라데시 파리드푸르구 방가우파질라에서 아와미 연맹 지지자들이 경찰관들을 공격하여 최소 12명의 경찰 인력이 부상당하고 경찰 차량 2대가 파손되었습니다.",
+   "originalText": "At least 12 police personnel are injured and two police vehicles are vandalised when Awami League supporters attack officers in Bhanga Upazila, Faridpur District, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "방가우파질라",
+   "lat": 23.3833,
+   "lng": 89.9833,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.3833,
+     "lng": 89.9833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/12-police-personnel-injured-awami-league-attack-faridpur-4371126"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-7f201d59",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "CN"
+   ],
+   "primaryCountry": "CN",
+   "title": "제5차 란창강-메콩강 협력 지도자 회의 개최",
+   "brief": "란창강-메콩강 회의",
+   "place": "구이린시",
+   "summary": "중국 구이린시에서 제5차 란창강-메콩강 협력 지도자 회의가 열리고 있습니다.",
+   "details": "제5차 란창강-메콩강 협력 지도자 회의가 중국 구이린시에서 열리고 있다.",
+   "originalText": "The 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin, China.",
+   "impactScore": 62,
+   "locationName": "구이린시",
+   "lat": 25.275,
+   "lng": 110.296,
+   "parties": [
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 25.275,
+     "lng": 110.296
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Voice of Vietnam",
+     "type": "Press",
+     "url": "https://english.vov.vn/en/politics/pm-hung-attends-plenary-session-of-5th-lancang-mekong-cooperation-leaders-meeting-post1801656.vov"
     }
    ],
    "tags": [],
@@ -360,6 +949,59 @@ window.LIVE_NEWS = {
      "name": "Free Malaysia Today",
      "type": "Press",
      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-d202853e",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 캘리포니아주 구르드와라 총기 난사",
+   "brief": "구르드와라 총기 난사",
+   "place": "샌와킨군",
+   "summary": "미국 캘리포니아주 샌와킨군의 한 구르드와라에서 총기 난사 사건이 발생해 6명이 부상하고 용의자가 체포되었습니다.",
+   "details": "미국 캘리포니아주 샌와킨군의 한 구르드와라에서 대규모 총기 난사 사건이 발생했습니다. 이 사건으로 6명이 부상하여 입원하였으며, 용의자는 체포되었습니다.",
+   "originalText": "A mass shooting occurs at a Gurdwara in San Joaquin County, California, United States. Six people are injured and hospitalized, and a suspect is arrested.",
+   "impactScore": 45,
+   "locationName": "샌와킨군",
+   "lat": 37,
+   "lng": -120,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37,
+     "lng": -120
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "CBS News",
+     "type": "Press",
+     "url": "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting"
+    },
+    {
+     "name": "NDTV",
+     "type": "Press",
+     "url": "https://www.ndtv.com/world-news/california-gurdwara-shooting-7-injured-in-shooting-at-california-gurdwara-suspect-arrested-12519730"
     }
    ],
    "tags": [],
