@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-27T20:44:24+00:00",
+ "updatedAt": "2026-12-28T01:18:57+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,158 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261227-2d16a94e",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇪🇹",
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "ET",
+    "SD"
+   ],
+   "primaryCountry": "ET",
+   "title": "수단, 에티오피아를 침략국으로 규정",
+   "brief": "수단, 에티오피아 규정",
+   "place": "갤라바트-메테마",
+   "summary": "수단은 신속지원군이 에티오피아 영토에서 갤라바트-메테마 국경을 공격했다며 에티오피아를 침략국으로 선언했습니다.",
+   "details": "수단은 신속지원군의 부대들이 에티오피아 영토에서 갤라바트-메테마 국경을 공격했다고 밝히며 에티오피아를 침략국으로 선언했습니다.",
+   "originalText": "Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
+   "impactScore": 72,
+   "locationName": "갤라바트-메테마",
+   "lat": 12.9667,
+   "lng": 36.15,
+   "parties": [
+    {
+     "code": "ET",
+     "name": "에티오피아",
+     "flag": "🇪🇹",
+     "lat": 12.9667,
+     "lng": 36.15
+    },
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 15.1146,
+     "lng": 30.1734
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261227-2d16a94e",
+     "startLat": 15.1146,
+     "startLng": 30.1734,
+     "endLat": 12.9667,
+     "endLng": 36.15,
+     "sourceName": "수단",
+     "targetName": "에티오피아",
+     "sourceFlag": "🇸🇩",
+     "targetFlag": "🇪🇹",
+     "label": "국경 충돌",
+     "relationType": "국경 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "AFP via Euronews",
+     "type": "Press",
+     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "name": "NYT",
+     "type": "Press",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-0c7ad89b",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "LB",
+    "IL"
+   ],
+   "primaryCountry": "LB",
+   "title": "레바논 베이루트 다히예 공습",
+   "brief": "베이루트 다히예 공습",
+   "place": "베이루트",
+   "summary": "레바논 베이루트 다히예의 한 건물을 향해 세 차례 공습이 감행되었습니다.",
+   "details": "레바논 베이루트 다히예의 한 건물을 상대로 세 차례의 공습이 가해졌습니다. 이스라엘 언론들은 이에 대한 책임을 부인하고 있습니다.",
+   "originalText": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli medias denies responsibility.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.85,
+   "lng": 35.51,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.85,
+     "lng": 35.51
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261227-0c7ad89b",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 33.85,
+     "endLng": 35.51,
+     "sourceName": "이스라엘",
+     "targetName": "레바논",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇱🇧",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/9cu07l?update=5282349"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261227-761ffe99",
    "date": "2026-12-27",
@@ -59,6 +211,54 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-25ab659d",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇷🇸"
+   ],
+   "countryCodes": [
+    "RS"
+   ],
+   "primaryCountry": "RS",
+   "title": "세이치치, 85% 이상 득표로 대선 승리",
+   "brief": "세이치치 대선 승리",
+   "place": "세르비아",
+   "summary": "세이치치가 최소 85%의 표를 얻어 대선에서 승리했으며, 다시치가 10% 미만으로 2위를 차지했습니다.",
+   "details": "세이치치가 적어도 85%의 득표율로 선거에서 승리하였고, 그 뒤를 이어 다시치가 10% 미만의 득표율로 2위를 차지했습니다.",
+   "originalText": "Saičić wins the election with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
+   "impactScore": 62,
+   "locationName": "세르비아",
+   "lat": 44.2085,
+   "lng": 20.9079,
+   "parties": [
+    {
+     "code": "RS",
+     "name": "세르비아",
+     "flag": "🇷🇸",
+     "lat": 44.2085,
+     "lng": 20.9079
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
     }
    ],
    "tags": [],
@@ -166,54 +366,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-4d3a422e",
-   "date": "2026-12-27",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇲🇻"
-   ],
-   "countryCodes": [
-    "MV"
-   ],
-   "primaryCountry": "MV",
-   "title": "몰디브, 크리스마스 제한 조치 철회",
-   "brief": "축제 제한 철회",
-   "place": "몰디브",
-   "summary": "몰디브 정부가 국제사회의 비판에 따라 관광 리조트의 크리스마스 및 새해 축하 행사 제한 조치를 철회했습니다.",
-   "details": "몰디브 정부는 국제사회의 비판에 따라 관광 리조트에서의 크리스마스 및 새해 축하 행사 제한 조치를 철회했습니다.",
-   "originalText": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following international criticism.",
-   "impactScore": 62,
-   "locationName": "몰디브",
-   "lat": 3.2,
-   "lng": 73.2,
-   "parties": [
-    {
-     "code": "MV",
-     "name": "몰디브",
-     "flag": "🇲🇻",
-     "lat": 3.2,
-     "lng": 73.2
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
-    },
-    {
-     "name": "AFP via Malay Mail",
-     "type": "Press",
-     "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261227-f5e3783e",
    "date": "2026-12-27",
    "time": "",
@@ -279,6 +431,54 @@ window.LIVE_NEWS = {
      "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-f5e11f2a",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇲🇻"
+   ],
+   "countryCodes": [
+    "MV"
+   ],
+   "primaryCountry": "MV",
+   "title": "몰디브, 관광지 크리스마스·새해 축하 제한 철회",
+   "brief": "축하 제한 철회",
+   "place": "몰디브",
+   "summary": "몰디브 정부가 미국의 비판에 따라 관광 리조트의 크리스마스 및 새해 축하 행사에 대한 제한을 철회했습니다.",
+   "details": "몰디브 정부는 미국의 비판에 따라 관광 리조트에서의 크리스마스 및 새해 축하 행사에 대한 제한을 철회했습니다.",
+   "originalText": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
+   "impactScore": 45,
+   "locationName": "몰디브",
+   "lat": 3.2,
+   "lng": 73.2,
+   "parties": [
+    {
+     "code": "MV",
+     "name": "몰디브",
+     "flag": "🇲🇻",
+     "lat": 3.2,
+     "lng": 73.2
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "AFP via Malay Mail",
+     "type": "Press",
+     "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
     }
    ],
    "tags": [],
@@ -925,31 +1125,40 @@ window.LIVE_NEWS = {
    "category": "conflict",
    "type": "conflict",
    "flags": [
+    "🇲🇿",
     "🇩🇴",
     "🇨🇺"
    ],
    "countryCodes": [
+    "MZ",
     "DO",
     "CU"
    ],
-   "primaryCountry": "DO",
-   "title": "도미니카 공화국, 쿠바행 의심 상선서 연료 압수",
-   "brief": "연료 7만 갤런 압수",
-   "place": "Bajos de Haina",
-   "summary": "도미니카 공화국 정부가 쿠바행으로 의심되는 코모로 제도 국적 상선 그레이스 호의 연료 7만 갤런을 압수했습니다.",
-   "details": "도미니카 공화국 정부는 쿠바행으로 의심된다는 이유로 Bajos de Haina에 정선 중인 코모로 제도 국적 상선 그레이스 호로부터 7만 갤런의 연료를 압수했다.",
+   "primaryCountry": "MZ",
+   "title": "도미니카 공화국, 쿠바행 의심 연료 7만 갤런 압류",
+   "brief": "연료 압류",
+   "place": "바호스 데 하이나",
+   "summary": "도미니카 공화국 정부가 쿠바행으로 의심되는 코모로 국적 상선의 연료 7만 갤런을 압류했다.",
+   "details": "도미니카 공화국 정부는 바호스 데 하이나에 정선 중이던 코모로 국적 상선 그레이스 호에서 쿠바로 향할 것으로 의심되는 7만 갤런의 연료를 압류했다.",
    "originalText": "The Dominican Republic government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Bajos de Haina, on the suspicion that it was bound for Cuba.",
    "impactScore": 72,
-   "locationName": "Bajos de Haina",
-   "lat": 18.4167,
-   "lng": -70.0333,
+   "locationName": "바호스 데 하이나",
+   "lat": -12.3,
+   "lng": 43.7,
    "parties": [
+    {
+     "code": "MZ",
+     "name": "모잠비크",
+     "flag": "🇲🇿",
+     "lat": -12.3,
+     "lng": 43.7
+    },
     {
      "code": "DO",
      "name": "도미니카 공화국",
      "flag": "🇩🇴",
-     "lat": 18.4167,
-     "lng": -70.0333
+     "lat": 18.7417,
+     "lng": -70.1315
     },
     {
      "code": "CU",
@@ -962,16 +1171,16 @@ window.LIVE_NEWS = {
    "arcs": [
     {
      "id": "arc-wiki-20261226-2300a133",
-     "startLat": 21.522,
-     "startLng": -79.5765,
-     "endLat": 18.4167,
-     "endLng": -70.0333,
-     "sourceName": "쿠바",
-     "targetName": "도미니카 공화국",
-     "sourceFlag": "🇨🇺",
-     "targetFlag": "🇩🇴",
-     "label": "연료 압수",
-     "relationType": "연료 압수"
+     "startLat": 18.7417,
+     "startLng": -70.1315,
+     "endLat": -12.3,
+     "endLng": 43.7,
+     "sourceName": "도미니카 공화국",
+     "targetName": "모잠비크",
+     "sourceFlag": "🇩🇴",
+     "targetFlag": "🇲🇿",
+     "label": "연료 차단",
+     "relationType": "연료 차단"
     }
    ],
    "sources": [
@@ -984,6 +1193,54 @@ window.LIVE_NEWS = {
      "name": "AP",
      "type": "Press",
      "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-dc60b483",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "IL"
+   ],
+   "primaryCountry": "IL",
+   "title": "이스라엘 텔아비브 반정부 시위 충돌로 123명 부상",
+   "brief": "텔아비브 시위 충돌",
+   "place": "텔아비브",
+   "summary": "이스라엘 텔아비브에서 가디 아이젠코트 총리 연정에 반대하는 시위 중 충돌이 발생해 경찰 37명을 포함해 최소 123명이 부상당했습니다.",
+   "details": "이스라엘 텔아비브에서 가디 아이젠코트 총리의 연정에 반대하는 우파 반정부 시위 도중 충돌이 발생하여 경찰관 37명을 포함해 최소 123명이 부상당했습니다. 시위대 도중 시위 참가자들이 아얄론 고속도로를 차단하고 국경순찰 경찰차를 불태웠습니다.",
+   "originalText": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against Prime Minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
+   "impactScore": 72,
+   "locationName": "텔아비브",
+   "lat": 32.08,
+   "lng": 34.78,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 32.08,
+     "lng": 34.78
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Ynetnews",
+     "type": "Press",
+     "url": "https://www.ynetnews.com/article/rkydett117x"
     }
    ],
    "tags": [],
@@ -5418,1075 +5675,6 @@ window.LIVE_NEWS = {
      "name": "AFP via RFI",
      "type": "Press",
      "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-a11e3646",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇶"
-   ],
-   "countryCodes": [
-    "IQ"
-   ],
-   "primaryCountry": "IQ",
-   "title": "이라크 고속도로 미군 드론 공격으로 4명 사망",
-   "brief": "이라크 드론 공격 사망",
-   "place": "이라크",
-   "summary": "이라크 고속도로에서 미군의 소형 드론 공습으로 추정되는 공격으로 이란인 3명을 포함해 4명이 사망하고 1명이 부상당했다.",
-   "details": "이라크의 Highway 6에서 미군의 드론 공습으로 추정되는 차량 공격으로 이란인 3명을 포함한 4명이 사망하고 1명이 부상당했다.",
-   "originalText": "Four people, including three Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
-   "impactScore": 72,
-   "locationName": "이라크",
-   "lat": 33.2421,
-   "lng": 43.6802,
-   "parties": [
-    {
-     "code": "IQ",
-     "name": "이라크",
-     "flag": "🇮🇶",
-     "lat": 33.2421,
-     "lng": 43.6802
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "AFP via France 24",
-     "type": "Press",
-     "url": "https://www.france24.com/en/live-news/20261222-drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-df8b9b9e",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "이스라엘 당국, 서안 지구 'Anata 주택 11채 철거 명령",
-   "brief": "주택 철거 명령",
-   "place": "Anata",
-   "summary": "이스라엘 당국이 점령지 서안 지구의 아나타에서 팔레스타인 주민들에게 주택 11채의 철거를 명령했습니다.",
-   "details": "이스라엘 당국은 점령된 서안 지구의 'Anata 마을에 거주하는 팔레스타인인들에게 가족들이 수년간 살아온 7채를 포함해 11채의 주택을 철거하라고 명령했다.",
-   "originalText": "Israeli authorities order Palestinians in the occupied town of 'Anata in the West Bank to demolish eleven homes, including seven where families have lived for years.",
-   "impactScore": 72,
-   "locationName": "Anata",
-   "lat": 31.8128,
-   "lng": 35.2619,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.8128,
-     "lng": 35.2619
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261221-df8b9b9e",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.8128,
-     "endLng": 35.2619,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "주택 철거",
-     "relationType": "주택 철거"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-55bba654",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 반군, 우비라 향해 진격 재개",
-   "brief": "반군 우비라 진격",
-   "place": "우비라",
-   "summary": "콩고민주공화국 남키부주의 우비라를 향해 반군의 진격이 재개되었습니다.",
-   "details": "Front for the Refoundation of the Nation 반군이 콩고민주공화국 남키부주의 우비라를 향한 진격을 재개했으며, 현지 소식통에 따르면 반군은 도시에서 얼마 안 남은 거리에 있습니다.",
-   "originalText": "Front for the Refoundation of the Nation rebels renew their advance toward Uvira, South Kivu, Democratic Republic of the Congo, with local sources saying they are less than from the city.",
-   "impactScore": 72,
-   "locationName": "우비라",
-   "lat": -3.4,
-   "lng": 29.15,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -3.4,
-     "lng": 29.15
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-c3f27cde",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "우크라이나군, 도네츠크·루간스크서 3개 마을 탈환",
-   "brief": "우크라이나군 마을 탈환",
-   "place": "우크라이나",
-   "summary": "우크라이나군이 도네츠크와 루간스크에서 3개 마을과 100제곱킬로미터의 영토를 탈환했습니다.",
-   "details": "우크라이나군은 '작전 비발디'의 5단계의 일환으로 도네츠크와 루간스크주의 러시아 점령 지역에서 3개의 마을과 100제곱킬로미터의 영토를 탈환했습니다. 또한 우크라이나는 이 작전으로 5,000명 이상의 러시아 군인이 제거되었다고 주장했습니다.",
-   "originalText": "Ukrainian forces recapture three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
-   "impactScore": 72,
-   "locationName": "우크라이나",
-   "lat": 48.14,
-   "lng": 37.74,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 48.14,
-     "lng": 37.74
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Kyiv Independent",
-     "type": "Press",
-     "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-6ab8c5f7",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦"
-   ],
-   "countryCodes": [
-    "UA"
-   ],
-   "primaryCountry": "UA",
-   "title": "우크라이나 자포리자 러시아 드론 공격으로 2명 사망",
-   "brief": "자포리자 드론 공격",
-   "place": "자포리자",
-   "summary": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상했습니다.",
-   "details": "우크라이나 자포리자에서 러시아의 여러 차례 드론 공격으로 2명이 사망하고 14명이 부상당했습니다.",
-   "originalText": "Two people are killed and fourteen others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
-   "impactScore": 72,
-   "locationName": "자포리자",
-   "lat": 47.85,
-   "lng": 35.1175,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 47.85,
-     "lng": 35.1175
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Ukrainska Pravda",
-     "type": "Press",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-604a96c1",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇩"
-   ],
-   "countryCodes": [
-    "SD"
-   ],
-   "primaryCountry": "SD",
-   "title": "수단 니알라 공습으로 43명 이상 사망",
-   "brief": "니알라 시장 공습",
-   "place": "니알라",
-   "summary": "수단 남다르푸르주 니알라의 시장과 축구장에서 발생한 드론 공격으로 어린이 10명을 포함해 43명 이상이 사망했습니다.",
-   "details": "국경없는의사회는 수단 남다르푸르주 니알라의 붐비는 시장과 축구장에서 어린아이 10명을 포함해 43명 이상을 사망하게 한 치명적인 드론 공격을 규탄했다.",
-   "originalText": "The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
-   "impactScore": 72,
-   "locationName": "니알라",
-   "lat": 12.05,
-   "lng": 24.8833,
-   "parties": [
-    {
-     "code": "SD",
-     "name": "수단",
-     "flag": "🇸🇩",
-     "lat": 12.05,
-     "lng": 24.8833
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
-    },
-    {
-     "name": "MEO",
-     "type": "Press",
-     "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-b3972024",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇫"
-   ],
-   "countryCodes": [
-    "BF"
-   ],
-   "primaryCountry": "BF",
-   "title": "부르키나파소 동부 무장세력 공격으로 30여 명 사망",
-   "brief": "부르키나파소 피습",
-   "place": "부르키나파소",
-   "summary": "부르키나파소 동부에서 미상의 무장세력 공격으로 어린이를 포함해 최소 30명의 민간인이 사망했습니다.",
-   "details": "부르키나파소 동부 지역에서 정체불명의 무장세력의 공격으로 어린이를 포함해 최소 30명의 민간인이 사망했습니다.",
-   "originalText": "At least 30 civilians, including children, are killed in an attack by unidentified gunmen in eastern Burkina Faso.",
-   "impactScore": 72,
-   "locationName": "부르키나파소",
-   "lat": 12.3635,
-   "lng": -1.6467,
-   "parties": [
-    {
-     "code": "BF",
-     "name": "부르키나파소",
-     "flag": "🇧🇫",
-     "lat": 12.3635,
-     "lng": -1.6467
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261224/a8f8f97ca33f4bb4a4a1a6b2529fca4d/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-6d5a077d",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇸🇩"
-   ],
-   "countryCodes": [
-    "SD"
-   ],
-   "primaryCountry": "SD",
-   "title": "수단 카살라주 금광 붕괴로 43명 사망",
-   "brief": "수단 금광 붕괴",
-   "place": "카살라주",
-   "summary": "수단 카살라주의 나흐르 아트바라 지구에서 금광이 붕괴해 43명이 숨지고 47명이 부상당했습니다.",
-   "details": "수단 카살라주의 Nahr Atbara District에서 발생한 금광 붕괴 사고로 43명이 사망하고 47명이 부상했습니다.",
-   "originalText": "Forty-three people are killed and 47 others are injured in a gold mine collapse in Nahr Atbara District, Kassala State, Sudan.",
-   "impactScore": 68,
-   "locationName": "카살라주",
-   "lat": 15.75,
-   "lng": 35.7167,
-   "parties": [
-    {
-     "code": "SD",
-     "name": "수단",
-     "flag": "🇸🇩",
-     "lat": 15.75,
-     "lng": 35.7167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Middle East Monitor",
-     "type": "Press",
-     "url": "https://www.middleeastmonitor.com/20261222-gold-mine-collapse-kills-43-injures-47-in-eastern-sudan/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-7b36e364",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 킨샤사 산사태로 20명 사망",
-   "brief": "킨샤사 산사태",
-   "place": "킨샤사",
-   "summary": "콩고민주공화국 킨샤사 서부 지역에서 폭우로 산사태가 발생해 어린이 8명을 포함해 20명이 사망했습니다.",
-   "details": "콩고민주공화국 킨샤사 서부의 여러 지역에서 내린 폭우로 산사태가 발생하여 어린이를 포함한 20명이 사망했습니다.",
-   "originalText": "Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo.",
-   "impactScore": 68,
-   "locationName": "킨샤사",
-   "lat": -4.3219,
-   "lng": 15.3119,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -4.3219,
-     "lng": 15.3119
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Radio Okapi {{small|in French}}",
-     "type": "Press",
-     "url": "https://www.radiookapi.net/2026/12/22/actualite/societe/kinshasa-20-morts-dont-8-enfants-apres-des-eboulements-de-terre-mont"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-1cd04618",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇪🇨"
-   ],
-   "countryCodes": [
-    "EC"
-   ],
-   "primaryCountry": "EC",
-   "title": "에콰도르 마나비주 주말 홍수로 19명 사망",
-   "brief": "에콰도르 홍수 발생",
-   "place": "산비센테",
-   "summary": "에콰도르 마나비주 산비센테에서 주말 홍수로 어린이 5명을 포함해 19명이 사망했다.",
-   "details": "에콰도르 마나비주 산비센테에서 발생한 주말 홍수로 어린이 5명을 포함해 19명이 사망했다.",
-   "originalText": "Nineteen people, including five children, are killed in weekend floods in San Vicente, Manabí Province, Ecuador.",
-   "impactScore": 68,
-   "locationName": "산비센테",
-   "lat": -1.0522,
-   "lng": -80.4506,
-   "parties": [
-    {
-     "code": "EC",
-     "name": "에콰도르",
-     "flag": "🇪🇨",
-     "lat": -1.0522,
-     "lng": -80.4506
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/c8y5542lpp35o"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-21331997",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇿🇦"
-   ],
-   "countryCodes": [
-    "ZA"
-   ],
-   "primaryCountry": "ZA",
-   "title": "남아공 림포포주 버스-트럭 충돌로 35명 사상",
-   "brief": "버스 트럭 충돌 사고",
-   "place": "림포포주",
-   "summary": "남아공 림포포주 R36 지방도로에서 버스와 트럭이 충돌해 16명이 사망하고 19명이 부상당했다.",
-   "details": "남아공 림포포주 Tzaneen의 R36 지방도로에서 버스가 트럭과 충돌하여 16명이 사망하고 19명이 부상당했다.",
-   "originalText": "Sixteen people are killed and nineteen others are injured when a bus collides with a truck on the R36 provincial route in Tzaneen, Limpopo, South Africa.",
-   "impactScore": 68,
-   "locationName": "림포포주",
-   "lat": -23.8333,
-   "lng": 30.1667,
-   "parties": [
-    {
-     "code": "ZA",
-     "name": "남아공",
-     "flag": "🇿🇦",
-     "lat": -23.8333,
-     "lng": 30.1667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "SABC News",
-     "type": "Press",
-     "url": "https://www.sabcnews.com/sabcnews/ten-of-16-people-killed-in-r36-crash-near-tzaneen-identified/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-71f87665",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇦🇪"
-   ],
-   "countryCodes": [
-    "AE"
-   ],
-   "primaryCountry": "AE",
-   "title": "아랍에미리트 샤르자서 버스-트럭 충돌... 12명 사망",
-   "brief": "샤르자 버스 사고",
-   "place": "샤르자",
-   "summary": "아랍에미리트 샤르자의 E 611 도로에서 버스와 트럭이 충돌해 12명이 사망하고 31명이 다쳤습니다.",
-   "details": "아랍에미리트 샤르자의 E 611 도로에서 버스와 트럭이 충돌하는 사고가 발생하여 12명이 숨지고 31명이 부상당했습니다.",
-   "originalText": "Twelve people are killed and 31 others are injured when a bus collides with a truck on E 611 road in Sharjah, United Arab Emirates.",
-   "impactScore": 68,
-   "locationName": "샤르자",
-   "lat": 25.3575,
-   "lng": 55.3908,
-   "parties": [
-    {
-     "code": "AE",
-     "name": "아랍에미리트",
-     "flag": "🇦🇪",
-     "lat": 25.3575,
-     "lng": 55.3908
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-e9d3b879",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 델리 버스 사고로 8명 사망",
-   "brief": "델리 버스 충돌 사고",
-   "place": "델리",
-   "summary": "인도 델리에서 버스가 다른 차량들과 보행자들을 들이받아 8명이 숨지고 35명이 다쳤습니다.",
-   "details": "인도 델리에서 버스가 여러 대의 다른 차량 및 보행자들과 충돌하여 8명이 사망하고 35명이 부상을 입었습니다.",
-   "originalText": "Eight people are killed and 35 others are injured when a bus crashes into several other vehicles and pedestrians in Delhi, India.",
-   "impactScore": 68,
-   "locationName": "델리",
-   "lat": 28.61,
-   "lng": 77.23,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 28.61,
-     "lng": 77.23
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "The Hindu",
-     "type": "Press",
-     "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-6c0858b6",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇿🇦"
-   ],
-   "countryCodes": [
-    "ZA"
-   ],
-   "primaryCountry": "ZA",
-   "title": "남아공 크룬스타트 버스 전복 사고로 5명 사망",
-   "brief": "버스 전복 사고",
-   "place": "크룬스타트",
-   "summary": "남아공 프리스테이트주 크룬스타트의 N1 도로에서 버스가 전복되어 5명이 사망하고 22명이 부상했습니다.",
-   "details": "남아공 프리스테이트주 크룬스타트의 N1에서 버스가 전복되어 5명이 사망하고 22명이 부상당했습니다.",
-   "originalText": "Five people are killed and 22 others are injured when a bus overturns on the N1 in Kroonstad, Free State, South Africa.",
-   "impactScore": 68,
-   "locationName": "크룬스타트",
-   "lat": -27.65,
-   "lng": 27.2333,
-   "parties": [
-    {
-     "code": "ZA",
-     "name": "남아공",
-     "flag": "🇿🇦",
-     "lat": -27.65,
-     "lng": 27.2333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "SABC News",
-     "type": "Press",
-     "url": "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-9b516d3a",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇩"
-   ],
-   "countryCodes": [
-    "ID"
-   ],
-   "primaryCountry": "ID",
-   "title": "인도네시아 서수마트라주 홍수로 5명 사망",
-   "brief": "인도네시아 홍수",
-   "place": "Lima Puluh Kota Regency",
-   "summary": "인도네시아 서수마트라주의 림파 풀루 코타 리젠시에서 홍수로 5명이 사망했습니다.",
-   "details": "인도네시아 서수마트라주의 Lima Puluh Kota Regency에서 발생한 홍수로 5명이 사망했습니다.",
-   "originalText": "Five people are killed in floods in Lima Puluh Kota Regency, West Sumatra, Indonesia.",
-   "impactScore": 68,
-   "locationName": "Lima Puluh Kota Regency",
-   "lat": -0.2333,
-   "lng": 100.633,
-   "parties": [
-    {
-     "code": "ID",
-     "name": "인도네시아",
-     "flag": "🇮🇩",
-     "lat": -0.2333,
-     "lng": 100.633
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Anadolu Agency",
-     "type": "Press",
-     "url": "https://aa.com.tr/en/pg/photo-gallery/flooding-kills-5-in-indonesia-s-west-sumatra/171469"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-bc0082a6",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇸",
-    "🇬🇱"
-   ],
-   "countryCodes": [
-    "IS",
-    "GL"
-   ],
-   "primaryCountry": "IS",
-   "title": "아이슬란드에서 북극곰 2마리 사살돼",
-   "brief": "북극곰 2마리 사살",
-   "place": "Skagi",
-   "summary": "아이슬란드에서 경찰과 해경의 수색 끝에 북극곰 2마리가 사살되었습니다.",
-   "details": "경찰과 해경의 수 시간 동안의 수색 끝에 아이슬란드에서 북극곰 2마리가 사살되었습니다. 아이슬란드 토종이 아닌 이 곰들은 스카기 반도에서 처음 목격되었으며, 그린란드에서 떨어져 나간 빙하 조각을 타고 이국에 도달한 것으로 추정됩니다.",
-   "originalText": "Two polar bears are shot dead in Iceland following an hours-long search by police and the coast guard. The bears, which are not native to Iceland, were first spotted on the Skagi peninsula and are believed to have reached the country on an ice floe that broke off from Greenland.",
-   "impactScore": 68,
-   "locationName": "Skagi",
-   "lat": 65.0116,
-   "lng": -18.968,
-   "parties": [
-    {
-     "code": "IS",
-     "name": "아이슬란드",
-     "flag": "🇮🇸",
-     "lat": 65.0116,
-     "lng": -18.968
-    },
-    {
-     "code": "GL",
-     "name": "그린란드",
-     "flag": "🇬🇱",
-     "lat": 71.8409,
-     "lng": -42.7528
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261221-bc0082a6",
-     "startLat": 71.8409,
-     "startLng": -42.7528,
-     "endLat": 65.0116,
-     "endLng": -18.968,
-     "sourceName": "그린란드",
-     "targetName": "아이슬란드",
-     "sourceFlag": "🇬🇱",
-     "targetFlag": "🇮🇸",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "BBC News",
-     "type": "Press",
-     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-828fea4e",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇵🇭"
-   ],
-   "countryCodes": [
-    "PH"
-   ],
-   "primaryCountry": "PH",
-   "title": "필리핀 대통령, 새 부통령에 티토 소토 지명",
-   "brief": "부통령 지명",
-   "place": "필리핀",
-   "summary": "필리핀 대통령이 탄핵된 사라 두테르테의 후임으로 티토 소토를 부통령으로 지명했습니다.",
-   "details": "필리핀 대통령 페르디난드 마르코스 주니어는 설명되지 않은 부로 인해 탄핵되어 직위에서 해임된 사라 두테르테의 후임으로 상원 임시의장 티토 소토를 부통령으로 지명했습니다.",
-   "originalText": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
-   "impactScore": 62,
-   "locationName": "필리핀",
-   "lat": 15.521,
-   "lng": 122.0325,
-   "parties": [
-    {
-     "code": "PH",
-     "name": "필리핀",
-     "flag": "🇵🇭",
-     "lat": 15.521,
-     "lng": 122.0325
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Rappler",
-     "type": "Press",
-     "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-925c97c5",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇲🇾"
-   ],
-   "countryCodes": [
-    "MY"
-   ],
-   "primaryCountry": "MY",
-   "title": "국민전선, 안와르 정부 지지 철회",
-   "brief": "국민전선 지지 철회",
-   "place": "말레이시아",
-   "summary": "말레이시아 국민전선이 안와르 이브라힘 정부에 대한 지지를 철회하고 내각 사퇴를 선언했습니다.",
-   "details": "말레이시아의 정치 연합인 국민전선(BN)은 안와르 이브라힘이 이끄는 거국정부에 대한 지지를 철회하고, 말레이시아 내각의 모든 국민전선 소속 장관과 차관들이 사임할 것이라고 발표했습니다. 국민전선은 지지 철회의 이유로 안와르가 국민전선 지도자 아맛 자힛 하미디를 말레이시아의 부총리직에서 해임하려는 의혹이 있는 계획 때문이라고 밝혔습니다.",
-   "originalText": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign. BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister.",
-   "impactScore": 62,
-   "locationName": "말레이시아",
-   "lat": 3.8506,
-   "lng": 114.4226,
-   "parties": [
-    {
-     "code": "MY",
-     "name": "말레이시아",
-     "flag": "🇲🇾",
-     "lat": 3.8506,
-     "lng": 114.4226
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "The Jakarta Post",
-     "type": "Press",
-     "url": "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-93895de7",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇱🇾"
-   ],
-   "countryCodes": [
-    "LY"
-   ],
-   "primaryCountry": "LY",
-   "title": "리비아 국민군 하프타르, 아들에게 권력 이양",
-   "brief": "권력 이양",
-   "place": "리비아",
-   "summary": "리비아 국민군 사령관 칼리파 하프타르가 아들 사담 하프타르에게 지도부 권력을 이양했다.",
-   "details": "리비아 국민군 사령관 칼리파 하프타르는 그의 아들 사담 하프타르에게 지도부 권력을 이양했다.",
-   "originalText": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
-   "impactScore": 62,
-   "locationName": "리비아",
-   "lat": 26.3587,
-   "lng": 17.2421,
-   "parties": [
-    {
-     "code": "LY",
-     "name": "리비아",
-     "flag": "🇱🇾",
-     "lat": 26.3587,
-     "lng": 17.2421
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-545c79ec",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "space",
-   "type": "space",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "스페이스엑스 스타십 16차 비행 발사",
-   "brief": "스타십 16차 비행 발사",
-   "place": "텍사스주",
-   "summary": "스페이스엑스는 미국 텍사스주에서 스타십 16차 비행을 발사하고 추진체 회수에 성공했습니다.",
-   "details": "스페이스엑스 스타십은 미국 United States 텍사스주 Boca Chica 우주기지에서 Flight 16을 발사하였으며, 추진체 역추진 착륙 타워 포획을 통해 부스터를 성공적으로 회수했고 다음 날 스타십 포획이 계획되어 있습니다.",
-   "originalText": "SpaceX Starship launches Flight 16 from the Boca Chica spaceport in Texas, United States, and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
-   "impactScore": 55,
-   "locationName": "텍사스주",
-   "lat": 25.9969,
-   "lng": -97.1517,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 25.9969,
-     "lng": -97.1517
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "Space.com",
-     "type": "Press",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261221-4aad3359",
-   "date": "2026-12-21",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "2022년 버펄로 총기 난사 범인, 연방 증오범죄 유죄 선고",
-   "brief": "증오범죄 유죄 선고",
-   "place": "미국",
-   "summary": "2022년 미국 뉴욕주 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자 페이턴 젠드런이 연방 증오범죄 유죄를 선고받았다.",
-   "details": "미국 뉴욕주 버펄로에서 일어난 2022년 버펄로 총기 난사 사건의 범인인 극우 백인 우월주의자이자 네오나치인 페이턴 젠드런이 연방 증오범죄 유죄를 선고받았다.",
-   "originalText": "Far-right white supremacist and neo-Nazi Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 42.9097,
-   "lng": -78.8528,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 42.9097,
-     "lng": -78.8528
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_21"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting/"
     }
    ],
    "tags": [],
