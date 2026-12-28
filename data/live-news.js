@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-28T09:56:06+00:00",
+ "updatedAt": "2026-12-28T20:52:42+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,174 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261228-2c1ae590",
+   "id": "wiki-20261228-fbfca533",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇺",
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "CU",
+    "US"
+   ],
+   "primaryCountry": "CU",
+   "title": "미국, 쿠바 아바나 항구에 군사 타격 감행",
+   "brief": "미국의 쿠바 아바나 타격",
+   "place": "아바나",
+   "summary": "미국이 쿠바 아바나 항구를 공습해 1명이 부상당했습니다. 트럼프 대통령은 쿠바의 드론 및 미사일 프로그램을 파괴했다고 밝혔습니다.",
+   "details": "미국이 쿠바 아바나의 아바나 항구에 군사 타격을 감행했습니다. 도널드 트럼프 미국 대통령은 이 작전으로 쿠바의 공격용 드론 및 미사일 프로그램이 파괴되었다고 주장했습니다. 이 공습으로 1명이 부상당했습니다.",
+   "originalText": "The United States launches a military strike on the Havana Harbor in Havana, Cuba, with U.S. president Donald Trump claiming the operation destroyed Cuban offensive drone and missile programs. One person is injured in the strikes.",
+   "impactScore": 72,
+   "locationName": "아바나",
+   "lat": 23.133,
+   "lng": -82.3418,
+   "parties": [
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 23.133,
+     "lng": -82.3418
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261228-fbfca533",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 23.133,
+     "endLng": -82.3418,
+     "sourceName": "미국",
+     "targetName": "쿠바",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇨🇺",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-a7330d90",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미 연방항공국, 쿠바 영공 항공기 운항 제한 조치",
+   "brief": "쿠바 영공 운항 제한",
+   "place": "쿠바",
+   "summary": "미국 연방항공국은 미국의 공습 이후 쿠바 영공에서 운항하는 미국 항공기에 대한 제한 조치를 발표했습니다.",
+   "details": "미국 연방항공국은 미국의 공습 이후 쿠바 영공에서 운항하는 미국 항공기에 대한 제한 조치를 발표했습니다.",
+   "originalText": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes.",
+   "impactScore": 72,
+   "locationName": "쿠바",
+   "lat": 38.8869,
+   "lng": -77.0228,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8869,
+     "lng": -77.0228
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "CNBC",
+     "type": "Press",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-4d261a48",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇺"
+   ],
+   "countryCodes": [
+    "CU"
+   ],
+   "primaryCountry": "CU",
+   "title": "미국 공습 여파로 쿠바행 항공편 취소",
+   "brief": "쿠바행 항공편 취소",
+   "place": "쿠바",
+   "summary": "미국의 공습 이후 아메리칸 항공과 델타 항공이 쿠바로 향하는 항공편을 취소했습니다.",
+   "details": "미국의 공습 이후 아메리칸 항공과 델타 항공이 쿠바로 향하는 항공편을 취소했습니다.",
+   "originalText": "American Airlines and Delta Air Lines cancels flights to Cuba following the U.S. strikes.",
+   "impactScore": 72,
+   "locationName": "쿠바",
+   "lat": 21.522,
+   "lng": -79.5765,
+   "parties": [
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 21.522,
+     "lng": -79.5765
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "CBS News",
+     "type": "Press",
+     "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-a3bc4410",
    "date": "2026-12-28",
    "time": "",
    "category": "conflict",
@@ -24,23 +191,23 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 충돌로 3명 사망",
-   "brief": "방글라데시 충돌 사망",
+   "title": "방글라데시 충돌로 7명 사망·80여 명 부상",
+   "brief": "방글라데시 정치 충돌",
    "place": "방글라데시",
-   "summary": "방글라데시에서 정치 세력과 법 집행관 간의 충돌로 3명이 사망하고 50여 명이 부상했습니다.",
-   "details": "방글라데시의 고팔간지구 카시아니우파질라의 칼나 다리 인근과 나라일구 로하가라우파질라에서 아와미 연맹 지지자, 방글라데시 민족주의당 지지자, 법 집행관 간의 충돌이 발생해 주로 총격으로 인해 3명이 사망하고 최소 50명 이상이 부상했습니다. 이들은 베나폴 국경 검문소로 이동하려고 시도 중이었습니다.",
-   "originalText": "Three people are killed and at least 50 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party supporters, and law enforcement near the Kalna Bridge in Kashiani Upazila, Gopalganj District, and in Lohagara Upazila, Narail District, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
+   "summary": "방글라데시에서 아와미 연맹과 방글라데시 민족주의당 지지자 및 법집행 당국 간 충돌로 최소 7명이 사망하고 80여 명이 부상했습니다.",
+   "details": "방글라데시 고팔간지와 나라일에서 아와미 연맹 지지자, 방글라데시 민족주의당 지지자, 그리고 법집행 당국 간의 충돌로 인해 주로 총격에 의해 적어도 7명이 사망하고 80여 명이 부상했습니다. 이들은 베나폴 국경 검문소로 이동하려고 시도하는 중이었습니다.",
+   "originalText": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party (BNP) supporters, and law enforcement in Gopalganj and Narail, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
    "impactScore": 72,
    "locationName": "방글라데시",
-   "lat": 23.2167,
-   "lng": 89.7,
+   "lat": 23.2,
+   "lng": 89.8,
    "parties": [
     {
      "code": "BD",
      "name": "방글라데시",
      "flag": "🇧🇩",
-     "lat": 23.2167,
-     "lng": 89.7
+     "lat": 23.2,
+     "lng": 89.8
     }
    ],
    "arcs": [],
@@ -51,16 +218,92 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
     },
     {
-     "name": "Prothom Alo",
+     "name": "The Daily Star",
      "type": "Press",
-     "url": "https://en.prothomalo.com/bangladesh/local-news/324vqctjrb"
+     "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20261228-d41cf65a",
+   "id": "wiki-20261228-75ece746",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "PS",
+    "IL"
+   ],
+   "primaryCountry": "PS",
+   "title": "가자지구 사망자 7만 5천 명 넘어",
+   "brief": "사망자 7만5천명 초과",
+   "place": "가자지구",
+   "summary": "가자지구 보건부는 2023년 전쟁 시작 이후 이스라엘의 군사 작전으로 인한 사망자가 7만 5천 명을 넘었다고 밝혔습니다.",
+   "details": "가자지구 보건부는 2023년 전쟁 시작 이후 이스라엘의 가자지구 군사 작전으로 사망한 총 사망자 수가 7만 5천 명을 넘어섰다고 보고했습니다. 이 숫자는 추위, 영양실조, 질병, 악천후 또는 건물붕괴로 사망한 사람들은 포함하지 않습니다.",
+   "originalText": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+   "impactScore": 72,
+   "locationName": "가자지구",
+   "lat": 31.943,
+   "lng": 35.2365,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261228-75ece746",
+     "startLat": 31.3894,
+     "startLng": 35.0509,
+     "endLat": 31.943,
+     "endLng": 35.2365,
+     "sourceName": "이스라엘",
+     "targetName": "팔레스타인",
+     "sourceFlag": "🇮🇱",
+     "targetFlag": "🇵🇸",
+     "label": "무력 충돌",
+     "relationType": "무력 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "Gulf Times",
+     "type": "Press",
+     "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-ceff1bbb",
    "date": "2026-12-28",
    "time": "",
    "category": "crisis",
@@ -72,12 +315,12 @@ window.LIVE_NEWS = {
     "DE"
    ],
    "primaryCountry": "DE",
-   "title": "독일 레버쿠젠 주거용 건물 붕괴 사고 발생",
-   "brief": "레버쿠젠 건물 붕괴",
+   "title": "독일 레버쿠젠 주거용 건물 붕괴",
+   "brief": "건물 붕괴 사고",
    "place": "레버쿠젠",
-   "summary": "독일 레버쿠젠에서 주거용 건물이 붕괴하여 여러 명이 실종되었습니다.",
-   "details": "독일 레버쿠젠에서 주거용 건물이 붕괴했습니다. 이 사고로 여러 명이 실종되었습니다.",
-   "originalText": "A residential building collapses in Leverkusen, Germany. Several people are missing.",
+   "summary": "독일 레버쿠젠에서 주거용 건물이 붕괴하여 2명이 사망하고 여러 명이 부상했습니다.",
+   "details": "독일 레버쿠젠에서 주거용 건물이 붕괴하여 2명이 사망하고 다른 사람들도 부상을 입었습니다.",
+   "originalText": "A residential building collapses in Leverkusen, Germany, killing two people and wounding others.",
    "impactScore": 68,
    "locationName": "레버쿠젠",
    "lat": 51.0333,
@@ -102,87 +345,6 @@ window.LIVE_NEWS = {
      "name": "RP Online",
      "type": "Press",
      "url": "https://rp-online.de/nrw/staedte/leverkusen/liveblog-wohnhaus-in-leverkusen-eingestuerzt-menschen-gerettet_aid-160658973"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261228-6aca7c36",
-   "date": "2026-12-28",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇧🇩",
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "BD",
-    "IN"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 축출 총리 인도서 입장 거부",
-   "brief": "하시나 입국 거부",
-   "place": "서벵골주",
-   "summary": "축출된 방글라데시 총리가 인도 국경에서 입국을 거부당하고 뉴델리로 복귀를 발표했습니다.",
-   "details": "방글라데시의 축출된 총리 셰이크 하시나가 인도 서벵골주의 페트라폴레 국경 검문소에 도착하여 2024년 실권 이후 처음으로 언론에 연설했습니다. 그녀는 7월 학살 가담 혐의로 사형 선고를 직면하고 있음에도 불구하고 이민 출입국 검문소에서 대기한 끝에 방글라데시 입국을 거부당했으며, 뉴델리로 돌아갈 것이라고 발표했습니다.",
-   "originalText": "Ousted Prime Minister of Bangladesh Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ouster, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
-   "impactScore": 45,
-   "locationName": "서벵골주",
-   "lat": 23,
-   "lng": 88.83,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23,
-     "lng": 88.83
-    },
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261228-6aca7c36",
-     "startLat": 21.7298,
-     "startLng": 82.7896,
-     "endLat": 23,
-     "endLng": 88.83,
-     "sourceName": "인도",
-     "targetName": "방글라데시",
-     "sourceFlag": "🇮🇳",
-     "targetFlag": "🇧🇩",
-     "label": "외교 갈등",
-     "relationType": "외교 갈등"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
-    },
-    {
-     "name": "The Hindu",
-     "type": "Press",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
-    },
-    {
-     "name": "The New York Times",
-     "type": "Press",
-     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
     }
    ],
    "tags": [],
@@ -237,26 +399,181 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-0e0e094a",
+   "id": "wiki-20261228-3dc2b4b8",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BD",
+    "IN"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 전 총리 하시나, 인도 국경서 입국 거부",
+   "brief": "하시나 입국 거부",
+   "place": "서벵골주",
+   "summary": "방글라데시 전 총리 셰이크 하시나가 인도의 페트라폴레 국경에서 입국을 거부당하고 뉴델리로 돌아갈 것을 발표했다.",
+   "details": "방글라데시의 전 총리 셰이크 하시나가 인도 서벵골주의 페트라폴레 국경 검문소에 도착해 2024년 실권 이후 처음으로 언론에 입장을 밝혔다. 그녀는 7월 학살과 관련해 사형 선고를 직면하고 있음에도 불구하고 이민국 검문소에서 대기한 끝에 방글라데시 입국이 거부되었으며 뉴델리로 돌아갈 것이라고 발표했다.",
+   "originalText": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
+   "impactScore": 45,
+   "locationName": "서벵골주",
+   "lat": 23,
+   "lng": 88.83,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23,
+     "lng": 88.83
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261228-3dc2b4b8",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 23,
+     "endLng": 88.83,
+     "sourceName": "인도",
+     "targetName": "방글라데시",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇩",
+     "label": "국경 갈등",
+     "relationType": "국경 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "The Hindu",
+     "type": "Press",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+    },
+    {
+     "name": "The New York Times",
+     "type": "Press",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-c338c1f1",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇧🇩",
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "BD",
+    "IN"
+   ],
+   "primaryCountry": "BD",
+   "title": "인도 경찰, 방글라데시 총리 암살 음모 관련 3명 체포",
+   "brief": "하시나 암살 음모 적발",
+   "place": "봉가온",
+   "summary": "인도 경찰이 방글라데시 총리 암살 음모와 연관된 3명을 체포하고 무기를 압수했습니다.",
+   "details": "웨스트벵골 경찰은 인도 봉가온에서 피스톨 2정과 탄약 15발을 소지한 남성 3명을 체포했다. 이는 베나폴에 거주하는 BNP 지도자가 국경을 통해 귀환할 예정인 하시나의 암살 대가를 지불하려던 음모를 적발한 뒤 이루어졌다.",
+   "originalText": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based BNP leader to pay for the assassination of Hasina ahead of her planned return through the border crossing.",
+   "impactScore": 45,
+   "locationName": "봉가온",
+   "lat": 23.07,
+   "lng": 88.82,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.07,
+     "lng": 88.82
+    },
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 21.7298,
+     "lng": 82.7896
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261228-c338c1f1",
+     "startLat": 21.7298,
+     "startLng": 82.7896,
+     "endLat": 23.07,
+     "endLng": 88.82,
+     "sourceName": "인도",
+     "targetName": "방글라데시",
+     "sourceFlag": "🇮🇳",
+     "targetFlag": "🇧🇩",
+     "label": "방글라데시-인도 관계",
+     "relationType": "방글라데시-인도 관계"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "The Hindu",
+     "type": "Press",
+     "url": "https://www.thehindu.com/news/international/alleged-bnp-leader-among-three-held-with-firearms-ahead-of-hasinas-planned-bangladesh-return/article71864056.ece"
+    },
+    {
+     "name": "The Tribune",
+     "type": "Press",
+     "url": "https://www.tribuneindia.com/news/world/plot-to-assassinate-sheikh-hasina-busted-3-held-in-west-bengal/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-9547cefe",
    "date": "2026-12-27",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇾🇪",
-    "🇸🇦"
+    "🇾🇪"
    ],
    "countryCodes": [
-    "YE",
-    "SA"
+    "YE"
    ],
    "primaryCountry": "YE",
-   "title": "예멘 타이즈 인근 탄도 미사일 공격으로 18명 사망",
+   "title": "예멘 타이즈 인근 탄도미사일 공격으로 18명 사망",
    "brief": "타이즈 미사일 공격",
    "place": "타이즈",
-   "summary": "예멘 타이즈 인근에서 탄도 미사일 공격으로 최소 18명이 사망했습니다.",
-   "details": "예멘 타이즈 인근에서 탄도 미사일에 의해 적어도 18명이 사망했다. 후티는 사우디아라비아를 공격의 배후로 비난했고, 예멘의 국제적으로 승인된 정부는 후티를 비난했다.",
-   "originalText": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack; Yemen's internationally-recognized government accuses the Houthis.",
+   "summary": "예멘 타이즈 인근에서 탄도미사일 공격으로 최소 18명이 사망했습니다.",
+   "details": "예멘 타이즈 인근에서 탄도미사일에 의해 적어도 18명이 사망했습니다. 후티는 사우디아라비아를 이 공격의 배후로 지목한 반면, 예멘의 국제적으로 승인된 정부는 후티를 비난하고 있습니다.",
+   "originalText": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack, while Yemen's internationally-recognized government accuses the Houthis.",
    "impactScore": 78,
    "locationName": "타이즈",
    "lat": 15.793,
@@ -268,30 +585,9 @@ window.LIVE_NEWS = {
      "flag": "🇾🇪",
      "lat": 15.793,
      "lng": 47.8567
-    },
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.2544,
-     "lng": 45.1495
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261227-0e0e094a",
-     "startLat": 24.2544,
-     "startLng": 45.1495,
-     "endLat": 15.793,
-     "endLng": 47.8567,
-     "sourceName": "사우디아라비아",
-     "targetName": "예멘",
-     "sourceFlag": "🇸🇦",
-     "targetFlag": "🇾🇪",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -325,7 +621,7 @@ window.LIVE_NEWS = {
     "SA"
    ],
    "primaryCountry": "SA",
-   "title": "후티 미사일, 사우디 지다 발전소 변압기 타격",
+   "title": "후티 미사일, 사우디 지다 발전소 타격",
    "brief": "지다 발전소 타격",
    "place": "지다",
    "summary": "후티의 미사일이 사우디아라비아 지다의 발전소 변압기를 타격했습니다.",
@@ -361,7 +657,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-cae2bfb6",
+   "id": "wiki-20261227-52b0deb1",
    "date": "2026-12-27",
    "time": "",
    "category": "conflict",
@@ -375,12 +671,12 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "LB",
-   "title": "레바논 베이루트 건물 공습 발생",
-   "brief": "베이루트 건물 공습",
+   "title": "베이루트 다히예 건물 공습",
+   "brief": "베이루트 다히예 공습",
    "place": "베이루트",
-   "summary": "레바논 베이루트의 한 건물이 세 차례 공습을 받았으나 이스라엘 매체는 책임을 부인했습니다.",
-   "details": "레바논 베이루트의 다히에에 있는 한 건물을 상대로 세 차례의 공습이 감행되었습니다. 이스라엘 언론 매체들은 이에 대한 책임을 부인했습니다.",
-   "originalText": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli media sources deny responsibility.",
+   "summary": "레바논 베이루트 다히예의 한 건물에 세 차례 공습이 발생했습니다.",
+   "details": "레바논 베이루트의 다히예에 있는 한 건물이 3회의 공습을 받았습니다. 이스라엘 언론 매체들은 책임을 부인했습니다.",
+   "originalText": "Three airstrikes hit a building in Dahieh, Beirut, Lebanon. Israeli media sources deny responsibility.",
    "impactScore": 72,
    "locationName": "베이루트",
    "lat": 33.85,
@@ -403,7 +699,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261227-cae2bfb6",
+     "id": "arc-wiki-20261227-52b0deb1",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 33.85,
@@ -432,7 +728,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-50694c8a",
+   "id": "wiki-20261227-066bc5fd",
    "date": "2026-12-27",
    "time": "",
    "category": "conflict",
@@ -444,12 +740,12 @@ window.LIVE_NEWS = {
     "LB"
    ],
    "primaryCountry": "LB",
-   "title": "이스라엘, 레바논 베카 계곡 헤즈볼라 시설 공습",
+   "title": "이스라엘, 레바논 베카 계곡 공습",
    "brief": "베카 계곡 공습",
    "place": "베카 계곡",
    "summary": "이스라엘이 레바논 베카 계곡의 헤즈볼라 기반시설을 공습했습니다.",
-   "details": "이스라엘이 레바논의 베카 계곡에 있는 나비 치트의 건물을 포함하여 헤즈볼라의 기반시설에 대한 공습을 감행했습니다.",
-   "originalText": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Nabi Chit.",
+   "details": "이스라엘이 알나비 샤이트의 건물을 포함하여 레바논 베카 계곡의 헤즈볼라 기반시설에 공습을 가했습니다.",
+   "originalText": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Al-Nabi Shayth.",
    "impactScore": 72,
    "locationName": "베카 계곡",
    "lat": 34.0089,
@@ -561,7 +857,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-c161b5c3",
+   "id": "wiki-20261227-bbf36ce8",
    "date": "2026-12-27",
    "time": "",
    "category": "conflict",
@@ -573,12 +869,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "조쇼르서 아와미 연맹 총격으로 경찰관 사망",
-   "brief": "조쇼르 경찰 피습",
+   "title": "방글라데시 조쇼르에서 경찰관 사망 및 부상",
+   "brief": "조쇼르 경찰 순찰대 피습",
    "place": "조쇼르",
    "summary": "방글라데시 조쇼르에서 아와미 연맹 활동가들의 총격과 폭탄 테러로 경찰관 1명이 숨지고 5명이 다쳤습니다.",
-   "details": "방글라데시 조쇼르에서 아와미 연맹 활동가들이 경찰 순찰대에 총을 발포하고 폭탄을 폭발시켜 탐사반 경위 1명이 사망하고 경찰관 4명을 포함한 5명이 중상을 입었습니다.",
-   "originalText": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League activists open fire and detonate bombs at a police patrol in Jessore.",
+   "details": "방글라데시 조쇼르에서 아와미 연맹(BAL) 활동가들이 경찰 순찰대에 총을 발사하고 폭탄을 터뜨려 형사과 부경감 1명이 사망하고 경찰관 4명을 포함한 5명이 중상을 입었습니다.",
+   "originalText": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League (BAL) activists open fire and detonate bombs at a police patrol in Jessore, Bangladesh.",
    "impactScore": 72,
    "locationName": "조쇼르",
    "lat": 23.167,
@@ -609,7 +905,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-e206454f",
+   "id": "wiki-20261227-1671d729",
    "date": "2026-12-27",
    "time": "",
    "category": "conflict",
@@ -621,12 +917,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 라지바리구 정치 폭력으로 1명 사망",
-   "brief": "방글라데시 정치 폭력 발생",
+   "title": "방글라데시 라지바리구서 정치 충돌로 1명 사망",
+   "brief": "정치 충돌로 1명 사망",
    "place": "라지바리구",
-   "summary": "방글라데시 라지바리구에서 아와미 연맹 지지자들의 습격으로 방글라데시 민족주의당 지역 지도자가 사망하고 2명이 부상했습니다.",
-   "details": "방글라데시 라지바리구 팡샤 우파질라에서 200명이 넘는 무장한 아와미 연맹 지지자들이 농성 시위를 공격하여 현지 방글라데시 민족주의당 지도자 1명이 사망하고 다른 2명이 부상당했습니다.",
-   "originalText": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed Awami League supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
+   "summary": "방글라데시 라지바리구에서 BAL 지지자들의 공격으로 방글라데시 민족주의당 지역 지도자가 사망하고 2명이 부상당했습니다.",
+   "details": "방글라데시 라지바리구 팡샤 우파질라에서 200명이 넘는 무장한 BAL 지지자들이 농성 시위를 공격하여 지역 방글라데시 민족주의당 지도자가 살해되고 다른 2명이 부상당했습니다.",
+   "originalText": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed BAL supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
    "impactScore": 72,
    "locationName": "라지바리구",
    "lat": 23.7917,
@@ -705,7 +1001,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-7f201d59",
+   "id": "wiki-20261227-840e981f",
    "date": "2026-12-27",
    "time": "",
    "category": "treaty",
@@ -717,12 +1013,12 @@ window.LIVE_NEWS = {
     "CN"
    ],
    "primaryCountry": "CN",
-   "title": "제5차 란창강-메콩강 협력 지도자 회의 개최",
-   "brief": "란창강-메콩강 회의",
+   "title": "제5차 란창-메콩 협력 정상회의 개최",
+   "brief": "란창-메콩 정상회의",
    "place": "구이린시",
-   "summary": "중국 구이린시에서 제5차 란창강-메콩강 협력 지도자 회의가 열리고 있습니다.",
-   "details": "제5차 란창강-메콩강 협력 지도자 회의가 중국 구이린시에서 열리고 있다.",
-   "originalText": "The 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin, China.",
+   "summary": "제5차 란창-메콩 협력 정상회의가 중국 구이린시에서 개최된다.",
+   "details": "제5차 란창-메콩 협력 정상회의가 중국 구이린시에서 개최된다.",
+   "originalText": "The 5th Lancang–Mekong Cooperation Leaders' Meeting takes place in Guilin, China.",
    "impactScore": 62,
    "locationName": "구이린시",
    "lat": 25.275,
@@ -753,7 +1049,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-761ffe99",
+   "id": "wiki-20261227-f50cdc37",
    "date": "2026-12-27",
    "time": "",
    "category": "treaty",
@@ -765,12 +1061,12 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세르비아 대선 투표 실시",
+   "title": "세르비아 대선, 3인 후보 경합",
    "brief": "세르비아 대선 투표",
    "place": "세르비아",
-   "summary": "세르비아에서 세 명의 후보가 출마한 대통령 선거 투표가 진행되었습니다.",
-   "details": "세르비아인들이 대통령을 선출하기 위해 투표를 하고 있다. 투표용지에는 3명의 후보가 올랐으며, 학생 명부 후보 라도미르 사이치치가 세르비아 사회당 지도자 이비차 다치치 및 세르비아의 힘 지도자 Bogoljub Karić 모두와 맞붙고 있다.",
-   "originalText": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+   "summary": "세르비아 유권자들이 학생 명부 라도미르 사이치치, 사회당 이비차 다치치,르고르고류브 카리치 3인의 대통령 후보를 두고 투표를 진행한다.",
+   "details": "세르비아인들이 학생 명부 후보 라도미르 사이치치, 사회주의자 지도자 이비차 다치치, 세르비아의 힘 지도자 보골류브 카리치의 3명 후보 중 대통령을 선출하기 위해 투표한다.",
+   "originalText": "Serbians vote to elect a president between three candidates, Student List candidate Radomir Saičić, Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
    "impactScore": 62,
    "locationName": "세르비아",
    "lat": 44.2085,
@@ -806,7 +1102,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-25ab659d",
+   "id": "wiki-20261227-35166a97",
    "date": "2026-12-27",
    "time": "",
    "category": "treaty",
@@ -818,12 +1114,12 @@ window.LIVE_NEWS = {
     "RS"
    ],
    "primaryCountry": "RS",
-   "title": "세이치치, 85% 이상 득표로 대선 승리",
-   "brief": "세이치치 대선 승리",
+   "title": "라도미르 사이치치, 대선 압승",
+   "brief": "라도미르 대선 압승",
    "place": "세르비아",
-   "summary": "세이치치가 최소 85%의 표를 얻어 대선에서 승리했으며, 다시치가 10% 미만으로 2위를 차지했습니다.",
-   "details": "세이치치가 적어도 85%의 득표율로 선거에서 승리하였고, 그 뒤를 이어 다시치가 10% 미만의 득표율로 2위를 차지했습니다.",
-   "originalText": "Saičić wins the election with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
+   "summary": "학생 명단 후보라도미르 사이치치가 최소 85%의 득표율로 압승을 거뒀습니다.",
+   "details": "학생 명단 후보라도미르 사이치치가 최소 85%의 득표율로 압승을 거두며 선거에서 승리했고, 다치치는 10% 미만의 득표율로 2위를 차지했습니다.",
+   "originalText": "Student List candidate Radomir Saičić wins the election in a landslide victory with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
    "impactScore": 62,
    "locationName": "세르비아",
    "lat": 44.2085,
@@ -955,7 +1251,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-d202853e",
+   "id": "wiki-20261227-a4b7d7ce",
    "date": "2026-12-27",
    "time": "",
    "category": "other",
@@ -967,12 +1263,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "US",
-   "title": "미국 캘리포니아주 구르드와라 총기 난사",
+   "title": "미국 캘리포니아주 구르드와라 총기 난사로 6명 부상",
    "brief": "구르드와라 총기 난사",
    "place": "샌와킨군",
-   "summary": "미국 캘리포니아주 샌와킨군의 한 구르드와라에서 총기 난사 사건이 발생해 6명이 부상하고 용의자가 체포되었습니다.",
-   "details": "미국 캘리포니아주 샌와킨군의 한 구르드와라에서 대규모 총기 난사 사건이 발생했습니다. 이 사건으로 6명이 부상하여 입원하였으며, 용의자는 체포되었습니다.",
-   "originalText": "A mass shooting occurs at a Gurdwara in San Joaquin County, California, United States. Six people are injured and hospitalized, and a suspect is arrested.",
+   "summary": "미국 캘리포니아주 샌와킨군의 한 구르드와라에서 총기 난사 사건이 발생해 6명이 부상하고 용의자는 체포되었습니다.",
+   "details": "미국 캘리포니아주 샌와킨군의 한 구르드와라에서 발생한 총기 난사 사건으로 6명이 부상하여 입원했고, 용의자는 체포되었습니다.",
+   "originalText": "Six people are injured and hospitalized in a mass shooting at a gurdwara in San Joaquin County, California, United States, with the suspect being arrested.",
    "impactScore": 45,
    "locationName": "샌와킨군",
    "lat": 37,
@@ -1014,32 +1310,23 @@ window.LIVE_NEWS = {
    "category": "other",
    "type": "other",
    "flags": [
-    "🇧🇩",
     "🇮🇳"
    ],
    "countryCodes": [
-    "BD",
     "IN"
    ],
-   "primaryCountry": "BD",
+   "primaryCountry": "IN",
    "title": "방글라데시, 인도 체류 셰이크 하시나 체포 방침",
    "brief": "하시나 체포 방침",
    "place": "방글라데시",
-   "summary": "방글라데시는 인도에서 귀국하는 셰이크 하시나 전 총리를 체포할 것이라고 밝혔습니다.",
-   "details": "방글라데시 수석검사장 아미눌 이슬람은 당국이 인도 망명 생활에서 귀국할 경우 셰이크 하시나 전 총리를 체포할 것이라고 밝혔습니다. 셰이크 하시나는 2025년 인도에 반한 죄로 궐석 재판에서 사형 선고를 받았습니다.",
+   "summary": "방글라데시 당국은 인도에서 망명 중인 셰이크 하시나 전 총리가 귀국할 경우 체포할 것이라고 밝혔습니다.",
+   "details": "방글라데시 수석검사인 아미눌 이슬람은 당국이 인도에서 망명 중인 셰이크 하시나 전 총리가 귀국할 경우 체포할 것이라고 밝혔습니다. 하시나는 2025년 인도에 반한 죄로 궐석 재판에서 사형 선고를 받았습니다.",
    "originalText": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
    "impactScore": 45,
    "locationName": "방글라데시",
-   "lat": 23.5587,
-   "lng": 90.3786,
+   "lat": 21.7298,
+   "lng": 82.7896,
    "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5587,
-     "lng": 90.3786
-    },
     {
      "code": "IN",
      "name": "인도",
@@ -1048,21 +1335,7 @@ window.LIVE_NEWS = {
      "lng": 82.7896
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261227-f5e3783e",
-     "startLat": 21.7298,
-     "startLng": 82.7896,
-     "endLat": 23.5587,
-     "endLng": 90.3786,
-     "sourceName": "인도",
-     "targetName": "방글라데시",
-     "sourceFlag": "🇮🇳",
-     "targetFlag": "🇧🇩",
-     "label": "사법 공조",
-     "relationType": "사법 공조"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -1079,7 +1352,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261227-f5e11f2a",
+   "id": "wiki-20261227-950601cc",
    "date": "2026-12-27",
    "time": "",
    "category": "other",
@@ -1091,12 +1364,12 @@ window.LIVE_NEWS = {
     "MV"
    ],
    "primaryCountry": "MV",
-   "title": "몰디브, 관광지 크리스마스·새해 축하 제한 철회",
-   "brief": "축하 제한 철회",
+   "title": "몰디브, 크리스마스 제한 조치 철회",
+   "brief": "규제 철회",
    "place": "몰디브",
-   "summary": "몰디브 정부가 미국의 비판에 따라 관광 리조트의 크리스마스 및 새해 축하 행사에 대한 제한을 철회했습니다.",
-   "details": "몰디브 정부는 미국의 비판에 따라 관광 리조트에서의 크리스마스 및 새해 축하 행사에 대한 제한을 철회했습니다.",
-   "originalText": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
+   "summary": "몰디브 정부가 미국의 비판에 따라 관광 리조트의 크리스마스와 새해 축하 행사 제한 조치를 철회했습니다.",
+   "details": "몰디브 정부는 미국의 비판에 따라 관광 리조트에서의 크리스마스와 새해 축하 행사 제한 조치를 철회했습니다.",
+   "originalText": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following U.S. criticism.",
    "impactScore": 45,
    "locationName": "몰디브",
    "lat": 3.2,
@@ -1121,54 +1394,6 @@ window.LIVE_NEWS = {
      "name": "AFP via Malay Mail",
      "type": "Press",
      "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-b60441fc",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇲"
-   ],
-   "countryCodes": [
-    "CM"
-   ],
-   "primaryCountry": "CM",
-   "title": "카메룬 야운데 콘서트 압사 사고로 21명 사망",
-   "brief": "야운데 콘서트 압사 사고",
-   "place": "야운데",
-   "summary": "카메룬 야운데에서 랩 가수 티아콜라의 콘서트 중 군중 압사 사고가 발생해 최소 21명이 숨지고 31명이 다쳤습니다.",
-   "details": "카메룬 야운데에서 랩 가수 Tiakola의 팬 수천 명이 참석한 콘서트 도중 군중 압사 사고가 발생하여 적어도 21명이 사망하고 31명이 부상을 입었습니다.",
-   "originalText": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
-   "impactScore": 82,
-   "locationName": "야운데",
-   "lat": 3.8667,
-   "lng": 11.5167,
-   "parties": [
-    {
-     "code": "CM",
-     "name": "카메룬",
-     "flag": "🇨🇲",
-     "lat": 3.8667,
-     "lng": 11.5167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
     }
    ],
    "tags": [],
@@ -1223,35 +1448,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-a2416d8f",
+   "id": "wiki-20261226-b60441fc",
    "date": "2026-12-26",
    "time": "",
    "category": "crisis",
    "type": "crisis",
    "flags": [
-    "🇳🇬"
+    "🇨🇲"
    ],
    "countryCodes": [
-    "NG"
+    "CM"
    ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 에보니주 군중 압사 사고로 12명 이상 사망",
-   "brief": "나이지리아 압사 사고",
-   "place": "에보니주",
-   "summary": "나이지리아 에보니주에서 군중 압사 사고가 발생하여 최소 12명이 사망하고 수십 명이 부상당했습니다.",
-   "details": "나이지리아 에보니주에서 발생한 군중 압사 사고로 적어도 12명이 숨지고 수십 명이 부상을 입었습니다.",
-   "originalText": "At least 12 people are killed and scores are injured in a crowd crush in Ebonyi State, Nigeria.",
-   "impactScore": 74,
-   "locationName": "에보니주",
-   "lat": 6.25,
-   "lng": 8.0833,
+   "primaryCountry": "CM",
+   "title": "카메룬 야운데 콘서트 압사 사고로 21명 사망",
+   "brief": "야운데 콘서트 압사 사고",
+   "place": "야운데",
+   "summary": "카메룬 야운데에서 랩 가수 티아콜라의 콘서트 중 군중 압사 사고가 발생해 최소 21명이 숨지고 31명이 다쳤습니다.",
+   "details": "카메룬 야운데에서 랩 가수 Tiakola의 팬 수천 명이 참석한 콘서트 도중 군중 압사 사고가 발생하여 적어도 21명이 사망하고 31명이 부상을 입었습니다.",
+   "originalText": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
+   "impactScore": 82,
+   "locationName": "야운데",
+   "lat": 3.8667,
+   "lng": 11.5167,
    "parties": [
     {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 6.25,
-     "lng": 8.0833
+     "code": "CM",
+     "name": "카메룬",
+     "flag": "🇨🇲",
+     "lat": 3.8667,
+     "lng": 11.5167
     }
    ],
    "arcs": [],
@@ -1262,9 +1487,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
     },
     {
-     "name": "Premium Times",
+     "name": "Reuters",
      "type": "Press",
-     "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
+     "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
     }
    ],
    "tags": [],
@@ -1399,6 +1624,59 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261226-3c9ef9e9",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "이스라엘 공군 공습으로 헤즈볼라 참모장 사망",
+   "brief": "헤즈볼라 참모장 사망",
+   "place": "베이루트",
+   "summary": "이스라엘 공군의 베이루트 남부 공습으로 헤즈볼라 참모장 모하마드 알리 샤르프가 사망했다.",
+   "details": "레바논 베이루트 바로 남부에서 감행된 이스라엘 공군의 공습으로 헤즈볼라의 참모장인 모하마드 알리 샤르프가 사망했다.",
+   "originalText": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.8981,
+   "lng": 35.5058,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.8981,
+     "lng": 35.5058
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+    },
+    {
+     "name": "The Times of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261226-864e20da",
    "date": "2026-12-26",
    "time": "",
@@ -1464,59 +1742,6 @@ window.LIVE_NEWS = {
      "name": "Palestine Chronicle",
      "type": "Press",
      "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-3c9ef9e9",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧"
-   ],
-   "countryCodes": [
-    "LB"
-   ],
-   "primaryCountry": "LB",
-   "title": "이스라엘 공군 공습으로 헤즈볼라 참모장 사망",
-   "brief": "헤즈볼라 참모장 사망",
-   "place": "베이루트",
-   "summary": "이스라엘 공군의 베이루트 남부 공습으로 헤즈볼라 참모장 모하마드 알리 샤르프가 사망했다.",
-   "details": "레바논 베이루트 바로 남부에서 감행된 이스라엘 공군의 공습으로 헤즈볼라의 참모장인 모하마드 알리 샤르프가 사망했다.",
-   "originalText": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
-   "impactScore": 72,
-   "locationName": "베이루트",
-   "lat": 33.8981,
-   "lng": 35.5058,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.8981,
-     "lng": 35.5058
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-    },
-    {
-     "name": "The Times of Israel",
-     "type": "Press",
-     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
     }
    ],
    "tags": [],
@@ -1594,7 +1819,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-2054da0f",
+   "id": "wiki-20261226-372ed407",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -1608,12 +1833,12 @@ window.LIVE_NEWS = {
     "IN"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 아와미 연맹 지지자들 시위",
+   "title": "방글라데시 아와미 연맹 지지자들 도로 차단 시위",
    "brief": "아와미 연맹 시위",
    "place": "방글라데시",
-   "summary": "방글라데시에서 아와미 연맹 지지자 약 15,000명이 고속도로를 차단하며 시위를 벌였습니다.",
-   "details": "인도에서의 망명 생활을 마치고 귀환할 예정인 셰이크 하시나 전 총리를 앞두고, 방글라데시 남서부와 남중부 전역에서 아와미 연맹 지지자 약 15,000명이 집회를 열고 주요 고속도로를 차단했으며, 보안군은 베나폴-페트라폴 국경 검문소 인근에 배치되었습니다.",
-   "originalText": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
+   "summary": "방글라데시에서 아와미 연맹 지지자들이 셰이크 하시나의 귀환을 앞두고 주요 고속도로를 차단하는 시위를 벌였다.",
+   "details": "방글라데시의 쿨나주와 바리살주 전역에서 아와미 연맹(BAL) 지지자 약 15,000명이 인도에서의 망명 생활을 마치고 귀환할 예정인 실각한 총리 셰이크 하시나를 앞두고 집회를 열고 주요 고속도로를 차단했으며, 보안군은 베나폴레-페트라폴레 국경 검문소 인근에 배치되었다.",
+   "originalText": "Around 15,000 Awami League (BAL) supporters stage rallies and block major highways across Khulna and Barisal divisions in Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
    "impactScore": 72,
    "locationName": "방글라데시",
    "lat": 22.9167,
@@ -1636,7 +1861,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261226-2054da0f",
+     "id": "arc-wiki-20261226-372ed407",
      "startLat": 21.7298,
      "startLng": 82.7896,
      "endLat": 22.9167,
@@ -1665,7 +1890,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-d609f429",
+   "id": "wiki-20261226-af5717f1",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -1677,12 +1902,12 @@ window.LIVE_NEWS = {
     "BD"
    ],
    "primaryCountry": "BD",
-   "title": "방글라데시 파리드푸르구 충돌로 다수 부상",
-   "brief": "파리드푸르구 충돌",
+   "title": "방글라데시 파리드푸르구서 충돌 발생",
+   "brief": "방글라데시 충돌",
    "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구에서 봉쇄를 집행하던 아와미 연맹 지지자와의 충돌로 국경수비대원 등 다수가 다쳤습니다.",
-   "details": "방글라데시 파리드푸르구에서 봉쇄를 집행하는 아와미 연맹 지지자들과의 충돌으로 적어도 4명의 방글라데시 국경수비대원과 1명의 안사르 멤버가 부상당하고 3대의 방글라데시 국경수비대 차량이 불탔습니다.",
-   "originalText": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Faridpur District, Bangladesh.",
+   "summary": "방글라데시 파리드푸르구에서 봉쇄 시위대와 충돌로 국경수비대원 등이 부상당하고 차량이 불탔습니다.",
+   "details": "방글라데시 파리드푸르구에서 봉쇄를 집행하는 BAL 지지자들과의 충돌으로 최소 4명의 방글라데시 국경수비대(BGB) 인원과 1명의 안사르 구성원이 부상당하고 3대의 BGB 차량이 불탔습니다.",
+   "originalText": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with BAL supporters enforcing a blockade in Faridpur District, Bangladesh.",
    "impactScore": 72,
    "locationName": "파리드푸르구",
    "lat": 23.5,
@@ -1841,7 +2066,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-dc60b483",
+   "id": "wiki-20261226-269c8d59",
    "date": "2026-12-26",
    "time": "",
    "category": "conflict",
@@ -1853,12 +2078,12 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "IL",
-   "title": "이스라엘 텔아비브 반정부 시위 충돌로 123명 부상",
-   "brief": "텔아비브 시위 충돌",
+   "title": "이스라엘 텔아비브 반정부 시위 충돌",
+   "brief": "텔아비브 반정부 시위",
    "place": "텔아비브",
-   "summary": "이스라엘 텔아비브에서 가디 아이젠코트 총리 연정에 반대하는 시위 중 충돌이 발생해 경찰 37명을 포함해 최소 123명이 부상당했습니다.",
-   "details": "이스라엘 텔아비브에서 가디 아이젠코트 총리의 연정에 반대하는 우파 반정부 시위 도중 충돌이 발생하여 경찰관 37명을 포함해 최소 123명이 부상당했습니다. 시위대 도중 시위 참가자들이 아얄론 고속도로를 차단하고 국경순찰 경찰차를 불태웠습니다.",
-   "originalText": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against Prime Minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
+   "summary": "이스라엘 텔아비브에서 가디 아이젠코트 총리 연정에 반대하는 시위 중 충돌이 발생해 경찰 37명을 포함해 123명 이상이 부상당했다.",
+   "details": "이스라엘 텔아비브에서 가디 아이젠코트 총리의 연정에 반대하는 우파 반정부 시위 도중 충돌이 발생하여 국경경찰 순찰차가 불타고 시위대가 아얄론 고속도로를 차단한 가운데, 경찰관 37명을 포함하여 최소 123명이 부상을 입었다.",
+   "originalText": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against prime minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
    "impactScore": 72,
    "locationName": "텔아비브",
    "lat": 32.08,
@@ -1960,7 +2185,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-205d6ff5",
+   "id": "wiki-20261226-29fb9422",
    "date": "2026-12-26",
    "time": "",
    "category": "crisis",
@@ -1973,11 +2198,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "CD",
    "title": "콩고민주공화국 에볼라 사망자 7천 명 초과",
-   "brief": "에볼라 사망자 7천명",
+   "brief": "에볼라 사망자 7천 명",
    "place": "콩고민주공화국",
-   "summary": "콩고민주공화국 보건부는 에볼라 사망자가 7,021명을 기록하며 7천 명을 넘어섰다고 밝혔습니다.",
-   "details": "콩고민주공화국의 보건부는 사망자 수가 7,000명을 넘어섰으며, 13,946건의 확진 사례 중 7,021명이 사망했다고 확인했습니다.",
-   "originalText": "The Democratic Republic of the Congo's health ministry reports that the death toll has surpassed 7,000 people, confirming 7,021 deaths among the 13,946 confirmed cases.",
+   "summary": "콩고민주공화국의 에볼라 사망자가 7,021명을 기록하며 7,000명을 넘어섰습니다.",
+   "details": "콩고민주공화국 보건부는 에볼라로 인한 사망자가 7,021명에 달해 7,000명을 넘어섰으며, 확진 사례는 13,946건이라고 보고했습니다.",
+   "originalText": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
    "impactScore": 68,
    "locationName": "콩고민주공화국",
    "lat": -4.0006,
@@ -2002,6 +2227,54 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-37c13f2a",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 에보니주 군중 압사 사고로 12명 이상 사망",
+   "brief": "에보니주 압사 사고",
+   "place": "에보니주",
+   "summary": "나이지리아 에보니주에서 발생한 군중 압사 사고로 최소 12명이 사망하고 다수가 부상했습니다.",
+   "details": "나이지리아 에보니주에서 발생한 군중 압사 사고로 적어도 12명이 숨지고 많은 사람들이 부상을 입었습니다.",
+   "originalText": "At least twelve people are killed and many others are injured in a crowd crush in Ebonyi State, Nigeria.",
+   "impactScore": 68,
+   "locationName": "에보니주",
+   "lat": 6.25,
+   "lng": 8.0833,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 6.25,
+     "lng": 8.0833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Premium Times",
+     "type": "Press",
+     "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
     }
    ],
    "tags": [],
@@ -2061,7 +2334,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-9ff04d0f",
+   "id": "wiki-20261226-37acce20",
    "date": "2026-12-26",
    "time": "",
    "category": "crisis",
@@ -2075,12 +2348,12 @@ window.LIVE_NEWS = {
     "PK"
    ],
    "primaryCountry": "IN",
-   "title": "파키스탄 닐룸강 철교 붕괴로 2명 구조",
-   "brief": "철교 붕괴로 2명 구조",
+   "title": "파키스탄 닐룸강 철교 붕괴로 실종자 발생",
+   "brief": "닐룸강 철교 붕괴",
    "place": "아자드 카슈미르",
-   "summary": "파키스탄 아자드 카슈미르 닐룸강의 철교가 붕괴하여 2명이 구조되고 실종자가 보고되었습니다.",
-   "details": "파키스탄 아자드 카슈미르의 닐룸강에 있는 철교가 붕괴하면서 2명이 구조되었고 다른 사람들은 실종된 것으로 보고되었습니다.",
-   "originalText": "Two people are rescued and others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
+   "summary": "파키스탄 아자드 카슈미르 닐룸강의 철교가 붕괴해 2명이 구조되고 여러 명이 실종되었습니다.",
+   "details": "파키스탄 아자드 카슈미르 닐룸 디스트릭트의 닐룸강을 가로지르는 철교가 붕괴하면서 2명이 구조되었고 여러 명이 실종된 것으로 보고되었습니다.",
+   "originalText": "Two people are rescued and several others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
    "impactScore": 68,
    "locationName": "아자드 카슈미르",
    "lat": 34.3896,
@@ -2103,7 +2376,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261226-9ff04d0f",
+     "id": "arc-wiki-20261226-37acce20",
      "startLat": 30.4125,
      "startLng": 69.3558,
      "endLat": 34.3896,
@@ -2185,7 +2458,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-8d05324d",
+   "id": "wiki-20261226-494bc162",
    "date": "2026-12-26",
    "time": "",
    "category": "trade",
@@ -2199,14 +2472,14 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "LB",
-   "title": "베이루트 공항 항공편 30편 이상 결항",
-   "brief": "베이루트 공항 결항",
-   "place": "베이루트",
-   "summary": "헤즈볼라 지지자들의 농성과 도로 봉쇄로 베이루트 공항에서 30편 이상의 항공편이 결항되었습니다.",
-   "details": "헤즈볼라 지지자들이 이스라엘의 공습으로 파괴된 남베이루트의 잔해로 도로를 봉쇄하고 최장기 농성을 벌이면서, 베이루트 라피크 하리리 국제공항에서 30편이 넘는 항공편이 결항되었습니다.",
-   "originalText": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and blockade roads with rubble from South Beirut caused by Israeli airstrikes.",
+   "title": "레바논 공항 결항 및 시위 발생",
+   "brief": "헤즈볼라 지지자 시위",
+   "place": "베이루트 라피크 하리리 국제공항",
+   "summary": "헤즈볼라 지지자들의 농성으로 베이루트 공항에서 30편 이상의 항공편이 결항되었습니다.",
+   "details": "이스라엘의 공습으로 발생한 남베이루트의 잔해로 도로가 차단되고 헤즈볼라 지지자들이 최장기 농성을 벌이면서 베이루트 라피크 하리리 국제공항에서 30편 이상의 항공편이 결항되었습니다.",
+   "originalText": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and block roads with rubble from South Beirut caused by Israeli airstrikes.",
    "impactScore": 58,
-   "locationName": "베이루트",
+   "locationName": "베이루트 라피크 하리리 국제공항",
    "lat": 33.8211,
    "lng": 35.4883,
    "parties": [
@@ -2227,7 +2500,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261226-8d05324d",
+     "id": "arc-wiki-20261226-494bc162",
      "startLat": 31.3894,
      "startLng": 35.0509,
      "endLat": 33.8211,
@@ -2314,7 +2587,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-abaaae6a",
+   "id": "wiki-20261225-5bdd7f1a",
    "date": "2026-12-25",
    "time": "",
    "category": "conflict",
@@ -2326,13 +2599,13 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "IL",
-   "title": "이스라엘 국방장관, 하마스에 4월 15일까지 무기 해제 최후통첩",
-   "brief": "하마스 무기 해제 시한",
+   "title": "이스라엘 국방장관, 하마스에 2027년 4월 15일까지 무기 해제 최후통첩",
+   "brief": "하마스 무장 해제 시한",
    "place": "이스라엘",
-   "summary": "이스라엘 아비그도르 리베르만 국방장관이 하마스에 4월 15일까지 무기를 해제할 것을 요구하는 시한을 설정했습니다.",
-   "details": "이스라엘 국방장관 아비그도르 리베르만은 하마스에게 4월 15일까지 무기를 해제할 것을 요구하는 시한을 설정했다.",
-   "originalText": "Israeli Defense Minister Avigdor Lieberman sets a April 15 deadline for Hamas to disarm.",
-   "impactScore": 78,
+   "summary": "아비그도르 리베르만 이스라엘 국방장관이 하마스에 2027년 4월 15일까지 무기를 해제할 것을 요구했다.",
+   "details": "이스라엘의 아비그도르 리베르만 국방장관은 하마스에 대해 2027년 4월 15일까지 무기를 해제하라는 시한을 설정했다.",
+   "originalText": "Israeli defense minister Avigdor Lieberman sets an April 15, 2027, deadline for Hamas to disarm.",
+   "impactScore": 94,
    "locationName": "이스라엘",
    "lat": 32.0753,
    "lng": 34.7902,
@@ -2374,11 +2647,11 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "사우디 연합군 예멘 항구 공습으로 12명 사상",
-   "brief": "사우디 연합군 예멘 항구 공습",
+   "title": "사우디 주도 연합군 공습으로 예멘 항구서 2명 사망",
+   "brief": "예멘 항구 공습",
    "place": "예멘",
-   "summary": "사우디 주도 연합군의 예멘 항구 공습으로 2명이 사망하고 10명이 부상당했습니다.",
-   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역에 있는 한 항구에서 연료를 하역하던 선박을 타격하여 2명이 사망하고 10명이 부상당했습니다.",
+   "summary": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역 항구를 타격해 2명이 죽고 10명이 다쳤다.",
+   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역에 있는 한 항구에서 연료를 하역하던 선박을 타격하여, 2명이 사망하고 10명이 부상당했다.",
    "originalText": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
    "impactScore": 72,
    "locationName": "예멘",
@@ -2521,7 +2794,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261225-b5915609",
+   "id": "wiki-20261225-f2f06ae5",
    "date": "2026-12-25",
    "time": "",
    "category": "conflict",
@@ -2533,14 +2806,14 @@ window.LIVE_NEWS = {
     "ET"
    ],
    "primaryCountry": "ET",
-   "title": "수단군, 에티오피아발 신속지원군 국경 침공 격퇴",
-   "brief": "수단군 국경 침공 격퇴",
-   "place": "수단",
-   "summary": "수단군은 에티오피아로부터의 신속지원군 국경 공격을 격퇴하고 수십 명의 사상자를 냈다고 주장했다.",
-   "details": "수단군은 에티오피아로부터의 신속지원군 국경 공격을 격퇴하였으며, 수십 명의 무장대원이 사망하거나 부상을 입었다고 주장했다.",
-   "originalText": "The Sudanese Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
+   "title": "수단군, 에티오피아 국경 넘은 신속지원군 격퇴",
+   "brief": "수단군, 에티오피아 국경 격퇴",
+   "place": "에티오피아",
+   "summary": "수단군이 에티오피아로부터의 국경 월경 공격을 진압하고 수십 명의 무장대원을 사상했다고 주장했습니다.",
+   "details": "수단군은 에티오피아로부터 신속지원군의 국경 월경 공격을 진압했으며, 수십 명의 무장대원이 사망하거나 부상했다고 주장했습니다.",
+   "originalText": "The Sudanese Armed Forces subdues a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
    "impactScore": 72,
-   "locationName": "수단",
+   "locationName": "에티오피아",
    "lat": 9.1907,
    "lng": 40.3718,
    "parties": [
@@ -2757,7 +3030,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
     },
     {
-     "name": "One News New Zealand",
+     "name": "1News",
      "type": "Press",
      "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
     }
@@ -3167,11 +3440,11 @@ window.LIVE_NEWS = {
     "UG"
    ],
    "primaryCountry": "UG",
-   "title": "우간다군, 무기샤 문투 전 사령관 석방",
+   "title": "우간다군, 야당 지도자 무기샤 문투 석방",
    "brief": "무기샤 문투 석방",
    "place": "우간다",
-   "summary": "우간다 군대가 국가 안보 위협 혐의로 체포했던 무기샤 문투 전 사령관을 기소 없이 석방했습니다.",
-   "details": "우간다 군대는 국가 안보를 위협하는 혐의로 12월 15일에 체포했던 전 사령관이자 Alliance for National Transformation의 지도자인 Mugisha Muntu를 기소 없이 석방했습니다.",
+   "summary": "우간다 군부는 국가안전보장 위협 혐의로 체포했던 야당 지도자 무기샤 문투를 기소 없이 석방했습니다.",
+   "details": "우간다 군부는 국가안전보장 위협을 주장하는 활동과 관련하여 12월 15일에 체포했던 전직 사령관이자 Alliance for National Transformation 지도자인 Mugisha Muntu를 기소 없이 석방했습니다.",
    "originalText": "The Ugandan military releases former commander and Alliance for National Transformation leader Mugisha Muntu without charge following his December 15 arrest over alleged activities threatening national security.",
    "impactScore": 45,
    "locationName": "우간다",
