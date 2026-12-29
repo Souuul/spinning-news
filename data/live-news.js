@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-29T03:45:16+00:00",
+ "updatedAt": "2026-12-29T12:44:14+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -54,6 +54,102 @@ window.LIVE_NEWS = {
      "name": "Mereja",
      "type": "Press",
      "url": "https://mereja.com/index/840927"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-d4d5e1e9",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디아라비아 공습으로 예멘 모카에서 28명 사망",
+   "brief": "예멘 모카 공습",
+   "place": "모카",
+   "summary": "사우디아라비아의 예멘 모카 공습으로 28명이 사망하고 12명이 부상당했습니다.",
+   "details": "후티가 운영하는 사바 통신은 예멘 모카에서 사우디아라비아의 공습으로 28명이 사망하고 12명이 부상했으며 여러 명이 실종되었다고 보도했습니다.",
+   "originalText": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
+   "impactScore": 86,
+   "locationName": "모카",
+   "lat": 13.3203,
+   "lng": 43.25,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 13.3203,
+     "lng": 43.25
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-22270550",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 나이저주 트럭 사고로 41명 이상 사망",
+   "brief": "나이지리아 트럭 사고",
+   "place": "나이저주",
+   "summary": "나이지리아 나이저주의 라파이-람바타 도로에서 트럭이 충돌해 최소 41명이 사망했습니다.",
+   "details": "나이지리아 나이저주의 라파이-람바타 도로를 따라 발생한 트럭 충돌 사고로 최소 41명이 사망했습니다.",
+   "originalText": "At least 41 people are killed after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+   "impactScore": 82,
+   "locationName": "나이저주",
+   "lat": 10,
+   "lng": 6,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 10,
+     "lng": 6
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/"
     }
    ],
    "tags": [],
@@ -125,54 +221,6 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261228-a4b7e553",
-   "date": "2026-12-28",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "사우디의 예멘 모카 공격으로 10여 명 사망",
-   "brief": "사우디 공격으로 사망",
-   "place": "모카",
-   "summary": "사우디아라비아의 예멘 모카 공격으로 10여 명이 사망하고 여러 명이 부상당했습니다.",
-   "details": "후티가 운영하는 사바 통신에 따르면, 예멘 모카에서 발생한 사우디아라비아의 공격으로 10명이 넘는 사람이 사망하고 여러 명이 부상당했습니다.",
-   "originalText": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
-   "impactScore": 72,
-   "locationName": "모카",
-   "lat": 13.3203,
-   "lng": 43.25,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 13.3203,
-     "lng": 43.25
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
     }
    ],
    "tags": [],
@@ -667,6 +715,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261228-c17afffb",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 오웨리 공항 인근서 항공기 추락",
+   "brief": "나이지리아 항공기 추락",
+   "place": "오웨리",
+   "summary": "나이지리아 오웨리 공항 인근에서 엠브라에르 145 항공기가 추락해 4명이 사망하고 1명이 부상당했다.",
+   "details": "나이지리아 오웨리 소재 삼 음바크웨 공항 인근에서 엠브라에르 145 항공기가 추락하여 탑승자 4명이 사망하고 남은 생존자 1명이 부상을 입었다.",
+   "originalText": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+   "impactScore": 68,
+   "locationName": "오웨리",
+   "lat": 5.4264,
+   "lng": 7.2056,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 5.4264,
+     "lng": 7.2056
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "The Punch",
+     "type": "Press",
+     "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261228-aeda54e7",
    "date": "2026-12-28",
    "time": "",
@@ -715,7 +811,55 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261228-feedf35c",
+   "id": "wiki-20261228-8a8ca118",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 타밀나두주 버스 충돌로 3명 사망",
+   "brief": "인도 버스 충돌 사고",
+   "place": "스리페룸부두르",
+   "summary": "인도 타밀나두주 스리페룸부두르에서 정부 버스 두 대가 정면충돌해 3명이 숨지고 34명이 다쳤습니다.",
+   "details": "인도 타밀나두주 스리페룸부두르에서 두 대의 정부 버스가 정면충돌하여 3명이 사망하고 다른 34명이 부상을 입었습니다.",
+   "originalText": "Three people are killed and 34 others are injured in a head-on collision between two government buses in Sriperumbudur, Tamil Nadu, India.",
+   "impactScore": 68,
+   "locationName": "스리페룸부두르",
+   "lat": 12.9667,
+   "lng": 79.945,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 12.9667,
+     "lng": 79.945
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "The New Indian Express",
+     "type": "Press",
+     "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/28/three-killed-34-injured-after-government-buses-collide-near-sriperumbudur-in-kanchipuram-district"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-3ddc2e8d",
    "date": "2026-12-28",
    "time": "",
    "category": "crisis",
@@ -727,12 +871,12 @@ window.LIVE_NEWS = {
     "DE"
    ],
    "primaryCountry": "DE",
-   "title": "독일 레버쿠젠 건물붕괴로 2명 사망·10명 실종",
-   "brief": "레버쿠젠 건물붕괴",
+   "title": "독일 레버쿠젠 주택붕괴로 2명 사망·10명 실종",
+   "brief": "레버쿠젠 주택붕괴",
    "place": "레버쿠젠",
-   "summary": "독일 노르트라인베스트팔렌주 레버쿠젠에서 주거용 건물 붕괴로 2명이 사망하고 최소 10명이 실종되었습니다.",
-   "details": "독일 노르트라인베스트팔렌주 레버쿠젠에서 주거용 건물이 붕괴된 후 2명이 사망하고 적어도 10명이 실종되었습니다.",
-   "originalText": "Two people are killed and at least ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
+   "summary": "독일 노르트라인베스트팔렌주 레버쿠젠에서 주택이 붕괴해 2명이 사망하고 10명이 실종되었습니다.",
+   "details": "독일 노르트라인베스트팔렌주 레버쿠젠에서 발생한 주택 건물 붕괴 사고로 인해 2명이 숨지고 다른 10명이 실종되었습니다.",
+   "originalText": "Two people are killed and ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
    "impactScore": 68,
    "locationName": "레버쿠젠",
    "lat": 51.0333,
