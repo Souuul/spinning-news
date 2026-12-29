@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-29T12:44:14+00:00",
+ "updatedAt": "2026-12-29T20:50:15+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,478 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261229-acd807cc",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 잠무 카슈미르 폭설과 사유지 참사",
+   "brief": "폭설과 사유지 참사",
+   "place": "잠무 카슈미르",
+   "summary": "인도 잠무 카슈미르에서 75시간 연속 폭설로 눈사태와 낙석이 발생해 최소 23명이 사망했습니다.",
+   "details": "인도 잠무 카슈미르에서 기록적인 75시간 연속 폭설로 인해 여러 건의 눈사태와 낙석이 발생하여 최소 23명이 사망했습니다.",
+   "originalText": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
+   "impactScore": 82,
+   "locationName": "잠무 카슈미르",
+   "lat": 33.09,
+   "lng": 74.79,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 33.09,
+     "lng": 74.79
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "India Today",
+     "type": "Press",
+     "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-d6f0074d",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇮",
+    "🇭🇹"
+   ],
+   "countryCodes": [
+    "CI",
+    "HT"
+   ],
+   "primaryCountry": "CI",
+   "title": "코트디부아르, 아이티에 군 병력 750명 파견",
+   "brief": "코트디부아르, 아이티 파견",
+   "place": "아이티",
+   "summary": "코트디부아르가 아프리카 외 지역 최초로 아이티에 군 병력 750명을 파견했습니다.",
+   "details": "코트디부아르는 아프리카 외 지역 최초의 군사 파견으로 유엔의 아이티 다국적 안보 지원 임무에 합류하기 위해 750명의 군 인력을 아이티에 배치합니다.",
+   "originalText": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+   "impactScore": 72,
+   "locationName": "아이티",
+   "lat": 7.4312,
+   "lng": -5.5825,
+   "parties": [
+    {
+     "code": "CI",
+     "name": "코트디부아르",
+     "flag": "🇨🇮",
+     "lat": 7.4312,
+     "lng": -5.5825
+    },
+    {
+     "code": "HT",
+     "name": "아이티",
+     "flag": "🇭🇹",
+     "lat": 18.9733,
+     "lng": -73.0415
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261229-d6f0074d",
+     "startLat": 18.9733,
+     "startLng": -73.0415,
+     "endLat": 7.4312,
+     "endLng": -5.5825,
+     "sourceName": "아이티",
+     "targetName": "코트디부아르",
+     "sourceFlag": "🇭🇹",
+     "targetFlag": "🇨🇮",
+     "label": "병력 파견",
+     "relationType": "병력 파견"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "UPI",
+     "type": "Press",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-888a2fc7",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 타밀나두주, 가뭄으로 38개 구 전역 비상사태 선포",
+   "brief": "타밀나두주 비상사태",
+   "place": "타밀나두주",
+   "summary": "인도 타밀나두주가 광범위한 가뭄으로 38개 구 전역에 비상사태를 선포하고 6,000크로르를 배정했다.",
+   "details": "인구 7,760만 명인 인도 타밀나두주 정부는 광범위한 가뭄으로 인해 38개 구 전역에 비상사태를 선포하고, 구호 노력을 위해 6,000크로르(6억 4,070만 미국 달러)를 할당했습니다.",
+   "originalText": "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+   "impactScore": 68,
+   "locationName": "타밀나두주",
+   "lat": 11,
+   "lng": 79,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 11,
+     "lng": 79
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "India Today",
+     "type": "Press",
+     "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-07ec167e",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇫🇯"
+   ],
+   "countryCodes": [
+    "FJ"
+   ],
+   "primaryCountry": "FJ",
+   "title": "피지 난디서 버스-트럭 충돌... 4명 사망 12명 부상",
+   "brief": "피지 교통사고",
+   "place": "난디",
+   "summary": "피지 바주 난디에서 버스와 트럭이 충돌해 4명이 사망하고 12명이 부상했습니다.",
+   "details": "피지 바주 난디에서 버스가 트럭과 충돌하여 4명이 사망하고 12명이 부상하는 사고가 발생했습니다.",
+   "originalText": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
+   "impactScore": 68,
+   "locationName": "난디",
+   "lat": -17.8,
+   "lng": 177.4167,
+   "parties": [
+    {
+     "code": "FJ",
+     "name": "피지",
+     "flag": "🇫🇯",
+     "lat": -17.8,
+     "lng": 177.4167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "Fiji Times",
+     "type": "Press",
+     "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-4bca8f2b",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇾"
+   ],
+   "countryCodes": [
+    "CY"
+   ],
+   "primaryCountry": "CY",
+   "title": "실라 우사르 인치를, 북키프로스 총리 취임",
+   "brief": "북키프로스 총리 취임",
+   "place": "북키프로스",
+   "summary": "실라 우사르 인치를이 공화당과 민주사회당의 연정을 이끌며 북키프로스 총리가 되었습니다.",
+   "details": "Sila Usar İncirli가 공화당(Republican Turkish Party)과 민주사회당(Communal Democracy Party)으로 구성된 연정을 이끌며 북키프로스의 총리가 되었습니다. 이는 2019년 이후 키프로스 분쟁의 해결을 지지하는 이 지역의 첫 정부입니다.",
+   "originalText": "Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus.",
+   "impactScore": 62,
+   "locationName": "북키프로스",
+   "lat": 35.336,
+   "lng": 33.6541,
+   "parties": [
+    {
+     "code": "CY",
+     "name": "키프로스",
+     "flag": "🇨🇾",
+     "lat": 35.336,
+     "lng": 33.6541
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-b0ab0bec",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇨🇾",
+    "🇺🇸",
+    "🇨🇺"
+   ],
+   "countryCodes": [
+    "CY",
+    "US",
+    "CU"
+   ],
+   "primaryCountry": "CY",
+   "title": "키프로스 미 대사관 앞에서 쿠바 공격 규탄 시위",
+   "brief": "쿠바 공격 규탄 시위",
+   "place": "니코시아",
+   "summary": "수백 명이 키프로스 미 대사관 앞에서 미군의 쿠바 군사 타격을 규탄하는 시위를 벌였다.",
+   "details": "수백 명의 사람들이 키프로스 니코시아에 있는 미국 대사관 밖에 모여 미군의 쿠바 군사 타격에 항의하며, 이번 개입을 유엔 헌장과 쿠바 주권에 대한 위반이라고 규탄했다.",
+   "originalText": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty.",
+   "impactScore": 62,
+   "locationName": "니코시아",
+   "lat": 35.1725,
+   "lng": 33.365,
+   "parties": [
+    {
+     "code": "CY",
+     "name": "키프로스",
+     "flag": "🇨🇾",
+     "lat": 35.1725,
+     "lng": 33.365
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 21.522,
+     "lng": -79.5765
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261229-b0ab0bec",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 35.1725,
+     "endLng": 33.365,
+     "sourceName": "미국",
+     "targetName": "키프로스",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇨🇾",
+     "label": "반전 시위",
+     "relationType": "반전 시위"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "Cyprus Mail",
+     "type": "Press",
+     "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-13e542f5",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇳",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "MN",
+    "CN"
+   ],
+   "primaryCountry": "MN",
+   "title": "제10대 제쮠담바 후툭투 몽골서 즉위",
+   "brief": "후툭투 즉위식",
+   "place": "울란바타르",
+   "summary": "몽골 울란바타르의 간단 사원에서 제10대 제쮠담바 후툭투의 즉위식이 열렸습니다. 중국은 몽골에 달라이 라마의 영향력을 반대할 것을 촉구했습니다.",
+   "details": "제10대 제쮠담바 후툭투가 몽골 울란바타르의 간단 사원에서 열린 의식을 통해 제쮠담바 후툭투의 환생으로 공식 즉위했습니다. 이에 대응하여 중국 정부는 몽골 정부에 국내에서 제14대 달라이 라마의 영향력에 반대할 것을 촉구했습니다.",
+   "originalText": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
+   "impactScore": 62,
+   "locationName": "울란바타르",
+   "lat": 47.9231,
+   "lng": 106.895,
+   "parties": [
+    {
+     "code": "MN",
+     "name": "몽골",
+     "flag": "🇲🇳",
+     "lat": 47.9231,
+     "lng": 106.895
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261229-13e542f5",
+     "startLat": 36.8706,
+     "startLng": 104.3508,
+     "endLat": 47.9231,
+     "endLng": 106.895,
+     "sourceName": "중국",
+     "targetName": "몽골",
+     "sourceFlag": "🇨🇳",
+     "targetFlag": "🇲🇳",
+     "label": "외교 갈등",
+     "relationType": "외교 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-4f988c68",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇵🇭"
+   ],
+   "countryCodes": [
+    "PH"
+   ],
+   "primaryCountry": "PH",
+   "title": "필리핀, 에어아시아 해고 및 파업 중단 명령",
+   "brief": "에어아시아 분쟁 중단",
+   "place": "필리핀",
+   "summary": "필리핀 노동고용부는 필리핀 에어아시아의 해고와 파업 계획을 중단시켰습니다.",
+   "details": "필리핀 노동고용부는 필리핀 에어아시아와 관련된 분쟁에 대한 관할권을 발표하며, 2027년 1월 1일로 예정된 235명의 직원 일시 해고와 12월 31일로 예정된 조종사 노동조합의 파업을 중단시켰습니다.",
+   "originalText": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
+   "impactScore": 58,
+   "locationName": "필리핀",
+   "lat": 15.521,
+   "lng": 122.0325,
+   "parties": [
+    {
+     "code": "PH",
+     "name": "필리핀",
+     "flag": "🇵🇭",
+     "lat": 15.521,
+     "lng": 122.0325
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "Philippine Daily Inquirer",
+     "type": "Press",
+     "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
+    },
+    {
+     "name": "The Philippine Star",
+     "type": "Press",
+     "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261228-d14550a5",
    "date": "2026-12-28",
@@ -108,7 +580,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261228-22270550",
+   "id": "wiki-20261228-ee71df18",
    "date": "2026-12-28",
    "time": "",
    "category": "crisis",
@@ -120,12 +592,12 @@ window.LIVE_NEWS = {
     "NG"
    ],
    "primaryCountry": "NG",
-   "title": "나이지리아 나이저주 트럭 사고로 41명 이상 사망",
+   "title": "나이지리아 트럭 사고로 41명 사망",
    "brief": "나이지리아 트럭 사고",
    "place": "나이저주",
-   "summary": "나이지리아 나이저주의 라파이-람바타 도로에서 트럭이 충돌해 최소 41명이 사망했습니다.",
-   "details": "나이지리아 나이저주의 라파이-람바타 도로를 따라 발생한 트럭 충돌 사고로 최소 41명이 사망했습니다.",
-   "originalText": "At least 41 people are killed after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+   "summary": "나이지리아 나이저주의 라파이-람바타 도로에서 트럭이 충돌해 최소 41명이 사망하고 70명 이상이 부상당했다.",
+   "details": "나이지리아 나이저주의 Lapai-Lambata 도로를 따라 트럭이 충돌한 후 최소 41명이 사망하고 70명 이상이 부상당했다.",
+   "originalText": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
    "impactScore": 82,
    "locationName": "나이저주",
    "lat": 10,
@@ -513,7 +985,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261228-5e18ab71",
+   "id": "wiki-20261228-250aaa81",
    "date": "2026-12-28",
    "time": "",
    "category": "conflict",
@@ -525,12 +997,12 @@ window.LIVE_NEWS = {
     "CU"
    ],
    "primaryCountry": "CU",
-   "title": "쿠바, 미국과 외교 관계 단절 및 인원 추방",
-   "brief": "쿠바, 미국과 국교 단절",
+   "title": "쿠바, 미국과의 외교 관계 단절 선언",
+   "brief": "쿠바-미국 외교 단절",
    "place": "쿠바",
-   "summary": "쿠바가 공격에 대응해 미국과의 외교 관계를 단절하고 미국 인원을 추방하며 추방 항공편 운항을 중단했습니다.",
-   "details": "쿠바는 공격에 대응하여 미국과의 외교 관계를 단절하고, 미국 인원을 추방하며, 추방 항공편 운항을 중단했습니다.",
-   "originalText": "Cuba severs diplomatic relations with the United States in response to the attacks, plus expelling U.S. personnel and suspending deportation flights.",
+   "summary": "쿠바가 공격에 대응하여 미국과의 외교 관계를 단절하고 미국 인력을 추방했습니다.",
+   "details": "쿠바는 공격에 대응하여 미국과의 외교 관계를 단절하고, 미국 인력을 추방했으며, 추방 비행을 중단했습니다.",
+   "originalText": "Cuba severs diplomatic relations with the United States in response to the attacks, and expels U.S. personnel and suspends deportation flights.",
    "impactScore": 72,
    "locationName": "쿠바",
    "lat": 23.1458,
@@ -853,6 +1325,54 @@ window.LIVE_NEWS = {
      "name": "The New Indian Express",
      "type": "Press",
      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/28/three-killed-34-injured-after-government-buses-collide-near-sriperumbudur-in-kanchipuram-district"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-b1fdb7a7",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇩🇿"
+   ],
+   "countryCodes": [
+    "DZ"
+   ],
+   "primaryCountry": "DZ",
+   "title": "알제리 버스 전복 사고로 3명 사망",
+   "brief": "알제리 버스 전복 사고",
+   "place": "엘메니아",
+   "summary": "알제리 엘메니아에서 버스가 전복되어 3명이 숨지고 22명이 부상했습니다.",
+   "details": "알제리 엘메니아에서 버스가 전복되는 사고가 발생하여 3명이 사망하고 22명이 부상했습니다.",
+   "originalText": "Three people are killed and 22 others are injured when a bus overturns in El Menia, Algeria.",
+   "impactScore": 68,
+   "locationName": "엘메니아",
+   "lat": 28.0879,
+   "lng": 1.6576,
+   "parties": [
+    {
+     "code": "DZ",
+     "name": "알제리",
+     "flag": "🇩🇿",
+     "lat": 28.0879,
+     "lng": 1.6576
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "NessmaTV",
+     "type": "Press",
+     "url": "https://www.nessma.tv/en/world/actu/algeria-three-dead-and-22-injured-in-bus-rollover/613478"
     }
    ],
    "tags": [],
@@ -1725,6 +2245,107 @@ window.LIVE_NEWS = {
      "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-131a4637",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "나이지리아 오군주 고속도로 연쇄 추돌로 10명 사망",
+   "brief": "나이지리아 교통사고",
+   "place": "오군주",
+   "summary": "나이지리아 오군주의 A121 고속도로에서 발생한 두 건의 다중 차량 충돌 사고로 10명이 사망하고 3명이 부상당했습니다.",
+   "details": "나이지리아 오군주 사가무의 A121 고속도로에서 발생한 두 건의 별개 다중 차량 충돌 사고로 10명이 사망하고 다른 3명이 부상당했습니다.",
+   "originalText": "Ten people are killed and three others are injured in two separate multiple-vehicle collisions on the A121 highway in Sagamu, Ogun State, Nigeria.",
+   "impactScore": 68,
+   "locationName": "오군주",
+   "lat": 6.8586,
+   "lng": 3.6347,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 6.8586,
+     "lng": 3.6347
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://guardian.ng/news/nigeria/metro/seven-killed-in-sagamu-crash-as-residents-block-highway-demand-safety-measures/"
+    },
+    {
+     "name": "The Punch",
+     "type": "Press",
+     "url": "https://punchng.com/10-die-64-escape-death-in-separate-ogun-crashes/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261227-24fb9842",
+   "date": "2026-12-27",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 카르나타카주 국도서 밴 사고로 10명 사망",
+   "brief": "인도 밴 교통사고",
+   "place": "비다디",
+   "summary": "인도 카르나타카주 국도에서 밴이 중앙분리대에 충돌해 10명이 숨지고 어린이 2명이 부상했습니다.",
+   "details": "인도 카르나타카주의 내셔널 하이웨이 275 도로 비다디에서 밴이 중앙분리대와 충돌하여 10명이 숨지고 어린이 2명이 부상당했습니다.",
+   "originalText": "Ten people are killed and two children are injured when a van crashes into a median strip on the National Highway 275 in Bidadi, Karnataka, India.",
+   "impactScore": 68,
+   "locationName": "비다디",
+   "lat": 12.867,
+   "lng": 77.4,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 12.867,
+     "lng": 77.4
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_27"
+    },
+    {
+     "name": "Demócrata",
+     "type": "Press",
+     "url": "https://www.democrata.es/en/international/ten-dead-and-two-children-injured-in-a-crash-of-an-suv-in-southern-india/"
     }
    ],
    "tags": [],
