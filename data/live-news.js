@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-30T01:55:06+00:00",
+ "updatedAt": "2026-12-30T09:29:09+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261230-3d1d3f1c",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇩🇪"
+   ],
+   "countryCodes": [
+    "DE"
+   ],
+   "primaryCountry": "DE",
+   "title": "독일 레버쿠젠 건물 붕괴 사고, 사망자 8명으로 최종 집계",
+   "brief": "레버쿠젠 건물 붕괴",
+   "place": "레버쿠젠",
+   "summary": "독일 레버쿠젠에서 붕괴된 건물 잔해에서 실종자 시신이 발견되어 사망자가 8명으로 늘었습니다.",
+   "details": "독일 노르트라인베스트팔렌주 레버쿠젠에서 이틀 전 붕괴된 4층 건물 인근 잔해 아래에서 실종되었던 마지막 사람들의 시신이 발견되면서 최종 사망자 수는 8명이 되었습니다. 이번 사건은 한 거주민이 용의자로 지목되면서 고의적인 사건으로 보입니다.",
+   "originalText": "The bodies of the last people reported missing after a four-storey building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. The event seems to be intentional, with a resident being suspected.",
+   "impactScore": 45,
+   "locationName": "레버쿠젠",
+   "lat": 51.0333,
+   "lng": 6.9833,
+   "parties": [
+    {
+     "code": "DE",
+     "name": "독일",
+     "flag": "🇩🇪",
+     "lat": 51.0333,
+     "lng": 6.9833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Euronews",
+     "type": "Press",
+     "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261229-9c06083a",
    "date": "2026-12-29",
@@ -26,11 +74,11 @@ window.LIVE_NEWS = {
     "SA"
    ],
    "primaryCountry": "YE",
-   "title": "후티, 사우디 모카 공습 사망자 37명으로 수정",
+   "title": "사우디의 모카 공습 사망자 37명으로 증가",
    "brief": "모카 공습 사망자 37명",
    "place": "모카",
    "summary": "후티는 사우디아라비아의 예멘 모카 공습 사망자가 37명으로 늘었다고 밝혔다.",
-   "details": "후티는 사우디아라비아의 예멘 모카 공습 사망자 수를 37명으로 수정했다.",
+   "details": "후티는 사우디아라비아의 예멘 모카 공습으로 인한 사망자 수를 37명으로 수정 발표했다.",
    "originalText": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
    "impactScore": 86,
    "locationName": "모카",
@@ -63,8 +111,8 @@ window.LIVE_NEWS = {
      "targetName": "예멘",
      "sourceFlag": "🇸🇦",
      "targetFlag": "🇾🇪",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
+     "label": "공습",
+     "relationType": "공습"
     }
    ],
    "sources": [
@@ -72,6 +120,11 @@ window.LIVE_NEWS = {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
     },
     {
      "name": "Reuters",
@@ -131,7 +184,87 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261229-32eeeb2d",
+   "id": "wiki-20261229-590cfa48",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇴🇲",
+    "🇮🇷",
+    "🇰🇷"
+   ],
+   "countryCodes": [
+    "OM",
+    "IR",
+    "KR"
+   ],
+   "primaryCountry": "OM",
+   "title": "이란, 한국 해군에 호르무즈 해협 작전 확대 경고",
+   "brief": "이란의 한국 해군 경고",
+   "place": "호르무즈 해협",
+   "summary": "이란이 한국 해군의 호르무즈 해협 작전 확대에 대해 경고했습니다. 미국의 압력 속 국회 승인에 따른 조치입니다.",
+   "details": "이란은 한국 해군이 호르무즈 해협에 인접하여 해군 작전을 확대하는 결과에 대해 책임을 지게 될 것이라고 경고했다. 이는 미국의 수개월 간에 걸친 압력 끝에 대한민국 국회가 해당 조치를 승인한 이후에 나왔다.",
+   "originalText": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
+   "impactScore": 72,
+   "locationName": "호르무즈 해협",
+   "lat": 26.6,
+   "lng": 56.5,
+   "parties": [
+    {
+     "code": "OM",
+     "name": "오만",
+     "flag": "🇴🇲",
+     "lat": 26.6,
+     "lng": 56.5
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    },
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 36.5011,
+     "lng": 127.7929
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261229-590cfa48",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 26.6,
+     "endLng": 56.5,
+     "sourceName": "이란",
+     "targetName": "오만",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇴🇲",
+     "label": "양국 관계",
+     "relationType": "양국 관계"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-75c3798c",
    "date": "2026-12-29",
    "time": "",
    "category": "conflict",
@@ -148,9 +281,9 @@ window.LIVE_NEWS = {
    "title": "연방항공국, 쿠바 운항 금지 조치 완화",
    "brief": "쿠바 운항 금지 완화",
    "place": "쿠바",
-   "summary": "연방항공국이 미국의 공습 하루 만에 쿠바 왕복 항공편 운항 금지 조치를 완화했습니다.",
-   "details": "연방항공국은 미국의 공습 하루 만에 쿠바를 오가는 항공사들의 운항 금지 조치를 완화했습니다.",
-   "originalText": "The Federal Aviation Administration scales back its ban on airlines traveling and from Cuba following U.S. strikes a day earlier.",
+   "summary": "미국 연방항공국이 쿠바 공습 하루 만에 쿠바 왕복 항공편 운항 금지 조치를 완화했다.",
+   "details": "연방항공국은 하루 전 미국의 공습 이후 쿠바를 오가는 항공기 운항에 대한 금지 조치를 완화했다.",
+   "originalText": "The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
    "impactScore": 72,
    "locationName": "쿠바",
    "lat": 38.8869,
@@ -173,7 +306,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261229-32eeeb2d",
+     "id": "arc-wiki-20261229-75c3798c",
      "startLat": 21.522,
      "startLng": -79.5765,
      "endLat": 38.8869,
@@ -182,8 +315,8 @@ window.LIVE_NEWS = {
      "targetName": "미국",
      "sourceFlag": "🇨🇺",
      "targetFlag": "🇺🇸",
-     "label": "미국 공습",
-     "relationType": "미국 공습"
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
     }
    ],
    "sources": [
@@ -626,54 +759,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261229-e7f9fb39",
-   "date": "2026-12-29",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇰🇷"
-   ],
-   "countryCodes": [
-    "KR"
-   ],
-   "primaryCountry": "KR",
-   "title": "한국, 2026년 국외 입양 중단 전망",
-   "brief": "국외 입양 중단",
-   "place": "한국",
-   "summary": "한국 보건복지부는 2026년 비친족 대상 국외 입양 승인이 전무할 것으로 전망하며, 이는 70년 만에 처음입니다.",
-   "details": "한국 보건복지부는 한국이 2025년 7월 정부의 민간 기관 입양 서비스 인수와 헤이그 입양 협약 비준에 이어 친족이 아닌 사람에 대한 한국 아동의 국외 입양을 한 건도 승인하지 않은 채 2026년을 마무리할 것으로 전망하며, 이는 70년 만에 처음으로 해당 관행이 중단되는 것입니다.",
-   "originalText": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
-   "impactScore": 62,
-   "locationName": "한국",
-   "lat": 36.5011,
-   "lng": 127.7929,
-   "parties": [
-    {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 36.5011,
-     "lng": 127.7929
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261229-13e542f5",
    "date": "2026-12-29",
    "time": "",
@@ -750,26 +835,24 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261229-da1a1ba8",
+   "id": "wiki-20261229-6be6f767",
    "date": "2026-12-29",
    "time": "",
    "category": "treaty",
    "type": "treaty",
    "flags": [
-    "🇮🇶",
-    "🇮🇷"
+    "🇮🇶"
    ],
    "countryCodes": [
-    "IQ",
-    "IR"
+    "IQ"
    ],
    "primaryCountry": "IQ",
    "title": "이라크 총리, 친이란 민병대 통제 강화",
-   "brief": "이라크 민병대 재배치",
+   "brief": "민병대 통제 강화",
    "place": "이라크",
-   "summary": "이라크 총리가 친이란 민병대 부대를 인민동원군 지휘 아래로 이관하도록 명령했습니다.",
-   "details": "이라크 총리 알리 알자이디는 친이란 세력에 대한 캠페인의 일환으로 Harakat Hezbollah al-Nujaba 민병대 부대를 분리하여 인민동원군의 지휘 아래 배치할 것을 명령했습니다.",
-   "originalText": "Iraqi Prime Minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
+   "summary": "이라크 총리 알리 알자이디가 친이란 세력에 대응하기 위해 Harakat Hezbollah al-Nujaba 부대를 인민동원군 지휘하에 두도록 지시했다.",
+   "details": "이라크의 알리 알자이디 총리는 친이란 파벌들에 대한 캠페인의 일환으로 Harakat Hezbollah al-Nujaba 민병대 편제를 분리하여 인민동원군의 지휘 아래 배치할 것을 명령했다.",
+   "originalText": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
    "impactScore": 62,
    "locationName": "이라크",
    "lat": 33.2421,
@@ -781,30 +864,9 @@ window.LIVE_NEWS = {
      "flag": "🇮🇶",
      "lat": 33.2421,
      "lng": 43.6802
-    },
-    {
-     "code": "IR",
-     "name": "이란",
-     "flag": "🇮🇷",
-     "lat": 32.3956,
-     "lng": 53.7129
     }
    ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261229-da1a1ba8",
-     "startLat": 32.3956,
-     "startLng": 53.7129,
-     "endLat": 33.2421,
-     "endLng": 43.6802,
-     "sourceName": "이란",
-     "targetName": "이라크",
-     "sourceFlag": "🇮🇷",
-     "targetFlag": "🇮🇶",
-     "label": "민병대 통제",
-     "relationType": "민병대 통제"
-    }
-   ],
+   "arcs": [],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -1190,57 +1252,57 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261228-75ece746",
+   "id": "wiki-20261228-f762cd0d",
    "date": "2026-12-28",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇵🇸",
-    "🇮🇱"
+    "🇮🇱",
+    "🇵🇸"
    ],
    "countryCodes": [
-    "PS",
-    "IL"
+    "IL",
+    "PS"
    ],
-   "primaryCountry": "PS",
+   "primaryCountry": "IL",
    "title": "가자지구 사망자 7만 5천 명 넘어",
-   "brief": "가자 사망자 7만명파",
+   "brief": "사망자 7만 5천명 초과",
    "place": "가자지구",
-   "summary": "가자지구 보건부는 이스라엘의 군사 작전으로 인한 사망자가 7만 5천 명을 넘었다고 밝혔습니다.",
-   "details": "가자지구 보건부는 2023년 전쟁 시작 이래 가자지구에서 이스라엘의 군사 작전으로 사망한 사람들의 총 사망 수가 7만 5천 명을 넘어섰다고 보고합니다. 이 수치에는 추위, 영양실조, 질병, 악천후 또는 건물붕괴로 사망한 사람들은 포함되지 않습니다.",
-   "originalText": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+   "summary": "가자 보건부는 2023년 전쟁 시작 이후 이스라엘 군사 작전으로 인한 사망자가 7만 5천 명을 넘었다고 밝혔습니다.",
+   "details": "가자 보건부는 2023년 전쟁 시작 이후 가자지구에서 이스라엘의 군사 작전으로 사망한 총 사망자 수가 7만 5천 명을 넘어섰다고 보고했습니다. 이 숫자는 추위, 영양실조, 질병, 악천후 또는 건물붕괴로 사망한 사람들은 포함하지 않습니다.",
+   "originalText": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
    "impactScore": 72,
    "locationName": "가자지구",
-   "lat": 31.943,
-   "lng": 35.2365,
+   "lat": 31.3894,
+   "lng": 35.0509,
    "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.943,
-     "lng": 35.2365
-    },
     {
      "code": "IL",
      "name": "이스라엘",
      "flag": "🇮🇱",
      "lat": 31.3894,
      "lng": 35.0509
+    },
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
     }
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261228-75ece746",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.943,
-     "endLng": 35.2365,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
+     "id": "arc-wiki-20261228-f762cd0d",
+     "startLat": 31.943,
+     "startLng": 35.2365,
+     "endLat": 31.3894,
+     "endLng": 35.0509,
+     "sourceName": "팔레스타인",
+     "targetName": "이스라엘",
+     "sourceFlag": "🇵🇸",
+     "targetFlag": "🇮🇱",
      "label": "무력 충돌",
      "relationType": "무력 충돌"
     }
