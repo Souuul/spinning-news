@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-30T17:44:42+00:00",
+ "updatedAt": "2026-12-30T23:44:12+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -26,11 +26,11 @@ window.LIVE_NEWS = {
     "SA"
    ],
    "primaryCountry": "YE",
-   "title": "사우디 주도 연합군, 후티 드론 및 미사일 요격",
-   "brief": "드론 및 미사일 요격",
+   "title": "사우디 주도 연합군, 후티의 드론 및 미사일 요격",
+   "brief": "후티 드론·미사일 요격",
    "place": "사우디아라비아",
    "summary": "사우디아라비아 주도 연합군이 사우디아라비아를 향해 발사된 후티의 드론 2대와 순항 미사일 2대를 요격했습니다.",
-   "details": "사우디아라비아 주도 연합군의 예멘 개입에 따라 사우디아라비아를 향해 후티가 발사한 2대의 드론과 2대의 순항 미사일을 사우디아라비아 주도 연합군이 요격했습니다.",
+   "details": "사우디아라비아 주도 연합군의 예멘 개입에 따라, 사우디아라비아를 향해 후티가 발사한 드론 2대와 순항 미사일 2대를 사우디아라비아 주도 연합군이 요격했습니다.",
    "originalText": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
    "impactScore": 72,
    "locationName": "사우디아라비아",
@@ -74,6 +74,11 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
     },
     {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+    },
+    {
      "name": "Middle East Monitor",
      "type": "Press",
      "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
@@ -95,11 +100,11 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "예멘 타이즈서 후티 탄도 미사일로 사상자 발생",
+   "title": "예멘 타이즈, 후티 탄도 미사일 공격에 민간인 사상",
    "brief": "타이즈 미사일 공격",
    "place": "타이즈",
-   "summary": "예멘 타이즈에서 후티가 발사한 탄도 미사일로 인해 다수의 민간인이 사상당했습니다.",
-   "details": "후티가 발사한 탄도 미사일에 의해 예멘 타이즈에서 여러 명의 민간인이 사망하거나 부상을 입었습니다.",
+   "summary": "예멘 타이즈에서 후티가 발사한 탄도 미사일로 인해 다수의 민간인이 사상당했다.",
+   "details": "예멘의 타이즈에서 후티가 발사한 탄도 미사일에 의해 여러 명의 민간인이 사망하거나 부상을 입었다.",
    "originalText": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
    "impactScore": 72,
    "locationName": "타이즈",
@@ -122,7 +127,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
     },
     {
-     "name": "Arab News",
+     "name": "AFP via Arab News",
      "type": "Press",
      "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
     }
@@ -275,6 +280,77 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261230-7c9cdc84",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇸",
+    "🇨🇺"
+   ],
+   "countryCodes": [
+    "US",
+    "CU"
+   ],
+   "primaryCountry": "US",
+   "title": "트럼프, 쿠바 아바나 해군 조선소 공습 통보",
+   "brief": "쿠바 공습 통보",
+   "place": "아바나",
+   "summary": "도널드 트럼프 미국 대통령이 아바나 해군 조선소 공습을 미국 의회에 공식 통보했습니다.",
+   "details": "도널드 트럼프 미국 정부는 아바나의 해군 조선소에 대한 공습이 \"국내외 미국인과 미국의 이익을 보호하고 미국의 국가 안보를 증진하려는 나의 책임과 일치한다\"고 밝히며, 쿠바에서의 군사 행동을 미국 의회에 공식적으로 통보했습니다.",
+   "originalText": "Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
+   "impactScore": 72,
+   "locationName": "아바나",
+   "lat": 38.8897,
+   "lng": -77.0089,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8897,
+     "lng": -77.0089
+    },
+    {
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 21.522,
+     "lng": -79.5765
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261230-7c9cdc84",
+     "startLat": 21.522,
+     "startLng": -79.5765,
+     "endLat": 38.8897,
+     "endLng": -77.0089,
+     "sourceName": "쿠바",
+     "targetName": "미국",
+     "sourceFlag": "🇨🇺",
+     "targetFlag": "🇺🇸",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261230-e6f8c2bf",
    "date": "2026-12-30",
    "time": "",
@@ -365,6 +441,59 @@ window.LIVE_NEWS = {
      "name": "Xinhua",
      "type": "Press",
      "url": "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-7093fa3f",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇻🇪"
+   ],
+   "countryCodes": [
+    "VE"
+   ],
+   "primaryCountry": "VE",
+   "title": "튀르키예 발전소 바지선, 베네수엘라 마라카이보호 도착",
+   "brief": "튀르키예 발전소 도착",
+   "place": "마라카이보호",
+   "summary": "튀르키예 카르파워십의 해상 발전소가 정전 완화를 위해 베네수엘라 마라카이보호에 도착했습니다.",
+   "details": "튀르키예의 Karpowership 에너지 회사 소속의 첫 번째 해상 발전소를 실은 Filiz Sultan 바지선이 2019년과 2024년의 주요 전국적 사건을 포함한 일상적 정전을 완화하기 위해 베네수엘라 Zulia의 마라카이보호에 도착했습니다. 이 발전소는 일주일 안에 베네수엘라 국가 전력망에 에너지를 공급하기 시작할 것입니다.",
+   "originalText": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
+   "impactScore": 58,
+   "locationName": "마라카이보호",
+   "lat": 9.8158,
+   "lng": -71.5567,
+   "parties": [
+    {
+     "code": "VE",
+     "name": "베네수엘라",
+     "flag": "🇻🇪",
+     "lat": 9.8158,
+     "lng": -71.5567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Turkish Minute",
+     "type": "Press",
+     "url": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/"
+    },
+    {
+     "name": "Bloomberg News",
+     "type": "Press",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela"
     }
    ],
    "tags": [],
