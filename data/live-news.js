@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-30T09:29:09+00:00",
+ "updatedAt": "2026-12-30T17:44:42+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,485 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261230-3d1d3f1c",
+   "id": "wiki-20261230-f8dbc149",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪",
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "YE",
+    "SA"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디 주도 연합군, 후티 드론 및 미사일 요격",
+   "brief": "드론 및 미사일 요격",
+   "place": "사우디아라비아",
+   "summary": "사우디아라비아 주도 연합군이 사우디아라비아를 향해 발사된 후티의 드론 2대와 순항 미사일 2대를 요격했습니다.",
+   "details": "사우디아라비아 주도 연합군의 예멘 개입에 따라 사우디아라비아를 향해 후티가 발사한 2대의 드론과 2대의 순항 미사일을 사우디아라비아 주도 연합군이 요격했습니다.",
+   "originalText": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+   "impactScore": 72,
+   "locationName": "사우디아라비아",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    },
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261230-f8dbc149",
+     "startLat": 24.2544,
+     "startLng": 45.1495,
+     "endLat": 15.793,
+     "endLng": 47.8567,
+     "sourceName": "사우디아라비아",
+     "targetName": "예멘",
+     "sourceFlag": "🇸🇦",
+     "targetFlag": "🇾🇪",
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Middle East Monitor",
+     "type": "Press",
+     "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-de9c8352",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈서 후티 탄도 미사일로 사상자 발생",
+   "brief": "타이즈 미사일 공격",
+   "place": "타이즈",
+   "summary": "예멘 타이즈에서 후티가 발사한 탄도 미사일로 인해 다수의 민간인이 사상당했습니다.",
+   "details": "후티가 발사한 탄도 미사일에 의해 예멘 타이즈에서 여러 명의 민간인이 사망하거나 부상을 입었습니다.",
+   "originalText": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Arab News",
+     "type": "Press",
+     "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-a93f39a4",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇷🇺"
+   ],
+   "countryCodes": [
+    "RU"
+   ],
+   "primaryCountry": "RU",
+   "title": "러시아 쿠르스크주 리고프 공격으로 사상자 발생",
+   "brief": "리고프 공격 사상자 발생",
+   "place": "리고프",
+   "summary": "러시아 쿠르스크주의 리고프에서 우크라이나의 공격으로 최소 10명이 사망하고 25명 이상이 부상당했다.",
+   "details": "쿠르스크주 주지사 알렉산드르 힌시테인은 러시아 리고프에서 발생한 우크라이나군의 공격으로 적어도 10명이 사망하고 25명 넘게 부상했다고 보고했다.",
+   "originalText": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+   "impactScore": 72,
+   "locationName": "리고프",
+   "lat": 51.75,
+   "lng": 36.0167,
+   "parties": [
+    {
+     "code": "RU",
+     "name": "러시아",
+     "flag": "🇷🇺",
+     "lat": 51.75,
+     "lng": 36.0167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-80665ca8",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇺🇦"
+   ],
+   "countryCodes": [
+    "UA"
+   ],
+   "primaryCountry": "UA",
+   "title": "러시아 공격으로 우크라이나 민간인 8명 사망",
+   "brief": "러시아 공격으로 민간인 사상",
+   "place": "우크라이나",
+   "summary": "러시아의 공격으로 하르키우 등에서 최소 8명의 민간인이 사망하고 수십 명이 부상당했습니다.",
+   "details": "우크라이나 지역 당국은 러시아의 공격으로 하르키우, 크리우이리, 키이우, 오데사에서 최소 8명의 민간인이 사망하고 수십 명이 부상했으며 유틸리티가 중단되었다고 보고했습니다.",
+   "originalText": "Ukrainian regional authorities report that Russian attacks have killed at least eight civilians, injured dozens more, and disrupted utilities in Kharkiv, Kryvyi Rih, Kyiv, and Odesa.",
+   "impactScore": 72,
+   "locationName": "우크라이나",
+   "lat": 49.9925,
+   "lng": 36.2311,
+   "parties": [
+    {
+     "code": "UA",
+     "name": "우크라이나",
+     "flag": "🇺🇦",
+     "lat": 49.9925,
+     "lng": 36.2311
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-652cd779",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇾"
+   ],
+   "countryCodes": [
+    "BY"
+   ],
+   "primaryCountry": "BY",
+   "title": "러시아와 우크라이나, 포로 350명씩 교환",
+   "brief": "포로 교환",
+   "place": "벨라루스-우크라이나 국경",
+   "summary": "러시아와 우크라이나가 벨라루스-우크라이나 국경에서 각각 350명의 포로를 교환했습니다.",
+   "details": "러시아와 우크라이나는 벨라루스-우크라이나 국경에서 각각 350명의 포로를 교환하였으며, 이는 총 1,400명의 포로가 연루된 이틀간의 교환 중 첫 번째 단계를 완료한 것입니다.",
+   "originalText": "Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners.",
+   "impactScore": 72,
+   "locationName": "벨라루스-우크라이나 국경",
+   "lat": 53.7443,
+   "lng": 27.9466,
+   "parties": [
+    {
+     "code": "BY",
+     "name": "벨라루스",
+     "flag": "🇧🇾",
+     "lat": 53.7443,
+     "lng": 27.9466
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-e6f8c2bf",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇵🇰"
+   ],
+   "countryCodes": [
+    "PK"
+   ],
+   "primaryCountry": "PK",
+   "title": "파키스탄 셰후푸라 공장 지붕 붕괴로 6명 사망",
+   "brief": "공장 지붕 붕괴 사고",
+   "place": "셰후푸라",
+   "summary": "파키스탄 셰후푸라에서 공장 노동자 숙소 지붕이 무너져 6명이 숨지고 14명이 다쳤습니다.",
+   "details": "파키스탄 셰후푸라에서 공장 노동자들을 수용하던 건물의 지붕이 무너져 내리면서 6명이 숨지고 다른 14명이 부상을 입었습니다.",
+   "originalText": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan.",
+   "impactScore": 68,
+   "locationName": "셰후푸라",
+   "lat": 31.7111,
+   "lng": 73.9878,
+   "parties": [
+    {
+     "code": "PK",
+     "name": "파키스탄",
+     "flag": "🇵🇰",
+     "lat": 31.7111,
+     "lng": 73.9878
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Dawn",
+     "type": "Press",
+     "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-9e8488f9",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "TR"
+   ],
+   "primaryCountry": "TR",
+   "title": "튀르키예 종굴다크 무허가 석탄 광산 붕괴",
+   "brief": "광산 붕괴로 사상자 발생",
+   "place": "종굴다크",
+   "summary": "튀르키예 종굴다크의 무허가 석탄 광산이 붕괴하여 1명이 사망하고 1명이 매몰되었습니다.",
+   "details": "튀르키예 종굴다크에 위치한 무허가 석탄 광산이 붕괴되는 사고가 발생하여 1명이 숨지고 다른 1명이 매몰되었습니다.",
+   "originalText": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey.",
+   "impactScore": 68,
+   "locationName": "종굴다크",
+   "lat": 41.4564,
+   "lng": 31.7986,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 41.4564,
+     "lng": 31.7986
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-c6607a7f",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇬🇷"
+   ],
+   "countryCodes": [
+    "GR"
+   ],
+   "primaryCountry": "GR",
+   "title": "그리스 정부, 각료들의 스파이웨어 재판 증언 금지",
+   "brief": "스파이웨어 재판 증언 금지",
+   "place": "그리스",
+   "summary": "그리스 정부가 국가 안보를 이유로 장관과 차관들의 프레더터 스파이웨어 관련 항소심 증언을 금지했습니다.",
+   "details": "그리스 정부는 수십 명을 사찰하기 위해 프레더터 스파이웨어를 사용했다는 의혹과 관련된 항소심 재판에서 국가 안보상의 이유를 들어 장관과 차관들이 증언하는 것을 금지합니다. 정부는 해당 소프트웨어의 사용을 부인하고 있습니다.",
+   "originalText": "The Greek government prohibits ministers and deputy ministers from testifying in an appeals trial concerning its alleged use of Predator spyware to monitor dozens of individuals, citing national security concerns. The government denies using the software.",
+   "impactScore": 45,
+   "locationName": "그리스",
+   "lat": 39.1185,
+   "lng": 23.3771,
+   "parties": [
+    {
+     "code": "GR",
+     "name": "그리스",
+     "flag": "🇬🇷",
+     "lat": 39.1185,
+     "lng": 23.3771
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "AFP via RFI",
+     "type": "Press",
+     "url": "https://www.rfi.fr/en/middle-east/20261230-greece-bans-ministers-from-testifying-in-israeli-made-spyware-trial"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-db5914b5",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇰🇷",
+    "🇰🇵"
+   ],
+   "countryCodes": [
+    "KR",
+    "KP"
+   ],
+   "primaryCountry": "KR",
+   "title": "북한, 2026년 암호화폐 70억 달러 탈취",
+   "brief": "북한 암호화폐 탈취",
+   "place": "북한",
+   "summary": "한국 정보기관은 북한이 국제 제재 회피를 위해 2026년 사이버 공격으로 70억 달러의 암호화폐를 얻었다고 밝혔습니다.",
+   "details": "한국 정보기관은 북한이 국제 제재를 우회하기 위해 외국 기업들을 상대로 한 사이버 공격을 통해 2026년에 전례 없는 70억 미국 달러어치의 암호화폐를 확보했다고 보고했습니다. 여기에는 바이낸스로부터 60억 달러를 가짜로 탈취한 혐의도 포함됩니다.",
+   "originalText": "The South Korean intelligence service reports that North Korea obtained an unprecedented US$7 billion in cryptocurrency through cyberattacks against foreign companies in 2026, including the alleged theft of $6 billion from Binance, to circumvent international sanctions.",
+   "impactScore": 45,
+   "locationName": "북한",
+   "lat": 36.5011,
+   "lng": 127.7929,
+   "parties": [
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 36.5011,
+     "lng": 127.7929
+    },
+    {
+     "code": "KP",
+     "name": "북한",
+     "flag": "🇰🇵",
+     "lat": 40.3272,
+     "lng": 127.5228
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261230-db5914b5",
+     "startLat": 40.3272,
+     "startLng": 127.5228,
+     "endLat": 36.5011,
+     "endLng": 127.7929,
+     "sourceName": "북한",
+     "targetName": "한국",
+     "sourceFlag": "🇰🇵",
+     "targetFlag": "🇰🇷",
+     "label": "사이버 공격",
+     "relationType": "사이버 공격"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-d9e35fb0",
    "date": "2026-12-30",
    "time": "",
    "category": "other",
@@ -24,12 +502,12 @@ window.LIVE_NEWS = {
     "DE"
    ],
    "primaryCountry": "DE",
-   "title": "독일 레버쿠젠 건물 붕괴 사고, 사망자 8명으로 최종 집계",
-   "brief": "레버쿠젠 건물 붕괴",
+   "title": "독일 레버쿠젠 건물붕괴, 사망자 8명으로 최종 집계",
+   "brief": "레버쿠젠 건물붕괴 사망 8명",
    "place": "레버쿠젠",
-   "summary": "독일 레버쿠젠에서 붕괴된 건물 잔해에서 실종자 시신이 발견되어 사망자가 8명으로 늘었습니다.",
-   "details": "독일 노르트라인베스트팔렌주 레버쿠젠에서 이틀 전 붕괴된 4층 건물 인근 잔해 아래에서 실종되었던 마지막 사람들의 시신이 발견되면서 최종 사망자 수는 8명이 되었습니다. 이번 사건은 한 거주민이 용의자로 지목되면서 고의적인 사건으로 보입니다.",
-   "originalText": "The bodies of the last people reported missing after a four-storey building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. The event seems to be intentional, with a resident being suspected.",
+   "summary": "독일 레버쿠젠에서 붕괴된 건물 잔해 아래에서 실종자들의 시신이 발견되어 최종 사망자는 8명이 되었습니다.",
+   "details": "독일 노르트라인베스트팔렌주 레버쿠젠에서 이틀 전 발생한 4층 건물 붕괴 사고 이후 실종자로 신고된 마지막 사람들의 시신이 잔해 아래에서 발견되어 최종 사망자 수는 8명으로 늘어났습니다. 한 주민이 붕괴 전 폭발을 일으킨 용의자로 의심받고 있습니다.",
+   "originalText": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
    "impactScore": 45,
    "locationName": "레버쿠젠",
    "lat": 51.0333,
@@ -74,11 +552,11 @@ window.LIVE_NEWS = {
     "SA"
    ],
    "primaryCountry": "YE",
-   "title": "사우디의 모카 공습 사망자 37명으로 증가",
-   "brief": "모카 공습 사망자 37명",
+   "title": "사우디의 예멘 모카 공습 사망자 37명으로 증가",
+   "brief": "후티, 사망자 37명 발표",
    "place": "모카",
-   "summary": "후티는 사우디아라비아의 예멘 모카 공습 사망자가 37명으로 늘었다고 밝혔다.",
-   "details": "후티는 사우디아라비아의 예멘 모카 공습으로 인한 사망자 수를 37명으로 수정 발표했다.",
+   "summary": "후티는 사우디아라비아의 예멘 모카 공습으로 인한 사망자가 37명으로 늘었다고 밝혔다.",
+   "details": "후티는 사우디아라비아의 예멘 모카 공습으로 사망한 사망자 수를 37명으로 수정 발표했다.",
    "originalText": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
    "impactScore": 86,
    "locationName": "모카",
@@ -111,8 +589,8 @@ window.LIVE_NEWS = {
      "targetName": "예멘",
      "sourceFlag": "🇸🇦",
      "targetFlag": "🇾🇪",
-     "label": "공습",
-     "relationType": "공습"
+     "label": "공습 교전",
+     "relationType": "공습 교전"
     }
    ],
    "sources": [
@@ -264,7 +742,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261229-75c3798c",
+   "id": "wiki-20261229-2e8652fd",
    "date": "2026-12-29",
    "time": "",
    "category": "conflict",
@@ -278,12 +756,12 @@ window.LIVE_NEWS = {
     "CU"
    ],
    "primaryCountry": "US",
-   "title": "연방항공국, 쿠바 운항 금지 조치 완화",
+   "title": "미 연방항공국, 쿠바 항공 운항 금지 완화",
    "brief": "쿠바 운항 금지 완화",
    "place": "쿠바",
-   "summary": "미국 연방항공국이 쿠바 공습 하루 만에 쿠바 왕복 항공편 운항 금지 조치를 완화했다.",
-   "details": "연방항공국은 하루 전 미국의 공습 이후 쿠바를 오가는 항공기 운항에 대한 금지 조치를 완화했다.",
-   "originalText": "The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+   "summary": "미국 연방항공국이 쿠바 공습 하루 만에 쿠바 왕복 항공편 운항 금지 조치를 완화했습니다.",
+   "details": "미국 연방항공국(FAA)이 하루 전 미국의 공습 이후 쿠바를 오가는 항공기 운항 금지 조치를 완화했습니다.",
+   "originalText": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
    "impactScore": 72,
    "locationName": "쿠바",
    "lat": 38.8869,
@@ -306,7 +784,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261229-75c3798c",
+     "id": "arc-wiki-20261229-2e8652fd",
      "startLat": 21.522,
      "startLng": -79.5765,
      "endLat": 38.8869,
@@ -315,8 +793,8 @@ window.LIVE_NEWS = {
      "targetName": "미국",
      "sourceFlag": "🇨🇺",
      "targetFlag": "🇺🇸",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
+     "label": "공습 및 항공",
+     "relationType": "공습 및 항공"
     }
    ],
    "sources": [
@@ -578,6 +1056,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261229-af374c95",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇧🇷"
+   ],
+   "countryCodes": [
+    "BR"
+   ],
+   "primaryCountry": "BR",
+   "title": "브라질 아르마상두스부지우스 스피드보트 사고",
+   "brief": "보트 사고로 사망",
+   "place": "Armação dos Búzios",
+   "summary": "브라질 리우데자네이루주 해상에서 스피드보트 사고로 축구선수 디오제니스 일가족 등 4명이 사망했습니다.",
+   "details": "브라질의 축구 선수 디오제니스와 그의 11개월 된 아들, 어머니, 아이의 유모가 브라질 리우데자네이루주 Armação dos Búzios 앞바다에서 발생한 스피드보트 사고로 사망했다. 구조대는 대부분 경상을 입은 25명의 생존자를 구조했다.",
+   "originalText": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro, Brazil. Rescuers recover 25 survivors, most with minor injuries.",
+   "impactScore": 68,
+   "locationName": "Armação dos Búzios",
+   "lat": -22.7469,
+   "lng": -41.8819,
+   "parties": [
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -22.7469,
+     "lng": -41.8819
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261229-07ec167e",
    "date": "2026-12-29",
    "time": "",
@@ -753,6 +1279,54 @@ window.LIVE_NEWS = {
      "name": "Cyprus Mail",
      "type": "Press",
      "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261229-e7f9fb39",
+   "date": "2026-12-29",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇰🇷"
+   ],
+   "countryCodes": [
+    "KR"
+   ],
+   "primaryCountry": "KR",
+   "title": "한국, 2026년 국외 입양 중단 전망",
+   "brief": "국외 입양 중단",
+   "place": "한국",
+   "summary": "한국 보건복지부는 2026년 비친족 대상 국외 입양 승인이 전무할 것으로 전망하며, 이는 70년 만에 처음입니다.",
+   "details": "한국 보건복지부는 한국이 2025년 7월 정부의 민간 기관 입양 서비스 인수와 헤이그 입양 협약 비준에 이어 친족이 아닌 사람에 대한 한국 아동의 국외 입양을 한 건도 승인하지 않은 채 2026년을 마무리할 것으로 전망하며, 이는 70년 만에 처음으로 해당 관행이 중단되는 것입니다.",
+   "originalText": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
+   "impactScore": 62,
+   "locationName": "한국",
+   "lat": 36.5011,
+   "lng": 127.7929,
+   "parties": [
+    {
+     "code": "KR",
+     "name": "한국",
+     "flag": "🇰🇷",
+     "lat": 36.5011,
+     "lng": 127.7929
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_29"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
     }
    ],
    "tags": [],
@@ -1692,7 +2266,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261228-c17afffb",
+   "id": "wiki-20261228-790bc9b9",
    "date": "2026-12-28",
    "time": "",
    "category": "crisis",
@@ -1705,11 +2279,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "NG",
    "title": "나이지리아 오웨리 공항 인근서 항공기 추락",
-   "brief": "나이지리아 항공기 추락",
+   "brief": "항공기 추락 5명 사망",
    "place": "오웨리",
-   "summary": "나이지리아 오웨리 공항 인근에서 엠브라에르 145 항공기가 추락해 4명이 사망하고 1명이 부상당했다.",
-   "details": "나이지리아 오웨리 소재 삼 음바크웨 공항 인근에서 엠브라에르 145 항공기가 추락하여 탑승자 4명이 사망하고 남은 생존자 1명이 부상을 입었다.",
-   "originalText": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+   "summary": "나이지리아 오웨리 공항 인근에서 Embraer 145 항공기가 추락해 5명이 사망했다.",
+   "details": "나이지리아 오웨리 소재 삼 음바크웨 공항 인근에서 Embraer 145 항공기가 추락하여 5명이 사망했다.",
+   "originalText": "Five people are killed after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
    "impactScore": 68,
    "locationName": "오웨리",
    "lat": 5.4264,
@@ -1734,6 +2308,11 @@ window.LIVE_NEWS = {
      "name": "The Punch",
      "type": "Press",
      "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+    },
+    {
+     "name": "The Punch",
+     "type": "Press",
+     "url": "https://punchng.com/breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo/"
     }
    ],
    "tags": [],
