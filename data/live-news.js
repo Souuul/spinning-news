@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-31T06:43:37+00:00",
+ "updatedAt": "2026-12-31T15:24:49+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,108 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261231-6ccd9d8e",
+   "id": "wiki-20261231-7200cd54",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇮🇳"
+   ],
+   "countryCodes": [
+    "IN"
+   ],
+   "primaryCountry": "IN",
+   "title": "인도 잠무 카슈미르 눈사태로 65명 이상 사망",
+   "brief": "인도 눈사태 사망",
+   "place": "잠무 카슈미르",
+   "summary": "인도 잠무 카슈미르의 구레스에서 발생한 눈사태로 최소 65명이 숨지고 수십 명이 실종되었습니다.",
+   "details": "인도 잠무 카슈미르의 Gurez에서 어제 발생한 눈사태로 인해 최소 65명이 사망하고 수십 명이 실종되었습니다.",
+   "originalText": "At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India.",
+   "impactScore": 82,
+   "locationName": "잠무 카슈미르",
+   "lat": 34.6333,
+   "lng": 74.8333,
+   "parties": [
+    {
+     "code": "IN",
+     "name": "인도",
+     "flag": "🇮🇳",
+     "lat": 34.6333,
+     "lng": 74.8333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+    },
+    {
+     "name": "DW",
+     "type": "Press",
+     "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-6a88301f",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "수단 게다레프 호텔 공습으로 알자지라 기자 등 사망",
+   "brief": "게다레프 호텔 공습",
+   "place": "게다레프",
+   "summary": "수단 게다레프의 한 호텔이 공습을 받아 알자지라 카메라맨을 포함한 민간인 3명이 사망했습니다.",
+   "details": "수단 게다레프의 한 호텔에 대한 공습으로 알자지라 카메라맨을 포함해 3명의 민간인이 사망했습니다.",
+   "originalText": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
+   "impactScore": 72,
+   "locationName": "게다레프",
+   "lat": 14.0333,
+   "lng": 35.3833,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 14.0333,
+     "lng": 35.3833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Sudan Tribune",
+     "type": "Press",
+     "url": "https://sudantribune.com/article/322974"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-485938a0",
    "date": "2026-12-31",
    "time": "",
    "category": "crisis",
@@ -25,12 +126,12 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "TR",
    "title": "튀르키예 에르주룸주 버스 추락으로 23명 사망",
-   "brief": "버스 추락 사고",
+   "brief": "튀르키예 버스 추락 사고",
    "place": "에르주룸",
-   "summary": "튀르키예 에르주룸주에서 관광버스가 절벽 아래로 추락해 23명이 숨지고 25명이 다쳤다.",
-   "details": "튀르키예 에르주룸주의 에르주룸에서 관광버스가 충돌 후 절벽 아래로 추락하여 23명이 사망하고 25명이 부상당했다.",
-   "originalText": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
-   "impactScore": 82,
+   "summary": "튀르키예 에르주룸주에서 관광버스가 절벽으로 추락해 23명이 숨지고 25명이 다쳤다.",
+   "details": "튀르키예 에르주룸주의 에르주룸에서 관광버스가 추락하여 절벽 아래로 떨어지면서 23명이 사망하고 25명이 부상을 입었다.",
+   "originalText": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+   "impactScore": 68,
    "locationName": "에르주룸",
    "lat": 39.9086,
    "lng": 41.2769,
@@ -51,9 +152,67 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
     },
     {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+    },
+    {
      "name": "TRT Haber",
      "type": "Press",
      "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-6367f3a5",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 은행, 파드마 은행 청산 발표",
+   "brief": "파드마 은행 청산",
+   "place": "방글라데시",
+   "summary": "방글라데시 은행이 대출의 약 89%가 부실화된 파드마 은행의 청산을 발표했습니다.",
+   "details": "방글라데시 은행은 대출의 약 89%가 부실화된 파드마 은행의 청산을 발표했으며, 이는 이 국가에서 상업은행으로는 최초의 폐쇄 조치입니다.",
+   "originalText": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
+   "impactScore": 58,
+   "locationName": "방글라데시",
+   "lat": 23.7266,
+   "lng": 90.4232,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7266,
+     "lng": 90.4232
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "The Daily Star",
+     "type": "Press",
+     "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+    },
+    {
+     "name": "bdnews24",
+     "type": "Press",
+     "url": "https://bdnews24.com/business/aty6841w1s"
     }
    ],
    "tags": [],
@@ -520,54 +679,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261230-b615f076",
-   "date": "2026-12-30",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 패서디나 로즈 퍼레이드 사상 첫 연기",
-   "brief": "로즈 퍼레이드 연기",
-   "place": "패서디나",
-   "summary": "미국 캘리포니아주 패서디나의 로즈 퍼레이드가 악천후로 인해 역사상 처음으로 연기되었습니다.",
-   "details": "미국 캘리포니아주 패서디나에서 열리는 로즈 퍼레이드가 악천후로 인해 역사상 처음으로 연기되었습니다.",
-   "originalText": "The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
-   "impactScore": 45,
-   "locationName": "패서디나",
-   "lat": 34.1475,
-   "lng": -118.1439,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 34.1475,
-     "lng": -118.1439
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261230-c6607a7f",
    "date": "2026-12-30",
    "time": "",
@@ -729,6 +840,86 @@ window.LIVE_NEWS = {
      "name": "Euronews",
      "type": "Press",
      "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-7ee6db44",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇵🇦",
+    "🇧🇷",
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "PA",
+    "BR",
+    "CO"
+   ],
+   "primaryCountry": "PA",
+   "title": "파나마 법원, 마르티넬리 전 대통령에 징역 10년 선고",
+   "brief": "마르티넬리 징역 10년",
+   "place": "파나마",
+   "summary": "파나마 법원이 브라질 건설사 관련 돈세탁 혐의로 리카르도 마르티넬리 전 대통령에게 징역 10년을 선고했습니다.",
+   "details": "파나마 법원은 브라질 건설사 Odebrecht와 연관된 돈세탁 혐의로 리카르도 마르티넬리 전 대통령에게 궐석재판으로 징역 10년형을 선고하고 1100만 미국 달러의 벌금을 부과했습니다. 마르티넬리는 비호권 아래 콜롬비아에 거주하고 있습니다.",
+   "originalText": "A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company Odebrecht. Martinelli resides in Colombia under political asylum.",
+   "impactScore": 45,
+   "locationName": "파나마",
+   "lat": 8.4161,
+   "lng": -80.1042,
+   "parties": [
+    {
+     "code": "PA",
+     "name": "파나마",
+     "flag": "🇵🇦",
+     "lat": 8.4161,
+     "lng": -80.1042
+    },
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -14.2619,
+     "lng": -54.3586
+    },
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 4.0696,
+     "lng": -72.9336
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261230-7ee6db44",
+     "startLat": -14.2619,
+     "startLng": -54.3586,
+     "endLat": 8.4161,
+     "endLng": -80.1042,
+     "sourceName": "브라질",
+     "targetName": "파나마",
+     "sourceFlag": "🇧🇷",
+     "targetFlag": "🇵🇦",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
     }
    ],
    "tags": [],
