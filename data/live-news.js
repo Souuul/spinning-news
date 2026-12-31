@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-30T23:44:12+00:00",
+ "updatedAt": "2026-12-31T06:43:37+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,54 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20261231-6ccd9d8e",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "TR"
+   ],
+   "primaryCountry": "TR",
+   "title": "튀르키예 에르주룸주 버스 추락으로 23명 사망",
+   "brief": "버스 추락 사고",
+   "place": "에르주룸",
+   "summary": "튀르키예 에르주룸주에서 관광버스가 절벽 아래로 추락해 23명이 숨지고 25명이 다쳤다.",
+   "details": "튀르키예 에르주룸주의 에르주룸에서 관광버스가 충돌 후 절벽 아래로 추락하여 23명이 사망하고 25명이 부상당했다.",
+   "originalText": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
+   "impactScore": 82,
+   "locationName": "에르주룸",
+   "lat": 39.9086,
+   "lng": 41.2769,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 39.9086,
+     "lng": 41.2769
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "TRT Haber",
+     "type": "Press",
+     "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261230-f8dbc149",
    "date": "2026-12-30",
@@ -26,11 +74,11 @@ window.LIVE_NEWS = {
     "SA"
    ],
    "primaryCountry": "YE",
-   "title": "사우디 주도 연합군, 후티의 드론 및 미사일 요격",
-   "brief": "후티 드론·미사일 요격",
+   "title": "사우디 주도 연합군, 후티 드론 및 미사일 요격",
+   "brief": "드론 및 미사일 요격",
    "place": "사우디아라비아",
    "summary": "사우디아라비아 주도 연합군이 사우디아라비아를 향해 발사된 후티의 드론 2대와 순항 미사일 2대를 요격했습니다.",
-   "details": "사우디아라비아 주도 연합군의 예멘 개입에 따라, 사우디아라비아를 향해 후티가 발사한 드론 2대와 순항 미사일 2대를 사우디아라비아 주도 연합군이 요격했습니다.",
+   "details": "사우디아라비아 주도 연합군의 예멘 개입에 따라 사우디아라비아를 향해 후티가 발사한 2대의 드론과 2대의 순항 미사일을 사우디아라비아 주도 연합군이 요격했습니다.",
    "originalText": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
    "impactScore": 72,
    "locationName": "사우디아라비아",
@@ -74,11 +122,6 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
     },
     {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
-    },
-    {
      "name": "Middle East Monitor",
      "type": "Press",
      "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
@@ -100,11 +143,11 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "예멘 타이즈, 후티 탄도 미사일 공격에 민간인 사상",
+   "title": "예멘 타이즈서 후티 탄도 미사일로 사상자 발생",
    "brief": "타이즈 미사일 공격",
    "place": "타이즈",
-   "summary": "예멘 타이즈에서 후티가 발사한 탄도 미사일로 인해 다수의 민간인이 사상당했다.",
-   "details": "예멘의 타이즈에서 후티가 발사한 탄도 미사일에 의해 여러 명의 민간인이 사망하거나 부상을 입었다.",
+   "summary": "예멘 타이즈에서 후티가 발사한 탄도 미사일로 인해 다수의 민간인이 사상당했습니다.",
+   "details": "후티가 발사한 탄도 미사일에 의해 예멘 타이즈에서 여러 명의 민간인이 사망하거나 부상을 입었습니다.",
    "originalText": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
    "impactScore": 72,
    "locationName": "타이즈",
@@ -127,7 +170,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
     },
     {
-     "name": "AFP via Arab News",
+     "name": "Arab News",
      "type": "Press",
      "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
     }
@@ -136,7 +179,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261230-a93f39a4",
+   "id": "wiki-20261230-ce85a3c3",
    "date": "2026-12-30",
    "time": "",
    "category": "conflict",
@@ -148,12 +191,12 @@ window.LIVE_NEWS = {
     "RU"
    ],
    "primaryCountry": "RU",
-   "title": "러시아 쿠르스크주 리고프 공격으로 사상자 발생",
-   "brief": "리고프 공격 사상자 발생",
+   "title": "러시아 리고프 우크라이나 공습으로 사상자 발생",
+   "brief": "리고프 공습",
    "place": "리고프",
-   "summary": "러시아 쿠르스크주의 리고프에서 우크라이나의 공격으로 최소 10명이 사망하고 25명 이상이 부상당했다.",
-   "details": "쿠르스크주 주지사 알렉산드르 힌시테인은 러시아 리고프에서 발생한 우크라이나군의 공격으로 적어도 10명이 사망하고 25명 넘게 부상했다고 보고했다.",
-   "originalText": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+   "summary": "쿠르스크주 리고프에서 우크라이나군의 공습으로 최소 18명이 사망하고 40명 이상이 부상당했다.",
+   "details": "쿠르스크주 주지사 알렉산드르 힌시테인은 러시아 리고프에서 발생한 우크라이나군의 공습으로 최소 18명이 사망하고 40명 이상이 부상당했다고 보고했다.",
+   "originalText": "Kursk Oblast governor Alexander Khinshtein reports at least 18 deaths and over 40 injuries from a Ukrainian strike in Lgov, Russia.",
    "impactScore": 72,
    "locationName": "리고프",
    "lat": 51.75,
@@ -175,9 +218,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
     },
     {
-     "name": "CNN",
+     "name": "The Kyiv Independent",
      "type": "Press",
-     "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+     "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
     }
    ],
    "tags": [],
@@ -280,77 +323,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261230-7c9cdc84",
-   "date": "2026-12-30",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇸",
-    "🇨🇺"
-   ],
-   "countryCodes": [
-    "US",
-    "CU"
-   ],
-   "primaryCountry": "US",
-   "title": "트럼프, 쿠바 아바나 해군 조선소 공습 통보",
-   "brief": "쿠바 공습 통보",
-   "place": "아바나",
-   "summary": "도널드 트럼프 미국 대통령이 아바나 해군 조선소 공습을 미국 의회에 공식 통보했습니다.",
-   "details": "도널드 트럼프 미국 정부는 아바나의 해군 조선소에 대한 공습이 \"국내외 미국인과 미국의 이익을 보호하고 미국의 국가 안보를 증진하려는 나의 책임과 일치한다\"고 밝히며, 쿠바에서의 군사 행동을 미국 의회에 공식적으로 통보했습니다.",
-   "originalText": "Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
-   "impactScore": 72,
-   "locationName": "아바나",
-   "lat": 38.8897,
-   "lng": -77.0089,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8897,
-     "lng": -77.0089
-    },
-    {
-     "code": "CU",
-     "name": "쿠바",
-     "flag": "🇨🇺",
-     "lat": 21.522,
-     "lng": -79.5765
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261230-7c9cdc84",
-     "startLat": 21.522,
-     "startLng": -79.5765,
-     "endLat": 38.8897,
-     "endLng": -77.0089,
-     "sourceName": "쿠바",
-     "targetName": "미국",
-     "sourceFlag": "🇨🇺",
-     "targetFlag": "🇺🇸",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261230-e6f8c2bf",
    "date": "2026-12-30",
    "time": "",
@@ -393,6 +365,54 @@ window.LIVE_NEWS = {
      "name": "Dawn",
      "type": "Press",
      "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-d223fcf9",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇪🇨"
+   ],
+   "countryCodes": [
+    "EC"
+   ],
+   "primaryCountry": "EC",
+   "title": "에콰도르 공군기 활주로 이탈 추락",
+   "brief": "에콰도르 공군기 추락",
+   "place": "에콰도르",
+   "summary": "에콰도르 공군 비치크래프트 슈퍼 킹 에어기가 활주로를 이탈해 건물과 충돌하여 2명이 사망하고 3명이 부상했습니다.",
+   "details": "에콰도르 공군 소속 비치크래프트 슈퍼 킹 에어기가 활주로를 이탈해 건물로 추락하면서 최소 2명이 숨지고 3명이 다쳤습니다.",
+   "originalText": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air overshoots the runway and crashes into a building.",
+   "impactScore": 68,
+   "locationName": "에콰도르",
+   "lat": -1.7891,
+   "lng": -78.1007,
+   "parties": [
+    {
+     "code": "EC",
+     "name": "에콰도르",
+     "flag": "🇪🇨",
+     "lat": -1.7891,
+     "lng": -78.1007
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Gulf News",
+     "type": "Press",
+     "url": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129"
     }
    ],
    "tags": [],
@@ -494,6 +514,54 @@ window.LIVE_NEWS = {
      "name": "Bloomberg News",
      "type": "Press",
      "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-b615f076",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "미국 패서디나 로즈 퍼레이드 사상 첫 연기",
+   "brief": "로즈 퍼레이드 연기",
+   "place": "패서디나",
+   "summary": "미국 캘리포니아주 패서디나의 로즈 퍼레이드가 악천후로 인해 역사상 처음으로 연기되었습니다.",
+   "details": "미국 캘리포니아주 패서디나에서 열리는 로즈 퍼레이드가 악천후로 인해 역사상 처음으로 연기되었습니다.",
+   "originalText": "The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
+   "impactScore": 45,
+   "locationName": "패서디나",
+   "lat": 34.1475,
+   "lng": -118.1439,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 34.1475,
+     "lng": -118.1439
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
     }
    ],
    "tags": [],
@@ -631,11 +699,11 @@ window.LIVE_NEWS = {
     "DE"
    ],
    "primaryCountry": "DE",
-   "title": "독일 레버쿠젠 건물붕괴, 사망자 8명으로 최종 집계",
-   "brief": "레버쿠젠 건물붕괴 사망 8명",
+   "title": "독일 레버쿠젠 건물붕괴 사망자 8명으로 증가",
+   "brief": "레버쿠젠 건물붕괴",
    "place": "레버쿠젠",
-   "summary": "독일 레버쿠젠에서 붕괴된 건물 잔해 아래에서 실종자들의 시신이 발견되어 최종 사망자는 8명이 되었습니다.",
-   "details": "독일 노르트라인베스트팔렌주 레버쿠젠에서 이틀 전 발생한 4층 건물 붕괴 사고 이후 실종자로 신고된 마지막 사람들의 시신이 잔해 아래에서 발견되어 최종 사망자 수는 8명으로 늘어났습니다. 한 주민이 붕괴 전 폭발을 일으킨 용의자로 의심받고 있습니다.",
+   "summary": "독일 레버쿠젠에서 붕괴된 건물 잔해에서 실종자 시신이 발견되어 사망자는 총 8명이 되었습니다.",
+   "details": "이틀 전 독일 노르트라인베스트팔렌주 레버쿠젠에서 발생한 4층 건물 붕괴 사고의 실종자 시신이 잔해 아래에서 발견되면서 최종 사망자 수는 8명으로 늘어났다. 한 주민이 붕괴 전 폭발을 일으킨 용의자로 의심받고 있다.",
    "originalText": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
    "impactScore": 45,
    "locationName": "레버쿠젠",
@@ -661,6 +729,54 @@ window.LIVE_NEWS = {
      "name": "Euronews",
      "type": "Press",
      "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-9e2edac0",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇳🇬"
+   ],
+   "countryCodes": [
+    "NG"
+   ],
+   "primaryCountry": "NG",
+   "title": "라고스 콘서트 소요 사태로 3명 사망",
+   "brief": "라고스 콘서트 소요",
+   "place": "라고스",
+   "summary": "나이지리아 라고스의 Seyi Vibez 콘서트에서 소요 사태가 발생해 3명이 숨지고 5명이 부상당했습니다.",
+   "details": "나이지리아 라고스의 Seyi Vibez 콘서트에서 발생한 소요 사태로 3명이 사망하고 5명이 부상당했습니다. 경찰은 이 가수 체포를 위해 수색에 나섰습니다.",
+   "originalText": "Three people are killed and five others are injured during unrest at a Seyi Vibez concert in Lagos, Nigeria. Police have launched a manhunt for the singer.",
+   "impactScore": 45,
+   "locationName": "라고스",
+   "lat": 6.4561,
+   "lng": 3.3936,
+   "parties": [
+    {
+     "code": "NG",
+     "name": "나이지리아",
+     "flag": "🇳🇬",
+     "lat": 6.4561,
+     "lng": 3.3936
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "The Punch",
+     "type": "Press",
+     "url": "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/"
     }
    ],
    "tags": [],
@@ -1325,7 +1441,7 @@ window.LIVE_NEWS = {
      "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
     },
     {
-     "name": "Al Jazerra",
+     "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
     }
@@ -6130,873 +6246,6 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-a042b46d",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 킨샤사 홍수로 115명 사망",
-   "brief": "킨샤사 홍수 사망",
-   "place": "킨샤사",
-   "summary": "콩고민주공화국 킨샤사에서 발생한 홍수로 115명이 사망하고 12명이 실종되었습니다.",
-   "details": "콩고민주공화국 킨샤사 전역에서 최근 발생한 대규모 홍수로 인한 사망자 수가 115명으로 늘어났으며 12명이 실종되었습니다.",
-   "originalText": "The toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115 people killed and 12 others are missing.",
-   "impactScore": 90,
-   "locationName": "킨샤사",
-   "lat": -4.3219,
-   "lng": 15.3119,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -4.3219,
-     "lng": 15.3119
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Xinhua",
-     "type": "Press",
-     "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-c3b20ca4",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇴🇲"
-   ],
-   "countryCodes": [
-    "OM"
-   ],
-   "primaryCountry": "OM",
-   "title": "이란 해군, 호르무즈 해협서 미 해군 무인정 파괴",
-   "brief": "미 해군 무인정 파괴",
-   "place": "호르무즈 해협",
-   "summary": "이슬람 혁명 수비대 해군은 호르무즈 해협에서 미국 해군의 무인 수상함을 파괴했다고 밝혔다.",
-   "details": "이슬람 혁명 수비대 해군은 호르무즈 해협에서 미국 해군의 자율형 무인 수상함을 파괴했다고 밝혔다.",
-   "originalText": "The Islamic Revolutionary Guard Corps Navy says it destroyed a United States Navy autonomous unmanned surface vessel in the Strait of Hormuz.",
-   "impactScore": 72,
-   "locationName": "호르무즈 해협",
-   "lat": 26.6,
-   "lng": 56.5,
-   "parties": [
-    {
-     "code": "OM",
-     "name": "오만",
-     "flag": "🇴🇲",
-     "lat": 26.6,
-     "lng": 56.5
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Asharq al-Awsat",
-     "type": "Press",
-     "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-0cc117e2",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇶"
-   ],
-   "countryCodes": [
-    "IQ"
-   ],
-   "primaryCountry": "IQ",
-   "title": "이라크 주르프알사카르 공습으로 5명 사망",
-   "brief": "이라크 공습 사망",
-   "place": "주르프알사카르",
-   "summary": "이라크 주르프알사카르에서 카타이브 헤즈볼라 대원을 겨냥한 공습으로 5명이 사망했습니다.",
-   "details": "이라크 주르프알사카르에서 카타이브 헤즈볼라 무장 세력을 겨냥한 두 대의 차량에 대한 공습으로 5명이 사망했습니다.",
-   "originalText": "Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq.",
-   "impactScore": 72,
-   "locationName": "주르프알사카르",
-   "lat": 32.8667,
-   "lng": 44.2139,
-   "parties": [
-    {
-     "code": "IQ",
-     "name": "이라크",
-     "flag": "🇮🇶",
-     "lat": 32.8667,
-     "lng": 44.2139
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-c55cb409",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "후티, 타이즈 진격 시도… 교전으로 117명 사망",
-   "brief": "타이즈 공방전",
-   "place": "타이즈",
-   "summary": "후티가 타이즈 진격을 시도하여 예멘 정부군과 후티 대원 등 최소 117명이 사망했습니다.",
-   "details": "후티가 타이즈 인근 최고점을 점령한 뒤 타이즈를 습격하려 시도하면서, 예멘의 국제적으로 승인된 정부군 최소 25명과 후티 대원 92명이 사망했습니다. 후티 대원 사망자의 대부분은 사우디아라비아 주도 연합군의 공습으로 발생했습니다.",
-   "originalText": "The Houthis attempt to storm Taiz after capturing the highest point near the city, resulting in the deaths of at least 25 troops of Yemen's internationally-recognized government and 92 Houthi fighters, the latter mostly from Saudi-led coalition airstrikes.",
-   "impactScore": 72,
-   "locationName": "타이즈",
-   "lat": 15.793,
-   "lng": 47.8567,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "The Times of Israel",
-     "type": "Press",
-     "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-cb0d7ace",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "PK"
-   ],
-   "primaryCountry": "PK",
-   "title": "파키스탄 장례식 자살폭탄 테러로 27명 사망",
-   "brief": "파키스탄 장례식 테러",
-   "place": "카이베르파크툰크와주",
-   "summary": "파키스탄 카이베르파크툰크와주 캄바르 헬의 장례식장에서 자살폭탄 테러가 발생해 27명이 숨지고 여러 명이 다쳤다.",
-   "details": "파키스탄 카이베르파크툰크와주 캄바르 헬의 한 장례식장에서 신원 미상의 자살폭탄 테러범이 자폭하여 27명이 사망하고 여러 명이 부상을 입었다.",
-   "originalText": "An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.",
-   "impactScore": 72,
-   "locationName": "카이베르파크툰크와주",
-   "lat": 34,
-   "lng": 71.32,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 34,
-     "lng": 71.32
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-f288c30b",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 바르구나 충돌로 100여 명 부상",
-   "brief": "바르구나 충돌",
-   "place": "바르구나",
-   "summary": "방글라데시 바르구나에서 정당 지지자와 경찰 간 충돌로 경찰관 17명을 포함해 100여 명이 부상당했습니다.",
-   "details": "방글라데시 바르구나에서 아와미 연맹과 방글라데시 민족주의당 지지자들, 그리고 경찰 간의 충돌 중에 적어도 17명의 경찰관을 포함하여 100명이 넘는 사람이 부상당했습니다. 이 과정에서 100개 이상의 사제 폭탄이 폭발하고 지역 방글라데시 민족주의당 사무실이 방화로 불탔습니다.",
-   "originalText": "Over 100 people, including at least 17 police officers, are injured during clashes between Awami League and Bangladesh Nationalist Party supporters, and police in Barguna, Bangladesh, during which over 100 crude bombs are detonated and a district BNP office is set on fire.",
-   "impactScore": 72,
-   "locationName": "바르구나",
-   "lat": 22.15,
-   "lng": 90.1267,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 22.15,
-     "lng": 90.1267
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "New Age",
-     "type": "Press",
-     "url": "https://www.newagebd.net/post/law-order/328395/17-cops-among-over-100-hurt-as-al-police-bnp-clash-in-barguna"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-clash-bnp-police-barguna-bnp-office-set-fire-4368631"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-f1dfb1fd",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇾"
-   ],
-   "countryCodes": [
-    "SY"
-   ],
-   "primaryCountry": "SY",
-   "title": "다마스쿠스 메제 차량 폭탄 테러로 3명 사망",
-   "brief": "메제 차량 폭탄 테러",
-   "place": "다마스쿠스",
-   "summary": "시리아 다마스쿠스의 메제에서 차량 폭탄 테러가 발생해 3명이 숨지고 7명이 부상했습니다.",
-   "details": "시리아 다마스쿠스의 메제에서 발생한 차량 폭탄 테러로 인해 3명이 사망하고 다른 7명이 부상당했습니다.",
-   "originalText": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
-   "impactScore": 72,
-   "locationName": "다마스쿠스",
-   "lat": 33.5031,
-   "lng": 36.2583,
-   "parties": [
-    {
-     "code": "SY",
-     "name": "시리아",
-     "flag": "🇸🇾",
-     "lat": 33.5031,
-     "lng": 36.2583
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-90573b26",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇳🇪",
-    "🇹🇩"
-   ],
-   "countryCodes": [
-    "NE",
-    "TD"
-   ],
-   "primaryCountry": "NE",
-   "title": "차드호서 보코 하람 공격으로 차드군 56명 사망",
-   "brief": "보코 하람 공격",
-   "place": "차드호",
-   "summary": "차드호 지역에서 보코 하람의 공격으로 차드 군인 56명이 사망하고 145명이 부상당했습니다.",
-   "details": "차드호 지역에서 보코 하람의 공격으로 최소 56명의 차드 군인이 사망하고 145명이 부상당했습니다. 군은 또한 교전 중 200명이 넘는 보코 하람 대원이 사망하고 79명이 부상당했다고 밝혔습니다.",
-   "originalText": "At least 56 Chadian soldiers are killed and 145 others are injured in an attack by Boko Haram in the Lake Chad region. The military also reports that more than 200 Boko Haram fighters died and 79 others sustained injuries during the fighting.",
-   "impactScore": 72,
-   "locationName": "차드호",
-   "lat": 13.099,
-   "lng": 14.533,
-   "parties": [
-    {
-     "code": "NE",
-     "name": "니제르",
-     "flag": "🇳🇪",
-     "lat": 13.099,
-     "lng": 14.533
-    },
-    {
-     "code": "TD",
-     "name": "차드",
-     "flag": "🇹🇩",
-     "lat": 15.4158,
-     "lng": 18.7136
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261224-90573b26",
-     "startLat": 15.4158,
-     "startLng": 18.7136,
-     "endLat": 13.099,
-     "endLng": 14.533,
-     "sourceName": "차드",
-     "targetName": "니제르",
-     "sourceFlag": "🇹🇩",
-     "targetFlag": "🇳🇪",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "AFP via The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-8b834352",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇪"
-   ],
-   "countryCodes": [
-    "PE"
-   ],
-   "primaryCountry": "PE",
-   "title": "페루 푸노주 산사태 사망자 64명으로 증가",
-   "brief": "페루 산사태 사망",
-   "place": "페루",
-   "summary": "페루 푸노주 산사태 발생 이틀 만에 사망자가 64명으로 늘어났다.",
-   "details": "페루 푸노주 산사태 발생 이틀 만에 사망자가 64명으로 증가했다.",
-   "originalText": "The death toll from a landslide two days ago in San Gaban District, Puno, Peru, increases to 64 people.",
-   "impactScore": 68,
-   "locationName": "페루",
-   "lat": -13.4333,
-   "lng": -70.3894,
-   "parties": [
-    {
-     "code": "PE",
-     "name": "페루",
-     "flag": "🇵🇪",
-     "lat": -13.4333,
-     "lng": -70.3894
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-33ea82a3",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇱🇾"
-   ],
-   "countryCodes": [
-    "LY"
-   ],
-   "primaryCountry": "LY",
-   "title": "리비아, 트리폴리 공항 상업 항공 재개",
-   "brief": "트리폴리 공항 재개",
-   "place": "트리폴리 국제공항",
-   "summary": "리비아가 내전으로 파괴되었던 트리폴리 국제공항의 상업 항공을 12년 만에 재개했습니다.",
-   "details": "리비아가 국가의 내전 중 전투로 시설이 심각하게 파괴된 지 12년 만에 트리폴리 국제공항을 상업 항공을 위해 재개장했습니다. 압둘 하미드 드베이베 총리는 또한 두 번째 공항 터미널 건설을 발표했습니다.",
-   "originalText": "Libya reopens Tripoli International Airport to commercial aviation 12 years after fighting during the country's civil war severely damaged the facility. Prime minister Abdul Hamid Dbeibeh also announces construction of a second airport terminal.",
-   "impactScore": 58,
-   "locationName": "트리폴리 국제공항",
-   "lat": 32.6636,
-   "lng": 13.1592,
-   "parties": [
-    {
-     "code": "LY",
-     "name": "리비아",
-     "flag": "🇱🇾",
-     "lat": 32.6636,
-     "lng": 13.1592
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "DW",
-     "type": "Press",
-     "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-d925d901",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇯🇵",
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "JP",
-    "CN"
-   ],
-   "primaryCountry": "JP",
-   "title": "중국 대사관 무단 침입 전직 군인 유죄",
-   "brief": "중국 대사관 침입 유죄",
-   "place": "도쿄도",
-   "summary": "일본 도쿄 지방재판소가 중국 대사관에 무단 침입해 외교관을 협박한 전직 군인에게 징역 1년 6개월에 집행유예 4년을 선고했다.",
-   "details": "일본의 도쿄 지방재판소는 도쿄에 있는 중국 대사관에 불법으로 침입해 외교관들을 위협한 전직 육군 장교에게 징역 18개월에 4년간 집행유예를 선고했다.",
-   "originalText": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
-   "impactScore": 45,
-   "locationName": "도쿄도",
-   "lat": 35.675,
-   "lng": 139.7531,
-   "parties": [
-    {
-     "code": "JP",
-     "name": "일본",
-     "flag": "🇯🇵",
-     "lat": 35.675,
-     "lng": 139.7531
-    },
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 36.8706,
-     "lng": 104.3508
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261224-d925d901",
-     "startLat": 36.8706,
-     "startLng": 104.3508,
-     "endLat": 35.675,
-     "endLng": 139.7531,
-     "sourceName": "중국",
-     "targetName": "일본",
-     "sourceFlag": "🇨🇳",
-     "targetFlag": "🇯🇵",
-     "label": "외교 갈등",
-     "relationType": "외교 갈등"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "AFP via RFI",
-     "type": "Press",
-     "url": "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-35ea29fb",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 치나쿠리 탄광 폭발 사고 관련 임원 2명 추가 체포",
-   "brief": "탄광 폭발 임원 체포",
-   "place": "서벵골주",
-   "summary": "인도 서벵골주 치나쿠리 탄광 폭발 사고와 관련해 경찰이 임원 2명을 추가로 체포했습니다.",
-   "details": "인도 경찰은 서벵골주 쿨티의 치나쿠리 탄광에서 42명 이상의 근로자를 숨지게 한 12월 13일 폭발 사고와 관련해 Innovative Mining Projects의 임원 2명을 체포했으며, 이로써 총 체포 인원은 10명이 되었습니다.",
-   "originalText": "Indian police arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri coal mine in Kulti, West Bengal, which killed at least 42 workers, bringing total arrests to ten.",
-   "impactScore": 45,
-   "locationName": "서벵골주",
-   "lat": 23.73,
-   "lng": 86.85,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 23.73,
-     "lng": 86.85
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "AFP via RNZ",
-     "type": "Press",
-     "url": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-db816c74",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇰🇷"
-   ],
-   "countryCodes": [
-    "KR"
-   ],
-   "primaryCountry": "KR",
-   "title": "서울고등법원, 한학자 총재 형량 28개월로 징역형 늘려",
-   "brief": "한학자 총재 징역형 증가",
-   "place": "서울고등법원",
-   "summary": "서울고등법원은 세계평화통일가정연합 한학자 총재의 뇌물, 횡령, 불법 정치자금 제공 관련 형량을 28개월로 늘렸습니다.",
-   "details": "한국의 서울고등법원은 윤석열 전 대통령 정부와 관련된 뇌물, 횡령죄, 불법 정치자금 제공 혐의로 세계평화통일가정연합 지도자 한학자의 징역형을 2년에서 28개월로 늘렸다.",
-   "originalText": "The Seoul High Court in South Korea increases Unification Church leader Hak Ja Han's prison sentence from two years to 28 months for bribery, embezzlement, and illegal political contributions involving former president Yoon Suk Yeol's administration.",
-   "impactScore": 45,
-   "locationName": "서울고등법원",
-   "lat": 36.5011,
-   "lng": 127.7929,
-   "parties": [
-    {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 36.5011,
-     "lng": 127.7929
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/asia-pacific/seoul-appeals-court-gives-2-years-4-months-jail-term-unification-church-leader-2026-12-24/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-94d5d023",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇿🇦"
-   ],
-   "countryCodes": [
-    "ZA"
-   ],
-   "primaryCountry": "ZA",
-   "title": "남아공 요하네스버그서 불법 광부 9명 피살",
-   "brief": "불법 광부 9명 피살",
-   "place": "요하네스버그",
-   "summary": "남아공 요하네스버그에서 불법 광부 9명이 총에 맞아 숨진 채 발견되었습니다.",
-   "details": "남아공의 요하네스버그에서 9명의 불법 광부가 총에 맞아 숨진 채 발견되었으며, 경찰과의 총격전이 있었다는 보고가 있습니다.",
-   "originalText": "Nine illegal miners are found shot and killed in Johannesburg, South Africa, with reports of a shootout with police.",
-   "impactScore": 45,
-   "locationName": "요하네스버그",
-   "lat": -26.2044,
-   "lng": 28.0456,
-   "parties": [
-    {
-     "code": "ZA",
-     "name": "남아공",
-     "flag": "🇿🇦",
-     "lat": -26.2044,
-     "lng": 28.0456
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-4c9aa030",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇳🇱"
-   ],
-   "countryCodes": [
-    "NL"
-   ],
-   "primaryCountry": "NL",
-   "title": "네덜란드 법원, 메타 스마트안경 판매 금지",
-   "brief": "메타 스마트안경 판매 금지",
-   "place": "암스테르담",
-   "summary": "네덜란드 암스테르담 지방법원은 프라이버시 우려로 메타 스마트안경 판매와 AI 모델 학습용 녹음 사용을 금지했습니다.",
-   "details": "네덜란드 암스테르담의 지방법원은 프라이버시 우려를 이유로 네덜란드 내에서 메타 스마트안경의 판매를 금지하고, 인공지능 모델 학습에 네덜란드 거주자의 녹음 파일을 사용하는 것을 금지했습니다.",
-   "originalText": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence models.",
-   "impactScore": 45,
-   "locationName": "암스테르담",
-   "lat": 52.3728,
-   "lng": 4.8936,
-   "parties": [
-    {
-     "code": "NL",
-     "name": "네덜란드",
-     "flag": "🇳🇱",
-     "lat": 52.3728,
-     "lng": 4.8936
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "CNN",
-     "type": "Press",
-     "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-83e29405",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇨🇳"
-   ],
-   "countryCodes": [
-    "CN"
-   ],
-   "primaryCountry": "CN",
-   "title": "홍콩 종심법원, 민주주의 인사 11명 상고 허가",
-   "brief": "민주 인사 상고 허가",
-   "place": "홍콩",
-   "summary": "홍콩 종심법원이 2020년 비공식 경선 관련 2024년 유죄 판결에 대해 11명의 상고를 허가했다.",
-   "details": "홍콩 종심법원은 2020년 비공식 예비선거 연루와 관련해 2024년 국가정권전복 공모 혐의로 유죄 판결을 받은 11명의 친민주주의 활동가들에게 상고를 허가했다.",
-   "originalText": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an unofficial primary election in 2020.",
-   "impactScore": 45,
-   "locationName": "홍콩",
-   "lat": 22.3,
-   "lng": 114.2,
-   "parties": [
-    {
-     "code": "CN",
-     "name": "중국",
-     "flag": "🇨🇳",
-     "lat": 22.3,
-     "lng": 114.2
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261224-f6d8c286",
-   "date": "2026-12-24",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇲🇾"
-   ],
-   "countryCodes": [
-    "MY"
-   ],
-   "primaryCountry": "MY",
-   "title": "싱가포르 NHG 헬스 고객 110만 명 개인정보 유출",
-   "brief": "개인정보 유출",
-   "place": "싱가포르",
-   "summary": "싱가포르에서 110만 명의 NHG 헬스 고객 개인정보가 무단으로 접속되어 유출되었습니다.",
-   "details": "싱가포르에서 NHG 헬스의 110만 명 고객 개인정보가 주민등록번호를 포함하여 무단으로 접속되었습니다.",
-   "originalText": "In Singapore, the personal data of 1.1 million NHG Health customers is accessed without authorisation, including their National Registration Identity Card numbers.",
-   "impactScore": 45,
-   "locationName": "싱가포르",
-   "lat": 1.2833,
-   "lng": 103.8333,
-   "parties": [
-    {
-     "code": "MY",
-     "name": "말레이시아",
-     "flag": "🇲🇾",
-     "lat": 1.2833,
-     "lng": 103.8333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_24"
-    },
-    {
-     "name": "CNA",
-     "type": "Press",
-     "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
     }
    ],
    "tags": [],
