@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-31T15:24:49+00:00",
+ "updatedAt": "2026-12-31T21:55:48+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,7 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20261231-7200cd54",
+   "id": "wiki-20261231-4c1959a0",
    "date": "2026-12-31",
    "time": "",
    "category": "crisis",
@@ -25,11 +25,11 @@ window.LIVE_NEWS = {
    ],
    "primaryCountry": "IN",
    "title": "인도 잠무 카슈미르 눈사태로 65명 이상 사망",
-   "brief": "인도 눈사태 사망",
+   "brief": "잠무 카슈미르 눈사태",
    "place": "잠무 카슈미르",
-   "summary": "인도 잠무 카슈미르의 구레스에서 발생한 눈사태로 최소 65명이 숨지고 수십 명이 실종되었습니다.",
-   "details": "인도 잠무 카슈미르의 Gurez에서 어제 발생한 눈사태로 인해 최소 65명이 사망하고 수십 명이 실종되었습니다.",
-   "originalText": "At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India.",
+   "summary": "인도 잠무 카슈미르의 구레스에서 발생한 눈사태로 적어도 65명이 숨지고 수십 명이 실종되었습니다.",
+   "details": "인도 잠무 카슈미르의 Gurez에서 지난 며칠 동안 눈사태가 발생하여 적어도 65명이 사망하고 수십 명이 실종된 것으로 보고되었습니다.",
+   "originalText": "At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India.",
    "impactScore": 82,
    "locationName": "잠무 카슈미르",
    "lat": 34.6333,
@@ -59,6 +59,77 @@ window.LIVE_NEWS = {
      "name": "DW",
      "type": "Press",
      "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-f7ffe40f",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇦",
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "SA",
+    "YE"
+   ],
+   "primaryCountry": "SA",
+   "title": "후티 반군, 남부 홍해에 기뢰 부설",
+   "brief": "홍해 기뢰 부설",
+   "place": "홍해",
+   "summary": "사우디 주도 연합군과 예멘 정부는 후티가 남부 홍해에 기뢰를 부설하기 시작했다고 밝혔다.",
+   "details": "사우디아라비아 주도 연합군과 예멘의 국제적으로 승인된 정부는 후티가 남부 홍해에 기뢰를 부설하기 시작했다고 발표했다. 연합군 해군은 국제 해상 항로를 따라 기뢰 26개를 해체했으며, 예멘 해군은 미디 지구에서 해안으로 밀려온 기뢰 4개를 발견했다.",
+   "originalText": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea. The coalition's naval forces disarmed 26 mines along international shipping routes, and the Yemeni Navy found four mines washed ashore in the Midi district.",
+   "impactScore": 72,
+   "locationName": "홍해",
+   "lat": 22,
+   "lng": 38,
+   "parties": [
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 22,
+     "lng": 38
+    },
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261231-f7ffe40f",
+     "startLat": 15.793,
+     "startLng": 47.8567,
+     "endLat": 22,
+     "endLng": 38,
+     "sourceName": "예멘",
+     "targetName": "사우디아라비아",
+     "sourceFlag": "🇾🇪",
+     "targetFlag": "🇸🇦",
+     "label": "군사 대치",
+     "relationType": "군사 대치"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
     }
    ],
    "tags": [],
@@ -213,6 +284,59 @@ window.LIVE_NEWS = {
      "name": "bdnews24",
      "type": "Press",
      "url": "https://bdnews24.com/business/aty6841w1s"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-633f5215",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "우크라이나 병력 수단 파견 확인",
+   "brief": "우크라이나 병력 수단 파견",
+   "place": "수단",
+   "summary": "월스트리트 저널은 우크라이나가 엘파셰르 포위전에서 신속지원군을 돕기 위해 300명의 병력을 수단에 보냈다고 보도했다.",
+   "details": "월스트리트 저널의 보도에 따르면 우크라이나는 엘파셰르 포위전 동안 신속지원군을 지원하기 위해 300명의 병력을 수단에 파견했다.",
+   "originalText": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "impactScore": 72,
+   "locationName": "수단",
+   "lat": 15.1146,
+   "lng": 30.1734,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 15.1146,
+     "lng": 30.1734
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Wall Street Journal",
+     "type": "Press",
+     "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+    },
+    {
+     "name": "Middle East Eye",
+     "type": "Press",
+     "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
     }
    ],
    "tags": [],
@@ -476,6 +600,54 @@ window.LIVE_NEWS = {
      "name": "Xinhua",
      "type": "Press",
      "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-dde78d02",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "킨샤사 홍수 사망자 123명으로 증가",
+   "brief": "킨샤사 홍수 사망",
+   "place": "킨샤사",
+   "summary": "홍수로 인한 사망자가 123명으로 늘어났으며 8명이 여전히 실종 상태입니다.",
+   "details": "홍수로 인한 사망자가 123명으로 증가했으며, 8명은 여전히 실종 상태이다.",
+   "originalText": "The death toll from the floods rises to 123, with eight people still missing.",
+   "impactScore": 68,
+   "locationName": "킨샤사",
+   "lat": -4.0006,
+   "lng": 21.6782,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.0006,
+     "lng": 21.6782
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Radio Okapi <small>in French</small>",
+     "type": "Press",
+     "url": "https://www.radiookapi.net/2026/12/31/actualite/societe/inondations-kinshasa-le-bilan-salourdit-123-morts"
     }
    ],
    "tags": [],
