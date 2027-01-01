@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2027-01-01T11:21:05+00:00",
+ "updatedAt": "2027-01-01T19:58:51+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,150 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20270101-a0f883fc",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 공군, 타이즈주서 후티 상대로 5차례 공습 감행",
+   "brief": "예멘 공군, 후티 공습",
+   "place": "타이즈주",
+   "summary": "예멘 공군이 예멘 타이즈주에서 후티를 상대로 5차례의 공습을 감행했습니다.",
+   "details": "예멘 공군은 예멘의 타이즈주에서 후티를 상대로 5차례의 공습을 가했습니다.",
+   "originalText": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+   "impactScore": 72,
+   "locationName": "타이즈주",
+   "lat": 13.5667,
+   "lng": 44.0167,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 13.5667,
+     "lng": 44.0167
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/xmjeo3?update=5296343"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-dd02f618",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘군, 가자지구 공습으로 하마스 대원 등 5명 사살",
+   "brief": "가자지구 공습",
+   "place": "가자지구",
+   "summary": "이스라엘 방위군은 가자지구 공습으로 10월 7일 공격에 가담한 저격수를 포함해 하마스와 팔레스타인 이슬람 지하드 대원 5명을 살해했다고 밝혔다.",
+   "details": "이스라엘 방위군은 가자지구 공습을 통해 10월 7일 공격에 참여했던 하마스 저격수를 포함하여 하마스와 팔레스타인 이슬람 지하드 무장대원 5명을 살해했다고 밝혔습니다. 이번 공습은 2027년의 첫 공습으로 보도되었습니다.",
+   "originalText": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in strikes in the Gaza Strip, including a Hamas sniper who took part in the October 7 attacks. The strikes are reported to be the first of 2027.",
+   "impactScore": 72,
+   "locationName": "가자지구",
+   "lat": 31.45,
+   "lng": 34.4,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.45,
+     "lng": 34.4
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "type": "Press",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-1665dbfb",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아 군사기지 밖 트럭 폭발로 2명 사망",
+   "brief": "콜롬비아 트럭 폭발",
+   "place": "팜플로나",
+   "summary": "콜롬비아 팜플로나의 군사기지 밖에서 트럭이 폭발해 2명이 사망하고 10명이 부상했습니다. 당국은 이 공격의 배후로 국민해방군(ELN)을 지목했습니다.",
+   "details": "콜롬비아 팜플로나의 군사기지 밖에서 트럭이 폭발하여 2명이 사망하고 10명이 부상했습니다. 당국은 이번 공격의 배후로 국민해방군(ELN)을 지목했습니다.",
+   "originalText": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding ten more. Authorities blame the ELN for the attack.",
+   "impactScore": 72,
+   "locationName": "팜플로나",
+   "lat": 7.3781,
+   "lng": -72.6525,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 7.3781,
+     "lng": -72.6525
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "The Punch",
+     "type": "Press",
+     "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20270101-ccd2d51c",
    "date": "2027-01-01",
@@ -108,35 +252,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-990be12a",
+   "id": "wiki-20270101-ce20cc28",
    "date": "2027-01-01",
    "time": "",
-   "category": "other",
-   "type": "other",
+   "category": "trade",
+   "type": "trade",
    "flags": [
-    "🇬🇧"
+    "🇨🇳"
    ],
    "countryCodes": [
-    "GB"
+    "CN"
    ],
-   "primaryCountry": "GB",
-   "title": "영국 슬라우에서 칼부림 발생, 1명 사망",
-   "brief": "슬라우 칼부림 사건",
-   "place": "슬라우",
-   "summary": "영국 버크셔주 슬라우에서 칼부림 사건이 발생해 1명이 숨지고 2명이 부상했으며, 남성 2명이 체포되었습니다.",
-   "details": "영국 버크셔주 슬라우에서 발생한 칼부림 사건으로 1명이 숨지고 다른 2명이 부상했습니다. 이 사건과 관련하여 남성 2명이 체포되었습니다.",
-   "originalText": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection.",
-   "impactScore": 45,
-   "locationName": "슬라우",
-   "lat": 51.5084,
-   "lng": -0.5881,
+   "primaryCountry": "CN",
+   "title": "중국 광저우 법원, 헝다그룹 부동산 자회사 파산 선고",
+   "brief": "헝다그룹 자회사 파산",
+   "place": "광저우시",
+   "summary": "중국 광저우시의 법원이 채무 상환 불능을 이유로 헝다그룹의 주요 부동산 개발 자회사인 헝다부동산그룹에 파산을 선고했습니다.",
+   "details": "중국 광저우시에 위치한 중급인민법원은 헝다그룹의 주력 부동산 개발 자회사인 헝다부동산그룹이 채무를 상환할 수 없고 부채를 충당할 충분한 자산이 없다고 판단하여 파산을 선고했습니다.",
+   "originalText": "An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+   "impactScore": 58,
+   "locationName": "광저우시",
+   "lat": 23.13,
+   "lng": 113.26,
    "parties": [
     {
-     "code": "GB",
-     "name": "영국",
-     "flag": "🇬🇧",
-     "lat": 51.5084,
-     "lng": -0.5881
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 23.13,
+     "lng": 113.26
     }
    ],
    "arcs": [],
@@ -147,9 +291,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "The Independent",
+     "name": "AFP",
      "type": "Press",
-     "url": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html"
+     "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
     }
    ],
    "tags": [],
@@ -274,6 +418,54 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-8260be38",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈 모스크 후티 포격으로 사상자 발생",
+   "brief": "타이즈 모스크 포격",
+   "place": "타이즈",
+   "summary": "예멘 타이즈의 한 모스크가 후티의 포격을 받아 다수의 사상자가 발생했습니다.",
+   "details": "예멘 타이즈의 모스크에 대한 후티의 포격으로 여러 명이 사망하거나 부상을 입었습니다.",
+   "originalText": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 13.58,
+   "lng": 44.02,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 13.58,
+     "lng": 44.02
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Al Arabiya",
+     "type": "Press",
+     "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
     }
    ],
    "tags": [],
@@ -720,7 +912,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261231-5e95b04f",
+   "id": "wiki-20261231-d6d1011f",
    "date": "2026-12-31",
    "time": "",
    "category": "other",
@@ -734,12 +926,12 @@ window.LIVE_NEWS = {
     "US"
    ],
    "primaryCountry": "CU",
-   "title": "쿠바 당국, 야권 운동가 가택 연금 처우",
-   "brief": "쿠바 야권 운동가 가택 연금",
+   "title": "쿠바 당국, 야권 인사 마누엘 쿠에스타 모루아 가택 연금",
+   "brief": "야권 인사 가택 연금",
    "place": "아바나",
-   "summary": "쿠바 당국이 미국 공습 이후 구금 중이던 야권 운동가 마누엘 쿠에스타 모루아를 가택 연금으로 전환했습니다.",
-   "details": "쿠바 민주주의 전환 위원회에 따르면, 아바나에서 미국의 공습이 있은 후 쿠바 당국이 반란 교사 혐의로 구금되어 있던 야권 운동가 마누엘 쿠에스타 모루아를 가택 연금으로 이송하고 벌금을 부과했습니다.",
-   "originalText": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
+   "summary": "쿠바 당국이 아바나에서 미국 공습 이후 야권 활동가 마누엘 쿠에스타 모루아를 가택 연금으로 전환하고 벌금을 부과했습니다.",
+   "details": "쿠바 민주전환위원회에 따르면, 쿠바 당국은 아바나에서 발생한 미국의 공습 이후 선동 혐의를 적용해 야권 활동가 마누엘 쿠에스타 모루아를 구금 상태에서 가택 연금으로 전환하고 벌금을 부과했습니다.",
+   "originalText": "The Council for a Democratic Transition in Cuba reports that Cuban authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
    "impactScore": 45,
    "locationName": "아바나",
    "lat": 23.1367,
@@ -762,7 +954,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261231-5e95b04f",
+     "id": "arc-wiki-20261231-d6d1011f",
      "startLat": 37.2345,
      "startLng": -95.8259,
      "endLat": 23.1367,
@@ -771,8 +963,8 @@ window.LIVE_NEWS = {
      "targetName": "쿠바",
      "sourceFlag": "🇺🇸",
      "targetFlag": "🇨🇺",
-     "label": "미국 공습 여파",
-     "relationType": "미국 공습 여파"
+     "label": "미국 공습",
+     "relationType": "미국 공습"
     }
    ],
    "sources": [
@@ -1916,11 +2108,11 @@ window.LIVE_NEWS = {
     "KR"
    ],
    "primaryCountry": "OM",
-   "title": "이란, 한국 해군에 호르무즈 해협 작전 확대 경고",
+   "title": "이란, 한국 해군의 호르무즈 해협 작전 확대 경고",
    "brief": "이란의 한국 해군 경고",
    "place": "호르무즈 해협",
-   "summary": "이란이 한국 해군의 호르무즈 해협 작전 확대에 대해 경고했습니다. 미국의 압력 속 국회 승인에 따른 조치입니다.",
-   "details": "이란은 한국 해군이 호르무즈 해협에 인접하여 해군 작전을 확대하는 결과에 대해 책임을 지게 될 것이라고 경고했다. 이는 미국의 수개월 간에 걸친 압력 끝에 대한민국 국회가 해당 조치를 승인한 이후에 나왔다.",
+   "summary": "이란은 한국 해군이 호르무즈 해협 인근으로 작전을 확대할 경우 책임을 묻겠다고 경고했습니다.",
+   "details": "이란은 한국 해군이 미국의 압박 속에 대한민국 국회가 승인한 호르무즈 해협 근처로 해군 작전을 확대하는 결과에 대해 책임을 지게 될 것이라고 경고했습니다.",
    "originalText": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
    "impactScore": 72,
    "locationName": "호르무즈 해협",
@@ -1960,8 +2152,8 @@ window.LIVE_NEWS = {
      "targetName": "오만",
      "sourceFlag": "🇮🇷",
      "targetFlag": "🇴🇲",
-     "label": "양국 관계",
-     "relationType": "양국 관계"
+     "label": "외교 갈등",
+     "relationType": "외교 갈등"
     }
    ],
    "sources": [
@@ -2897,7 +3089,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261228-ee71df18",
+   "id": "wiki-20261228-0f391164",
    "date": "2026-12-28",
    "time": "",
    "category": "crisis",
@@ -2909,12 +3101,12 @@ window.LIVE_NEWS = {
     "NG"
    ],
    "primaryCountry": "NG",
-   "title": "나이지리아 트럭 사고로 41명 사망",
-   "brief": "나이지리아 트럭 사고",
+   "title": "나이지리아 나이저주 트럭 사고로 41명 사망",
+   "brief": "나이저주 트럭 사고",
    "place": "나이저주",
    "summary": "나이지리아 나이저주의 라파이-람바타 도로에서 트럭이 충돌해 최소 41명이 사망하고 70명 이상이 부상당했다.",
-   "details": "나이지리아 나이저주의 Lapai-Lambata 도로를 따라 트럭이 충돌한 후 최소 41명이 사망하고 70명 이상이 부상당했다.",
-   "originalText": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+   "details": "나이지리아 나이저주의 Lapai-Lambata 도로를 따라 트럭이 충돌한 사고로 최소 41명이 사망하고 70명 이상이 부상당했다.",
+   "originalText": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai-Lambata road in Niger State, Nigeria.",
    "impactScore": 82,
    "locationName": "나이저주",
    "lat": 10,
@@ -5954,54 +6146,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261226-29fb9422",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 에볼라 사망자 7천 명 초과",
-   "brief": "에볼라 사망자 7천 명",
-   "place": "콩고민주공화국",
-   "summary": "콩고민주공화국의 에볼라 사망자가 7,021명을 기록하며 7,000명을 넘어섰습니다.",
-   "details": "콩고민주공화국 보건부는 에볼라로 인한 사망자가 7,021명에 달해 7,000명을 넘어섰으며, 확진 사례는 13,946건이라고 보고했습니다.",
-   "originalText": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
-   "impactScore": 68,
-   "locationName": "콩고민주공화국",
-   "lat": -4.0006,
-   "lng": 21.6782,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -4.0006,
-     "lng": 21.6782
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261226-37c13f2a",
    "date": "2026-12-26",
    "time": "",
@@ -6168,6 +6312,54 @@ window.LIVE_NEWS = {
      "name": "UrduPoint",
      "type": "Press",
      "url": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261226-29fb9422",
+   "date": "2026-12-26",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇨🇩"
+   ],
+   "countryCodes": [
+    "CD"
+   ],
+   "primaryCountry": "CD",
+   "title": "콩고민주공화국 에볼라 사망자 7천 명 초과",
+   "brief": "에볼라 사망자 7천 명",
+   "place": "콩고민주공화국",
+   "summary": "콩고민주공화국의 에볼라 사망자가 7,021명을 기록하며 7,000명을 넘어섰습니다.",
+   "details": "콩고민주공화국 보건부는 에볼라로 인한 사망자가 7,021명에 달해 7,000명을 넘어섰으며, 확진 사례는 13,946건이라고 보고했습니다.",
+   "originalText": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
+   "impactScore": 68,
+   "locationName": "콩고민주공화국",
+   "lat": -4.0006,
+   "lng": 21.6782,
+   "parties": [
+    {
+     "code": "CD",
+     "name": "콩고민주공화국",
+     "flag": "🇨🇩",
+     "lat": -4.0006,
+     "lng": 21.6782
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
     }
    ],
    "tags": [],
