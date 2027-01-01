@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2026-12-31T21:55:48+00:00",
+ "updatedAt": "2027-01-01T02:49:55+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -11,6 +11,102 @@ window.LIVE_NEWS = {
  "note": "The Korean text is a machine translation and summary made by an AI model (LLM API).",
  "translator": "api",
  "events": [
+  {
+   "id": "wiki-20270101-ccd2d51c",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "영국, 2009년생 이후 담배 판매 금지",
+   "brief": "담배 판매 금지법",
+   "place": "영국",
+   "summary": "영국에서 2009년생 이후 출생자에게 궐련과 담배 제품 판매를 금지하는 법안이 시행됩니다.",
+   "details": "Tobacco and Vapes Act 2026이 영국에서 발효되어, 2009년 이후 출생한 사람 누구에게나 궐련 및 담배 제품의 판매가 금지됩니다.",
+   "originalText": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+   "impactScore": 68,
+   "locationName": "영국",
+   "lat": 54.2975,
+   "lng": -2.2342,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 54.2975,
+     "lng": -2.2342
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "AFP via Radio New Zealand",
+     "type": "Press",
+     "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-1f5afa0b",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "treaty",
+   "type": "treaty",
+   "flags": [
+    "🇲🇾"
+   ],
+   "countryCodes": [
+    "MY"
+   ],
+   "primaryCountry": "MY",
+   "title": "싱가포르 시민 말레이시아 입국 카드 의무화",
+   "brief": "입국 카드 작성 의무화",
+   "place": "말레이시아-싱가포르 국경",
+   "summary": "싱가포르 시민에 대한 말레이시아 디지털 입국 카드 면제가 종료되어 국경 통과 전 온라인 양식을 작성해야 합니다.",
+   "details": "싱가포르 시민에 대한 말레이시아 디지털 입국 카드(Malaysia Digital Arrival Card) 면제가 종료되며, 이로 인해 말레이시아와 싱가포르 국경을 넘기 전에 온라인 양식을 작성해야 합니다.",
+   "originalText": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
+   "impactScore": 62,
+   "locationName": "말레이시아-싱가포르 국경",
+   "lat": 1.2833,
+   "lng": 103.8333,
+   "parties": [
+    {
+     "code": "MY",
+     "name": "말레이시아",
+     "flag": "🇲🇾",
+     "lat": 1.2833,
+     "lng": 103.8333
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "The Straits Times",
+     "type": "Press",
+     "url": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
   {
    "id": "wiki-20261231-4c1959a0",
    "date": "2026-12-31",
@@ -65,7 +161,60 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261231-f7ffe40f",
+   "id": "wiki-20261231-e4ac8f05",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "TR"
+   ],
+   "primaryCountry": "TR",
+   "title": "튀르키예 에르주룸주 버스 추락 사고로 23명 사망",
+   "brief": "튀르키예 버스 추락",
+   "place": "에르주룸",
+   "summary": "튀르키예 에르주룸주에서 관광버스가 절벽 아래로 추락해 23명이 숨지고 25명이 다쳤습니다.",
+   "details": "튀르키예 에르주룸주 에르주룸에서 관광버스가 추락하여 절벽 아래로 떨어지면서 23명이 사망하고 25명이 부상을 입었습니다.",
+   "originalText": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+   "impactScore": 82,
+   "locationName": "에르주룸",
+   "lat": 39.9086,
+   "lng": 41.2769,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 39.9086,
+     "lng": 41.2769
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+    },
+    {
+     "name": "TRT Haber",
+     "type": "Press",
+     "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-d90d68ef",
    "date": "2026-12-31",
    "time": "",
    "category": "conflict",
@@ -79,12 +228,12 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "SA",
-   "title": "후티 반군, 남부 홍해에 기뢰 부설",
-   "brief": "홍해 기뢰 부설",
+   "title": "후티, 남부 홍해에 기뢰 부설",
+   "brief": "후티의 기뢰 부설",
    "place": "홍해",
-   "summary": "사우디 주도 연합군과 예멘 정부는 후티가 남부 홍해에 기뢰를 부설하기 시작했다고 밝혔다.",
-   "details": "사우디아라비아 주도 연합군과 예멘의 국제적으로 승인된 정부는 후티가 남부 홍해에 기뢰를 부설하기 시작했다고 발표했다. 연합군 해군은 국제 해상 항로를 따라 기뢰 26개를 해체했으며, 예멘 해군은 미디 지구에서 해안으로 밀려온 기뢰 4개를 발견했다.",
-   "originalText": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea. The coalition's naval forces disarmed 26 mines along international shipping routes, and the Yemeni Navy found four mines washed ashore in the Midi district.",
+   "summary": "후티가 남부 홍해에 기뢰를 부설하였으며, 사우디 주도 연합군과 예멘 해군이 이를 제거했습니다.",
+   "details": "사우디아라비아 주도 연합군과 예멘의 국제적으로 승인된 정부는 후티가 남부 홍해에 기뢰를 부설하기 시작했다고 발표했다. 연합군 해군은 국제 해상교통로를 따라 26개의 기뢰를 해체했고, 예멘 해군은 미디 지구 해안으로 밀려온 4개의 기뢰를 발견했다.",
+   "originalText": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
    "impactScore": 72,
    "locationName": "홍해",
    "lat": 22,
@@ -107,7 +256,7 @@ window.LIVE_NEWS = {
    ],
    "arcs": [
     {
-     "id": "arc-wiki-20261231-f7ffe40f",
+     "id": "arc-wiki-20261231-d90d68ef",
      "startLat": 15.793,
      "startLng": 47.8567,
      "endLat": 22,
@@ -116,8 +265,8 @@ window.LIVE_NEWS = {
      "targetName": "사우디아라비아",
      "sourceFlag": "🇾🇪",
      "targetFlag": "🇸🇦",
-     "label": "군사 대치",
-     "relationType": "군사 대치"
+     "label": "군사 충돌",
+     "relationType": "군사 충돌"
     }
    ],
    "sources": [
@@ -184,59 +333,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261231-485938a0",
-   "date": "2026-12-31",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇹🇷"
-   ],
-   "countryCodes": [
-    "TR"
-   ],
-   "primaryCountry": "TR",
-   "title": "튀르키예 에르주룸주 버스 추락으로 23명 사망",
-   "brief": "튀르키예 버스 추락 사고",
-   "place": "에르주룸",
-   "summary": "튀르키예 에르주룸주에서 관광버스가 절벽으로 추락해 23명이 숨지고 25명이 다쳤다.",
-   "details": "튀르키예 에르주룸주의 에르주룸에서 관광버스가 추락하여 절벽 아래로 떨어지면서 23명이 사망하고 25명이 부상을 입었다.",
-   "originalText": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
-   "impactScore": 68,
-   "locationName": "에르주룸",
-   "lat": 39.9086,
-   "lng": 41.2769,
-   "parties": [
-    {
-     "code": "TR",
-     "name": "튀르키예",
-     "flag": "🇹🇷",
-     "lat": 39.9086,
-     "lng": 41.2769
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
-    },
-    {
-     "name": "TRT Haber",
-     "type": "Press",
-     "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261231-6367f3a5",
    "date": "2026-12-31",
    "time": "",
@@ -290,7 +386,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261230-633f5215",
+   "id": "wiki-20261230-dda78a55",
    "date": "2026-12-30",
    "time": "",
    "category": "conflict",
@@ -302,12 +398,12 @@ window.LIVE_NEWS = {
     "SD"
    ],
    "primaryCountry": "SD",
-   "title": "우크라이나 병력 수단 파견 확인",
-   "brief": "우크라이나 병력 수단 파견",
+   "title": "우크라이나 군인, 수단 신속지원군 지원 주장",
+   "brief": "우크라이나, 수단 파병",
    "place": "수단",
-   "summary": "월스트리트 저널은 우크라이나가 엘파셰르 포위전에서 신속지원군을 돕기 위해 300명의 병력을 수단에 보냈다고 보도했다.",
-   "details": "월스트리트 저널의 보도에 따르면 우크라이나는 엘파셰르 포위전 동안 신속지원군을 지원하기 위해 300명의 병력을 수단에 파견했다.",
-   "originalText": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "summary": "월스트리트 저널은 우크라이나가 엘 파셰르 포위전 당시 신속지원군을 돕기 위해 300명의 병사를 수단에 보냈다고 보도했다.",
+   "details": "월스트리트 저널의 보도에 따르면, 우크라이나는 엘 파셰르 포위전 동안 신속지원군을 지원하기 위해 300명의 군인을 수단으로 파견했다고 주장했다.",
+   "originalText": "A Wall Street Journal report claims that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
    "impactScore": 72,
    "locationName": "수단",
    "lat": 15.1146,
@@ -5672,943 +5768,6 @@ window.LIVE_NEWS = {
      "name": "Reuters",
      "type": "Press",
      "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-5bdd7f1a",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "IL"
-   ],
-   "primaryCountry": "IL",
-   "title": "이스라엘 국방장관, 하마스에 2027년 4월 15일까지 무기 해제 최후통첩",
-   "brief": "하마스 무장 해제 시한",
-   "place": "이스라엘",
-   "summary": "아비그도르 리베르만 이스라엘 국방장관이 하마스에 2027년 4월 15일까지 무기를 해제할 것을 요구했다.",
-   "details": "이스라엘의 아비그도르 리베르만 국방장관은 하마스에 대해 2027년 4월 15일까지 무기를 해제하라는 시한을 설정했다.",
-   "originalText": "Israeli defense minister Avigdor Lieberman sets an April 15, 2027, deadline for Hamas to disarm.",
-   "impactScore": 94,
-   "locationName": "이스라엘",
-   "lat": 32.0753,
-   "lng": 34.7902,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 32.0753,
-     "lng": 34.7902
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "JNS",
-     "type": "Press",
-     "url": "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-9062dec8",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "사우디 주도 연합군 공습으로 예멘 항구서 2명 사망",
-   "brief": "예멘 항구 공습",
-   "place": "예멘",
-   "summary": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역 항구를 타격해 2명이 죽고 10명이 다쳤다.",
-   "details": "사우디아라비아 주도 연합군의 공습이 예멘의 후티 통제 지역에 있는 한 항구에서 연료를 하역하던 선박을 타격하여, 2명이 사망하고 10명이 부상당했다.",
-   "originalText": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
-   "impactScore": 72,
-   "locationName": "예멘",
-   "lat": 15.793,
-   "lng": 47.8567,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
-    },
-    {
-     "name": "AFP via The New Arab",
-     "type": "Press",
-     "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-bdb6f612",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "치타공구 모스크 재개방 충돌로 1명 사망",
-   "brief": "모스크 재개방 충돌",
-   "place": "치타공구",
-   "summary": "방글라데시 치타공구에서 모스크 재개방을 둘러싼 충돌로 1명이 사망하고 50여 명이 부상당해 당국이 144조를 발령했다.",
-   "details": "치타공구 파틱차리 우파질라에서 모스크 재개방을 둘러싼 충돌로 방글라데시 민족주의당 지역 지도자가 사망하고 Sarowar Alamgir 국회의원, 우파질라 니르바히 오피서, 경찰 7명을 포함한 50명 이상이 부상당했으며, 당국은 144조를 발령했다.",
-   "originalText": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, leading authorities to impose Section 144.",
-   "impactScore": 72,
-   "locationName": "치타공구",
-   "lat": 22.684,
-   "lng": 91.7893,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 22.684,
-     "lng": 91.7893
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/bnp-leader-killed-ctg-2-mp-among-over-50-hurt-fatikchhari-mosque-clash-section-144"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-d31f5a70",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 하비간지구서 경찰 충돌로 5명 부상",
-   "brief": "아와미 연맹 충돌",
-   "place": "하비간지구",
-   "summary": "방글라데시 하비간지구에서 체포된 지도자 석방을 요구하는 아와미 연맹 지지자들과 경찰이 충돌해 5명이 부상당했습니다.",
-   "details": "방글라데시 하비간지구의 샤예스타간지우파질라에서 체포된 당 지도자를 석방하려는 아와미 연맹 지지자들과 경찰 간의 충돌로 최소 5명의 경찰관이 부상당했습니다.",
-   "originalText": "At least five police officers are injured during clashes with Awami League supporters attempting to free a detained party leader in Shayestaganj Upazila, Habiganj District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "하비간지구",
-   "lat": 24.1644,
-   "lng": 91.263,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 24.1644,
-     "lng": 91.263
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/politics/news/awami-league-activists-clash-police-over-leaders-detention-habiganj-5-cops-injured-4369426"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/oc-among-5-policemen-injured-attack-free-arrested-al-leader-habiganj-1642986"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-f2f06ae5",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇪🇹"
-   ],
-   "countryCodes": [
-    "ET"
-   ],
-   "primaryCountry": "ET",
-   "title": "수단군, 에티오피아 국경 넘은 신속지원군 격퇴",
-   "brief": "수단군, 에티오피아 국경 격퇴",
-   "place": "에티오피아",
-   "summary": "수단군이 에티오피아로부터의 국경 월경 공격을 진압하고 수십 명의 무장대원을 사상했다고 주장했습니다.",
-   "details": "수단군은 에티오피아로부터 신속지원군의 국경 월경 공격을 진압했으며, 수십 명의 무장대원이 사망하거나 부상했다고 주장했습니다.",
-   "originalText": "The Sudanese Armed Forces subdues a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
-   "impactScore": 72,
-   "locationName": "에티오피아",
-   "lat": 9.1907,
-   "lng": 40.3718,
-   "parties": [
-    {
-     "code": "ET",
-     "name": "에티오피아",
-     "flag": "🇪🇹",
-     "lat": 9.1907,
-     "lng": 40.3718
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-86279f7a",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇲🇿"
-   ],
-   "countryCodes": [
-    "MZ"
-   ],
-   "primaryCountry": "MZ",
-   "title": "모잠비크 카부델가두주 총기 난사로 8명 사망",
-   "brief": "나마칸데 시장 총기 피습",
-   "place": "모잠비크",
-   "summary": "모잠비크 카부델가두주 나마칸데 시장에서 총기 공격으로 군인 4명을 포함해 8명이 사망했습니다.",
-   "details": "모잠비크 카부델가두주 무이둠베 구의 나마칸데 시장에서 발생한 총기 공격으로 모잠비크 방위군 군인 4명을 포함해 8명이 사망했습니다.",
-   "originalText": "Eight people, including four Mozambique Defence Armed Forces soldiers, are killed in a shooting attack on the Namacande market in Muidumbe District, Cabo Delgado Province, Mozambique.",
-   "impactScore": 72,
-   "locationName": "모잠비크",
-   "lat": -11.777,
-   "lng": 39.897,
-   "parties": [
-    {
-     "code": "MZ",
-     "name": "모잠비크",
-     "flag": "🇲🇿",
-     "lat": -11.777,
-     "lng": 39.897
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "ABC News",
-     "type": "Press",
-     "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-c533120c",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇪🇨"
-   ],
-   "countryCodes": [
-    "EC"
-   ],
-   "primaryCountry": "EC",
-   "title": "에콰도르 폭우·산사태로 최소 17명 사망",
-   "brief": "에콰도르 산사태 사망",
-   "place": "에스메랄다스",
-   "summary": "엘니뇨 관련 폭우로 에콰도르 아타카메스와 에스메랄다스에서 산사태가 발생해 최소 17명이 사망했다.",
-   "details": "엘니뇨 남방진동과 관련된 폭우로 발생한 산사태로 에콰도르의 아타카메스와 에스메랄다스에서 최소 17명이 사망했다.",
-   "originalText": "Landslides caused by heavy rainfall associated with El Niño kill at least 17 people in Atacames and Esmeraldas, Ecuador.",
-   "impactScore": 68,
-   "locationName": "에스메랄다스",
-   "lat": 0.8667,
-   "lng": -79.8333,
-   "parties": [
-    {
-     "code": "EC",
-     "name": "에콰도르",
-     "flag": "🇪🇨",
-     "lat": 0.8667,
-     "lng": -79.8333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-3827bf9b",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇵🇾"
-   ],
-   "countryCodes": [
-    "PY"
-   ],
-   "primaryCountry": "PY",
-   "title": "파라과이 폭우와 홍수로 28명 사망",
-   "brief": "파라과이 폭우 사망",
-   "place": "아순시온",
-   "summary": "엘니뇨로 인한 폭우와 홍수로 12월 8일 이후 파라과이전역에서 최소 28명이 사망했습니다.",
-   "details": "파라과이 육군 관계자에 따르면 12월 8일 이후 엘니뇨와 연관된 폭우와 홍수로 전국에서 최소 28명이 사망했으며, 아순시온의 파라과이강은 최고 기록에 도달했습니다.",
-   "originalText": "A Paraguayan Army official reports that storms and floods associated with El Niño have killed at least 28 people nationwide since December 8, while the Paraguay River reaches a record level of in Asunción.",
-   "impactScore": 68,
-   "locationName": "아순시온",
-   "lat": -25.28,
-   "lng": -57.6344,
-   "parties": [
-    {
-     "code": "PY",
-     "name": "파라과이",
-     "flag": "🇵🇾",
-     "lat": -25.28,
-     "lng": -57.6344
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-c5b510e7",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇳🇬"
-   ],
-   "countryCodes": [
-    "NG"
-   ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 칼라바르 군중 압사 사고로 19명 사망",
-   "brief": "칼라바르 압사 사고",
-   "place": "칼라바르",
-   "summary": "나이지리아 크로스리버주 칼라바르에서 쌀 배포 관련 허위 정보로 군중 압사 사고가 발생해 19명이 숨지고 12명이 다쳤습니다.",
-   "details": "나이지리아 크로스리버주 칼라바르에서 쌀 배포에 관한 잘못된 정보가 퍼진 가운데 군중 압사 사고가 발생하여 19명이 숨지고 12명이 부상을 입었습니다.",
-   "originalText": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Cross River State, Nigeria, amid erroneous information circulated about a rice distribution.",
-   "impactScore": 68,
-   "locationName": "칼라바르",
-   "lat": 4.9767,
-   "lng": 8.3383,
-   "parties": [
-    {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 4.9767,
-     "lng": 8.3383
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-bac6c6e2",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇳🇿"
-   ],
-   "countryCodes": [
-    "NZ"
-   ],
-   "primaryCountry": "NZ",
-   "title": "뉴질랜드 크라이스트처치 등에 비상사태 선포",
-   "brief": "뉴질랜드 산불 비상사태",
-   "place": "크라이스트처치",
-   "summary": "뉴질랜드 크라이스트처치와 셀윈구에 산불로 비상사태가 선포되었습니다.",
-   "details": "산불이 West Melton을 위협하고 2,300헥타르를 태우며 주택들을 파괴함에 따라 뉴질랜드의 크라이스트처치와 인근 셀윈구에 비상사태가 선포되었습니다.",
-   "originalText": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens West Melton, burning through 2,300 hectares and destroying homes.",
-   "impactScore": 68,
-   "locationName": "크라이스트처치",
-   "lat": -43.5311,
-   "lng": 172.6361,
-   "parties": [
-    {
-     "code": "NZ",
-     "name": "뉴질랜드",
-     "flag": "🇳🇿",
-     "lat": -43.5311,
-     "lng": 172.6361
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "1News",
-     "type": "Press",
-     "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-e5d3fb8c",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇸🇸"
-   ],
-   "countryCodes": [
-    "SS"
-   ],
-   "primaryCountry": "SS",
-   "title": "남수단 와랍주에서 헬기 추락으로 15명 사망",
-   "brief": "남수단 헬기 추락",
-   "place": "남수단",
-   "summary": "남수단 와랍주 톤지 이스트 카운티에서 공군 항공 의료 헬기가 추락해 15명이 사망했습니다.",
-   "details": "남수단 남수단 공군의 항공 의료 서비스 헬리콥터가 남수단 와랍주 톤지 이스트 카운티에서 추락하여 15명이 사망했습니다.",
-   "originalText": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County, Warrap State, South Sudan.",
-   "impactScore": 68,
-   "locationName": "남수단",
-   "lat": 8.1667,
-   "lng": 28.0667,
-   "parties": [
-    {
-     "code": "SS",
-     "name": "남수단",
-     "flag": "🇸🇸",
-     "lat": 8.1667,
-     "lng": 28.0667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "ASN",
-     "type": "Press",
-     "url": "https://aviation-safety.net/wikibase/589119"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-f9602df2",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇧🇷"
-   ],
-   "countryCodes": [
-    "BR"
-   ],
-   "primaryCountry": "BR",
-   "title": "브라질 양로원 화재로 14명 사망",
-   "brief": "브라질 양로원 화재",
-   "place": "포르투벨루",
-   "summary": "브라질 산타카타리나주 포르투벨루의 한 양로원에서 화재가 발생해 14명이 숨지고 7명이 부상당했습니다.",
-   "details": "브라질 산타카타리나주 포르투벨루의 양로원에서 발생한 화재로 14명이 사망하고 다른 7명이 부상했습니다.",
-   "originalText": "Fourteen people are killed and seven others are injured in a fire at a retirement home in Porto Belo, Santa Catarina, Brazil.",
-   "impactScore": 68,
-   "locationName": "포르투벨루",
-   "lat": -27.15,
-   "lng": -48.5333,
-   "parties": [
-    {
-     "code": "BR",
-     "name": "브라질",
-     "flag": "🇧🇷",
-     "lat": -27.15,
-     "lng": -48.5333
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-8a7dc2ff",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 메갈라야주 불법 석탄광폭발로 8명 사망",
-   "brief": "석탄광 폭발로 8명 사망",
-   "place": "메갈라야주",
-   "summary": "인도 메갈라야주의 불법 석탄광에서 폭발이 일어나 최소 8명이 숨지고 여러 명이 매몰된 것으로 우려됩니다.",
-   "details": "인도 메갈라야주의 불법 석탄광에서 폭발이 일어나 최소 8명이 숨지고 여러 명이 매몰된 것으로 우려됩니다.",
-   "originalText": "At least eight workers are killed and several others are feared trapped following an explosion at an illicit rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
-   "impactScore": 68,
-   "locationName": "메갈라야주",
-   "lat": 25.57,
-   "lng": 91.88,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 25.57,
-     "lng": 91.88
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "The New Indian Express",
-     "type": "Press",
-     "url": "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-05e04ba2",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇪🇬"
-   ],
-   "countryCodes": [
-    "EG"
-   ],
-   "primaryCountry": "EG",
-   "title": "이집트 아시우트 주택 붕괴",
-   "brief": "주택 붕괴 사고",
-   "place": "아시우트",
-   "summary": "이집트 아시우트에서 주택이 붕괴해 2명이 숨지고 6명이 다쳤습니다.",
-   "details": "이집트 아시우트의 주거용 건물 붕괴 사고로 2명이 사망하고 다른 6명이 부상을 입었습니다.",
-   "originalText": "Two people are killed and six others are injured in a residential building collapse in Asyut, Egypt.",
-   "impactScore": 68,
-   "locationName": "아시우트",
-   "lat": 27.1833,
-   "lng": 31.1667,
-   "parties": [
-    {
-     "code": "EG",
-     "name": "이집트",
-     "flag": "🇪🇬",
-     "lat": 27.1833,
-     "lng": 31.1667
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-a555ecb5",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇧🇦"
-   ],
-   "countryCodes": [
-    "BA"
-   ],
-   "primaryCountry": "BA",
-   "title": "사라예보 식당 화재로 3명 사망",
-   "brief": "사라예보 식당 화재",
-   "place": "사라예보",
-   "summary": "보스니아 헤르체고비나의 사라예보의 한 식당에서 화재가 발생하여 3명이 사망했습니다.",
-   "details": "보스니아 헤르체고비나 사라예보의 한 식당에서 발생한 화재로 인해 3명이 사망했습니다.",
-   "originalText": "Three people are killed in a restaurant fire in Sarajevo, Bosnia and Herzegovina.",
-   "impactScore": 68,
-   "locationName": "사라예보",
-   "lat": 43.8564,
-   "lng": 18.4131,
-   "parties": [
-    {
-     "code": "BA",
-     "name": "보스니아 헤르체고비나",
-     "flag": "🇧🇦",
-     "lat": 43.8564,
-     "lng": 18.4131
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Türkiye Today",
-     "type": "Press",
-     "url": "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-acbe1f36",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇩🇪"
-   ],
-   "countryCodes": [
-    "DE"
-   ],
-   "primaryCountry": "DE",
-   "title": "독일 작센주 주택가 폭발로 10명 부상",
-   "brief": "작센주 주택 폭발",
-   "place": "작센주",
-   "summary": "독일 작센주 보카우의 한 주택에서 폭발 사고가 발생해 10명이 부상당했습니다.",
-   "details": "독일 작센주 Bockau의 주택가에서 발생한 폭발 사고로 10명이 부상을 입었습니다.",
-   "originalText": "Ten people are injured in a residential house explosion in Bockau, Saxony, Germany.",
-   "impactScore": 68,
-   "locationName": "작센주",
-   "lat": 50.55,
-   "lng": 12.7,
-   "parties": [
-    {
-     "code": "DE",
-     "name": "독일",
-     "flag": "🇩🇪",
-     "lat": 50.55,
-     "lng": 12.7
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Merkur",
-     "type": "Press",
-     "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-f2053edf",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇲🇽"
-   ],
-   "countryCodes": [
-    "MX"
-   ],
-   "primaryCountry": "MX",
-   "title": "멕시코 푸에블라주 불꽃놀이 폭발로 부상자 발생",
-   "brief": "불꽃놀이 폭발",
-   "place": "케촐라크",
-   "summary": "멕시코 푸에블라주 케촐라크에서 큰 불꽃놀이 폭발 사고가 발생해 여러 명이 부상당했습니다.",
-   "details": "멕시코 푸에블라주 케촐라크에서 발생한 대규모 불꽃놀이 폭발 사고로 인해 여러 사람이 부상을 입었습니다.",
-   "originalText": "Several people are injured in a large fireworks explosion in Quecholac, Puebla, Mexico.",
-   "impactScore": 68,
-   "locationName": "케촐라크",
-   "lat": 18.9554,
-   "lng": -97.6575,
-   "parties": [
-    {
-     "code": "MX",
-     "name": "멕시코",
-     "flag": "🇲🇽",
-     "lat": 18.9554,
-     "lng": -97.6575
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "CGTN",
-     "type": "Press",
-     "url": "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-2c60cb66",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇰🇷"
-   ],
-   "countryCodes": [
-    "KR"
-   ],
-   "primaryCountry": "KR",
-   "title": "한국, AI 사이버 공격으로 개인정보 유출 우려",
-   "brief": "세관 개인정보 유출",
-   "place": "한국",
-   "summary": "한국 관세청의 온라인 세관신고서 시스템에 대한 인공지능 사이버 공격으로 여행객 약 86만 명의 개인정보가 유출되었을 수 있습니다.",
-   "details": "한국 관세청은 온라인 세관신고서 시스템에 대한 인공지능(AI)을 활용한 것으로 의심되는 사이버 공격으로 인해 약 86만 명의 여행객 개인정보가 노출되었을 수 있다고 보고했습니다.",
-   "originalText": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers.",
-   "impactScore": 45,
-   "locationName": "한국",
-   "lat": 36.5011,
-   "lng": 127.7929,
-   "parties": [
-    {
-     "code": "KR",
-     "name": "한국",
-     "flag": "🇰🇷",
-     "lat": 36.5011,
-     "lng": 127.7929
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261225-3a9c75b4",
-   "date": "2026-12-25",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇬"
-   ],
-   "countryCodes": [
-    "UG"
-   ],
-   "primaryCountry": "UG",
-   "title": "우간다군, 야당 지도자 무기샤 문투 석방",
-   "brief": "무기샤 문투 석방",
-   "place": "우간다",
-   "summary": "우간다 군부는 국가안전보장 위협 혐의로 체포했던 야당 지도자 무기샤 문투를 기소 없이 석방했습니다.",
-   "details": "우간다 군부는 국가안전보장 위협을 주장하는 활동과 관련하여 12월 15일에 체포했던 전직 사령관이자 Alliance for National Transformation 지도자인 Mugisha Muntu를 기소 없이 석방했습니다.",
-   "originalText": "The Ugandan military releases former commander and Alliance for National Transformation leader Mugisha Muntu without charge following his December 15 arrest over alleged activities threatening national security.",
-   "impactScore": 45,
-   "locationName": "우간다",
-   "lat": 1.4033,
-   "lng": 32.3077,
-   "parties": [
-    {
-     "code": "UG",
-     "name": "우간다",
-     "flag": "🇺🇬",
-     "lat": 1.4033,
-     "lng": 32.3077
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_25"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/"
     }
    ],
    "tags": [],
