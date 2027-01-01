@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2027-01-01T02:49:55+00:00",
+ "updatedAt": "2027-01-01T11:21:05+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -108,6 +108,54 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20270101-990be12a",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇬🇧"
+   ],
+   "countryCodes": [
+    "GB"
+   ],
+   "primaryCountry": "GB",
+   "title": "영국 슬라우에서 칼부림 발생, 1명 사망",
+   "brief": "슬라우 칼부림 사건",
+   "place": "슬라우",
+   "summary": "영국 버크셔주 슬라우에서 칼부림 사건이 발생해 1명이 숨지고 2명이 부상했으며, 남성 2명이 체포되었습니다.",
+   "details": "영국 버크셔주 슬라우에서 발생한 칼부림 사건으로 1명이 숨지고 다른 2명이 부상했습니다. 이 사건과 관련하여 남성 2명이 체포되었습니다.",
+   "originalText": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection.",
+   "impactScore": 45,
+   "locationName": "슬라우",
+   "lat": 51.5084,
+   "lng": -0.5881,
+   "parties": [
+    {
+     "code": "GB",
+     "name": "영국",
+     "flag": "🇬🇧",
+     "lat": 51.5084,
+     "lng": -0.5881
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "The Independent",
+     "type": "Press",
+     "url": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261231-4c1959a0",
    "date": "2026-12-31",
    "time": "",
@@ -155,59 +203,6 @@ window.LIVE_NEWS = {
      "name": "DW",
      "type": "Press",
      "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261231-e4ac8f05",
-   "date": "2026-12-31",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇹🇷"
-   ],
-   "countryCodes": [
-    "TR"
-   ],
-   "primaryCountry": "TR",
-   "title": "튀르키예 에르주룸주 버스 추락 사고로 23명 사망",
-   "brief": "튀르키예 버스 추락",
-   "place": "에르주룸",
-   "summary": "튀르키예 에르주룸주에서 관광버스가 절벽 아래로 추락해 23명이 숨지고 25명이 다쳤습니다.",
-   "details": "튀르키예 에르주룸주 에르주룸에서 관광버스가 추락하여 절벽 아래로 떨어지면서 23명이 사망하고 25명이 부상을 입었습니다.",
-   "originalText": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
-   "impactScore": 82,
-   "locationName": "에르주룸",
-   "lat": 39.9086,
-   "lng": 41.2769,
-   "parties": [
-    {
-     "code": "TR",
-     "name": "튀르키예",
-     "flag": "🇹🇷",
-     "lat": 39.9086,
-     "lng": 41.2769
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
-    },
-    {
-     "name": "TRT Haber",
-     "type": "Press",
-     "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
     }
    ],
    "tags": [],
@@ -333,6 +328,345 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261231-6c1712d0",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇱🇧"
+   ],
+   "countryCodes": [
+    "LB"
+   ],
+   "primaryCountry": "LB",
+   "title": "베이루트서 헤즈볼라 지지자와 충돌",
+   "brief": "베이루트 충돌",
+   "place": "베이루트",
+   "summary": "레바논 베이루트에서 헤즈볼라 지지자들과의 충돌로 시위대와 군인들이 부상당했다.",
+   "details": "레바논 베이루트에서 헤즈볼라 지지자들과의 충돌로 적어도 35명의 시위대와 여러 명의 레바논군 병사들이 부상을 입었다.",
+   "originalText": "At least 35 protesters and several Lebanese Armed Forces soldiers are injured in clashes with Hezbollah supporters in Beirut, Lebanon.",
+   "impactScore": 72,
+   "locationName": "베이루트",
+   "lat": 33.8981,
+   "lng": 35.5058,
+   "parties": [
+    {
+     "code": "LB",
+     "name": "레바논",
+     "flag": "🇱🇧",
+     "lat": 33.8981,
+     "lng": 35.5058
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Xinhua",
+     "type": "Press",
+     "url": "https://english.news.cn/20270101/5cdaf8a9052344479228abf8d9b49d16/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-485938a0",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇹🇷"
+   ],
+   "countryCodes": [
+    "TR"
+   ],
+   "primaryCountry": "TR",
+   "title": "튀르키예 에르주룸주 버스 추락으로 23명 사망",
+   "brief": "튀르키예 버스 추락 사고",
+   "place": "에르주룸",
+   "summary": "튀르키예 에르주룸주에서 관광버스가 절벽으로 추락해 23명이 숨지고 25명이 다쳤다.",
+   "details": "튀르키예 에르주룸주의 에르주룸에서 관광버스가 추락하여 절벽 아래로 떨어지면서 23명이 사망하고 25명이 부상을 입었다.",
+   "originalText": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+   "impactScore": 68,
+   "locationName": "에르주룸",
+   "lat": 39.9086,
+   "lng": 41.2769,
+   "parties": [
+    {
+     "code": "TR",
+     "name": "튀르키예",
+     "flag": "🇹🇷",
+     "lat": 39.9086,
+     "lng": 41.2769
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+    },
+    {
+     "name": "TRT Haber",
+     "type": "Press",
+     "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-07d176e7",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "ZA"
+   ],
+   "primaryCountry": "ZA",
+   "title": "남아공 림포포주 교통사고로 12명 사망",
+   "brief": "교통사고로 12명 사망",
+   "place": "림포포주",
+   "summary": "남아공 림포포주 R36 도로에서 교통사고가 발생해 12명이 숨지고 여러 명이 부상했습니다.",
+   "details": "남아공 림포포주의 R36 도로에서 발생한 교통사고로 12명이 숨지고 여러 명이 부상을 입었습니다.",
+   "originalText": "Twelve people are killed and several others are injured after a traffic collision on the R36 in Limpopo, South Africa.",
+   "impactScore": 68,
+   "locationName": "림포포주",
+   "lat": -24,
+   "lng": 29,
+   "parties": [
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -24,
+     "lng": 29
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Independent Online",
+     "type": "Press",
+     "url": "https://iol.co.za/news/crime-and-courts/12-killed-in-limpopo-crash-days-after-16-die-on-same-road/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-42ffa806",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇧🇷"
+   ],
+   "countryCodes": [
+    "BR"
+   ],
+   "primaryCountry": "BR",
+   "title": "브라질 바이아주 사우바도르 바주 구조물 붕괴",
+   "brief": "사우바도르 바 붕괴",
+   "place": "사우바도르",
+   "summary": "브라질 사우바도르의 한 바에서 구조물이 붕괴해 1명이 사망하고 10명이 부상을 입었습니다.",
+   "details": "브라질 바이아주 사우바도르에 위치한 한 바에서 구조물이 붕괴하는 사고가 발생하여 1명이 숨지고 10명이 다쳤습니다.",
+   "originalText": "One person is killed and ten others are injured after a structural collapse at a bar in Salvador, Bahia, Brazil.",
+   "impactScore": 68,
+   "locationName": "사우바도르",
+   "lat": -12.9747,
+   "lng": -38.4767,
+   "parties": [
+    {
+     "code": "BR",
+     "name": "브라질",
+     "flag": "🇧🇷",
+     "lat": -12.9747,
+     "lng": -38.4767
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "g1",
+     "type": "Press",
+     "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/desabamento-morte-feridos-durante-festa-de-reveillon-em-salvador.ghtml"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-992864f2",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇺🇸",
+    "🇨🇦"
+   ],
+   "countryCodes": [
+    "US",
+    "CA"
+   ],
+   "primaryCountry": "US",
+   "title": "트럼프, 캐나다산 자동차 관세 35%로 인상 명령",
+   "brief": "캐나다산 자동차 관세 인상",
+   "place": "미국",
+   "summary": "도널드 트럼프 미국 대통령이 캐나다산 자동차 및 부품 수입 관세를 35%로 인상하라고 명령했다.",
+   "details": "도널드 트럼프 미국 대통령은 캐나다로부터의 자동차 및 자동차 부품 수입품에 대한 관세를 25%에서 35%로 인상할 것을 명령했다. 여기에는 미국-멕시코-캐나다 협정의 적용을 받는 상품의 비미국산 부품도 포함된다.",
+   "originalText": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement.",
+   "impactScore": 58,
+   "locationName": "미국",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "CA",
+     "name": "캐나다",
+     "flag": "🇨🇦",
+     "lat": 56.7978,
+     "lng": -98.3406
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261231-992864f2",
+     "startLat": 56.7978,
+     "startLng": -98.3406,
+     "endLat": 37.2345,
+     "endLng": -95.8259,
+     "sourceName": "캐나다",
+     "targetName": "미국",
+     "sourceFlag": "🇨🇦",
+     "targetFlag": "🇺🇸",
+     "label": "무역 갈등",
+     "relationType": "무역 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/us-says-tariffs-canadian-vehicles-and-auto-parts-rise-35"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-3e2fdaaa",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇷🇼",
+    "🇿🇦"
+   ],
+   "countryCodes": [
+    "RW",
+    "ZA"
+   ],
+   "primaryCountry": "RW",
+   "title": "미국, 르완다·남아공 특혜 관세 2027년 중단",
+   "brief": "특혜 관세 중단",
+   "place": "미국",
+   "summary": "트럼프 미국 대통령이 르완다와 남아공의 AGOA 특혜 관세 혜택을 2027년 1월 1일부로 종료한다고 선언했다.",
+   "details": "미국의 트럼프 대통령은 르완다와 남아공이 프로그램의 자격 요건을 충족하지 못했다고 언급하며, 아프리카 성장 기회법(AGOA)에 따른 르완다와 남아공의 특혜 무역 혜택을 2027년 1월 1일부로 종료하는 포고문에 서명했다.",
+   "originalText": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
+   "impactScore": 58,
+   "locationName": "미국",
+   "lat": -2.0263,
+   "lng": 29.9205,
+   "parties": [
+    {
+     "code": "RW",
+     "name": "르완다",
+     "flag": "🇷🇼",
+     "lat": -2.0263,
+     "lng": 29.9205
+    },
+    {
+     "code": "ZA",
+     "name": "남아공",
+     "flag": "🇿🇦",
+     "lat": -28.4552,
+     "lng": 24.5875
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261231-3e2fdaaa",
+     "startLat": -28.4552,
+     "startLng": 24.5875,
+     "endLat": -2.0263,
+     "endLng": 29.9205,
+     "sourceName": "남아공",
+     "targetName": "르완다",
+     "sourceFlag": "🇿🇦",
+     "targetFlag": "🇷🇼",
+     "label": "무역 갈등",
+     "relationType": "무역 갈등"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261231-6367f3a5",
    "date": "2026-12-31",
    "time": "",
@@ -386,53 +720,71 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261230-dda78a55",
-   "date": "2026-12-30",
+   "id": "wiki-20261231-5e95b04f",
+   "date": "2026-12-31",
    "time": "",
-   "category": "conflict",
-   "type": "conflict",
+   "category": "other",
+   "type": "other",
    "flags": [
-    "🇸🇩"
+    "🇨🇺",
+    "🇺🇸"
    ],
    "countryCodes": [
-    "SD"
+    "CU",
+    "US"
    ],
-   "primaryCountry": "SD",
-   "title": "우크라이나 군인, 수단 신속지원군 지원 주장",
-   "brief": "우크라이나, 수단 파병",
-   "place": "수단",
-   "summary": "월스트리트 저널은 우크라이나가 엘 파셰르 포위전 당시 신속지원군을 돕기 위해 300명의 병사를 수단에 보냈다고 보도했다.",
-   "details": "월스트리트 저널의 보도에 따르면, 우크라이나는 엘 파셰르 포위전 동안 신속지원군을 지원하기 위해 300명의 군인을 수단으로 파견했다고 주장했다.",
-   "originalText": "A Wall Street Journal report claims that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
-   "impactScore": 72,
-   "locationName": "수단",
-   "lat": 15.1146,
-   "lng": 30.1734,
+   "primaryCountry": "CU",
+   "title": "쿠바 당국, 야권 운동가 가택 연금 처우",
+   "brief": "쿠바 야권 운동가 가택 연금",
+   "place": "아바나",
+   "summary": "쿠바 당국이 미국 공습 이후 구금 중이던 야권 운동가 마누엘 쿠에스타 모루아를 가택 연금으로 전환했습니다.",
+   "details": "쿠바 민주주의 전환 위원회에 따르면, 아바나에서 미국의 공습이 있은 후 쿠바 당국이 반란 교사 혐의로 구금되어 있던 야권 운동가 마누엘 쿠에스타 모루아를 가택 연금으로 이송하고 벌금을 부과했습니다.",
+   "originalText": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
+   "impactScore": 45,
+   "locationName": "아바나",
+   "lat": 23.1367,
+   "lng": -82.3589,
    "parties": [
     {
-     "code": "SD",
-     "name": "수단",
-     "flag": "🇸🇩",
-     "lat": 15.1146,
-     "lng": 30.1734
+     "code": "CU",
+     "name": "쿠바",
+     "flag": "🇨🇺",
+     "lat": 23.1367,
+     "lng": -82.3589
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
     }
    ],
-   "arcs": [],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261231-5e95b04f",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 23.1367,
+     "endLng": -82.3589,
+     "sourceName": "미국",
+     "targetName": "쿠바",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇨🇺",
+     "label": "미국 공습 여파",
+     "relationType": "미국 공습 여파"
+    }
+   ],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
      "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
     },
     {
-     "name": "Wall Street Journal",
+     "name": "AFP via France 24",
      "type": "Press",
-     "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
-    },
-    {
-     "name": "Middle East Eye",
-     "type": "Press",
-     "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+     "url": "https://www.france24.com/en/live-news/20261231-cuba-releases-dissident-detained-after-us-airstrike"
     }
    ],
    "tags": [],
@@ -702,6 +1054,59 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20261230-dda78a55",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "우크라이나, 수단에 병력 파견 주장",
+   "brief": "우크라이나 병력 수단 파견",
+   "place": "수단",
+   "summary": "월스트리트 저널은 우크라이나가 엘 파셰르 포위전에서 신속지원군을 지원하기 위해 300명의 병력을 수단에 보냈다고 보도했습니다.",
+   "details": "월스트리트 저널의 보도에 따르면, 우크라이나는 엘 파셰르 포위전 당시 신속지원군을 지원하기 위해 300명의 병력을 수단에 파견했다고 합니다.",
+   "originalText": "A Wall Street Journal report claims that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "impactScore": 72,
+   "locationName": "수단",
+   "lat": 15.1146,
+   "lng": 30.1734,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 15.1146,
+     "lng": 30.1734
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "Middle East Eye",
+     "type": "Press",
+     "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+    },
+    {
+     "name": "Wall Street Journal",
+     "type": "Press",
+     "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20261230-dde78d02",
    "date": "2026-12-30",
    "time": "",
@@ -888,6 +1293,135 @@ window.LIVE_NEWS = {
      "name": "Xinhua",
      "type": "Press",
      "url": "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-222d351a",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇺🇸",
+    "🇨🇳"
+   ],
+   "countryCodes": [
+    "US",
+    "CN"
+   ],
+   "primaryCountry": "US",
+   "title": "미국, 중국산 승용차 진입 최소 2042년까지 금지",
+   "brief": "중국산 차량 진입 금지",
+   "place": "미국",
+   "summary": "도널드 트럼프 미국 대통령이 중국산 승용차의 미국 시장 진입을 최소 2042년까지 금지하는 법안에 서명했습니다.",
+   "details": "미국의 대통령 도널드 트럼프는 중국산 승용차가 적어도 2042년까지 미국의 자동차 시장에 진입하는 것을 금지하는 법안에 서명했으며, 중국산 대형 트럭과 버스에 대한 기존 제한을 2032년까지 연장했습니다.",
+   "originalText": "United States president Donald Trump signs legislation prohibiting Chinese passenger vehicles from entering the American automobile market through at least 2042, while extending existing restrictions on Chinese heavy-duty trucks and buses through 2032.",
+   "impactScore": 58,
+   "locationName": "미국",
+   "lat": 37.2345,
+   "lng": -95.8259,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "CN",
+     "name": "중국",
+     "flag": "🇨🇳",
+     "lat": 36.8706,
+     "lng": 104.3508
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20261230-222d351a",
+     "startLat": 36.8706,
+     "startLng": 104.3508,
+     "endLat": 37.2345,
+     "endLng": -95.8259,
+     "sourceName": "중국",
+     "targetName": "미국",
+     "sourceFlag": "🇨🇳",
+     "targetFlag": "🇺🇸",
+     "label": "무역 규제",
+     "relationType": "무역 규제"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "The Guardian",
+     "type": "Press",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261230-0a1141b5",
+   "date": "2026-12-30",
+   "time": "",
+   "category": "trade",
+   "type": "trade",
+   "flags": [
+    "🇸🇴"
+   ],
+   "countryCodes": [
+    "SO"
+   ],
+   "primaryCountry": "SO",
+   "title": "미국, 테러 자금 우려로 소말리아 송금 금지",
+   "brief": "소말리아 송금 금지",
+   "place": "소말리아",
+   "summary": "트럼프 미국 대통령이 테러 자금 지원 우려를 이유로 미국에서 소말리아로 향하는 송금을 금지하는 행정명령에 서명했습니다.",
+   "details": "트럼프 미국 대통령은 테러 자금 조달 우려를 이유로 미국에서 발신되거나 미국을 경유하는 소말리아로의 대부분의 송금을 금지하는 행정명령에 서명했습니다.",
+   "originalText": "U.S. president Trump signs an executive order prohibiting most money transfers to Somalia originating from or passing through the U.S., citing concerns over terrorist financing.",
+   "impactScore": 58,
+   "locationName": "소말리아",
+   "lat": 9.7295,
+   "lng": 45.7535,
+   "parties": [
+    {
+     "code": "SO",
+     "name": "소말리아",
+     "flag": "🇸🇴",
+     "lat": 9.7295,
+     "lng": 45.7535
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_30"
+    },
+    {
+     "name": "AFP",
+     "type": "Press",
+     "url": "https://www.afp.com/en/somalia-expresses-grave-concern-over-us-remittances-ban"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/"
     }
    ],
    "tags": [],
@@ -2964,6 +3498,54 @@ window.LIVE_NEWS = {
      "name": "The Daily Star",
      "type": "Press",
      "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261228-a240ec75",
+   "date": "2026-12-28",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 다카서 충돌로 경찰 41명 부상",
+   "brief": "경찰 41명 부상",
+   "place": "다카",
+   "summary": "방글라데시 다카의 자티야 파티 중앙당사 공격 과정에서 시위대와 충돌해 경찰 최소 41명이 부상당했다.",
+   "details": "방글라데시 다카의 카크레일 지역에 있는 자티야 파티 중앙당사에서 방화 및 파괴 공격이 발생했으며, 시위대와의 충돌로 경찰관 최소 41명이 부상했다.",
+   "originalText": "At least 41 police officers are injured in clashes with protesters during an arson and demolition attack on the central office of the Jatiya Party in Kakrail, Dhaka, Bangladesh.",
+   "impactScore": 72,
+   "locationName": "다카",
+   "lat": 23.7389,
+   "lng": 90.4075,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 23.7389,
+     "lng": 90.4075
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_28"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/police-service-association-condemns-kakrail-attack-claims-41-personnel-were-injured"
     }
    ],
    "tags": [],
