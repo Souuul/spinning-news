@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2027-01-01T19:58:51+00:00",
+ "updatedAt": "2027-01-02T01:15:55+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -12,7 +12,336 @@ window.LIVE_NEWS = {
  "translator": "api",
  "events": [
   {
-   "id": "wiki-20270101-a0f883fc",
+   "id": "wiki-20270102-2c2c405f",
+   "date": "2027-01-02",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷",
+    "🇺🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "IR",
+    "US",
+    "IL"
+   ],
+   "primaryCountry": "IR",
+   "title": "미국과 이스라엘, 이란에 공중 공세 재개",
+   "brief": "미·이스라엘, 이란 공습",
+   "place": "이란",
+   "summary": "미국과 이스라엘이 이란을 상대로 공중 공세를 재개하며 여러 지역에 타격을 가했습니다.",
+   "details": "미국과 이스라엘이 이란을 상대로 공중 공세를 재개하여 마슈하드, 테헤란, 일람, 카즈빈, 마리반에 타격을 가했습니다.",
+   "originalText": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+   "impactScore": 72,
+   "locationName": "이란",
+   "lat": 36.3264,
+   "lng": 59.5433,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 36.3264,
+     "lng": 59.5433
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20270102-2c2c405f",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 36.3264,
+     "endLng": 59.5433,
+     "sourceName": "미국",
+     "targetName": "이란",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇮🇷",
+     "label": "군사 공격",
+     "relationType": "군사 공격"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_2"
+    },
+    {
+     "name": "Times of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270102-2bc8e319",
+   "date": "2027-01-02",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "마슈하드 공습, 고위 관료 타격",
+   "brief": "마슈하드 공습",
+   "place": "마슈하드",
+   "summary": "마슈하드 공습이 라흐바르 모즈타바 하메네이의 거처로 알려진 건물의 고위 관료를 겨냥했습니다.",
+   "details": "마슈하드에 대한 공습은 라흐바르 모즈타바 하메네이가 거주하는 것으로 알려진 건물의 고위 관료를 겨냥했습니다.",
+   "originalText": "The strike on Mashhad targeted a high-ranking official in a building reportedly housing Supreme Leader Mojtaba Khamenei.",
+   "impactScore": 72,
+   "locationName": "마슈하드",
+   "lat": 36.3264,
+   "lng": 59.5433,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 36.3264,
+     "lng": 59.5433
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_2"
+    },
+    {
+     "name": "Times of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-289dc3d5",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷",
+    "🇺🇸",
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "IR",
+    "US",
+    "IL"
+   ],
+   "primaryCountry": "IR",
+   "title": "미군과 이스라엘 공군, 테헤란 등 이란 도시 공격",
+   "brief": "이란 공습 발생",
+   "place": "테헤란",
+   "summary": "미군과 이스라엘 공군이 테헤란 등 이란 여러 도시에 대한 새로운 공격을 감행했습니다.",
+   "details": "미국 군대와 이스라엘 공군은 테헤란의 여러 목표물에 대해 재개된 공격을 개시했습니다. 이스파한, 마슈하드, 카즈빈을 포함한 다른 이란 도시들에서도 폭발이 보고되었습니다.",
+   "originalText": "The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.",
+   "impactScore": 72,
+   "locationName": "테헤란",
+   "lat": 35.6889,
+   "lng": 51.3897,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 35.6889,
+     "lng": 51.3897
+    },
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 37.2345,
+     "lng": -95.8259
+    },
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 31.3894,
+     "lng": 35.0509
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20270101-289dc3d5",
+     "startLat": 37.2345,
+     "startLng": -95.8259,
+     "endLat": 35.6889,
+     "endLng": 51.3897,
+     "sourceName": "미국",
+     "targetName": "이란",
+     "sourceFlag": "🇺🇸",
+     "targetFlag": "🇮🇷",
+     "label": "군사 공격",
+     "relationType": "군사 공격"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+    },
+    {
+     "name": "AP",
+     "type": "Press",
+     "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-3591a056",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "이스라엘 공군, 마슈하드 공습",
+   "brief": "이스라엘의 마슈하드 공습",
+   "place": "마슈하드",
+   "summary": "이스라엘 소식통은 이란 최고지도자 모즈타바 하메네이를 암살하려 마슈하드를 공습했다고 확인했다.",
+   "details": "이스라엘 소식통은 이 나라의 공군이 이란의 최고지도자 모즈타바 하메네이를 암살하기 위해 마슈하드를 공습했다고 확인했다.",
+   "originalText": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian Supreme Leader Mojtaba Khamenei.",
+   "impactScore": 72,
+   "locationName": "마슈하드",
+   "lat": 32.3956,
+   "lng": 53.7129,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "Axios",
+     "type": "Press",
+     "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/"
+    },
+    {
+     "name": "The Times of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-776790fa",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇱"
+   ],
+   "countryCodes": [
+    "IL"
+   ],
+   "primaryCountry": "IL",
+   "title": "이란, 이스라엘 공격 개시",
+   "brief": "이란의 이스라엘 공격",
+   "place": "텔아비브",
+   "summary": "이란이 이스라엘을 공격하였으며 텔아비브에서 폭발음이 보고되었습니다.",
+   "details": "이란이 이스라엘을 상대로 공격을 개시했습니다. 텔아비브에서 폭발이 보고되었습니다.",
+   "originalText": "Iran launches attacks on Israel. Explosions are reported in Tel Aviv.",
+   "impactScore": 72,
+   "locationName": "텔아비브",
+   "lat": 32.08,
+   "lng": 34.78,
+   "parties": [
+    {
+     "code": "IL",
+     "name": "이스라엘",
+     "flag": "🇮🇱",
+     "lat": 32.08,
+     "lng": 34.78
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/xmjeo3?update=5297889"
+    },
+    {
+     "name": "Al Jazeera",
+     "type": "Press",
+     "url": "https://aje.news/xmjeo3?update=5297921"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-35706dca",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
@@ -24,12 +353,12 @@ window.LIVE_NEWS = {
     "YE"
    ],
    "primaryCountry": "YE",
-   "title": "예멘 공군, 타이즈주서 후티 상대로 5차례 공습 감행",
+   "title": "예멘 공군, 타이즈주 후티 대상 5차례 공습 단행",
    "brief": "예멘 공군, 후티 공습",
    "place": "타이즈주",
-   "summary": "예멘 공군이 예멘 타이즈주에서 후티를 상대로 5차례의 공습을 감행했습니다.",
-   "details": "예멘 공군은 예멘의 타이즈주에서 후티를 상대로 5차례의 공습을 가했습니다.",
-   "originalText": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+   "summary": "예멘 공군이 예멘 타이즈주의 후티를 상대로 5차례의 공습을 단행했습니다.",
+   "details": "예멘 공군은 예멘의 타이즈주에서 후티를 상대로 다섯 차례의 공습을 감행했습니다.",
+   "originalText": "The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.",
    "impactScore": 72,
    "locationName": "타이즈주",
    "lat": 13.5667,
@@ -51,16 +380,87 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "Al Jazeera",
+     "name": "Al Jazeera English",
      "type": "Press",
-     "url": "https://aje.news/xmjeo3?update=5296343"
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-dd02f618",
+   "id": "wiki-20270101-e723dcc8",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪",
+    "🇸🇦"
+   ],
+   "countryCodes": [
+    "YE",
+    "SA"
+   ],
+   "primaryCountry": "YE",
+   "title": "사우디의 예멘 암란 공습으로 11명 사망",
+   "brief": "예멘 암란 공습",
+   "place": "암란",
+   "summary": "사우디아라비아의 예멘 암란 공습으로 11명이 사망하고 17명이 부상당했습니다.",
+   "details": "사우디아라비아의 예멘 암란 공습으로 11명이 사망하고 17명이 부상당했습니다.",
+   "originalText": "A Saudi Arabian airstrike in 'Amran, Yemen, kills 11 people and injures 17.",
+   "impactScore": 72,
+   "locationName": "암란",
+   "lat": 15.6667,
+   "lng": 43.95,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.6667,
+     "lng": 43.95
+    },
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20270101-e723dcc8",
+     "startLat": 24.2544,
+     "startLng": 45.1495,
+     "endLat": 15.6667,
+     "endLng": 43.95,
+     "sourceName": "사우디아라비아",
+     "targetName": "예멘",
+     "sourceFlag": "🇸🇦",
+     "targetFlag": "🇾🇪",
+     "label": "공습",
+     "relationType": "공습"
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-37acb477",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
@@ -72,14 +472,67 @@ window.LIVE_NEWS = {
     "PS"
    ],
    "primaryCountry": "PS",
-   "title": "이스라엘군, 가자지구 공습으로 하마스 대원 등 5명 사살",
-   "brief": "가자지구 공습",
+   "title": "이스라엘, 가자지구 전역 공습 및 포격으로 20명 이상 사망",
+   "brief": "이스라엘 가자지구 공습",
    "place": "가자지구",
-   "summary": "이스라엘 방위군은 가자지구 공습으로 10월 7일 공격에 가담한 저격수를 포함해 하마스와 팔레스타인 이슬람 지하드 대원 5명을 살해했다고 밝혔다.",
-   "details": "이스라엘 방위군은 가자지구 공습을 통해 10월 7일 공격에 참여했던 하마스 저격수를 포함하여 하마스와 팔레스타인 이슬람 지하드 무장대원 5명을 살해했다고 밝혔습니다. 이번 공습은 2027년의 첫 공습으로 보도되었습니다.",
-   "originalText": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in strikes in the Gaza Strip, including a Hamas sniper who took part in the October 7 attacks. The strikes are reported to be the first of 2027.",
+   "summary": "이스라엘이 팔레스타인 가자지구 전역에 공습과 포격을 감행해 어린이 2명과 구급대원을 포함해 최소 20명의 팔레스타인인이 사망했습니다.",
+   "details": "이스라엘이 팔레스타인의 가자지구 전역에 공습과 포격 공격을 감행하여, 어린이 2명과 구급대원을 포함해 최소 20명의 팔레스타인인이 사망했습니다.",
+   "originalText": "Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.",
    "impactScore": 72,
    "locationName": "가자지구",
+   "lat": 31.943,
+   "lng": 35.2365,
+   "parties": [
+    {
+     "code": "PS",
+     "name": "팔레스타인",
+     "flag": "🇵🇸",
+     "lat": 31.943,
+     "lng": 35.2365
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "Al Jazeera English",
+     "type": "Press",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
+    },
+    {
+     "name": "BBC News",
+     "type": "Press",
+     "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-7549ff23",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇵🇸"
+   ],
+   "countryCodes": [
+    "PS"
+   ],
+   "primaryCountry": "PS",
+   "title": "이스라엘 방위군, 하마스 저격수 등 5명 사살",
+   "brief": "하마스 대원 등 5명 사살",
+   "place": "팔레스타인",
+   "summary": "이스라엘 방위군이 10월 7일 공격에 가담한 하마스 저격수를 포함해 대원 5명을 사살했다고 밝혔다.",
+   "details": "이스라엘 방위군은 최근 공격으로 10월 7일 공격에 가담한 하마스 저격수를 포함해 하마스와 팔레스타인 이슬람 지하드 대원 5명을 살해했다고 밝혔다.",
+   "originalText": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks.",
+   "impactScore": 72,
+   "locationName": "팔레스타인",
    "lat": 31.45,
    "lng": 34.4,
    "parties": [
@@ -108,7 +561,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-1665dbfb",
+   "id": "wiki-20270101-8c2a5d06",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
@@ -120,12 +573,12 @@ window.LIVE_NEWS = {
     "CO"
    ],
    "primaryCountry": "CO",
-   "title": "콜롬비아 군사기지 밖 트럭 폭발로 2명 사망",
-   "brief": "콜롬비아 트럭 폭발",
+   "title": "콜롬비아 군사기지 밖 폭발로 2명 사망",
+   "brief": "군사기지 트럭 폭발",
    "place": "팜플로나",
-   "summary": "콜롬비아 팜플로나의 군사기지 밖에서 트럭이 폭발해 2명이 사망하고 10명이 부상했습니다. 당국은 이 공격의 배후로 국민해방군(ELN)을 지목했습니다.",
-   "details": "콜롬비아 팜플로나의 군사기지 밖에서 트럭이 폭발하여 2명이 사망하고 10명이 부상했습니다. 당국은 이번 공격의 배후로 국민해방군(ELN)을 지목했습니다.",
-   "originalText": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding ten more. Authorities blame the ELN for the attack.",
+   "summary": "콜롬비아의 한 군사기지 밖에서 트럭이 폭발하여 2명이 사망하고 10명이 부상했습니다.",
+   "details": "콜롬비아 팜플로나의 한 군사기지 외곽에서 트럭이 폭발하여 2명이 사망하고 10명이 부상했습니다. 당국은 국민해방군의 소행으로 보고 있습니다.",
+   "originalText": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding 10 more. Authorities blame the National Liberation Army.",
    "impactScore": 72,
    "locationName": "팜플로나",
    "lat": 7.3781,
@@ -150,6 +603,107 @@ window.LIVE_NEWS = {
      "name": "The Punch",
      "type": "Press",
      "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-76d00898",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아 군, 마약 테러 목표물 폭격",
+   "brief": "콜롬비아 폭격",
+   "place": "콜롬비아",
+   "summary": "콜롬비아 군이 마약 테러 목표물을 폭격해 최소 29명이 사상했습니다.",
+   "details": "콜롬비아 군이 아벨라르도 데 라 에스프리에야 대통령이 고가치 전략적 마약 테러범 목표물이라고 부른 국내의 장소를 폭격하여, 적어도 29명이 사망하거나 부상을 입었습니다.",
+   "originalText": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in the country, killing or wounding at least 29 people.",
+   "impactScore": 72,
+   "locationName": "콜롬비아",
+   "lat": 4.0696,
+   "lng": -72.9336,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 4.0696,
+     "lng": -72.9336
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-fa84207b",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇧🇩"
+   ],
+   "countryCodes": [
+    "BD"
+   ],
+   "primaryCountry": "BD",
+   "title": "방글라데시 고팔간지구 충돌로 6명 사망",
+   "brief": "고팔간지구 충돌로 6명 사망",
+   "place": "고팔간지구",
+   "summary": "방글라데시 고팔간지구에서 법 집행 기관과 아와미 연맹 지지자들 간의 충돌로 최소 6명이 사망하고 20명 이상이 부상당했다.",
+   "details": "방글라데시 고팔간지구 퉁기파라 우파질라에서 법 집행 기관과 아와미 연맹 지지자들 사이에 충돌이 발생해 적어도 6명이 사망하고 20명 이상이 부상당했으며, 이에 당국은 지구 전역에 144조 제한 조치를 부과했다.",
+   "originalText": "At least six people are killed and at least 20 others are injured in clashes between law enforcement and Awami League supporters in Tungipara Upazila, Gopalganj District, Bangladesh, causing authorities to impose Section 144 restrictions across the district.",
+   "impactScore": 72,
+   "locationName": "고팔간지구",
+   "lat": 22.9,
+   "lng": 89.8833,
+   "parties": [
+    {
+     "code": "BD",
+     "name": "방글라데시",
+     "flag": "🇧🇩",
+     "lat": 22.9,
+     "lng": 89.8833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "New Age",
+     "type": "Press",
+     "url": "https://www.newagebd.net/post/law-order/329653/6-killed-20-injured-in-clash-between-joint-forces-al-activists-in-gopalganj"
+    },
+    {
+     "name": "The Business Standard",
+     "type": "Press",
+     "url": "https://www.tbsnews.net/bangladesh/death-toll-gopalganj-clash-rises-six-20-injured-1649086"
     }
    ],
    "tags": [],
@@ -197,7 +751,55 @@ window.LIVE_NEWS = {
     {
      "name": "AFP via Radio New Zealand",
      "type": "Press",
-     "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk"
+     "url": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-d5e27b9b",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "crisis",
+   "type": "crisis",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "포트로더데일 공항, 제트블루기 착륙 사고로 운항 중지",
+   "brief": "제트블루기 착륙 사고",
+   "place": "포트로더데일 할리우드 국제공항",
+   "summary": "연방항공국은 제트블루 항공기가 앞바퀴를 든 채 착륙해 활주로를 이탈한 뒤 포트로더데일 할리우드 국제공항에 운항 중지를 내렸다.",
+   "details": "연방항공국은 제트블루 항공기가 앞바퀴를 든 채 착륙하여 활주로를 부분적으로 벗어난 후 포트로더데일 할리우드 국제공항에 운항 중지를 내렸다.",
+   "originalText": "The FAA issues a ground stop at Fort Lauderdale-Hollywood International Airport after a Jetblue flight lands with its nose gear up and slid partially off the runway.",
+   "impactScore": 68,
+   "locationName": "포트로더데일 할리우드 국제공항",
+   "lat": 38.8869,
+   "lng": -77.0228,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 38.8869,
+     "lng": -77.0228
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "New York Times",
+     "type": "Press",
+     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
     }
    ],
    "tags": [],
@@ -291,9 +893,57 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "AFP",
+     "name": "Agence France-Presse",
      "type": "Press",
      "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-ecf44ec4",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "other",
+   "type": "other",
+   "flags": [
+    "🇺🇸"
+   ],
+   "countryCodes": [
+    "US"
+   ],
+   "primaryCountry": "US",
+   "title": "로즈볼, 악천후로 125년 역사상 처음 연기",
+   "brief": "로즈볼 경기 연기",
+   "place": "미국",
+   "summary": "미국 칼리지 풋볼의 로즈볼 경기가 악천후로 인해 125년 역사상 처음으로 1월 2일로 연기되었습니다.",
+   "details": "미국 미식축구에서, 전통적으로 새해 첫날에 열리던 로즈볼 경기 주최 측이 심각한 기상 악화로 인해 경기를 1월 2일로 연기했다. 이는 125년 역사상 처음으로 경기가 연기된 것이다.",
+   "originalText": "In American college football, organizers for the Rose Bowl Game postpone the matchup, traditionally played on New Year's Day, to January 2, due to severe weather. It is the first time the game has been postponed in its 125-year history.",
+   "impactScore": 45,
+   "locationName": "미국",
+   "lat": 34.161,
+   "lng": -118.168,
+   "parties": [
+    {
+     "code": "US",
+     "name": "미국",
+     "flag": "🇺🇸",
+     "lat": 34.161,
+     "lng": -118.168
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "CNN",
+     "type": "Press",
+     "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email"
     }
    ],
    "tags": [],
@@ -5355,1193 +6005,6 @@ window.LIVE_NEWS = {
      "name": "AFP via Malay Mail",
      "type": "Press",
      "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-98010578",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇳🇬"
-   ],
-   "countryCodes": [
-    "NG"
-   ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 바우치주서 식품 배급 중 압사 사고",
-   "brief": "바우치주 압사 사고",
-   "place": "바우치주",
-   "summary": "나이지리아 바우치주에서 식품 배급 중 압사 사고가 발생해 최소 21명이 사망하고 여러 명이 부상했습니다.",
-   "details": "나이지리아 바우치주에서 식품 배급 중 발생한 군중 압사 사고로 최소 21명이 사망하고 여러 명이 부상당했습니다. 이는 이틀 동안 이 국가에서 발생한 두 번째 유사한 사건입니다.",
-   "originalText": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
-   "impactScore": 82,
-   "locationName": "바우치주",
-   "lat": 10.3067,
-   "lng": 9.8125,
-   "parties": [
-    {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 10.3067,
-     "lng": 9.8125
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-b60441fc",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇲"
-   ],
-   "countryCodes": [
-    "CM"
-   ],
-   "primaryCountry": "CM",
-   "title": "카메룬 야운데 콘서트 압사 사고로 21명 사망",
-   "brief": "야운데 콘서트 압사 사고",
-   "place": "야운데",
-   "summary": "카메룬 야운데에서 랩 가수 티아콜라의 콘서트 중 군중 압사 사고가 발생해 최소 21명이 숨지고 31명이 다쳤습니다.",
-   "details": "카메룬 야운데에서 랩 가수 Tiakola의 팬 수천 명이 참석한 콘서트 도중 군중 압사 사고가 발생하여 적어도 21명이 사망하고 31명이 부상을 입었습니다.",
-   "originalText": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
-   "impactScore": 82,
-   "locationName": "야운데",
-   "lat": 3.8667,
-   "lng": 11.5167,
-   "parties": [
-    {
-     "code": "CM",
-     "name": "카메룬",
-     "flag": "🇨🇲",
-     "lat": 3.8667,
-     "lng": 11.5167
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-e3bf6f7e",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇦",
-    "🇾🇪",
-    "🇪🇬"
-   ],
-   "countryCodes": [
-    "SA",
-    "YE",
-    "EG"
-   ],
-   "primaryCountry": "SA",
-   "title": "사우디 리야드서 후티 미사일 파편으로 2명 사망",
-   "brief": "미사일 파편 사망",
-   "place": "리야드",
-   "summary": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 이집트인과 시리아인 여성 2명이 숨지고 24명이 부상했습니다.",
-   "details": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 인해 이집트인과 시리아인 여성 2명이 사망하고, 다른 24명이 부상하는 사건이 발생했습니다.",
-   "originalText": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
-   "impactScore": 72,
-   "locationName": "리야드",
-   "lat": 24.6383,
-   "lng": 46.715,
-   "parties": [
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.6383,
-     "lng": 46.715
-    },
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    },
-    {
-     "code": "EG",
-     "name": "이집트",
-     "flag": "🇪🇬",
-     "lat": 26.7928,
-     "lng": 30.7831
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-e3bf6f7e",
-     "startLat": 15.793,
-     "startLng": 47.8567,
-     "endLat": 24.6383,
-     "endLng": 46.715,
-     "sourceName": "예멘",
-     "targetName": "사우디아라비아",
-     "sourceFlag": "🇾🇪",
-     "targetFlag": "🇸🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-3afccefb",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "예멘 타이즈 학교에 후티 드론 공격, 7명 사망",
-   "brief": "타이즈 학교 드론 공격",
-   "place": "타이즈",
-   "summary": "예멘 타이즈의 한 학교가 후티의 드론 공격을 받아 7명이 사망하고 60명이 부상당했습니다.",
-   "details": "예멘 타이즈의 한 학교에 가해진 후티의 드론 공격으로 인해 7명이 사망하고 60명이 부상당했습니다.",
-   "originalText": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
-   "impactScore": 72,
-   "locationName": "타이즈",
-   "lat": 15.793,
-   "lng": 47.8567,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.793,
-     "lng": 47.8567
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-3c9ef9e9",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇱🇧"
-   ],
-   "countryCodes": [
-    "LB"
-   ],
-   "primaryCountry": "LB",
-   "title": "이스라엘 공군 공습으로 헤즈볼라 참모장 사망",
-   "brief": "헤즈볼라 참모장 사망",
-   "place": "베이루트",
-   "summary": "이스라엘 공군의 베이루트 남부 공습으로 헤즈볼라 참모장 모하마드 알리 샤르프가 사망했다.",
-   "details": "레바논 베이루트 바로 남부에서 감행된 이스라엘 공군의 공습으로 헤즈볼라의 참모장인 모하마드 알리 샤르프가 사망했다.",
-   "originalText": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
-   "impactScore": 72,
-   "locationName": "베이루트",
-   "lat": 33.8981,
-   "lng": 35.5058,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.8981,
-     "lng": 35.5058
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-    },
-    {
-     "name": "The Times of Israel",
-     "type": "Press",
-     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-864e20da",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇵🇸",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "PS",
-    "IL"
-   ],
-   "primaryCountry": "PS",
-   "title": "하마스 고위 간부 샤킵 바헤르 알아웨이위 사망",
-   "brief": "하마스 간부 사망",
-   "place": "가자",
-   "summary": "요르단강 서안 지구 하마스 지도부 소속 샤킵 바헤르 알아웨이위가 가자시티에서 이스라엘 공습으로 사망했다.",
-   "details": "점령지 요르단강 서안 지구 사령부의 그룹 지도부국 일원으로 활동한 하마스의 고위 무장대원 샤킵 바헤르 알아웨이위가 가자시티에서 이스라엘의 공습으로 암살당했다.",
-   "originalText": "Shakib Baher al-Aweiwi, a senior Hamas militant who served as a member of the group's leadership bureau in the occupied West Bank command, is assassinated in an Israeli airstrike in Gaza City.",
-   "impactScore": 72,
-   "locationName": "가자",
-   "lat": 31.5075,
-   "lng": 34.4597,
-   "parties": [
-    {
-     "code": "PS",
-     "name": "팔레스타인",
-     "flag": "🇵🇸",
-     "lat": 31.5075,
-     "lng": 34.4597
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-864e20da",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 31.5075,
-     "endLng": 34.4597,
-     "sourceName": "이스라엘",
-     "targetName": "팔레스타인",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇵🇸",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Palestine Chronicle",
-     "type": "Press",
-     "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-d99d637c",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇺🇦",
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "UA",
-    "US"
-   ],
-   "primaryCountry": "UA",
-   "title": "러시아 공격으로 우크라이나서 5명 사망",
-   "brief": "러시아 우크라이나 공격",
-   "place": "우크라이나",
-   "summary": "미국 중재의 크리스마스 휴전 만료 후 러시아의 공격으로 우크라이나에서 5명이 사망하고 20여 명이 부상했습니다.",
-   "details": "미국이 중재한 크리스마스 휴전이 만료된 후 키이우, 슬로우얀스크, 자포리자 등 우크라이나 도시들에 대한 러시아 연방군의 재개된 공격으로 5명이 사망하고 20명이 넘는 부상자가 발생했습니다.",
-   "originalText": "Five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv, Sloviansk, and Zaporizhzhia, following the expiration of a United States-mediated Christmas ceasefire.",
-   "impactScore": 72,
-   "locationName": "우크라이나",
-   "lat": 50.45,
-   "lng": 30.5233,
-   "parties": [
-    {
-     "code": "UA",
-     "name": "우크라이나",
-     "flag": "🇺🇦",
-     "lat": 50.45,
-     "lng": 30.5233
-    },
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 37.2345,
-     "lng": -95.8259
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-d99d637c",
-     "startLat": 37.2345,
-     "startLng": -95.8259,
-     "endLat": 50.45,
-     "endLng": 30.5233,
-     "sourceName": "미국",
-     "targetName": "우크라이나",
-     "sourceFlag": "🇺🇸",
-     "targetFlag": "🇺🇦",
-     "label": "무력 충돌",
-     "relationType": "무력 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "ABC News",
-     "type": "Press",
-     "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-372ed407",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩",
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "BD",
-    "IN"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 아와미 연맹 지지자들 도로 차단 시위",
-   "brief": "아와미 연맹 시위",
-   "place": "방글라데시",
-   "summary": "방글라데시에서 아와미 연맹 지지자들이 셰이크 하시나의 귀환을 앞두고 주요 고속도로를 차단하는 시위를 벌였다.",
-   "details": "방글라데시의 쿨나주와 바리살주 전역에서 아와미 연맹(BAL) 지지자 약 15,000명이 인도에서의 망명 생활을 마치고 귀환할 예정인 실각한 총리 셰이크 하시나를 앞두고 집회를 열고 주요 고속도로를 차단했으며, 보안군은 베나폴레-페트라폴레 국경 검문소 인근에 배치되었다.",
-   "originalText": "Around 15,000 Awami League (BAL) supporters stage rallies and block major highways across Khulna and Barisal divisions in Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
-   "impactScore": 72,
-   "locationName": "방글라데시",
-   "lat": 22.9167,
-   "lng": 89.25,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 22.9167,
-     "lng": 89.25
-    },
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 21.7298,
-     "lng": 82.7896
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-372ed407",
-     "startLat": 21.7298,
-     "startLng": 82.7896,
-     "endLat": 22.9167,
-     "endLng": 89.25,
-     "sourceName": "인도",
-     "targetName": "방글라데시",
-     "sourceFlag": "🇮🇳",
-     "targetFlag": "🇧🇩",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-af5717f1",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "방글라데시 파리드푸르구서 충돌 발생",
-   "brief": "방글라데시 충돌",
-   "place": "파리드푸르구",
-   "summary": "방글라데시 파리드푸르구에서 봉쇄 시위대와 충돌로 국경수비대원 등이 부상당하고 차량이 불탔습니다.",
-   "details": "방글라데시 파리드푸르구에서 봉쇄를 집행하는 BAL 지지자들과의 충돌으로 최소 4명의 방글라데시 국경수비대(BGB) 인원과 1명의 안사르 구성원이 부상당하고 3대의 BGB 차량이 불탔습니다.",
-   "originalText": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with BAL supporters enforcing a blockade in Faridpur District, Bangladesh.",
-   "impactScore": 72,
-   "locationName": "파리드푸르구",
-   "lat": 23.5,
-   "lng": 89.83,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.5,
-     "lng": 89.83
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "The Business Standard",
-     "type": "Press",
-     "url": "https://www.tbsnews.net/bangladesh/crime/faridpur-violence-4-bgb-members-injured-attack-al-activists-bhanga-1643356"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-efe66298",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇧🇩"
-   ],
-   "countryCodes": [
-    "BD"
-   ],
-   "primaryCountry": "BD",
-   "title": "파드마강에서 방글라데시 민족주의당원 피습",
-   "brief": "방글라데시 당원 피습",
-   "place": "파드마강",
-   "summary": "파드마강에서 방글라데시 민족주의당원들이 탄 트롤러가 괴한들의 습격을 받아 7명이 부상당했습니다.",
-   "details": "방글라데시 민족주의당원 7명이 파드마강에서 스피드보트를 탄 복면 괴한들의 트롤러 공격으로 부상을 입었습니다.",
-   "originalText": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River.",
-   "impactScore": 72,
-   "locationName": "파드마강",
-   "lat": 23.2667,
-   "lng": 90.6,
-   "parties": [
-    {
-     "code": "BD",
-     "name": "방글라데시",
-     "flag": "🇧🇩",
-     "lat": 23.2667,
-     "lng": 90.6
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "The Daily Star",
-     "type": "Press",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-2300a133",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇲🇿",
-    "🇩🇴",
-    "🇨🇺"
-   ],
-   "countryCodes": [
-    "MZ",
-    "DO",
-    "CU"
-   ],
-   "primaryCountry": "MZ",
-   "title": "도미니카 공화국, 쿠바행 의심 연료 7만 갤런 압류",
-   "brief": "연료 압류",
-   "place": "바호스 데 하이나",
-   "summary": "도미니카 공화국 정부가 쿠바행으로 의심되는 코모로 국적 상선의 연료 7만 갤런을 압류했다.",
-   "details": "도미니카 공화국 정부는 바호스 데 하이나에 정선 중이던 코모로 국적 상선 그레이스 호에서 쿠바로 향할 것으로 의심되는 7만 갤런의 연료를 압류했다.",
-   "originalText": "The Dominican Republic government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Bajos de Haina, on the suspicion that it was bound for Cuba.",
-   "impactScore": 72,
-   "locationName": "바호스 데 하이나",
-   "lat": -12.3,
-   "lng": 43.7,
-   "parties": [
-    {
-     "code": "MZ",
-     "name": "모잠비크",
-     "flag": "🇲🇿",
-     "lat": -12.3,
-     "lng": 43.7
-    },
-    {
-     "code": "DO",
-     "name": "도미니카 공화국",
-     "flag": "🇩🇴",
-     "lat": 18.7417,
-     "lng": -70.1315
-    },
-    {
-     "code": "CU",
-     "name": "쿠바",
-     "flag": "🇨🇺",
-     "lat": 21.522,
-     "lng": -79.5765
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-2300a133",
-     "startLat": 18.7417,
-     "startLng": -70.1315,
-     "endLat": -12.3,
-     "endLng": 43.7,
-     "sourceName": "도미니카 공화국",
-     "targetName": "모잠비크",
-     "sourceFlag": "🇩🇴",
-     "targetFlag": "🇲🇿",
-     "label": "연료 차단",
-     "relationType": "연료 차단"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-269c8d59",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "IL"
-   ],
-   "primaryCountry": "IL",
-   "title": "이스라엘 텔아비브 반정부 시위 충돌",
-   "brief": "텔아비브 반정부 시위",
-   "place": "텔아비브",
-   "summary": "이스라엘 텔아비브에서 가디 아이젠코트 총리 연정에 반대하는 시위 중 충돌이 발생해 경찰 37명을 포함해 123명 이상이 부상당했다.",
-   "details": "이스라엘 텔아비브에서 가디 아이젠코트 총리의 연정에 반대하는 우파 반정부 시위 도중 충돌이 발생하여 국경경찰 순찰차가 불타고 시위대가 아얄론 고속도로를 차단한 가운데, 경찰관 37명을 포함하여 최소 123명이 부상을 입었다.",
-   "originalText": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against prime minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
-   "impactScore": 72,
-   "locationName": "텔아비브",
-   "lat": 32.08,
-   "lng": 34.78,
-   "parties": [
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 32.08,
-     "lng": 34.78
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Ynetnews",
-     "type": "Press",
-     "url": "https://www.ynetnews.com/article/rkydett117x"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-a01cdf25",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇦🇷",
-    "🇵🇾"
-   ],
-   "countryCodes": [
-    "AR",
-    "PY"
-   ],
-   "primaryCountry": "AR",
-   "title": "파라과이, 알베르디 주민 7500명 자발적 대피령",
-   "brief": "알베르디 주민 대피",
-   "place": "알베르디",
-   "summary": "파라과이 정부는 엘니뇨로 인한 파라과이강 수위 상승으로 알베르디 주민 7,500명에게 자발적 대피를 발표했다.",
-   "details": "파라과이 정부는 엘니뇨와 연관된 강수량으로 인해 파라과이강 수위가 상승하여 마을의 유일한 도로 연결을 위협함에 따라 녬부쿠주 알베르디의 전체 주민 7,500명에 대한 자발적인 대피를 발표했다.",
-   "originalText": "The Paraguayan government announces the voluntary evacuation of all 7,500 residents of Alberdi, Ñeembucú Department, as rising Paraguay River levels, caused by rainfall associated with El Niño, threaten to flood the town's only road connection.",
-   "impactScore": 68,
-   "locationName": "알베르디",
-   "lat": -26.19,
-   "lng": -58.13,
-   "parties": [
-    {
-     "code": "AR",
-     "name": "아르헨티나",
-     "flag": "🇦🇷",
-     "lat": -26.19,
-     "lng": -58.13
-    },
-    {
-     "code": "PY",
-     "name": "파라과이",
-     "flag": "🇵🇾",
-     "lat": -23.4456,
-     "lng": -58.489
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-a01cdf25",
-     "startLat": -23.4456,
-     "startLng": -58.489,
-     "endLat": -26.19,
-     "endLng": -58.13,
-     "sourceName": "파라과이",
-     "targetName": "아르헨티나",
-     "sourceFlag": "🇵🇾",
-     "targetFlag": "🇦🇷",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "AFP",
-     "type": "Press",
-     "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-37c13f2a",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇳🇬"
-   ],
-   "countryCodes": [
-    "NG"
-   ],
-   "primaryCountry": "NG",
-   "title": "나이지리아 에보니주 군중 압사 사고로 12명 이상 사망",
-   "brief": "에보니주 압사 사고",
-   "place": "에보니주",
-   "summary": "나이지리아 에보니주에서 발생한 군중 압사 사고로 최소 12명이 사망하고 다수가 부상했습니다.",
-   "details": "나이지리아 에보니주에서 발생한 군중 압사 사고로 적어도 12명이 숨지고 많은 사람들이 부상을 입었습니다.",
-   "originalText": "At least twelve people are killed and many others are injured in a crowd crush in Ebonyi State, Nigeria.",
-   "impactScore": 68,
-   "locationName": "에보니주",
-   "lat": 6.25,
-   "lng": 8.0833,
-   "parties": [
-    {
-     "code": "NG",
-     "name": "나이지리아",
-     "flag": "🇳🇬",
-     "lat": 6.25,
-     "lng": 8.0833
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Premium Times",
-     "type": "Press",
-     "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-04a5e22c",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳"
-   ],
-   "countryCodes": [
-    "IN"
-   ],
-   "primaryCountry": "IN",
-   "title": "인도 잠무 카슈미르 눈사태·낙석으로 7명 사망",
-   "brief": "눈사태·낙석 참사",
-   "place": "잠무 카슈미르",
-   "summary": "인도 잠무 카슈미르에서 눈사태와 떨어지는 바위로 인해 7명이 숨졌습니다.",
-   "details": "인도 잠무 카슈미르에서 눈사태와 떨어지는 바위로 인해 7명이 사망했습니다.",
-   "originalText": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India.",
-   "impactScore": 68,
-   "locationName": "잠무 카슈미르",
-   "lat": 33.09,
-   "lng": 74.79,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 33.09,
-     "lng": 74.79
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "The Hindu",
-     "type": "Press",
-     "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
-    },
-    {
-     "name": "The Standard",
-     "type": "Press",
-     "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-37acce20",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇮🇳",
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "IN",
-    "PK"
-   ],
-   "primaryCountry": "IN",
-   "title": "파키스탄 닐룸강 철교 붕괴로 실종자 발생",
-   "brief": "닐룸강 철교 붕괴",
-   "place": "아자드 카슈미르",
-   "summary": "파키스탄 아자드 카슈미르 닐룸강의 철교가 붕괴해 2명이 구조되고 여러 명이 실종되었습니다.",
-   "details": "파키스탄 아자드 카슈미르 닐룸 디스트릭트의 닐룸강을 가로지르는 철교가 붕괴하면서 2명이 구조되었고 여러 명이 실종된 것으로 보고되었습니다.",
-   "originalText": "Two people are rescued and several others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
-   "impactScore": 68,
-   "locationName": "아자드 카슈미르",
-   "lat": 34.3896,
-   "lng": 75.1218,
-   "parties": [
-    {
-     "code": "IN",
-     "name": "인도",
-     "flag": "🇮🇳",
-     "lat": 34.3896,
-     "lng": 75.1218
-    },
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 30.4125,
-     "lng": 69.3558
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-37acce20",
-     "startLat": 30.4125,
-     "startLng": 69.3558,
-     "endLat": 34.3896,
-     "endLng": 75.1218,
-     "sourceName": "파키스탄",
-     "targetName": "인도",
-     "sourceFlag": "🇵🇰",
-     "targetFlag": "🇮🇳",
-     "label": "",
-     "relationType": ""
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "UrduPoint",
-     "type": "Press",
-     "url": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-29fb9422",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇨🇩"
-   ],
-   "countryCodes": [
-    "CD"
-   ],
-   "primaryCountry": "CD",
-   "title": "콩고민주공화국 에볼라 사망자 7천 명 초과",
-   "brief": "에볼라 사망자 7천 명",
-   "place": "콩고민주공화국",
-   "summary": "콩고민주공화국의 에볼라 사망자가 7,021명을 기록하며 7,000명을 넘어섰습니다.",
-   "details": "콩고민주공화국 보건부는 에볼라로 인한 사망자가 7,021명에 달해 7,000명을 넘어섰으며, 확진 사례는 13,946건이라고 보고했습니다.",
-   "originalText": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
-   "impactScore": 68,
-   "locationName": "콩고민주공화국",
-   "lat": -4.0006,
-   "lng": 21.6782,
-   "parties": [
-    {
-     "code": "CD",
-     "name": "콩고민주공화국",
-     "flag": "🇨🇩",
-     "lat": -4.0006,
-     "lng": 21.6782
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-d4395345",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "treaty",
-   "type": "treaty",
-   "flags": [
-    "🇵🇰"
-   ],
-   "countryCodes": [
-    "PK"
-   ],
-   "primaryCountry": "PK",
-   "title": "파키스탄 당국, 이슬라마바드 알자지라 사무소 폐쇄",
-   "brief": "알자지라 사무소 폐쇄",
-   "place": "이슬라마바드",
-   "summary": "파키스탄 보안 요원들이 정부의 운영 금지 명령에 따라 이슬라마바드의 알자지라 사무소를 폐쇄했습니다.",
-   "details": "발루치스탄주의 광산 프로젝트에 대한 무장세력의 공격 보도를 둘러싼 분쟁 속에서 정부가 자국 내 알자지라 운영을 금지하는 명령을 내린 지 이틀 만에, 파키스탄 보안 인력이 이슬라마바드의 알자지라 사무소를 폐쇄했다.",
-   "originalText": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
-   "impactScore": 62,
-   "locationName": "이슬라마바드",
-   "lat": 33.6931,
-   "lng": 73.0639,
-   "parties": [
-    {
-     "code": "PK",
-     "name": "파키스탄",
-     "flag": "🇵🇰",
-     "lat": 33.6931,
-     "lng": 73.0639
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "The Guardian",
-     "type": "Press",
-     "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
-    },
-    {
-     "name": "The New York Times",
-     "type": "Press",
-     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-494bc162",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "trade",
-   "type": "trade",
-   "flags": [
-    "🇱🇧",
-    "🇮🇱"
-   ],
-   "countryCodes": [
-    "LB",
-    "IL"
-   ],
-   "primaryCountry": "LB",
-   "title": "레바논 공항 결항 및 시위 발생",
-   "brief": "헤즈볼라 지지자 시위",
-   "place": "베이루트 라피크 하리리 국제공항",
-   "summary": "헤즈볼라 지지자들의 농성으로 베이루트 공항에서 30편 이상의 항공편이 결항되었습니다.",
-   "details": "이스라엘의 공습으로 발생한 남베이루트의 잔해로 도로가 차단되고 헤즈볼라 지지자들이 최장기 농성을 벌이면서 베이루트 라피크 하리리 국제공항에서 30편 이상의 항공편이 결항되었습니다.",
-   "originalText": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and block roads with rubble from South Beirut caused by Israeli airstrikes.",
-   "impactScore": 58,
-   "locationName": "베이루트 라피크 하리리 국제공항",
-   "lat": 33.8211,
-   "lng": 35.4883,
-   "parties": [
-    {
-     "code": "LB",
-     "name": "레바논",
-     "flag": "🇱🇧",
-     "lat": 33.8211,
-     "lng": 35.4883
-    },
-    {
-     "code": "IL",
-     "name": "이스라엘",
-     "flag": "🇮🇱",
-     "lat": 31.3894,
-     "lng": 35.0509
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20261226-494bc162",
-     "startLat": 31.3894,
-     "startLng": 35.0509,
-     "endLat": 33.8211,
-     "endLng": 35.4883,
-     "sourceName": "이스라엘",
-     "targetName": "레바논",
-     "sourceFlag": "🇮🇱",
-     "targetFlag": "🇱🇧",
-     "label": "군사 충돌",
-     "relationType": "군사 충돌"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "Al Jazeera",
-     "type": "Press",
-     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261226-abafd8bb",
-   "date": "2026-12-26",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "미국 플로리다주 아파트 흉기 난동으로 4명 사망",
-   "brief": "세인트피터즈버그 흉기 난동",
-   "place": "세인트피터즈버그",
-   "summary": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 흉기 난동이 발생해 어린이 3명과 여성 1명이 숨졌습니다.",
-   "details": "미국 플로리다주 세인트피터즈버그의 한 아파트에서 발생한 흉기 난동으로 어린이 3명과 여성 1명이 숨지고 어린이 2명이 부상을 입었습니다. 가해자는 체포되었습니다.",
-   "originalText": "Three children and a woman are killed, and two more children are injured, in a mass stabbing at an apartment in St. Petersburg, Florida, United States. The perpetrator is arrested.",
-   "impactScore": 45,
-   "locationName": "세인트피터즈버그",
-   "lat": 27.8222,
-   "lng": -82.6706,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 27.8222,
-     "lng": -82.6706
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_26"
-    },
-    {
-     "name": "AP",
-     "type": "Press",
-     "url": "https://apnews.com/article/florida-st-petersburg-stabbing-murder-family-4bed26151c7526eab594d798db4621fc"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
     }
    ],
    "tags": [],
