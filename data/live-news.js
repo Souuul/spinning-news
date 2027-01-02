@@ -3,7 +3,7 @@
 // The Korean text is a machine translation and summary made by an AI model (LLM API).
 // This file is licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 window.LIVE_NEWS = {
- "updatedAt": "2027-01-02T01:15:55+00:00",
+ "updatedAt": "2027-01-02T07:53:28+00:00",
  "source": "Wikipedia: Portal:Current events",
  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "license": "CC BY-SA 4.0",
@@ -28,11 +28,11 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "IR",
-   "title": "미국과 이스라엘, 이란에 공중 공세 재개",
-   "brief": "미·이스라엘, 이란 공습",
+   "title": "미국과 이스라엘, 이란 대상 공습 재개",
+   "brief": "미·이스라엘 이란 공습",
    "place": "이란",
-   "summary": "미국과 이스라엘이 이란을 상대로 공중 공세를 재개하며 여러 지역에 타격을 가했습니다.",
-   "details": "미국과 이스라엘이 이란을 상대로 공중 공세를 재개하여 마슈하드, 테헤란, 일람, 카즈빈, 마리반에 타격을 가했습니다.",
+   "summary": "미국과 이스라엘이 이란을 상대로 공습을 재개하여 마슈하드, 테헤란, 일람, 카즈빈, 마리반을 타격했습니다.",
+   "details": "미국과 이스라엘은 이란을 상대로 공습을 재개하며 마슈하드, 테헤란, 일람, 카즈빈, 마리반에 타격을 가했습니다.",
    "originalText": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
    "impactScore": 72,
    "locationName": "이란",
@@ -104,10 +104,10 @@ window.LIVE_NEWS = {
     "IR"
    ],
    "primaryCountry": "IR",
-   "title": "마슈하드 공습, 고위 관료 타격",
+   "title": "마슈하드 공습으로 고위 관료 타격",
    "brief": "마슈하드 공습",
    "place": "마슈하드",
-   "summary": "마슈하드 공습이 라흐바르 모즈타바 하메네이의 거처로 알려진 건물의 고위 관료를 겨냥했습니다.",
+   "summary": "마슈하드 공습이 모즈타바 하메네이 라흐바르의 거처로 알려진 건물의 고위 관료를 겨냥했습니다.",
    "details": "마슈하드에 대한 공습은 라흐바르 모즈타바 하메네이가 거주하는 것으로 알려진 건물의 고위 관료를 겨냥했습니다.",
    "originalText": "The strike on Mashhad targeted a high-ranking official in a building reportedly housing Supreme Leader Mojtaba Khamenei.",
    "impactScore": 72,
@@ -140,6 +140,221 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20270102-1cbbd2b0",
+   "date": "2027-01-02",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "테헤란 공습으로 사이드 잘릴리 사망",
+   "brief": "사이드 잘릴리 사망",
+   "place": "테헤란",
+   "summary": "테헤란에서 공습으로 전 수석 핵협상가인 사이드 잘릴리 부부와 아들이 사망했습니다.",
+   "details": "타스님 통신에 따르면, 테헤란에서 발생한 공습으로 전 수석 핵협상가이자 의회 의원인 사이드 잘릴리가 그의 아내 및 아들과 함께 사망했습니다.",
+   "originalText": "The Tasnim media agency reports that a strike kills former chief nuclear negotiator and assembly member Saeed Jalili along with his wife and son in Tehran.",
+   "impactScore": 72,
+   "locationName": "테헤란",
+   "lat": 32.3956,
+   "lng": 53.7129,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_2"
+    },
+    {
+     "name": "Times Of Israel",
+     "type": "Press",
+     "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270102-f41ce13f",
+   "date": "2027-01-02",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "IR"
+   ],
+   "primaryCountry": "IR",
+   "title": "이란의 우르미아 호수 다리, 공습으로 파괴",
+   "brief": "우르미아 호수 다리 파괴",
+   "place": "우르미아 호수",
+   "summary": "공습으로 이란에서 가장 크고 긴 우르미아 호수 다리가 파괴되었습니다.",
+   "details": "공습으로 이란에서 가장 크고 가장 긴 다리인 우르미아 호수 다리가 파괴되었습니다.",
+   "originalText": "An airstrike destroys Urmia Lake Bridge, the largest and longest bridge in Iran.",
+   "impactScore": 72,
+   "locationName": "우르미아 호수",
+   "lat": 37.7933,
+   "lng": 45.3747,
+   "parties": [
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 37.7933,
+     "lng": 45.3747
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_2"
+    },
+    {
+     "name": "Gulf News",
+     "type": "Press",
+     "url": "https://gulfnews.com/world/mena/iran-state-tv-says-main-highway-cut-in-northwest-iran-after-bridges-destroyed-1.500802935"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270102-1f991fbe",
+   "date": "2027-01-02",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇶🇦",
+    "🇮🇷"
+   ],
+   "countryCodes": [
+    "QA",
+    "IR"
+   ],
+   "primaryCountry": "QA",
+   "title": "이란, 페르시아만 등 유조선 타격 경고",
+   "brief": "이란의 유조선 타격 경고",
+   "place": "페르시아만",
+   "summary": "이란은 토요일 현지 시각 오후 5시 이후 페르시아만이나 오만만에 정박하는 모든 유조선을 공격하겠다고 밝혔습니다.",
+   "details": "이란은 토요일 현지 시각 오후 5시 이후 페르시아만이나 오만만에 정박하는 모든 유조선을 타격하겠다고 밝혔습니다.",
+   "originalText": "Iran says it will target any oil tanker that docks in the Persian Gulf or the Gulf of Oman after 5 p.m. local time Saturday.",
+   "impactScore": 72,
+   "locationName": "페르시아만",
+   "lat": 26,
+   "lng": 52,
+   "parties": [
+    {
+     "code": "QA",
+     "name": "카타르",
+     "flag": "🇶🇦",
+     "lat": 26,
+     "lng": 52
+    },
+    {
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
+    }
+   ],
+   "arcs": [
+    {
+     "id": "arc-wiki-20270102-1f991fbe",
+     "startLat": 32.3956,
+     "startLng": 53.7129,
+     "endLat": 26,
+     "endLng": 52,
+     "sourceName": "이란",
+     "targetName": "카타르",
+     "sourceFlag": "🇮🇷",
+     "targetFlag": "🇶🇦",
+     "label": "",
+     "relationType": ""
+    }
+   ],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_2"
+    },
+    {
+     "name": "Informat",
+     "type": "Press",
+     "url": "https://informat.ro/en/international/iran-threatens-gulf-oil-tankers-in-response-to-us-israeli-attacks-154471"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270102-5e83d654",
+   "date": "2027-01-02",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇮🇶"
+   ],
+   "countryCodes": [
+    "IQ"
+   ],
+   "primaryCountry": "IQ",
+   "title": "이라크 인민동원군 본부 등 공습으로 사상자 발생",
+   "brief": "인민동원군 공습 사상자",
+   "place": "바그다드",
+   "summary": "바그다드의 그린 존 본부를 포함한 4곳이 공습을 받아 인민동원군 사상자가 발생했습니다.",
+   "details": "이라크의 인민동원군은 바그다드의 그린 존 내 본부를 포함한 4개 지역에 대한 공습으로 다수의 사망자와 부상자가 발생했다고 보고했습니다.",
+   "originalText": "Iraq's Popular Mobilization Forces report multiple deaths and injuries from strikes at four locations, including the headquarters in Baghdad's Green Zone.",
+   "impactScore": 72,
+   "locationName": "바그다드",
+   "lat": 33.3153,
+   "lng": 44.3661,
+   "parties": [
+    {
+     "code": "IQ",
+     "name": "이라크",
+     "flag": "🇮🇶",
+     "lat": 33.3153,
+     "lng": 44.3661
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_2"
+    },
+    {
+     "name": "Reuters",
+     "type": "Press",
+     "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20270101-289dc3d5",
    "date": "2027-01-01",
    "time": "",
@@ -156,11 +371,11 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "IR",
-   "title": "미군과 이스라엘 공군, 테헤란 등 이란 도시 공격",
-   "brief": "이란 공습 발생",
+   "title": "미군과 이스라엘 공군, 테헤란 등 이란 여러 도시 공습",
+   "brief": "이란 여러 도시 공습",
    "place": "테헤란",
-   "summary": "미군과 이스라엘 공군이 테헤란 등 이란 여러 도시에 대한 새로운 공격을 감행했습니다.",
-   "details": "미국 군대와 이스라엘 공군은 테헤란의 여러 목표물에 대해 재개된 공격을 개시했습니다. 이스파한, 마슈하드, 카즈빈을 포함한 다른 이란 도시들에서도 폭발이 보고되었습니다.",
+   "summary": "미국 군사와 이스라엘 공군이 테헤란을 비롯한 이란의 여러 도시를 다시 공격했습니다.",
+   "details": "미국 군사와 이스라엘 공군은 테헤란의 여러 목표물에 대한 새로운 공격을 시작했습니다. 이스파한, 마슈하드, 카즈빈을 포함한 다른 이란 도시들에서도 폭발이 보고되었습니다.",
    "originalText": "The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.",
    "impactScore": 72,
    "locationName": "테헤란",
@@ -230,7 +445,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-3591a056",
+   "id": "wiki-20270101-1d28b90b",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
@@ -245,9 +460,9 @@ window.LIVE_NEWS = {
    "title": "이스라엘 공군, 마슈하드 공습",
    "brief": "이스라엘의 마슈하드 공습",
    "place": "마슈하드",
-   "summary": "이스라엘 소식통은 이란 최고지도자 모즈타바 하메네이를 암살하려 마슈하드를 공습했다고 확인했다.",
-   "details": "이스라엘 소식통은 이 나라의 공군이 이란의 최고지도자 모즈타바 하메네이를 암살하기 위해 마슈하드를 공습했다고 확인했다.",
-   "originalText": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian Supreme Leader Mojtaba Khamenei.",
+   "summary": "이스라엘 공군이 이란 최고지도자 모즈타바 하메네이를 암살하기 위해 마슈하드를 공습했다고 이스라엘 소스들이 확인했다.",
+   "details": "이스라엘 소스들은 이란의 라흐바르 모즈타바 하메네이를 암살하려는 시도로 이 나라의 공군이 마슈하드를 공습했다고 확인했다.",
+   "originalText": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian supreme leader Mojtaba Khamenei.",
    "impactScore": 72,
    "locationName": "마슈하드",
    "lat": 32.3956,
@@ -288,7 +503,7 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-776790fa",
+   "id": "wiki-20270101-c59e7651",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
@@ -300,12 +515,12 @@ window.LIVE_NEWS = {
     "IL"
    ],
    "primaryCountry": "IL",
-   "title": "이란, 이스라엘 공격 개시",
+   "title": "이란, 이스라엘 공격 개시... 텔아비브 폭발",
    "brief": "이란의 이스라엘 공격",
    "place": "텔아비브",
-   "summary": "이란이 이스라엘을 공격하였으며 텔아비브에서 폭발음이 보고되었습니다.",
-   "details": "이란이 이스라엘을 상대로 공격을 개시했습니다. 텔아비브에서 폭발이 보고되었습니다.",
-   "originalText": "Iran launches attacks on Israel. Explosions are reported in Tel Aviv.",
+   "summary": "이란이 이스라엘을 공격하였으며 텔아비브에서 폭발이 보고되었습니다.",
+   "details": "이란이 이스라엘을 상대로 공격을 감행했으며, 텔아비브에서 폭발이 보고되었습니다.",
+   "originalText": "Iran launches attacks on Israel, with explosions reported in Tel Aviv.",
    "impactScore": 72,
    "locationName": "텔아비브",
    "lat": 32.08,
@@ -341,35 +556,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-35706dca",
+   "id": "wiki-20270101-977e4111",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇾🇪"
+    "🇮🇷"
    ],
    "countryCodes": [
-    "YE"
+    "IR"
    ],
-   "primaryCountry": "YE",
-   "title": "예멘 공군, 타이즈주 후티 대상 5차례 공습 단행",
-   "brief": "예멘 공군, 후티 공습",
-   "place": "타이즈주",
-   "summary": "예멘 공군이 예멘 타이즈주의 후티를 상대로 5차례의 공습을 단행했습니다.",
-   "details": "예멘 공군은 예멘의 타이즈주에서 후티를 상대로 다섯 차례의 공습을 감행했습니다.",
-   "originalText": "The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.",
+   "primaryCountry": "IR",
+   "title": "미군, 이란에 GBU-43/B MOAB 투하",
+   "brief": "미군, 이란에 MOAB 투하",
+   "place": "이란",
+   "summary": "미국 중부사령부가 군사 지휘관 등을 겨냥해 이란에 GBU-43/B MOAB를 투하했다고 확인했습니다.",
+   "details": "미국 중부사령부는 군사 지휘관, 미사일 발사대, 핵 프로그램을 목표로 이란에 GBU-43/B MOAB를 투하했다고 확인했습니다.",
+   "originalText": "The United States Central Command confirms it dropped a GBU-43/B MOAB on Iran to target military commanders, missile launch sites, and the nuclear program.",
    "impactScore": 72,
-   "locationName": "타이즈주",
-   "lat": 13.5667,
-   "lng": 44.0167,
+   "locationName": "이란",
+   "lat": 32.3956,
+   "lng": 53.7129,
    "parties": [
     {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 13.5667,
-     "lng": 44.0167
+     "code": "IR",
+     "name": "이란",
+     "flag": "🇮🇷",
+     "lat": 32.3956,
+     "lng": 53.7129
     }
    ],
    "arcs": [],
@@ -380,80 +595,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "Al Jazeera English",
+     "name": "Air & Space Forces Magazine",
      "type": "Press",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20270101-e723dcc8",
-   "date": "2027-01-01",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪",
-    "🇸🇦"
-   ],
-   "countryCodes": [
-    "YE",
-    "SA"
-   ],
-   "primaryCountry": "YE",
-   "title": "사우디의 예멘 암란 공습으로 11명 사망",
-   "brief": "예멘 암란 공습",
-   "place": "암란",
-   "summary": "사우디아라비아의 예멘 암란 공습으로 11명이 사망하고 17명이 부상당했습니다.",
-   "details": "사우디아라비아의 예멘 암란 공습으로 11명이 사망하고 17명이 부상당했습니다.",
-   "originalText": "A Saudi Arabian airstrike in 'Amran, Yemen, kills 11 people and injures 17.",
-   "impactScore": 72,
-   "locationName": "암란",
-   "lat": 15.6667,
-   "lng": 43.95,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 15.6667,
-     "lng": 43.95
-    },
-    {
-     "code": "SA",
-     "name": "사우디아라비아",
-     "flag": "🇸🇦",
-     "lat": 24.2544,
-     "lng": 45.1495
-    }
-   ],
-   "arcs": [
-    {
-     "id": "arc-wiki-20270101-e723dcc8",
-     "startLat": 24.2544,
-     "startLng": 45.1495,
-     "endLat": 15.6667,
-     "endLng": 43.95,
-     "sourceName": "사우디아라비아",
-     "targetName": "예멘",
-     "sourceFlag": "🇸🇦",
-     "targetFlag": "🇾🇪",
-     "label": "공습",
-     "relationType": "공습"
-    }
-   ],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
-    },
-    {
-     "name": "Reuters",
-     "type": "Press",
-     "url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
+     "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
     }
    ],
    "tags": [],
@@ -499,7 +643,7 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "Al Jazeera English",
+     "name": "Al Jazeera",
      "type": "Press",
      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
     },
@@ -561,35 +705,35 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-8c2a5d06",
+   "id": "wiki-20270101-35706dca",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇨🇴"
+    "🇾🇪"
    ],
    "countryCodes": [
-    "CO"
+    "YE"
    ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 군사기지 밖 폭발로 2명 사망",
-   "brief": "군사기지 트럭 폭발",
-   "place": "팜플로나",
-   "summary": "콜롬비아의 한 군사기지 밖에서 트럭이 폭발하여 2명이 사망하고 10명이 부상했습니다.",
-   "details": "콜롬비아 팜플로나의 한 군사기지 외곽에서 트럭이 폭발하여 2명이 사망하고 10명이 부상했습니다. 당국은 국민해방군의 소행으로 보고 있습니다.",
-   "originalText": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding 10 more. Authorities blame the National Liberation Army.",
+   "primaryCountry": "YE",
+   "title": "예멘 공군, 타이즈주 후티 대상 5차례 공습 단행",
+   "brief": "예멘 공군, 후티 공습",
+   "place": "타이즈주",
+   "summary": "예멘 공군이 예멘 타이즈주의 후티를 상대로 5차례의 공습을 단행했습니다.",
+   "details": "예멘 공군은 예멘의 타이즈주에서 후티를 상대로 다섯 차례의 공습을 감행했습니다.",
+   "originalText": "The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.",
    "impactScore": 72,
-   "locationName": "팜플로나",
-   "lat": 7.3781,
-   "lng": -72.6525,
+   "locationName": "타이즈주",
+   "lat": 13.5667,
+   "lng": 44.0167,
    "parties": [
     {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 7.3781,
-     "lng": -72.6525
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 13.5667,
+     "lng": 44.0167
     }
    ],
    "arcs": [],
@@ -600,47 +744,70 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "The Punch",
+     "name": "Al Jazeera English",
      "type": "Press",
-     "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343"
     }
    ],
    "tags": [],
    "isWiki": true
   },
   {
-   "id": "wiki-20270101-76d00898",
+   "id": "wiki-20270101-a0faa0d0",
    "date": "2027-01-01",
    "time": "",
    "category": "conflict",
    "type": "conflict",
    "flags": [
-    "🇨🇴"
+    "🇾🇪",
+    "🇸🇦"
    ],
    "countryCodes": [
-    "CO"
+    "YE",
+    "SA"
    ],
-   "primaryCountry": "CO",
-   "title": "콜롬비아 군, 마약 테러 목표물 폭격",
-   "brief": "콜롬비아 폭격",
-   "place": "콜롬비아",
-   "summary": "콜롬비아 군이 마약 테러 목표물을 폭격해 최소 29명이 사상했습니다.",
-   "details": "콜롬비아 군이 아벨라르도 데 라 에스프리에야 대통령이 고가치 전략적 마약 테러범 목표물이라고 부른 국내의 장소를 폭격하여, 적어도 29명이 사망하거나 부상을 입었습니다.",
-   "originalText": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in the country, killing or wounding at least 29 people.",
+   "primaryCountry": "YE",
+   "title": "사우디의 예멘 암란 공습으로 11명 사망",
+   "brief": "예멘 암란 공습",
+   "place": "암란",
+   "summary": "사우디아라비아의 예멘 암란 공습으로 11명이 사망하고 17명이 부상당했습니다.",
+   "details": "사우디아라비아의 예멘 암란 공습으로 11명이 사망하고 17명이 부상당했습니다.",
+   "originalText": "A Saudi Arabian airstrike in 'Amran, Yemen, kills eleven people and injures 17.",
    "impactScore": 72,
-   "locationName": "콜롬비아",
-   "lat": 4.0696,
-   "lng": -72.9336,
+   "locationName": "암란",
+   "lat": 15.6667,
+   "lng": 43.95,
    "parties": [
     {
-     "code": "CO",
-     "name": "콜롬비아",
-     "flag": "🇨🇴",
-     "lat": 4.0696,
-     "lng": -72.9336
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.6667,
+     "lng": 43.95
+    },
+    {
+     "code": "SA",
+     "name": "사우디아라비아",
+     "flag": "🇸🇦",
+     "lat": 24.2544,
+     "lng": 45.1495
     }
    ],
-   "arcs": [],
+   "arcs": [
+    {
+     "id": "arc-wiki-20270101-a0faa0d0",
+     "startLat": 24.2544,
+     "startLng": 45.1495,
+     "endLat": 15.6667,
+     "endLng": 43.95,
+     "sourceName": "사우디아라비아",
+     "targetName": "예멘",
+     "sourceFlag": "🇸🇦",
+     "targetFlag": "🇾🇪",
+     "label": "공습",
+     "relationType": "공습"
+    }
+   ],
    "sources": [
     {
      "name": "위키백과 · 오늘의 사건",
@@ -648,9 +815,9 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "CNN",
+     "name": "Reuters",
      "type": "Press",
-     "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
     }
    ],
    "tags": [],
@@ -710,6 +877,102 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
+   "id": "wiki-20270101-4d112540",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아 군사기지 밖 트럭 폭발로 2명 사망",
+   "brief": "콜롬비아 트럭 폭발",
+   "place": "팜플로나",
+   "summary": "콜롬비아의 한 군사기지 밖에서 트럭이 폭발해 2명이 사망하고 10명이 부상당했습니다. 당국은 국민해방군의 소행으로 보고 있습니다.",
+   "details": "콜롬비아 노르테데산탄데르주 팜플로나의 한 군사기지 밖에서 트럭이 폭발하여 2명이 사망하고 10명이 부상당했습니다. 당국은 국민해방군을 비난했습니다.",
+   "originalText": "A truck explodes outside a military base in Pamplona, Norte de Santander, Colombia, killing two people and wounding 10 more. Authorities blame the National Liberation Army.",
+   "impactScore": 72,
+   "locationName": "팜플로나",
+   "lat": 7.3781,
+   "lng": -72.6525,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 7.3781,
+     "lng": -72.6525
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "The Punch",
+     "type": "Press",
+     "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20270101-d93773e9",
+   "date": "2027-01-01",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇨🇴"
+   ],
+   "countryCodes": [
+    "CO"
+   ],
+   "primaryCountry": "CO",
+   "title": "콜롬비아군 라과히라주 폭격으로 31명 사망",
+   "brief": "콜롬비아군 라과히라주 폭격",
+   "place": "라과히라주",
+   "summary": "콜롬비아군이 라과히라주를 폭격해 민간인 2명을 포함해 최소 31명이 사망했습니다.",
+   "details": "콜롬비아 군대는 아벨라르도 데 라 에스프리에야 대통령이 '고가치 전략 마약 테러리스트 표적'이라고 부르는 라과히라주의 장소를 폭격하여 민간인 2명을 포함해 최소 31명을 살해했습니다.",
+   "originalText": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in La Guajira, killing at least 31 people, including two civilians.",
+   "impactScore": 72,
+   "locationName": "라과히라주",
+   "lat": 11.55,
+   "lng": -72.9,
+   "parties": [
+    {
+     "code": "CO",
+     "name": "콜롬비아",
+     "flag": "🇨🇴",
+     "lat": 11.55,
+     "lng": -72.9
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
+    },
+    {
+     "name": "AFP via France 24",
+     "type": "Press",
+     "url": "https://www.france24.com/en/live-news/20270101-colombia-military-kills-29-in-strike-on-drug-trafficking-group-president"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
    "id": "wiki-20270101-ccd2d51c",
    "date": "2027-01-01",
    "time": "",
@@ -749,57 +1012,14 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "AFP via Radio New Zealand",
+     "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20270101-d5e27b9b",
-   "date": "2027-01-01",
-   "time": "",
-   "category": "crisis",
-   "type": "crisis",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "포트로더데일 공항, 제트블루기 착륙 사고로 운항 중지",
-   "brief": "제트블루기 착륙 사고",
-   "place": "포트로더데일 할리우드 국제공항",
-   "summary": "연방항공국은 제트블루 항공기가 앞바퀴를 든 채 착륙해 활주로를 이탈한 뒤 포트로더데일 할리우드 국제공항에 운항 중지를 내렸다.",
-   "details": "연방항공국은 제트블루 항공기가 앞바퀴를 든 채 착륙하여 활주로를 부분적으로 벗어난 후 포트로더데일 할리우드 국제공항에 운항 중지를 내렸다.",
-   "originalText": "The FAA issues a ground stop at Fort Lauderdale-Hollywood International Airport after a Jetblue flight lands with its nose gear up and slid partially off the runway.",
-   "impactScore": 68,
-   "locationName": "포트로더데일 할리우드 국제공항",
-   "lat": 38.8869,
-   "lng": -77.0228,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 38.8869,
-     "lng": -77.0228
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "New York Times",
+     "name": "BBC News",
      "type": "Press",
-     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+     "url": "https://www.bbc.com/news/articles/crvgg0ll4wyko"
     }
    ],
    "tags": [],
@@ -848,6 +1068,11 @@ window.LIVE_NEWS = {
      "name": "The Straits Times",
      "type": "Press",
      "url": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear"
+    },
+    {
+     "name": "FMT",
+     "type": "Press",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/smooth-rollout-of-digital-arrival-card-system-for-s-poreans-entering-malaysia"
     }
    ],
    "tags": [],
@@ -893,57 +1118,14 @@ window.LIVE_NEWS = {
      "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "Agence France-Presse",
+     "name": "AFP",
      "type": "Press",
      "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20270101-ecf44ec4",
-   "date": "2027-01-01",
-   "time": "",
-   "category": "other",
-   "type": "other",
-   "flags": [
-    "🇺🇸"
-   ],
-   "countryCodes": [
-    "US"
-   ],
-   "primaryCountry": "US",
-   "title": "로즈볼, 악천후로 125년 역사상 처음 연기",
-   "brief": "로즈볼 경기 연기",
-   "place": "미국",
-   "summary": "미국 칼리지 풋볼의 로즈볼 경기가 악천후로 인해 125년 역사상 처음으로 1월 2일로 연기되었습니다.",
-   "details": "미국 미식축구에서, 전통적으로 새해 첫날에 열리던 로즈볼 경기 주최 측이 심각한 기상 악화로 인해 경기를 1월 2일로 연기했다. 이는 125년 역사상 처음으로 경기가 연기된 것이다.",
-   "originalText": "In American college football, organizers for the Rose Bowl Game postpone the matchup, traditionally played on New Year's Day, to January 2, due to severe weather. It is the first time the game has been postponed in its 125-year history.",
-   "impactScore": 45,
-   "locationName": "미국",
-   "lat": 34.161,
-   "lng": -118.168,
-   "parties": [
-    {
-     "code": "US",
-     "name": "미국",
-     "flag": "🇺🇸",
-     "lat": 34.161,
-     "lng": -118.168
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2027_January_1"
     },
     {
-     "name": "CNN",
+     "name": "Reuters",
      "type": "Press",
-     "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email"
+     "url": "https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/"
     }
    ],
    "tags": [],
@@ -997,6 +1179,54 @@ window.LIVE_NEWS = {
      "name": "DW",
      "type": "Press",
      "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-c4d4583a",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇾🇪"
+   ],
+   "countryCodes": [
+    "YE"
+   ],
+   "primaryCountry": "YE",
+   "title": "예멘 타이즈 모스크 후티 포격으로 사상자 발생",
+   "brief": "타이즈 모스크 포격",
+   "place": "타이즈",
+   "summary": "예멘 타이즈의 한 모스크가 후티의 포격을 받아 여러 명의 사상자가 발생했습니다.",
+   "details": "예멘 타이즈의 모스크에 대한 후티의 포격으로 여러 사람이 사망하거나 부상을 입었습니다.",
+   "originalText": "Several people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
+   "impactScore": 72,
+   "locationName": "타이즈",
+   "lat": 15.793,
+   "lng": 47.8567,
+   "parties": [
+    {
+     "code": "YE",
+     "name": "예멘",
+     "flag": "🇾🇪",
+     "lat": 15.793,
+     "lng": 47.8567
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Al Arabiya",
+     "type": "Press",
+     "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
     }
    ],
    "tags": [],
@@ -1074,102 +1304,6 @@ window.LIVE_NEWS = {
    "isWiki": true
   },
   {
-   "id": "wiki-20261231-8260be38",
-   "date": "2026-12-31",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇾🇪"
-   ],
-   "countryCodes": [
-    "YE"
-   ],
-   "primaryCountry": "YE",
-   "title": "예멘 타이즈 모스크 후티 포격으로 사상자 발생",
-   "brief": "타이즈 모스크 포격",
-   "place": "타이즈",
-   "summary": "예멘 타이즈의 한 모스크가 후티의 포격을 받아 다수의 사상자가 발생했습니다.",
-   "details": "예멘 타이즈의 모스크에 대한 후티의 포격으로 여러 명이 사망하거나 부상을 입었습니다.",
-   "originalText": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
-   "impactScore": 72,
-   "locationName": "타이즈",
-   "lat": 13.58,
-   "lng": 44.02,
-   "parties": [
-    {
-     "code": "YE",
-     "name": "예멘",
-     "flag": "🇾🇪",
-     "lat": 13.58,
-     "lng": 44.02
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
-    },
-    {
-     "name": "Al Arabiya",
-     "type": "Press",
-     "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
-   "id": "wiki-20261231-6a88301f",
-   "date": "2026-12-31",
-   "time": "",
-   "category": "conflict",
-   "type": "conflict",
-   "flags": [
-    "🇸🇩"
-   ],
-   "countryCodes": [
-    "SD"
-   ],
-   "primaryCountry": "SD",
-   "title": "수단 게다레프 호텔 공습으로 알자지라 기자 등 사망",
-   "brief": "게다레프 호텔 공습",
-   "place": "게다레프",
-   "summary": "수단 게다레프의 한 호텔이 공습을 받아 알자지라 카메라맨을 포함한 민간인 3명이 사망했습니다.",
-   "details": "수단 게다레프의 한 호텔에 대한 공습으로 알자지라 카메라맨을 포함해 3명의 민간인이 사망했습니다.",
-   "originalText": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
-   "impactScore": 72,
-   "locationName": "게다레프",
-   "lat": 14.0333,
-   "lng": 35.3833,
-   "parties": [
-    {
-     "code": "SD",
-     "name": "수단",
-     "flag": "🇸🇩",
-     "lat": 14.0333,
-     "lng": 35.3833
-    }
-   ],
-   "arcs": [],
-   "sources": [
-    {
-     "name": "위키백과 · 오늘의 사건",
-     "type": "Wikipedia (CC BY-SA 4.0)",
-     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
-    },
-    {
-     "name": "Sudan Tribune",
-     "type": "Press",
-     "url": "https://sudantribune.com/article/322974"
-    }
-   ],
-   "tags": [],
-   "isWiki": true
-  },
-  {
    "id": "wiki-20261231-6c1712d0",
    "date": "2026-12-31",
    "time": "",
@@ -1212,6 +1346,54 @@ window.LIVE_NEWS = {
      "name": "Xinhua",
      "type": "Press",
      "url": "https://english.news.cn/20270101/5cdaf8a9052344479228abf8d9b49d16/c.html"
+    }
+   ],
+   "tags": [],
+   "isWiki": true
+  },
+  {
+   "id": "wiki-20261231-721ddd6d",
+   "date": "2026-12-31",
+   "time": "",
+   "category": "conflict",
+   "type": "conflict",
+   "flags": [
+    "🇸🇩"
+   ],
+   "countryCodes": [
+    "SD"
+   ],
+   "primaryCountry": "SD",
+   "title": "수단 게다레프 호텔 공습으로 3명 사망",
+   "brief": "게다레프 호텔 공습",
+   "place": "게다레프",
+   "summary": "수단 게다레프의 한 호텔에 가해진 공습으로 알자지라 카메라맨을 포함한 민간인 3명이 사망했다.",
+   "details": "수단 게다레프의 한 호텔에 대한 공습으로 알자지라 카메라맨을 포함해 민간인 3명이 사망했다.",
+   "originalText": "Three civilians, including an Al Jazeera cameraman, are killed in an airstrike on a hotel in Gedaref, Sudan.",
+   "impactScore": 72,
+   "locationName": "게다레프",
+   "lat": 14.0333,
+   "lng": 35.3833,
+   "parties": [
+    {
+     "code": "SD",
+     "name": "수단",
+     "flag": "🇸🇩",
+     "lat": 14.0333,
+     "lng": 35.3833
+    }
+   ],
+   "arcs": [],
+   "sources": [
+    {
+     "name": "위키백과 · 오늘의 사건",
+     "type": "Wikipedia (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Portal%3ACurrent_events/2026_December_31"
+    },
+    {
+     "name": "Sudan Tribune",
+     "type": "Press",
+     "url": "https://sudantribune.com/article/322974"
     }
    ],
    "tags": [],
@@ -2761,8 +2943,8 @@ window.LIVE_NEWS = {
    "title": "이란, 한국 해군의 호르무즈 해협 작전 확대 경고",
    "brief": "이란의 한국 해군 경고",
    "place": "호르무즈 해협",
-   "summary": "이란은 한국 해군이 호르무즈 해협 인근으로 작전을 확대할 경우 책임을 묻겠다고 경고했습니다.",
-   "details": "이란은 한국 해군이 미국의 압박 속에 대한민국 국회가 승인한 호르무즈 해협 근처로 해군 작전을 확대하는 결과에 대해 책임을 지게 될 것이라고 경고했습니다.",
+   "summary": "이란이 한국 해군의 호르무즈 해협 작전 확대에 대해 책임을 묻겠다고 경고했다.",
+   "details": "이란은 한국 해군이 호르무즈 해협에 더 가깝게 해군 작전을 확대하는 것의 결과에 대해 책임을 지게 될 것이라고 경고했다. 이는 미국의 수개월 간의 압박 끝에 대한민국 국회가 해당 조치를 승인한 뒤에 나왔다.",
    "originalText": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
    "impactScore": 72,
    "locationName": "호르무즈 해협",
